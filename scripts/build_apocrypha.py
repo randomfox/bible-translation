@@ -84,6 +84,14 @@ ESG_EXACT = {
 }
 
 
+# The Song of the Three: Greek Daniel 3 (Brenton) -> the KJV's verse, aligned by sense. The KJV splits 3:52 into 29-30,
+# has two verses Brenton's Greek lacks (45-46), and gives "springs" (3:78) before "seas and rivers" (3:77).
+S3Y_KJV = {v * 100: v - 23 for v in range(24, 53)}
+S3Y_KJV.update({v * 100: v - 22 for v in range(53, 67)})
+S3Y_KJV.update({7100: 47, 7200: 48, 7201: 49, 7202: 50, 7300: 51, 7400: 52, 7500: 53, 7600: 54, 7700: 56, 7800: 55})
+S3Y_KJV.update({v * 100: v - 22 for v in range(79, 91)})
+
+
 def clean(t):
     t = re.sub(r"\\f .*?\\f\*", "", t, flags=re.S)
     t = re.sub(r"\\x .*?\\x\*", "", t, flags=re.S)
@@ -175,7 +183,7 @@ def main():
             for i, (c, v, t) in enumerate(song):
                 m = re.fullmatch(r"(\d+)([a-z]?)", v)
                 enc = int(m[1]) * 100 + (ord(m[2]) - 96 if m[2] else 0)
-                files.setdefault(3, []).append((f"3:{enc} [=KJV 1:{i * 68 // len(song) + 1}]", t))
+                files.setdefault(3, []).append((f"3:{enc} [=KJV 1:{S3Y_KJV[enc]}]", t))
         elif code == "PS2":
             for c, v, t in brenton("PSA"):
                 if c == 151:
