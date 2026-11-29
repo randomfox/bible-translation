@@ -1,0 +1,5 @@
+# 3 Maccabees (7 chapters, 228 verses)
+
+The story of Ptolemy IV Philopator's attempt to enter the temple at Jerusalem (chapters 1-2) and his persecution of the Jews of Egypt, ending in their deliverance from the drunken elephants in the hippodrome at Alexandria (chapters 3-7). It is not about the Maccabees; the name is traditional. The book is in the Septuagint and in Orthodox Bibles but not in the KJV's Apocrypha, so nothing was compared and no verses are flagged.
+
+**Notes.** Translated from Brenton's Septuagint. The Greek is elaborate and rhetorical, often in long periodic sentences; the CT divides them where English needs it without changing the verse division. κύριος is "the Lord", δεσπότης "the Lord" or "the Sovereign", ὁ μέγιστος Θεός "the supreme God", ᾅδης "Hades". Philopator's court titles are "Friends" and the king's "officials" (συγγενεῖς). Egyptian months are kept as in the Greek (Pachon, Epeiph, 6:38). Where Brenton's printed text has evident misprints the obvious word is translated.
