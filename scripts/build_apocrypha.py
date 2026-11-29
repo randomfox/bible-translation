@@ -68,6 +68,22 @@ ESG_KJV = {
 }
 
 
+# Where the KJV divides an addition differently, the KJV verse each Greek verse begins with, aligned by sense
+# (checked against the KJV text while translating). Additions not listed line up verse for verse.
+ESG_EXACT = {
+    # D (chapter 5): the KJV divides it into 16 verses
+    (5, 100): (15, 1), (5, 101): (15, 2), (5, 102): (15, 5), (5, 103): (15, 6), (5, 104): (15, 7), (5, 105): (15, 8),
+    (5, 106): (15, 9), (5, 200): (15, 11), (5, 201): (15, 13), (5, 202): (15, 15),
+    # E (chapter 8): the KJV has no verse for 1201's heading and splits 1203, 1218 and 1219
+    (8, 1201): (16, 1), (8, 1202): (16, 1), (8, 1203): (16, 2), (8, 1204): (16, 4), (8, 1205): (16, 5), (8, 1206): (16, 6), (8, 1207): (16, 7), (8, 1208): (16, 8), (8, 1209): (16, 9), (8, 1211): (16, 10), (8, 1212): (16, 11), (8, 1213): (16, 12), (8, 1214): (16, 13), (8, 1215): (16, 14), (8, 1216): (16, 15), (8, 1217): (16, 16), (8, 1218): (16, 17), (8, 1219): (16, 19), (8, 1220): (16, 21), (8, 1221): (16, 22), (8, 1224): (16, 24),
+    # C (chapter 4): the KJV splits 1703, 1704, 1711, 1714 and 1715 in two
+    (4, 1701): (13, 8), (4, 1702): (13, 9), (4, 1703): (13, 10), (4, 1704): (13, 12), (4, 1705): (13, 14), (4, 1706): (13, 15), (4, 1707): (13, 16),
+    (4, 1708): (13, 17), (4, 1709): (13, 18), (4, 1711): (14, 1), (4, 1712): (14, 3), (4, 1713): (14, 5), (4, 1714): (14, 6), (4, 1715): (14, 8),
+    (4, 1716): (14, 10), (4, 1717): (14, 11), (4, 1718): (14, 12), (4, 1719): (14, 13), (4, 1720): (14, 14), (4, 1721): (14, 15), (4, 1723): (14, 16),
+    (4, 1724): (14, 17), (4, 1725): (14, 18), (4, 1726): (14, 19),
+}
+
+
 def clean(t):
     t = re.sub(r"\\f .*?\\f\*", "", t, flags=re.S)
     t = re.sub(r"\\x .*?\\x\*", "", t, flags=re.S)
@@ -146,7 +162,7 @@ def main():
             for key, verses in groups.items():
                 keys = ESG_KJV[key]
                 for i, (c, enc, t) in enumerate(verses):
-                    kc, kv = keys[i * len(keys) // len(verses)]
+                    kc, kv = ESG_EXACT.get((c, enc)) or keys[i * len(keys) // len(verses)]
                     files.setdefault(c, []).append((f"{c}:{enc} [=KJV {kc}:{kv}]", t))
         elif code == "BAR":
             for c, v, t in brenton("BAR"):
