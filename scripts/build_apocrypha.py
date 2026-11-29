@@ -1,0 +1,193 @@
+"""Build the per-chapter source and KJV files for translating the Apocrypha, as build.py does for the 66 books.
+
+Inputs (cache/sources):
+  usfm/grcbrent/*.usfm             Brenton's Septuagint, Greek, with the Apocrypha (eBible.org, public domain)
+  vulgate4esdras/4esdras.json      2 Esdras (4 Ezra) in Latin: the Clementine Vulgate's appendix, from Latin Wikisource
+                                   ("Vulgata Clementina/Liber Quartus Esdrae", public domain)
+  usfm/eng-kjv/*.usfm              the KJV's Apocrypha (eBible.org), [brackets] = KJV italics
+
+Output (data/):
+  apocrypha.json                   the 17 books: ids 67-83 (Bible Reader's), codes, names, source, chapter files
+  chapters/NN_CODE/CCC.src.txt     source text, one verse per line: ref<TAB>text
+  chapters/NN_CODE/CCC.kjv.txt     the KJV verses to compare with (KJV numbering)
+
+Numbering. Each book keeps its source's numbering. Where it differs from the KJV's, the ref carries the KJV verse it
+corresponds to, as build.py's do: "1:101 [=KJV 11:2]".
+  - Rest of Esther (71): only the Greek additions are translated (the rest of Esther is translated from the Hebrew).
+    The Greek letters them after the verse they follow (1:1a ... 10:3l). A ref encodes that as verse*100 + letter
+    (a=1 ... z=26), so 1:1a is 1:101 and 3:13g is 3:1307; 5:1 and 5:2, the Greek retelling that addition D wraps
+    around, are 5:100 and 5:200. Files are by Esther chapter (1, 3, 4, 5, 8, 10). The KJV prints the additions in the
+    Latin order as chapters 10:4-16:24, divided into more verses in places, so each Greek verse is tied to the KJV
+    verse at the same point in the addition.
+  - Song of the Three (75): Greek Daniel 3:24-90, in chapter 3, encoded as Esther's are (Brenton has 72a and 72b
+    and no 67-70), so 3:24 is 3:2400 and 3:72a is 3:7201; the KJV has it as one chapter of 68 verses.
+  - Baruch (74): chapter 6 is the Letter of Jeremiah, a book of its own in Brenton, as in the KJV.
+  - Psalm 151 (83): Brenton's Psalm 151, as chapter 1.
+  - 2 Esdras (68): the Latin, chapters 1-16, which lacks 7:36-105 as the KJV does.
+"""
+import json, re, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SRC = ROOT / "cache/sources"
+OUT = ROOT / "data"
+sys.path.insert(0, str(ROOT / "scripts"))
+import usfm  # noqa: E402
+
+# id, code, name, OSIS, Brenton code (None: special), KJV code
+BOOKS = [
+    (67, "1ES", "1 Esdras", "1Esd", "1ES", "1ES"),
+    (68, "2ES", "2 Esdras", "2Esd", None, "2ES"),
+    (69, "TOB", "Tobit", "Tob", "TOB", "TOB"),
+    (70, "JDT", "Judith", "Jdt", "JDT", "JDT"),
+    (71, "ESG", "Rest of Esther", "AddEsth", None, "ESG"),
+    (72, "WIS", "Wisdom of Solomon", "Wis", "WIS", "WIS"),
+    (73, "SIR", "Sirach", "Sir", "SIR", "SIR"),
+    (74, "BAR", "Baruch", "Bar", None, "BAR"),
+    (75, "S3Y", "Song of the Three", "PrAzar", None, "S3Y"),
+    (76, "SUS", "Susanna", "Sus", "SUS", "SUS"),
+    (77, "BEL", "Bel and the Dragon", "Bel", "BEL", "BEL"),
+    (78, "MAN", "Prayer of Manasseh", "PrMan", "MAN", "MAN"),
+    (79, "1MA", "1 Maccabees", "1Macc", "1MA", "1MA"),
+    (80, "2MA", "2 Maccabees", "2Macc", "2MA", "2MA"),
+    (81, "3MA", "3 Maccabees", "3Macc", "3MA", None),
+    (82, "4MA", "4 Maccabees", "4Macc", "4MA", None),
+    (83, "PS2", "Psalm 151", "Ps151", None, None),
+]
+BRENTON = "Brenton's Septuagint (Greek)"
+LATIN = "Clementine Vulgate, appendix (Latin)"
+
+# The Rest of Esther: Greek host verse -> the KJV verses of that addition, in order.
+ESG_KJV = {
+    (1, 1): [(11, v) for v in range(2, 13)] + [(12, v) for v in range(1, 7)],   # A
+    (3, 13): [(13, v) for v in range(1, 8)],                                     # B
+    (4, 17): [(13, v) for v in range(8, 19)] + [(14, v) for v in range(1, 20)],  # C
+    (5, 0): [(15, v) for v in range(1, 17)],                                     # D (5:1, 5:1a-f, 5:2, 5:2a-b)
+    (8, 12): [(16, v) for v in range(1, 25)],                                    # E
+    (10, 3): [(10, v) for v in range(4, 14)] + [(11, 1)],                        # F
+}
+
+
+def clean(t):
+    t = re.sub(r"\\f .*?\\f\*", "", t, flags=re.S)
+    t = re.sub(r"\\x .*?\\x\*", "", t, flags=re.S)
+    t = re.sub(r"\\w ([^|\\]*)\|[^\\]*\\w\*", r"\1", t)
+    t = re.sub(r"\\\+?[a-z]+\d*\*?", " ", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def brenton(code):
+    """[(chapter, verse label, text)] for a Brenton book, in order. A \\d title joins the verse after it."""
+    f = next((SRC / "usfm/grcbrent").glob(f"*-{code}grcbrent.usfm"))
+    s = f.read_text(encoding="utf-8-sig")
+    out = []
+    for block in re.split(r"\\c ", s)[1:]:
+        c = int(block.split()[0])
+        body = block.split(None, 1)[1] if len(block.split(None, 1)) > 1 else ""
+        body = re.sub(r"^\\(s\d?|ms\d?|mt\d?|is\d?|ip|h|toc\d)\b.*$", "", body, flags=re.M)
+        parts = re.split(r"\\v (\S+)\s", body)
+        for i in range(1, len(parts), 2):
+            text = clean(parts[i + 1])
+            if text:
+                out.append((c, parts[i], text))
+    return out
+
+
+def latin_2esdras():
+    w = json.loads((SRC / "vulgate4esdras/4esdras.json").read_text())["parse"]["wikitext"]
+    out = []
+    for m in re.finditer(r"==Caput (\d+)==(.*?)(?===Caput|\Z)", w, re.S):
+        c = int(m[1])
+        for v, t in re.findall(r"<sup>(\d+)</sup>(.*?)(?=<sup>|\Z)", m[2], re.S):
+            t = re.sub(r"\{\{.*?\}\}|<[^>]+>|\[\[|\]\]|''+", "", t)
+            t = re.sub(r"\s+([:;?!])", r"\1", re.sub(r"\s+", " ", t)).strip()
+            if t:
+                out.append((c, v, t))
+    return out
+
+
+def letter_ref(c, label):
+    """Brenton's Greek Esther label (1, 1b, 13a, ...) -> (encoded verse, host verse) for an addition verse."""
+    m = re.fullmatch(r"(\d+)([a-z]*)", label)
+    v, letters = int(m[1]), m[2]
+    if c == 1 and label == "1":
+        return 101, 1                     # A opens at 1:1a, which Brenton numbers 1
+    if c == 5 and not letters and v in (1, 2):
+        return v * 100, 0                 # D's retelling of 5:1 and 5:2
+    if not letters:
+        return None
+    return v * 100 + (ord(letters) - 96), v
+
+
+def main():
+    kjv = {}
+    codes = {k: n for n, _, _, _, _, k in BOOKS if k}
+    for b, c, v, t, sp in usfm.read_dir(SRC / "usfm/eng-kjv", True, codes):
+        if b > 66:
+            kjv[(b, c, v)] = t
+    books = []
+    for n, code, name, osis, bcode, kcode in BOOKS:
+        d = f"{n}_{code}"
+        files = {}  # chapter -> [(ref, text)]
+        source = BRENTON
+        if code == "2ES":
+            source = LATIN
+            for c, v, t in latin_2esdras():
+                files.setdefault(c, []).append((f"{c}:{v}", t))
+        elif code == "ESG":
+            groups = {}
+            for c, label, t in brenton("ESG"):
+                r = letter_ref(c, label)
+                if r is None or (c == 1 and label == "1s"):
+                    continue
+                enc, host = r
+                key = (5, 0) if c == 5 else (c, host)
+                groups.setdefault(key, []).append((c, enc, t))
+            for key, verses in groups.items():
+                keys = ESG_KJV[key]
+                for i, (c, enc, t) in enumerate(verses):
+                    kc, kv = keys[i * len(keys) // len(verses)]
+                    files.setdefault(c, []).append((f"{c}:{enc} [=KJV {kc}:{kv}]", t))
+        elif code == "BAR":
+            for c, v, t in brenton("BAR"):
+                files.setdefault(c, []).append((f"{c}:{v}", t))
+            for c, v, t in brenton("LJE"):
+                files.setdefault(6, []).append((f"6:{v}", t))
+        elif code == "S3Y":
+            song = [(c, v, t) for c, v, t in brenton("DAG")
+                    if c == 3 and 24 <= int(re.match(r"\d+", v)[0]) <= 90]
+            for i, (c, v, t) in enumerate(song):
+                m = re.fullmatch(r"(\d+)([a-z]?)", v)
+                enc = int(m[1]) * 100 + (ord(m[2]) - 96 if m[2] else 0)
+                files.setdefault(3, []).append((f"3:{enc} [=KJV 1:{i * 68 // len(song) + 1}]", t))
+        elif code == "PS2":
+            for c, v, t in brenton("PSA"):
+                if c == 151:
+                    files.setdefault(1, []).append((f"1:{v}", t))
+        else:
+            for c, v, t in brenton(bcode):
+                files.setdefault(c, []).append((f"{c}:{v}", t))
+        bdir = OUT / "chapters" / d
+        bdir.mkdir(parents=True, exist_ok=True)
+        total = 0
+        for c, lines in sorted(files.items()):
+            (bdir / f"{c:03d}.src.txt").write_text("".join(f"{r}\t{t}\n" for r, t in lines))
+            total += len(lines)
+            # The KJV verses to compare with: those the refs point to, or the same chapter of the KJV's book.
+            tagged = [tuple(map(int, m.groups())) for r, _ in lines if (m := re.search(r"\[=KJV (\d+):(\d+)\]", r))]
+            if code == "ESG":
+                want = [k for key in ESG_KJV if key[0] == c for k in ESG_KJV[key]]
+            elif code == "S3Y":
+                want = [(1, v) for v in range(1, 69)]
+            else:
+                want = sorted(k[1:] for k in kjv if k[0] == n and k[1] == c)
+            kj = [(k, kjv[(n, *k)]) for k in want if (n, *k) in kjv] if kcode else []
+            (bdir / f"{c:03d}.kjv.txt").write_text("".join(f"{a}:{b}\t{t}\n" for (a, b), t in kj))
+        books.append(dict(n=n, code=code, name=name, osis=osis, testament="AP", chapters=max(files),
+                          files=sorted(files), verses=total, dir=d, source=source, kjv=bool(kcode)))
+        print(f"{d}: {len(files)} chapter files, {total} verses, source {source}" + ("" if kcode else ", no KJV"))
+    (OUT / "apocrypha.json").write_text(json.dumps(books, indent=1, ensure_ascii=False) + "\n")
+
+
+if __name__ == "__main__":
+    main()

@@ -60,7 +60,7 @@ CREATE TABLE books (
   code TEXT NOT NULL UNIQUE,         -- GEN .. REV
   osis TEXT NOT NULL,                -- OSIS abbreviation (Gen, 1Cor, ...)
   name TEXT NOT NULL,
-  testament TEXT NOT NULL CHECK (testament IN ('OT','NT')),
+  testament TEXT NOT NULL CHECK (testament IN ('OT','NT','AP')),  -- AP: the Apocrypha (ids 67-83)
   chapters INTEGER NOT NULL,
   verses INTEGER NOT NULL,
   source TEXT NOT NULL               -- text translated from
@@ -89,7 +89,7 @@ CREATE TABLE kjv_verses (
 CREATE TABLE source_verses (
   book_id INTEGER NOT NULL REFERENCES books(id),
   chapter INTEGER NOT NULL, verse INTEGER NOT NULL,
-  language TEXT NOT NULL,            -- hbo (Hebrew/Aramaic) or grc
+  language TEXT NOT NULL,            -- hbo (Hebrew/Aramaic), grc (Greek) or lat (2 Esdras)
   text TEXT NOT NULL,                -- OT: (K) = ketiv, [Q: ] = qere. NT: SBLGNT variant sigla kept
   PRIMARY KEY (book_id, chapter, verse)
 );
@@ -143,7 +143,9 @@ def main():
         out.unlink()
     db = sqlite3.connect(out)
     db.executescript(SCHEMA)
-    books = json.loads((DATA / "books.json").read_text())
+    # The Apocrypha's books are included once their translation has begun (data/translation/NN_CODE exists).
+    books = json.loads((DATA / "books.json").read_text()) + [
+        b for b in json.loads((DATA / "apocrypha.json").read_text()) if (DATA / "translation" / b["dir"]).exists()]
     ids = {b["name"]: b["n"] for b in books}
     verdicts = {(r["book"], r["ref"]): r for r in csv.DictReader(open(ROOT / "results" / "ambiguities.tsv", encoding="utf-8"), delimiter="\t")}
     used_verdicts = set()
@@ -151,7 +153,8 @@ def main():
     for b in books:
         bid, code, d = b["n"], b["code"], b["dir"]
         ot = b["testament"] == "OT"
-        src_name = "Westminster Leningrad Codex (OSHB)" if ot else "SBL Greek New Testament"
+        src_name = b.get("source") or ("Westminster Leningrad Codex (OSHB)" if ot else "SBL Greek New Testament")
+        lang = "hbo" if ot else "lat" if src_name.startswith("Clementine") else "grc"
         db.execute("INSERT INTO books VALUES (?,?,?,?,?,?,?,?)",
                    (bid, code, b["osis"], b["name"], b["testament"], b["chapters"], 0, src_name))
         kjvmap, partial, kjv_refs = {}, [], set()
@@ -168,7 +171,7 @@ def main():
                 else:
                     kj = [(c, v)]
                 kjvmap[(c, v)] = kj
-                db.execute("INSERT INTO source_verses VALUES (?,?,?,?,?)", (bid, c, v, "hbo" if ot else "grc", text))
+                db.execute("INSERT INTO source_verses VALUES (?,?,?,?,?)", (bid, c, v, lang, text))
             for ref, text in read_lines(srcf.with_name(srcf.name.replace(".src.", ".kjv."))):
                 c, v = map(int, ref.split(":"))
                 kjv_refs.add((c, v))

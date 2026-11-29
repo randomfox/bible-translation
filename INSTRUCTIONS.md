@@ -63,6 +63,27 @@ Shared conventions (so all agents are consistent):
 | ὁ υἱὸς τοῦ ἀνθρώπου | the Son of Man |
 | Pronouns for God, Jesus, the Holy Spirit | Capitalised: He, Him, His, Himself, You, Your, Me, My, Mine, Who, Whom, Whose. OT messianic prophecy only where the NT applies the passage to Jesus |
 
+## The Apocrypha
+
+Book folders 67_1ES … 83_PS2, listed in `data/apocrypha.json` and made by `scripts/build_apocrypha.py`. The method
+is the same: translate each chapter from its source, then compare with the KJV and flag the differences.
+
+- **Sources:** Brenton's Septuagint (Greek) for all but 2 Esdras, which is translated from the Latin of the
+  Clementine Vulgate's appendix. Brenton's Greek is mostly the Codex Vaticanus text; the KJV translators often
+  followed other Greek manuscripts or the Latin. A difference that comes from that is `TEXT`, and the note says so.
+- **Numbering:** refs are the source's. A ref with `[=KJV c:v]` gives the KJV verse it lines up with; drop the tag in
+  the translation file, as for the OT. In the Rest of Esther (71) and the Song of the Three (75) the Greek's lettered
+  verses are stored as verse×100 + letter: `1:101` is 1:1a, `3:7201` is 3:72a, `5:100` is 5:1. The KJV divides some
+  additions into more verses than the Greek, so a KJV verse may have no Greek verse of its own: compare by sense.
+- **Only the additions** of Esther and Daniel are here; the rest of those books is translated from the Hebrew already.
+- **No KJV:** 3 and 4 Maccabees and Psalm 151 aren't in the KJV, so their `CCC.kjv.txt` is empty. Write the
+  compare file with its header only, and say in the summary that there was nothing to compare.
+- **Terms:** κύριος → the Lord (the Greek has no divine name, so not Yahweh) · θεός → God · ὕψιστος → the Most High ·
+  παντοκράτωρ → the Almighty · ᾅδης → Hades · σοφία → wisdom · Latin Dominus → the Lord, Altissimus → the Most High.
+  Names in their familiar English forms (Mordecai, Nebuchadnezzar, Judas Maccabeus, Antiochus), not the Greek
+  spellings the KJV keeps (Mardocheus, Nabuchodonosor); a KJV name that only differs in spelling is not flagged.
+- **Pronouns:** capitalise pronouns for God as elsewhere.
+
 ## What to flag in the compare file
 
 Flag only differences of **meaning**, not style. Do NOT flag: thee/thou/-eth, word order, synonyms

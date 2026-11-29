@@ -59,14 +59,17 @@ def check_chapter(bdir, ch):
 
 
 def main():
-    books = json.loads((DATA / "books.json").read_text())
+    books = json.loads((DATA / "books.json").read_text()) + json.loads((DATA / "apocrypha.json").read_text())
     a = sys.argv[1:]
     todo = []
     for b in books:
         if a and b["dir"] != a[0]:
             continue
         lo, hi = (int(a[1]), int(a[2])) if len(a) == 3 else (1, b["chapters"])
-        todo += [(b, c) for c in range(lo, hi + 1)]
+        # The Apocrypha's books list their chapter files, which needn't run 1..N (Esther's additions: 1, 3, 4, ...).
+        todo += [(b, c) for c in b.get("files", range(1, b["chapters"] + 1)) if lo <= c <= hi]
+        if not a and b["testament"] == "AP" and not (DATA / "translation" / b["dir"]).exists():
+            todo = [t for t in todo if t[0] is not b]  # whole-project check: skip books not started yet
     allerr, nv, nf = [], 0, 0
     for b, c in todo:
         e, v, f = check_chapter(b["dir"], c)

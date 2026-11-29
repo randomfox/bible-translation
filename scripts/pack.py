@@ -20,6 +20,9 @@ Pack tables (the app's library database has the same ones, plus an FTS4 table pe
                 copy only the tables above, still install the pack and simply ignore it.
   red_letters   verse_id, start, end: the words of Jesus, as UTF-16 offsets into verses.text, for red-letter
                 display. Also a separate table, which apps older than 0.6.0 ignore.
+  verse_labels  verse_id, label: how a verse is shown where its stored number is an encoding: the Greek additions to
+                Esther and Daniel, whose letters (1:1a, 3:72a) are stored as verse*100 + letter (1:101, 3:7201).
+                Apps older than 0.8.0 ignore it, and don't show the Apocrypha (book ids 67-83) at all.
 
 The translation keeps its own (Hebrew Bible and SBL Greek New Testament) verse numbering; verse_keys tie every
 verse to one or more KJV references.
@@ -38,6 +41,7 @@ SRC = ROOT / "bible.sqlite"
 REPO = "randomfox/bible-translation"
 PACK_FORMAT = 1
 VERSE_ID_BASE = 10_000_000
+ENCODED = {71, 75}  # Rest of Esther, Song of the Three: verse numbers are verse*100 + letter (see build_apocrypha.py)
 
 SCHEMA = """
 CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
@@ -64,6 +68,7 @@ CREATE TABLE book_notes (translation_id INTEGER NOT NULL, book_id INTEGER NOT NU
 CREATE TABLE note_spans (translation_id INTEGER NOT NULL, book_id INTEGER NOT NULL,
   kjv_chapter INTEGER NOT NULL, kjv_verse INTEGER NOT NULL, end_chapter INTEGER NOT NULL, end_verse INTEGER NOT NULL);
 CREATE TABLE red_letters (verse_id INTEGER NOT NULL, start INTEGER NOT NULL, "end" INTEGER NOT NULL);
+CREATE TABLE verse_labels (verse_id INTEGER PRIMARY KEY, label TEXT NOT NULL);
 """
 
 
@@ -138,6 +143,10 @@ def write_pack(t, sort, books, out):
         db.execute("INSERT INTO verses VALUES (?,?,?,?,?,?)", (vid, t.id, b, c, v, text))
         db.executemany("INSERT INTO verse_keys VALUES (?,?,?,?)", [(vid, b, kc, kv) for kc, kv in keys])
         h.update(repr((b, c, v, text, keys)).encode())
+        if b in ENCODED:
+            label = f"{c}:{v // 100}" + (chr(96 + v % 100) if v % 100 else "")
+            db.execute("INSERT INTO verse_labels VALUES (?,?)", (vid, label))
+            h.update(label.encode())
         for a, z in t.red.get((b, c, v), []):
             u16 = lambda i: len(text[:i].encode("utf-16-le")) // 2  # the app's strings count UTF-16 units
             db.execute("INSERT INTO red_letters VALUES (?,?,?)", (vid, u16(a), u16(z)))

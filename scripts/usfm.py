@@ -14,7 +14,7 @@ DROP = {"ide", "h", "toc1", "toc2", "toc3", "mt", "mt1", "mt2", "mt3", "ms", "ms
 TOKEN = re.compile(r"\\(\+?[a-z]+\d*\*|\+?[a-z]+\d*\s?)|([^\\]+)")
 
 
-def parse(text, italic):
+def parse(text, italic, codes=None):
     """Returns [(book, chapter, verse, text, spans)], spans being (start, end) offsets of the words of Jesus."""
     out = []
     book = None; c = 0; v = 0
@@ -46,7 +46,7 @@ def parse(text, italic):
             if k == "id":
                 flush(); buf, spans, wj = [], [], None; v = 0; c = 0
                 code = m[2].split()[0] if m[2] else ""
-                book = USFM.index(code) + 1 if code in USFM else None
+                book = (codes or {}).get(code) or (USFM.index(code) + 1 if code in USFM else None)
                 continue
             if k == "c":
                 flush(); buf, spans = [], []; v = 0
@@ -107,10 +107,10 @@ def normalise(s, spans):
     return t, sp
 
 
-def read_dir(path, italic=False):
-    """All the 66 books in a folder of .usfm files."""
+def read_dir(path, italic=False, codes=None):
+    """All the 66 books in a folder of .usfm files, and any others [codes] gives ids for (code -> id)."""
     out = []
     for f in sorted(glob.glob(os.path.join(path, "*.usfm"))):
         with open(f, encoding="utf-8-sig") as fh:
-            out += [x for x in parse(fh.read(), italic) if x[0] <= 66]
+            out += [x for x in parse(fh.read(), italic, codes) if x[0] <= 66 or codes]
     return out

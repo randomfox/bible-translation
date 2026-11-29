@@ -4,7 +4,7 @@
   put.py kjv BOOKDIR CH         print KJV (and TR for NT) for chapter
   put.py tr  BOOKDIR CH         stdin "c:v text" lines -> data/translation/BOOKDIR/CCC.txt
   put.py cmp BOOKDIR CH         stdin "ref|CAT|sev|kjv|mine|note" lines -> data/compare/BOOKDIR/CCC.tsv
-  put.py todo [N]               list next N chapters lacking translation or compare
+  put.py todo [N]               list next N chapters lacking translation or compare (the 66, then the Apocrypha)
 """
 import sys, re, json
 from pathlib import Path
@@ -63,8 +63,8 @@ def main():
         print(f"wrote {p.parent.name}/{p.name} {len(rows) - 1} flags")
     elif m == "todo":
         n = int(a[0]) if a else 10
-        for b in json.loads((D / "books.json").read_text()):
-            for c in range(1, b["chapters"] + 1):
+        for b in json.loads((D / "books.json").read_text()) + json.loads((D / "apocrypha.json").read_text()):
+            for c in b.get("files", range(1, b["chapters"] + 1)):
                 t = (D / "translation" / b["dir"] / f"{c:03d}.txt").exists()
                 k = (D / "compare" / b["dir"] / f"{c:03d}.tsv").exists()
                 if not (t and k):
