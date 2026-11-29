@@ -13,6 +13,7 @@ Tables (see EXPORT.md for the full description):
   differences     every flagged difference from the KJV, with the reading the text most likely means
   book_notes      the per-book comparison summaries (Markdown)
   spans           differences that cover a passage of several verses, from the first KJV verse to the last
+  words_of_jesus  where the words of Jesus are, as character offsets into verses.text (red-letter display)
 """
 import csv, datetime, json, re, sqlite3, sys
 from pathlib import Path
@@ -121,6 +122,11 @@ CREATE TABLE spans (                 -- a difference that covers a passage of se
   kjv_chapter INTEGER NOT NULL, kjv_verse INTEGER NOT NULL,          -- first verse: where the difference is recorded
   end_kjv_chapter INTEGER NOT NULL, end_kjv_verse INTEGER NOT NULL,  -- last verse of the passage
   PRIMARY KEY (book_id, kjv_chapter, kjv_verse)
+);
+CREATE TABLE words_of_jesus (        -- from data/words_of_jesus.tsv, made by scripts/words_of_jesus.py
+  book_id INTEGER NOT NULL REFERENCES books(id),
+  chapter INTEGER NOT NULL, verse INTEGER NOT NULL,   -- source numbering, as in verses
+  start INTEGER NOT NULL, "end" INTEGER NOT NULL      -- character offsets into verses.text: text[start:end]
 );
 """
 
@@ -232,6 +238,15 @@ def main():
                          "ORDER BY severity DESC LIMIT 1", (ids[book], c, v)).fetchone()
         assert row, f"span {book} {ref} has no difference to attach to"
         db.execute("INSERT INTO spans VALUES (?,?,?,?,?)", (ids[book], row[0], row[1], ec, ev))
+    codes = {c: i for i, c in db.execute("SELECT id, code FROM books")}
+    n_red = 0
+    for line in (DATA / "words_of_jesus.tsv").read_text().splitlines()[1:]:  # plain tab-separated: split, don't csv
+        ref, a, z, words = line.split("\t")
+        code, cv = ref.split(" "); c, v = map(int, cv.split(":")); a, z = int(a), int(z)
+        text = db.execute("SELECT text FROM verses WHERE book_id=? AND chapter=? AND verse=?", (codes[code], c, v)).fetchone()
+        assert text and text[0][a:z] == words, f"words_of_jesus.tsv is out of date at {ref}: rerun scripts/words_of_jesus.py"
+        db.execute("INSERT INTO words_of_jesus VALUES (?,?,?,?,?)", (codes[code], c, v, a, z))
+        n_red += 1
     meta = {
         "title": "A fresh translation of the 66-book Bible, compared with the King James Version",
         "built": datetime.date.today().isoformat(),
@@ -258,6 +273,9 @@ def main():
                            "https://ebible.org/. Public domain outside the UK; in the UK printing is under Crown letters patent.",
         "numbering": "verses use source numbering (Hebrew/SBLGNT); kjv_chapter/kjv_verse and verse_map give the KJV equivalent",
         "translation_marks": "[[ ]] passage judged a later addition; [ ] doubtful words",
+        "words_of_jesus": "the words_of_jesus table marks them for red-letter display: the translation's quotation "
+                          "marks set where each speech starts and ends, and the World English Bible's marking says "
+                          "who is speaking (scripts/words_of_jesus.py)",
         "preferred": "translation = this translation's reading is what the text most likely means; "
                      "either = the KJV reading is equally valid; confidence is set where a context verdict was made",
     }

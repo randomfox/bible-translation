@@ -9,6 +9,7 @@ This project combines its own work with third-party texts under their own terms.
 | Hebrew and Aramaic Old Testament text (`source_verses` with `language = 'hbo'`, the OT `*.src.txt` files) | Westminster Leningrad Codex, **public domain**. Credited to the Open Scriptures Hebrew Bible |
 | King James Version (`kjv_verses`, the `kjv` column of the chapter files) | **Public domain**, except under Crown patent in the United Kingdom |
 | Scrivener 1894 Textus Receptus (used in the comparison) | **Public domain** |
+| World English Bible and KJV red-letter markup (used to find the words of Jesus; no text included) | **Public domain** |
 
 ## The translation: CC0 1.0
 
@@ -47,5 +48,9 @@ The Old Testament translation has no such condition, because the Westminster Len
 
 **Scrivener's Textus Receptus (1894)**
 - Edited by Dr Maurice A. Robinson, from <https://github.com/byztxt/greektext-scrivener>. Public domain. Used in the KJV comparison.
+
+**World English Bible**
+- From [eBible.org](https://ebible.org/)'s USFM edition, which marks the words of Jesus. Public domain; "World English Bible" is a trademark of eBible.org.
+- `scripts/words_of_jesus.py` uses that marking to decide which of this translation's quotations are Jesus's, and the KJV's marking to check the result. No WEB or KJV text is included in `data/words_of_jesus.tsv`.
 
 The Android app, Bible Reader, now lives in <https://github.com/randomfox/bible-reader>, with its own licence file.

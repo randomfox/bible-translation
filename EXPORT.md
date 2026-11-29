@@ -25,6 +25,7 @@ The script writes `bible.sqlite` in the project root. You can pass a different o
 | `differences` | flagged difference (2,320) | The KJV reading, this translation's reading, **the reading the text most likely means**, and the evidence |
 | `book_notes` | book summary | Markdown summary of each book's comparison |
 | `spans` | multi-verse difference (4) | A difference that covers a passage of several verses, from its first KJV verse to its last |
+| `words_of_jesus` | marked stretch (2,064) | Where the words of Jesus are in the translation, for red-letter display |
 
 ### Verse numbering
 
@@ -81,6 +82,25 @@ SELECT d.* FROM spans s
 JOIN differences d ON d.book_id = s.book_id AND d.kjv_chapter = s.kjv_chapter AND d.kjv_verse = s.kjv_verse
 WHERE s.book_id = :book
   AND :ch * 1000 + :v BETWEEN s.kjv_chapter * 1000 + s.kjv_verse AND s.end_kjv_chapter * 1000 + s.end_kjv_verse;
+```
+
+### The `words_of_jesus` table
+
+Each row marks one stretch of a verse as the words of Jesus: `verses.text[start:end]`, counting characters (Unicode code points) from 0. A verse can have several stretches, as when Jesus answers someone in the same verse. 2,047 verses have at least one.
+
+The rows come from `data/words_of_jesus.tsv`, made by `scripts/words_of_jesus.py`:
+
+- The translation's own quotation marks decide where each speech starts and ends, so the marking follows this translation's reading. For example, Jesus's words to Nicodemus run to John 3:21.
+- The World English Bible's red-letter edition (eBible.org USFM, public domain) decides who is speaking. A quotation counts as Jesus's when its words match the WEB's marked words in the same verses, or when it lines up with a marked quotation in the WEB's verse.
+- Like the WEB, the table marks the words of Jesus wherever they're quoted: by the narrator (Matthew 26:75), by other people (John 8:33), by Paul (Acts 20:35, 1 Corinthians 11:24–25), and as the risen Jesus in Acts and Revelation. It also marks the voice in Peter's vision (Acts 10:13–15).
+- The WEB marks a few words this translation doesn't have, because the SBL Greek New Testament omits them (Luke 9:55–56, 20:23, 24:36). John 12:34 has indirect speech here, so there is nothing to mark.
+
+`results/words-of-jesus.md` lists every verse where the result differs from the WEB's or the KJV's marking.
+
+```sql
+SELECT substr(v.text, w.start + 1, w."end" - w.start) AS words
+FROM words_of_jesus w JOIN verses v USING (book_id, chapter, verse)
+WHERE w.book_id = 43 AND w.chapter = 4 AND w.verse = 16;
 ```
 
 ## Example queries

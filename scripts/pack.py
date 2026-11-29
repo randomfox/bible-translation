@@ -18,6 +18,8 @@ Pack tables (the app's library database has the same ones, plus an FTS4 table pe
   note_spans    notes that cover a passage of several verses: the note sits at the first KJV verse and applies
                 to every verse up to end_chapter:end_verse. A separate table, so apps older than 0.5.0, which
                 copy only the tables above, still install the pack and simply ignore it.
+  red_letters   verse_id, start, end: the words of Jesus, as UTF-16 offsets into verses.text, for red-letter
+                display. Also a separate table, which apps older than 0.6.0 ignore.
 
 The translation keeps its own (Hebrew Bible and SBL Greek New Testament) verse numbering; verse_keys tie every
 verse to one or more KJV references.
@@ -61,6 +63,7 @@ CREATE TABLE book_notes (translation_id INTEGER NOT NULL, book_id INTEGER NOT NU
   first_chapter INTEGER NOT NULL, last_chapter INTEGER NOT NULL, text TEXT NOT NULL);
 CREATE TABLE note_spans (translation_id INTEGER NOT NULL, book_id INTEGER NOT NULL,
   kjv_chapter INTEGER NOT NULL, kjv_verse INTEGER NOT NULL, end_chapter INTEGER NOT NULL, end_verse INTEGER NOT NULL);
+CREATE TABLE red_letters (verse_id INTEGER NOT NULL, start INTEGER NOT NULL, "end" INTEGER NOT NULL);
 """
 
 
@@ -80,6 +83,7 @@ class Translation:
     notes: list = field(default_factory=list)       # dict rows, keyed by KJV reference
     book_notes: list = field(default_factory=list)  # (book_id, first, last, markdown)
     spans: list = field(default_factory=list)       # (book_id, kjv_chapter, kjv_verse, end_chapter, end_verse)
+    red: dict = field(default_factory=dict)         # (book_id, chapter, verse) -> [(start, end)], code-point offsets
 
 
 def _keys(src, table_filter=""):
@@ -116,6 +120,9 @@ def load_ft(src, meta):
                                     "ORDER BY book_id, first_chapter"))
     t.spans = list(src.execute("SELECT book_id, kjv_chapter, kjv_verse, end_kjv_chapter, end_kjv_verse FROM spans "
                                "ORDER BY book_id, kjv_chapter, kjv_verse"))
+    for b, c, v, a, z in src.execute('SELECT book_id, chapter, verse, start, "end" FROM words_of_jesus '
+                                     'ORDER BY book_id, chapter, verse, start'):
+        t.red.setdefault((b, c, v), []).append((a, z))
     return t
 
 
@@ -131,6 +138,9 @@ def write_pack(t, sort, books, out):
         db.execute("INSERT INTO verses VALUES (?,?,?,?,?,?)", (vid, t.id, b, c, v, text))
         db.executemany("INSERT INTO verse_keys VALUES (?,?,?,?)", [(vid, b, kc, kv) for kc, kv in keys])
         h.update(repr((b, c, v, text, keys)).encode())
+        for a, z in t.red.get((b, c, v), []):
+            u16 = lambda i: len(text[:i].encode("utf-16-le")) // 2  # the app's strings count UTF-16 units
+            db.execute("INSERT INTO red_letters VALUES (?,?,?)", (vid, u16(a), u16(z)))
     cols = ["book_id", "kjv_chapter", "kjv_verse", "chapter", "verse", "severity", "category", "kjv_reading",
             "translation_reading", "preferred", "preferred_reading", "confidence", "context", "note"]
     for d in t.notes:
@@ -142,6 +152,8 @@ def write_pack(t, sort, books, out):
     db.executemany("INSERT INTO note_spans VALUES (?,?,?,?,?,?)", [(t.id, *s) for s in t.spans])
     if t.spans:  # hashed only when present, so packs without spans keep their version
         h.update(repr(t.spans).encode())
+    if t.red:  # hashed only when present, like the spans
+        h.update(repr(sorted(t.red.items())).encode())
     version = h.hexdigest()[:12]
     db.execute("INSERT INTO translations VALUES (?,?,?,?,?,?,?,?,?,?,?)",
                (t.id, t.code, t.name, t.language, t.description, t.license, t.attribution, t.markup,
