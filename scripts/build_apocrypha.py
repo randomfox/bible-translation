@@ -130,6 +130,12 @@ def latin_2esdras():
     return out
 
 
+# Chapters where Brenton divides verses differently from the KJV: (book, chapter) -> {verse: KJV verse}.
+KJV_SHIFT = {
+    ("TOB", 10): {v: v - 1 for v in range(8, 14)},  # the KJV puts Tobias's request (Brenton 10:8) at the end of 10:7
+}
+
+
 def number(code, c, labels):
     """Plain verse numbers for a chapter's Brenton labels: [(verse, KJV verse or None)].
 
@@ -224,6 +230,7 @@ def main():
             for c in sorted({c for c, _, _ in verses}):
                 rows = [(l, t) for cc, l, t in verses if cc == c]
                 for (v, kjv_v), (_, t) in zip(number(code, c, [l for l, _ in rows]), rows):
+                    kjv_v = KJV_SHIFT.get((code, c), {}).get(v, kjv_v)
                     files.setdefault(c, []).append((f"{c}:{v}" + (f" [=KJV {c}:{kjv_v}]" if kjv_v else ""), t))
         bdir = OUT / "chapters" / d
         bdir.mkdir(parents=True, exist_ok=True)
