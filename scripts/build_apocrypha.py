@@ -130,6 +130,37 @@ def latin_2esdras():
     return out
 
 
+def number(code, c, labels):
+    """Plain verse numbers for a chapter's Brenton labels: [(verse, KJV verse or None)].
+
+    Brenton letters some verses (Tobit 4:7a-l). A lettered run that fills a gap before the next plain number takes
+    those numbers, which are the KJV's (4:7a-l -> 4:8-18). One that doesn't is extra to the KJV's numbering
+    (Sirach 7:17a-b) and is stored as verse*100 + letter, tied to the verse it follows. Sirach 1:1-1:1g is the
+    translator's Prologue, stored as 1:101-108 and tied to the KJV's 1:1; Brenton's 1:1h is 1:1.
+    """
+    if code == "SIR" and c == 1:
+        out = [(101 + i, 1) for i in range(8)]
+        return out + [(1, None)] + [(int(l), None) for l in labels[9:]]
+    out, i = [], 0
+    while i < len(labels):
+        l = labels[i]
+        if l.isdigit():
+            out.append((int(l), None)); i += 1; continue
+        j = i
+        while j < len(labels) and not labels[j].isdigit():
+            j += 1
+        base = out[-1][0] if out else 0
+        nxt = int(labels[j]) if j < len(labels) else None
+        if nxt is not None and nxt - base - 1 == j - i:
+            out += [(base + 1 + k, None) for k in range(j - i)]
+        else:
+            for k in range(i, j):
+                m = re.fullmatch(r"(\d+)([a-z])", labels[k])
+                out.append((int(m[1]) * 100 + ord(m[2]) - 96, int(m[1])))
+        i = j
+    return out
+
+
 def letter_ref(c, label):
     """Brenton's Greek Esther label (1, 1b, 13a, ...) -> (encoded verse, host verse) for an addition verse."""
     m = re.fullmatch(r"(\d+)([a-z]*)", label)
@@ -189,8 +220,11 @@ def main():
                 if c == 151:
                     files.setdefault(1, []).append((f"1:{v}", t))
         else:
-            for c, v, t in brenton(bcode):
-                files.setdefault(c, []).append((f"{c}:{v}", t))
+            verses = brenton(bcode)
+            for c in sorted({c for c, _, _ in verses}):
+                rows = [(l, t) for cc, l, t in verses if cc == c]
+                for (v, kjv_v), (_, t) in zip(number(code, c, [l for l, _ in rows]), rows):
+                    files.setdefault(c, []).append((f"{c}:{v}" + (f" [=KJV {c}:{kjv_v}]" if kjv_v else ""), t))
         bdir = OUT / "chapters" / d
         bdir.mkdir(parents=True, exist_ok=True)
         total = 0

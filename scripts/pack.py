@@ -41,7 +41,6 @@ SRC = ROOT / "bible.sqlite"
 REPO = "randomfox/bible-translation"
 PACK_FORMAT = 1
 VERSE_ID_BASE = 10_000_000
-ENCODED = {71, 75}  # Rest of Esther, Song of the Three: verse numbers are verse*100 + letter (see build_apocrypha.py)
 
 SCHEMA = """
 CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
@@ -143,8 +142,9 @@ def write_pack(t, sort, books, out):
         db.execute("INSERT INTO verses VALUES (?,?,?,?,?,?)", (vid, t.id, b, c, v, text))
         db.executemany("INSERT INTO verse_keys VALUES (?,?,?,?)", [(vid, b, kc, kv) for kc, kv in keys])
         h.update(repr((b, c, v, text, keys)).encode())
-        if b in ENCODED:
-            label = f"{c}:{v // 100}" + (chr(96 + v % 100) if v % 100 else "")
+        if b >= 67 and v >= 100:  # the Apocrypha's encoded verses (see build_apocrypha.py)
+            label = f"Prologue {v - 100}" if (b, c) == (73, 1) and v < 200 else \
+                f"{c}:{v // 100}" + (chr(96 + v % 100) if v % 100 else "")
             db.execute("INSERT INTO verse_labels VALUES (?,?)", (vid, label))
             h.update(label.encode())
         for a, z in t.red.get((b, c, v), []):
