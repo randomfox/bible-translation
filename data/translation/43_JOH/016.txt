@@ -1,11 +1,11 @@
 16:1	"I have said all these things to you to keep you from falling away.
 16:2	They will put you out of the synagogues. Indeed, the hour is coming when whoever kills you will think he is offering service to God.
-16:3	And they will do these things because they have not known the Father, nor Me.
+16:3	They will do these things because they have not known the Father, nor Me.
 16:4	But I have said these things to you, that when their hour comes you may remember that I told them to you. I did not say these things to you from the beginning, because I was with you.
 16:5	But now I am going to Him Who sent Me, and none of You asks Me, 'Where are You going?'
 16:6	But because I have said these things to you, sorrow has filled your heart.
 16:7	Nevertheless, I tell you the truth: it is to your advantage that I go away, for if I do not go away, the Advocate will not come to you. But if I go, I will send Him to you.
-16:8	And when He comes, He will convict the world concerning sin and righteousness and judgment:
+16:8	When He comes, He will convict the world concerning sin and righteousness and judgment:
 16:9	concerning sin, because they do not believe in Me;
 16:10	concerning righteousness, because I go to the Father, and you will see Me no longer;
 16:11	concerning judgment, because the ruler of this world is judged.
@@ -29,5 +29,5 @@
 16:29	His disciples said, "Ah, now You are speaking plainly and not using figurative speech!
 16:30	Now we know that You know all things and do not need anyone to question You; this is why we believe that You came from God."
 16:31	Jesus answered them, "Do you now believe?
-16:32	Behold, the hour is coming, indeed it has come, when you will be scattered, each to his own home, and will leave Me alone. Yet I am not alone, for the Father is with Me.
+16:32	The hour is coming, indeed it has come, when you will be scattered, each to his own home, and will leave Me alone. Yet I am not alone, for the Father is with Me.
 16:33	I have said these things to you, that in Me you may have peace. In the world you will have tribulation. But take heart; I have overcome the world."

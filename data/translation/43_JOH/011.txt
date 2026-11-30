@@ -1,6 +1,6 @@
 11:1	Now a certain man was ill, Lazarus of Bethany, the village of Mary and her sister Martha.
 11:2	It was Mary who anointed the Lord with ointment and wiped His feet with her hair, whose brother Lazarus was ill.
-11:3	So the sisters sent to Him, saying, "Lord, he whom You love is ill."
+11:3	So the sisters sent word to Him: "Lord, he whom You love is ill."
 11:4	But when Jesus heard it He said, "This illness does not lead to death. It is for the glory of God, so that the Son of God may be glorified through it."
 11:5	Now Jesus loved Martha and her sister and Lazarus.
 11:6	So, when He heard that Lazarus was ill, He stayed two days longer in the place where He was.
@@ -26,19 +26,19 @@
 11:26	and everyone who lives and believes in Me shall never die. Do you believe this?"
 11:27	She said to Him, "Yes, Lord; I believe that You are the Christ, the Son of God, Who is coming into the world."
 11:28	When she had said this, she went and called her sister Mary, saying in private, "The Teacher is here and is calling for you."
-11:29	And when she heard it, she rose quickly and went to Him.
+11:29	When she heard it, she rose quickly and went to Him.
 11:30	Now Jesus had not yet come into the village, but was still in the place where Martha had met Him.
 11:31	When the Jews who were with her in the house, consoling her, saw Mary rise quickly and go out, they followed her, supposing that she was going to the tomb to weep there.
 11:32	Now when Mary came to where Jesus was and saw Him, she fell at His feet, saying to Him, "Lord, if You had been here, my brother would not have died."
 11:33	When Jesus saw her weeping, and the Jews who had come with her also weeping, He was deeply indignant in His spirit and greatly troubled.
-11:34	And He said, "Where have you laid him?" They said to Him, "Lord, come and see."
+11:34	He said, "Where have you laid him?" They said to Him, "Lord, come and see."
 11:35	Jesus wept.
 11:36	So the Jews said, "See how He loved him!"
 11:37	But some of them said, "Could not He Who opened the eyes of the blind man also have kept this man from dying?"
 11:38	Then Jesus, again deeply indignant, came to the tomb. It was a cave, and a stone lay against it.
 11:39	Jesus said, "Take away the stone." Martha, the sister of the dead man, said to Him, "Lord, by this time there will be an odor, for he has been dead four days."
 11:40	Jesus said to her, "Did I not tell you that if you believed you would see the glory of God?"
-11:41	So they took away the stone. And Jesus lifted up His eyes and said, "Father, I thank You that You have heard Me.
+11:41	So they took away the stone. And Jesus looked up and said, "Father, I thank You that You have heard Me.
 11:42	I knew that You always hear Me, but I said this on account of the people standing around, that they may believe that You sent Me."
 11:43	When He had said these things, He cried out with a loud voice, "Lazarus, come out."
 11:44	The man who had died came out, his hands and feet bound with linen strips, and his face wrapped with a cloth. Jesus said to them, "Unbind him, and let him go."
