@@ -183,7 +183,7 @@ def main():
     books = []
     for bid, code, osis, name, test, ch in src.execute("SELECT id, code, osis, name, testament, chapters FROM books"):
         kjv_ch = src.execute("SELECT max(chapter) FROM kjv_verses WHERE book_id=?", (bid,)).fetchone()[0]
-        books.append((bid, code, osis, name, test, kjv_ch))
+        books.append((bid, code, osis, name, test, kjv_ch or ch))  # 3 and 4 Maccabees and Psalm 151 have no KJV
     t = load_ft(src, meta)
     raw = dist / "CT.db"
     version = write_pack(t, 0, books, raw)
