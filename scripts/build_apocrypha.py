@@ -138,6 +138,27 @@ KJV_SHIFT = {
     ("2ES", 16): {v: v - 1 for v in range(19, 79)},
 }
 
+# Sirach 30:25-36:16 stands in a different order in the Greek manuscripts (and Brenton) from the KJV's, which follows
+# the Latin: two blocks of leaves were swapped. Brenton chapter -> [(first verse, last verse, KJV chapter, KJV verse of
+# the first)]. Brenton 36:16 joins the KJV's 33:16a and 36:11b; it is tied to 33:16.
+SIR_ORDER = {
+    30: [(25, 25, 33, 16), (26, 40, 33, 17)],
+    31: [(1, 26, 34, 1)],
+    32: [(1, 20, 35, 1)],
+    33: [(1, 11, 36, 1), (12, 12, 30, 25)],
+    34: [(1, 31, 31, 1)],
+    35: [(1, 24, 32, 1)],
+    36: [(1, 16, 33, 1), (17, 31, 36, 12)],
+}
+
+
+def sir_kjv(c, v):
+    """The KJV's chapter and verse for a verse of Brenton's Sirach 30-36, or None where they are the same."""
+    for a, b, kc, kv in SIR_ORDER.get(c, []):
+        if a <= v <= b:
+            return kc, kv + v - a
+    return None
+
 
 def number(code, c, labels):
     """Plain verse numbers for a chapter's Brenton labels: [(verse, KJV verse or None)].
@@ -235,7 +256,9 @@ def main():
                 rows = [(l, t) for cc, l, t in verses if cc == c]
                 for (v, kjv_v), (_, t) in zip(number(code, c, [l for l, _ in rows]), rows):
                     kjv_v = KJV_SHIFT.get((code, c), {}).get(v, kjv_v)
-                    files.setdefault(c, []).append((f"{c}:{v}" + (f" [=KJV {c}:{kjv_v}]" if kjv_v else ""), t))
+                    moved = sir_kjv(c, v) if code == "SIR" else None
+                    tag = f" [=KJV {moved[0]}:{moved[1]}]" if moved else f" [=KJV {c}:{kjv_v}]" if kjv_v else ""
+                    files.setdefault(c, []).append((f"{c}:{v}" + tag, t))
         bdir = OUT / "chapters" / d
         bdir.mkdir(parents=True, exist_ok=True)
         total = 0
@@ -248,6 +271,9 @@ def main():
                 want = [k for key in ESG_KJV if key[0] == c for k in ESG_KJV[key]]
             elif code == "S3Y":
                 want = [(1, v) for v in range(1, 69)]
+            elif any(k[0] != c for k in tagged):  # Sirach 30-36: the KJV verses these are tied to
+                plain = [(c, int(m[1])) for r, _ in lines if "[=KJV" not in r and (m := re.match(r"\d+:(\d+)", r))]
+                want = sorted(set(tagged) | set(plain))
             else:
                 want = sorted(k[1:] for k in kjv if k[0] == n and k[1] == c)
             kj = [(k, kjv[(n, *k)]) for k in want if (n, *k) in kjv] if kcode else []
