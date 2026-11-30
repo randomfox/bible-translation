@@ -1,4 +1,4 @@
-20:1	And God spoke all these words, saying,
+20:1	Then God spoke all these words:
 20:2	"I am Yahweh your God, Who brought you out of the land of Egypt, out of the house of slavery.
 20:3	You shall have no other gods before Me.
 20:4	You shall not make for yourself a carved image, or any likeness of anything that is in heaven above, or that is on the earth beneath, or that is in the water under the earth.
@@ -23,4 +23,4 @@
 20:23	You shall not make gods of silver to be with Me, nor shall you make for yourselves gods of gold.
 20:24	An altar of earth you shall make for Me and sacrifice on it your burnt offerings and your peace offerings, your sheep and your oxen. In every place where I cause My name to be remembered I will come to you and bless you.
 20:25	If you make Me an altar of stone, you shall not build it of hewn stones, for if you wield your tool on it you profane it.
-20:26	And you shall not go up by steps to My altar, so that your nakedness may not be exposed on it.'
+20:26	You shall not go up by steps to My altar, so that your nakedness may not be exposed on it.'

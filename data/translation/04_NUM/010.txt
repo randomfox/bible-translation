@@ -1,4 +1,4 @@
-10:1	Yahweh spoke to Moses, saying,
+10:1	Yahweh said to Moses,
 10:2	"Make two silver trumpets; make them of hammered work. You shall use them for summoning the congregation and for breaking camp.
 10:3	When both are blown, the whole congregation shall gather to you at the entrance of the tent of meeting.
 10:4	But if only one is blown, then the chiefs, the heads of the clans of Israel, shall gather to you.
@@ -29,8 +29,8 @@
 10:29	Moses said to Hobab son of Reuel the Midianite, Moses' father-in-law, "We are setting out for the place of which Yahweh said, 'I will give it to you.' Come with us, and we will treat you well, for Yahweh has promised good things to Israel."
 10:30	But he said to him, "I will not go; I will go back to my own land and to my kindred."
 10:31	Moses said, "Please do not leave us, for you know where we should camp in the wilderness, and you will be our eyes.
-10:32	And if you go with us, whatever good Yahweh does for us, we will do the same for you."
+10:32	If you go with us, whatever good Yahweh does for us, we will do the same for you."
 10:33	So they set out from the mountain of Yahweh three days' journey, and the ark of the covenant of Yahweh went before them three days' journey to seek out a resting place for them.
-10:34	And the cloud of Yahweh was over them by day when they set out from the camp.
+10:34	The cloud of Yahweh was over them by day when they set out from the camp.
 10:35	Whenever the ark set out, Moses said, "Arise, Yahweh, and let Your enemies be scattered, and let those who hate You flee before You."
-10:36	And when it came to rest, he said, "Return, Yahweh, to the countless thousands of Israel."
+10:36	When it came to rest, he said, "Return, Yahweh, to the countless thousands of Israel."

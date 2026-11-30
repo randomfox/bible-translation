@@ -1,4 +1,4 @@
-17:1	Yahweh spoke to Moses, saying,
+17:1	Yahweh said to Moses,
 17:2	"Speak to Aaron and his sons and to all the people of Israel and say to them: This is what Yahweh has commanded:
 17:3	Any man of the house of Israel who slaughters an ox or a lamb or a goat in the camp, or who slaughters it outside the camp,
 17:4	and does not bring it to the entrance of the tent of meeting to present it as an offering to Yahweh before the tabernacle of Yahweh, bloodguilt shall be counted against that man; he has shed blood, and that man shall be cut off from among his people.
@@ -12,5 +12,5 @@
 17:12	Therefore I have said to the people of Israel: No person among you shall eat blood, nor shall the foreigner who resides among you eat blood.
 17:13	"Any man of the people of Israel or of the foreigners who reside among them who hunts game, a beast or a bird that may be eaten, shall pour out its blood and cover it with dust.
 17:14	For the life of all flesh is its blood; it is its life. Therefore I have said to the people of Israel: You shall not eat the blood of any flesh, for the life of all flesh is its blood. Whoever eats it shall be cut off.
-17:15	And every person who eats an animal that died of itself or was torn by beasts, whether native-born or foreigner, shall wash his clothes and bathe in water and be unclean until evening; then he shall be clean.
+17:15	Every person who eats an animal that died of itself or was torn by beasts, whether native-born or foreigner, shall wash his clothes and bathe in water and be unclean until evening; then he shall be clean.
 17:16	But if he does not wash them or bathe his body, he shall bear his iniquity."

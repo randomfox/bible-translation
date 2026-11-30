@@ -1,4 +1,4 @@
-8:1	Yahweh spoke to Moses, saying,
+8:1	Yahweh said to Moses,
 8:2	"Take Aaron and his sons with him, the garments, the anointing oil, the bull of the sin offering, the two rams, and the basket of unleavened bread,
 8:3	and assemble the whole congregation at the entrance of the tent of meeting."
 8:4	Moses did as Yahweh commanded him, and the congregation assembled at the entrance of the tent of meeting.
@@ -28,7 +28,7 @@
 8:28	Then Moses took them from their palms and burned them on the altar on top of the burnt offering. They were an ordination offering for a soothing aroma; it was a food offering to Yahweh.
 8:29	Moses took the breast and waved it as a wave offering before Yahweh; it was Moses' portion of the ram of ordination, as Yahweh had commanded Moses.
 8:30	Then Moses took some of the anointing oil and some of the blood that was on the altar and sprinkled it on Aaron and his garments, and on his sons and his sons' garments with him; so he consecrated Aaron and his garments, and his sons and his sons' garments with him.
-8:31	Moses said to Aaron and his sons, "Boil the meat at the entrance of the tent of meeting and eat it there with the bread that is in the basket of ordination, as I commanded, saying, 'Aaron and his sons shall eat it.'
+8:31	Moses said to Aaron and his sons, "Boil the meat at the entrance of the tent of meeting and eat it there with the bread that is in the basket of ordination, as I commanded: 'Aaron and his sons shall eat it.'
 8:32	Whatever is left of the meat and the bread you shall burn with fire.
 8:33	You shall not go out from the entrance of the tent of meeting for seven days, until the days of your ordination are completed, for it will take seven days to ordain you.
 8:34	As has been done today, Yahweh has commanded to be done to make atonement for you.

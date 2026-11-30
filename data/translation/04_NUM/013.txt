@@ -1,4 +1,4 @@
-13:1	Yahweh spoke to Moses, saying,
+13:1	Yahweh said to Moses,
 13:2	"Send men to scout out the land of Canaan, which I am giving to the people of Israel. From each tribe of their fathers you shall send one man, every one a chief among them."
 13:3	So Moses sent them from the wilderness of Paran at the command of Yahweh; all of them were men who were heads of the people of Israel.
 13:4	These were their names: from the tribe of Reuben, Shammua son of Zaccur;
@@ -29,5 +29,5 @@
 13:29	Amalek lives in the land of the Negev; the Hittites, the Jebusites, and the Amorites live in the hill country; and the Canaanites live by the sea and along the Jordan."
 13:30	But Caleb quieted the people before Moses and said, "Let us go up at once and take possession of it, for we are well able to overcome it."
 13:31	But the men who had gone up with him said, "We cannot go up against the people, for they are stronger than we are."
-13:32	So they spread among the people of Israel a bad report about the land they had scouted, saying, "The land we passed through to scout it out is a land that devours its inhabitants, and all the people we saw in it are men of great size.
-13:33	There we saw the Nephilim (the sons of Anak are from the Nephilim), and we seemed like grasshoppers in our own eyes, and so we seemed in their eyes."
+13:32	So they spread among the people of Israel a bad report about the land they had scouted: "The land we passed through to scout it out is a land that devours its inhabitants, and all the people we saw in it are men of great size.
+13:33	There we saw the Nephilim (the sons of Anak are from the Nephilim), and we seemed like grasshoppers to ourselves, and so we seemed to them."

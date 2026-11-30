@@ -1,4 +1,4 @@
-14:1	Yahweh spoke to Moses, saying,
+14:1	Yahweh said to Moses,
 14:2	"This shall be the law of the diseased person for the day of his cleansing. He shall be brought to the priest,
 14:3	and the priest shall go out of the camp, and the priest shall look. If the case of skin disease has healed in the diseased person,
 14:4	the priest shall command them to take for him who is to be cleansed two live clean birds, cedarwood, scarlet yarn, and hyssop.
@@ -17,7 +17,7 @@
 14:17	Some of the oil remaining in his palm the priest shall put on the lobe of the right ear of him who is to be cleansed, on the thumb of his right hand, and on the big toe of his right foot, on top of the blood of the guilt offering.
 14:18	The rest of the oil in the priest's palm he shall put on the head of him who is to be cleansed. Then the priest shall make atonement for him before Yahweh.
 14:19	The priest shall offer the purification offering, to make atonement for him who is to be cleansed from his uncleanness. Afterward he shall slaughter the burnt offering.
-14:20	And the priest shall offer the burnt offering and the grain offering on the altar. Thus the priest shall make atonement for him, and he shall be clean.
+14:20	The priest shall offer the burnt offering and the grain offering on the altar. Thus the priest shall make atonement for him, and he shall be clean.
 14:21	But if he is poor and cannot afford so much, then he shall take one male lamb for a guilt offering to be waved, to make atonement for him, and a tenth of an ephah of fine flour mixed with oil for a grain offering, and a log of oil;
 14:22	also two turtledoves or two young pigeons, whichever he can afford; one shall be a purification offering and the other a burnt offering.
 14:23	On the eighth day he shall bring them for his cleansing to the priest, to the entrance of the tent of meeting, before Yahweh.
@@ -30,10 +30,10 @@
 14:30	He shall offer one of the turtledoves or young pigeons, whichever he can afford,
 14:31	one for a purification offering and the other for a burnt offering, along with the grain offering. Thus the priest shall make atonement before Yahweh for him who is being cleansed.
 14:32	This is the law for him who has a case of skin disease and cannot afford the offerings for his cleansing."
-14:33	Yahweh spoke to Moses and Aaron, saying,
+14:33	Yahweh said to Moses and Aaron,
 14:34	"When you come into the land of Canaan, which I give you for a possession, and I put a case of disease in a house in the land of your possession,
 14:35	the owner of the house shall come and tell the priest, 'There seems to me to be some case of disease in my house.'
-14:36	Then the priest shall command that they empty the house before the priest goes to examine the disease, lest all that is in the house be declared unclean. Afterward the priest shall go in to see the house.
+14:36	Then the priest shall command that they empty the house before the priest goes to examine the disease, so that nothing in the house will be declared unclean. Afterward the priest shall go in to see the house.
 14:37	He shall examine the disease, and if the disease is in the walls of the house with greenish or reddish spots, and appears deeper than the surface,
 14:38	then the priest shall go out of the house to the door of the house and shut up the house seven days.
 14:39	The priest shall come again on the seventh day and look, and if the disease has spread in the walls of the house,
@@ -50,7 +50,7 @@
 14:50	and he shall slaughter one of the birds in an earthenware vessel over fresh water.
 14:51	He shall take the cedarwood and the hyssop and the scarlet yarn, along with the live bird, and dip them in the blood of the slaughtered bird and in the fresh water, and sprinkle the house seven times.
 14:52	Thus he shall cleanse the house with the blood of the bird and with the fresh water and with the live bird and with the cedarwood and hyssop and scarlet yarn.
-14:53	And he shall let the live bird go out of the city into the open field. So he shall make atonement for the house, and it shall be clean."
+14:53	He shall let the live bird go out of the city into the open field. So he shall make atonement for the house, and it shall be clean."
 14:54	This is the law for any case of skin disease: for a scaly patch,
 14:55	for disease in a garment or in a house,
 14:56	and for a swelling or a scab or a bright spot,

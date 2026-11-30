@@ -1,4 +1,4 @@
-18:1	Yahweh spoke to Moses, saying,
+18:1	Yahweh said to Moses,
 18:2	"Speak to the people of Israel and say to them: I am Yahweh your God.
 18:3	You shall not do as they do in the land of Egypt, where you lived, and you shall not do as they do in the land of Canaan, to which I am bringing you. You shall not walk in their statutes.
 18:4	You shall do My rules and keep My statutes, walking in them. I am Yahweh your God.
@@ -15,12 +15,12 @@
 18:15	You shall not uncover the nakedness of your daughter-in-law; she is your son's wife, you shall not uncover her nakedness.
 18:16	You shall not uncover the nakedness of your brother's wife; it is your brother's nakedness.
 18:17	You shall not uncover the nakedness of a woman and her daughter, and you shall not take her son's daughter or her daughter's daughter to uncover her nakedness; they are close relatives; it is depravity.
-18:18	And you shall not take a woman as a rival wife to her sister, uncovering her nakedness while her sister is still alive.
+18:18	You shall not take a woman as a rival wife to her sister, uncovering her nakedness while her sister is still alive.
 18:19	"You shall not approach a woman to uncover her nakedness while she is in her menstrual impurity.
-18:20	And you shall not lie sexually with your neighbor's wife and so defile yourself with her.
+18:20	You shall not lie sexually with your neighbor's wife and so defile yourself with her.
 18:21	You shall not give any of your offspring to pass them over to Molech, and so profane the name of your God. I am Yahweh.
 18:22	You shall not lie with a male as one lies with a woman; it is an abomination.
-18:23	And you shall not lie with any animal and so defile yourself with it, nor shall a woman stand before an animal to mate with it; it is perversion.
+18:23	You shall not lie with any animal and so defile yourself with it, nor shall a woman stand before an animal to mate with it; it is perversion.
 18:24	"Do not defile yourselves by any of these things, for by all these the nations that I am driving out before you defiled themselves,
 18:25	and the land became defiled, so that I punished its iniquity upon it, and the land vomited out its inhabitants.
 18:26	But you shall keep My statutes and My rules and do none of these abominations, neither the native-born nor the foreigner who resides among you,

@@ -84,6 +84,29 @@ is the same: translate each chapter from its source, then compare with the KJV a
   spellings the KJV keeps (Mardocheus, Nabuchodonosor); a KJV name that only differs in spelling is not flagged.
 - **Pronouns:** capitalise pronouns for God as elsewhere.
 
+## English phrasing
+
+The translation was smoothed on 2026-11-30 (scripts/smooth.py lists the verses and applies the edits). Keep the
+meaning and the clause structure, but do not carry over turns of phrase that English does not use:
+
+- הִנֵּה / ἰδού: not "behold". In speech "Look", "See", "Here is"; before a threatened or promised act "I am about to",
+  "I am going to"; in narrative "there was", "suddenly", or nothing. Leave it out where it adds nothing.
+- וַיְהִי / ἐγένετο "it happened that": leave it out, or "then", "when". "It will come about" likewise.
+- The narrative "and" (waw, καί) that opens sentence after sentence: "Then", "So", "But", "Now", or nothing. Keep
+  "And" only now and then, where it carries weight.
+- לֵאמֹר / λέγων ", saying," before a quotation: leave it out ("Yahweh said to Moses,", "spoke to Moses:").
+- "Thus says Yahweh" → "This is what Yahweh says". "Answered and said" → "answered", "replied". "Lifted up his eyes
+  and saw" → "looked up and saw". "Lifted up his voice and wept" → "wept aloud". "Opened his mouth and said" → "said".
+- "Into the hand of" → "into the power of", "hand over to"; "with the edge of the sword" → "with the sword";
+  "in the eyes of" → "in the sight of", or a verb ("pleased", "displeased"); "found favor in your eyes" → "found
+  favor with you"; "went in to her", "knew her" → "slept with her"; "set his face toward" → "headed for",
+  "resolved to go to", "set himself against" by context; "lest" → "or", "so that … not".
+- A pronoun that only repeats a long subject is left out. A verse of more than about 60 words may be broken into
+  sentences.
+- Kept as they are: Yahweh and the other names and titles in the table above, "O" in address, "Truly, truly",
+  "shall" in laws and commands, "son of man", and terms with theological weight (flesh, walk, righteousness).
+  Wording that a verdict in results/ambiguities.tsv turns on is not touched.
+
 ## What to flag in the compare file
 
 Flag only differences of **meaning**, not style. Do NOT flag: thee/thou/-eth, word order, synonyms

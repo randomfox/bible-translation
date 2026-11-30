@@ -1,7 +1,7 @@
-1:1	Yahweh spoke to Moses in the wilderness of Sinai, in the tent of meeting, on the first day of the second month, in the second year after they had come out of the land of Egypt, saying,
+1:1	Yahweh said to Moses in the wilderness of Sinai, in the tent of meeting, on the first day of the second month, in the second year after they had come out of the land of Egypt,
 1:2	"Take a census of the whole congregation of the Israelites, by clans, by fathers' houses, according to the number of names, every male, head by head.
 1:3	From twenty years old and upward, all in Israel who are able to go to war, you and Aaron shall list them by their divisions.
-1:4	And there shall be with you a man from each tribe, each man the head of his fathers' house.
+1:4	There shall be with you a man from each tribe, each man the head of his fathers' house.
 1:5	These are the names of the men who shall assist you: from Reuben, Elizur son of Shedeur;
 1:6	from Simeon, Shelumiel son of Zurishaddai;
 1:7	from Judah, Nahshon son of Amminadab;
@@ -45,7 +45,7 @@
 1:45	So all those listed of the Israelites, by their fathers' houses, from twenty years old and upward, every man able to go to war in Israel—
 1:46	all those listed were six hundred and three thousand five hundred and fifty.
 1:47	But the Levites were not listed along with them by their ancestral tribe.
-1:48	For Yahweh spoke to Moses, saying,
+1:48	For Yahweh said to Moses,
 1:49	"Only the tribe of Levi you shall not list, and you shall not take a census of them among the Israelites.
 1:50	But appoint the Levites over the tabernacle of the testimony, and over all its furnishings, and over all that belongs to it. They are to carry the tabernacle and all its furnishings, and they shall take care of it and camp around the tabernacle.
 1:51	When the tabernacle is to set out, the Levites shall take it down, and when the tabernacle is to be pitched, the Levites shall set it up. And any outsider who comes near shall be put to death.

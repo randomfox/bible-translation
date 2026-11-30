@@ -1,4 +1,4 @@
-19:1	Yahweh spoke to Moses and Aaron, saying,
+19:1	Yahweh said to Moses and Aaron,
 19:2	"This is the statute of the law that Yahweh has commanded: Tell the Israelites to bring you a red heifer without defect, in which there is no blemish and on which no yoke has ever been laid.
 19:3	You shall give her to Eleazar the priest, and she shall be taken outside the camp and slaughtered in his presence.
 19:4	Eleazar the priest shall take some of her blood with his finger and sprinkle some of her blood seven times toward the front of the tent of meeting.
@@ -12,7 +12,7 @@
 19:12	He shall purify himself with it on the third day and on the seventh day, and then he will be clean; but if he does not purify himself on the third day and on the seventh day, he will not become clean.
 19:13	Whoever touches a dead person, the body of anyone who has died, and does not purify himself, defiles the tabernacle of Yahweh, and that person shall be cut off from Israel. Because the water for impurity was not dashed on him, he shall be unclean; his uncleanness is still on him.
 19:14	This is the law when someone dies in a tent: everyone who comes into the tent and everyone who is in the tent shall be unclean for seven days.
-19:15	And every open vessel that has no cover fastened on it is unclean.
+19:15	Every open vessel that has no cover fastened on it is unclean.
 19:16	Whoever in the open field touches someone slain by the sword, or one who has died, or a human bone, or a grave, shall be unclean for seven days.
 19:17	For the unclean person they shall take some of the ashes of the burned purification offering, and running water shall be added to them in a vessel.
 19:18	Then a clean man shall take hyssop, dip it in the water, and sprinkle it on the tent and on all the furnishings and on the people who were there, and on whoever touched the bone, or the slain, or the dead, or the grave.

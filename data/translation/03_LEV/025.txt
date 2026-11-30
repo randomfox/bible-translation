@@ -1,4 +1,4 @@
-25:1	Yahweh spoke to Moses on Mount Sinai, saying,
+25:1	Yahweh said to Moses on Mount Sinai,
 25:2	"Speak to the people of Israel and say to them: When you come into the land that I am giving you, the land shall keep a sabbath to Yahweh.
 25:3	For six years you shall sow your field, and for six years you shall prune your vineyard and gather in its produce,
 25:4	but in the seventh year there shall be a sabbath of complete rest for the land, a sabbath to Yahweh. You shall not sow your field or prune your vineyard.
@@ -7,17 +7,17 @@
 25:7	and for your livestock and for the wild animals that are in your land; all its produce shall be for food.
 25:8	"You shall count seven sabbaths of years, seven times seven years, so that the time of the seven sabbaths of years amounts to forty-nine years.
 25:9	Then you shall sound the ram's horn loudly in the seventh month, on the tenth day of the month; on the Day of Atonement you shall sound the horn throughout all your land.
-25:10	And you shall consecrate the fiftieth year and proclaim release throughout the land to all its inhabitants. It shall be a jubilee for you, when each of you shall return to his property and each of you shall return to his clan.
+25:10	You shall consecrate the fiftieth year and proclaim release throughout the land to all its inhabitants. It shall be a jubilee for you, when each of you shall return to his property and each of you shall return to his clan.
 25:11	That fiftieth year shall be a jubilee for you; you shall neither sow nor reap what grows of itself, nor gather the grapes from the untended vines.
 25:12	For it is a jubilee; it shall be holy to you. You shall eat its produce from the field.
 25:13	"In this year of jubilee each of you shall return to his property.
-25:14	And if you sell anything to your neighbor or buy from your neighbor, you shall not wrong one another.
+25:14	If you sell anything to your neighbor or buy from your neighbor, you shall not wrong one another.
 25:15	According to the number of years after the jubilee you shall buy from your neighbor, and according to the number of years of crops he shall sell to you.
 25:16	If the years are many you shall increase the price, and if the years are few you shall reduce the price, for it is the number of crops that he is selling to you.
 25:17	You shall not wrong one another, but you shall fear your God, for I am Yahweh your God.
 25:18	"So you shall do My statutes and keep My rules and perform them, and then you will dwell in the land securely.
 25:19	The land will yield its fruit, and you will eat your fill and dwell in it securely.
-25:20	And if you say, 'What shall we eat in the seventh year, if we may not sow or gather in our crops?'
+25:20	If you say, 'What shall we eat in the seventh year, if we may not sow or gather in our crops?'
 25:21	I will command My blessing on you in the sixth year, so that it will produce a crop sufficient for three years.
 25:22	When you sow in the eighth year, you will still be eating from the old crop; until the ninth year, until its crop comes in, you shall eat the old.
 25:23	"The land shall not be sold in perpetuity, for the land is Mine; you are foreigners and resident aliens with Me.
@@ -30,7 +30,7 @@
 25:30	If it is not redeemed within a full year, then the house in the walled city shall belong in perpetuity to the buyer, throughout his generations; it shall not be released in the jubilee.
 25:31	But the houses of villages that have no wall around them shall be classed with the fields of the land; they may be redeemed, and they shall be released in the jubilee.
 25:32	As for the cities of the Levites, the houses in the cities they hold, the Levites shall have a permanent right of redemption.
-25:33	And whatever is redeemed from the Levites, that is, a house sold in the city they hold, shall be released in the jubilee, for the houses in the cities of the Levites are their property among the people of Israel.
+25:33	Whatever is redeemed from the Levites, that is, a house sold in the city they hold, shall be released in the jubilee, for the houses in the cities of the Levites are their property among the people of Israel.
 25:34	But the pastureland belonging to their cities may not be sold, for that is their permanent property.
 25:35	"If your brother becomes poor and cannot support himself among you, you shall support him; as a foreigner and resident alien he shall live with you.
 25:36	Take no interest or profit from him, but fear your God, that your brother may live with you.
@@ -51,5 +51,5 @@
 25:51	If many years still remain, in proportion to them he shall pay back for his redemption some of the price for which he was bought.
 25:52	If only a few years remain until the year of jubilee, he shall calculate it, and in proportion to his years he shall pay back for his redemption.
 25:53	He shall be with him like a worker hired year by year; he shall not rule over him harshly in your sight.
-25:54	And if he is not redeemed by these means, he shall go out in the year of jubilee, he and his children with him.
+25:54	If he is not redeemed by these means, he shall go out in the year of jubilee, he and his children with him.
 25:55	For it is to Me that the people of Israel are servants; they are My servants whom I brought out of the land of Egypt. I am Yahweh your God.
