@@ -5,11 +5,17 @@ For each case the surrounding text was read and the likeliest meaning chosen. Th
 writes results/ambiguities.tsv and appends a short "Context:" verdict to the matching flag
 note in data/compare/ (idempotent: an existing "Context:" sentence is replaced).
 
+A second review (2026-11-29) added, for every case, how the word or phrase is used in other
+writings of the period and how its earliest readers took it (scripts/verdicts_period.py), and
+extended the list to the Apocrypha. The script also writes results/contested-readings.md.
+
 Confidence: high = the context points clearly one way; medium = it favours one reading but
 the other stays possible; low = the context does not settle it.
 """
 import csv, json, re
 from pathlib import Path
+
+from verdicts_period import PERIOD, APOCRYPHA
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -83,16 +89,52 @@ V = [
 ]
 
 
+def rows():
+    """All verdicts as (book, ref, question, verdict, confidence, context, changed, period evidence)."""
+    out = []
+    for book, ref, q, verdict, conf, ev, changed in V:
+        era, v2, c2, ch2, ev2 = PERIOD[(book, ref)]
+        out.append((book, ref, q, v2 or verdict, c2 or conf, ev2 or ev, ch2 or changed, era))
+    return out + list(APOCRYPHA)
+
+
+def report(R):
+    order = {"high": 0, "medium": 1, "low": 2}
+    n = {c: sum(1 for r in R if r[4] == c) for c in order}
+    L = ["# Contested readings", "",
+         f"{len(R)} places where translators or manuscripts disagree in a way that changes the meaning. "
+         "Each was decided in three steps: the passage's own context, how the earliest readers and translators took it, "
+         "and how the same word or phrase is used in other writings of about the same age "
+         "(other biblical books, inscriptions, cuneiform and Ugaritic texts, the Dead Sea Scrolls, the Apocrypha, Josephus and Philo).", "",
+         f"Confidence: high {n['high']}, medium {n['medium']}, low {n['low']}. "
+         "High means the evidence points clearly one way; medium, that it favours one reading but the other stays possible; "
+         "low, that it does not settle the question.", "",
+         "The evidence is cited from the standard editions and translations of these texts; the citations were written from "
+         "knowledge of them, and only a few were re-checked against the sources in this review.", ""]
+    book = None
+    for b, ref, q, verdict, conf, ev, changed, era in R:
+        if b != book:
+            L += [f"## {b}", ""]
+            book = b
+        L += [f"### {b} {ref}: {q}", "",
+              f"**Verdict:** {verdict} ({conf} confidence)" + (". The CT's wording was changed." if changed == "yes" else "."), "",
+              f"**Context and translation.** {ev}", "",
+              f"**Other writings of the period.** {era}", ""]
+    (ROOT / "results" / "contested-readings.md").write_text("\n".join(L), encoding="utf-8")
+
+
 def main():
-    books = {b["name"]: b["dir"] for b in json.loads((ROOT / "data" / "books.json").read_text())}
+    books = {b["name"]: b["dir"] for f in ("books.json", "apocrypha.json")
+             for b in json.loads((ROOT / "data" / f).read_text())}
+    R = rows()
     out = ROOT / "results" / "ambiguities.tsv"
     with out.open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f, delimiter="\t", lineterminator="\n")
-        w.writerow(["book", "ref", "question", "verdict", "confidence", "context", "rendering_changed"])
-        for row in V:
+        w.writerow(["book", "ref", "question", "verdict", "confidence", "context", "rendering_changed", "period_evidence"])
+        for row in R:
             w.writerow(row)
     hit = 0
-    for book, ref, q, verdict, conf, ev, changed in V:
+    for book, ref, q, verdict, conf, ev, changed, era in R:
         d = ROOT / "data" / "compare" / books[book]
         ch = int(ref.split(":")[0])
         p = d / f"{ch:03d}.tsv"
@@ -103,12 +145,13 @@ def main():
             f = l.split("\t")
             if f[0] == ref and len(f) == 6:
                 note = re.sub(r" Context: .*$", "", f[5])
-                f[5] = f"{note} Context: {verdict} ({conf} confidence). {ev}"
+                f[5] = f"{note} Context: {verdict} ({conf} confidence). {ev} Other writings of the period: {era}"
                 lines[i] = "\t".join(f)
                 hit += 1
                 break
         p.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(len(V), "verdicts;", hit, "flag notes annotated ->", out.relative_to(ROOT))
+    report(R)
+    print(len(R), "verdicts;", hit, "flag notes annotated ->", out.relative_to(ROOT))
 
 
 if __name__ == "__main__":

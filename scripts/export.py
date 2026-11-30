@@ -30,8 +30,15 @@ EITHER = {
     ("Galatians", "2:16"), ("Ephesians", "1:15"), ("Hebrews", "1:2"), ("Hebrews", "11:1"),
     ("Revelation", "19:15"), ("Revelation", "20:4"),
     # Context verdicts judged balanced in the 2026-11 review of contested passages
-    ("Daniel", "9:25"), ("Deuteronomy", "6:4"), ("Exodus", "21:22"), ("Ezekiel", "21:32"), ("Genesis", "26:4"), ("Genesis", "37:3"), ("Job", "13:15"), ("Job", "42:6"), ("Luke", "23:34"), ("Proverbs", "30:1"),
+    ("Daniel", "9:25"), ("Deuteronomy", "6:4"), ("Exodus", "21:22"), ("Ezekiel", "21:32"), ("Genesis", "26:4"), ("Job", "13:15"), ("Job", "42:6"), ("Luke", "23:34"),
+    # Genesis 37:3 and Proverbs 30:1 left this list in the 2026-11-29 review, when their confidence rose to medium
 }
+
+
+def context_of(vd):
+    """A verdict's reasoning: the context, then the evidence from other writings of the period."""
+    era = vd.get("period_evidence")
+    return vd["context"] + (" Other writings of the period: " + era if era else "")
 
 # Differences that cover a whole passage. The difference is recorded at the passage's first verse;
 # (book, source ref of that verse) -> last KJV verse of the passage. Kept in their own table, "spans".
@@ -206,7 +213,7 @@ def main():
                 if vd:
                     used_verdicts.add((b["name"], ref))
                     preferred = "either" if (b["name"], ref) in EITHER else "translation"
-                    reading, conf, ctx = vd["verdict"], vd["confidence"], vd["context"]
+                    reading, conf, ctx = vd["verdict"], vd["confidence"], context_of(vd)
                 elif (b["name"], ref) in EITHER:
                     preferred, reading, conf, ctx = "either", mine, None, None
                 else:
@@ -233,7 +240,7 @@ def main():
                    "kjv_reading,translation_reading,preferred,preferred_reading,confidence,context,note) "
                    "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                    (bid, c, v, kc, kv, "INTERP", 1, kt[0] if kt else "", tt[0] if tt else "", "either",
-                    vd["verdict"], vd["confidence"], vd["context"],
+                    vd["verdict"], vd["confidence"], context_of(vd),
                     f"Ambiguous: {vd['question']}. After weighing the context this translation agrees with the KJV, so it is not counted as a difference."))
     for (book, ref), (ec, ev) in SPANS.items():
         c, v = map(int, ref.split(":"))
