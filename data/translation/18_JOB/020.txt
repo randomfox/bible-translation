@@ -1,4 +1,4 @@
-20:1	Then Zophar the Naamathite answered and said:
+20:1	Then Zophar the Naamathite replied:
 20:2	"Therefore my thoughts answer me, because of my haste within me.
 20:3	I hear censure that insults me, and out of my understanding a spirit answers me.
 20:4	Do you not know this from of old, since man was placed on earth,
@@ -6,7 +6,7 @@
 20:6	Though his height mount up to the heavens, and his head reach to the clouds,
 20:7	he will perish forever like his own dung; those who have seen him will say, 'Where is he?'
 20:8	He will fly away like a dream and not be found; he will be chased away like a vision of the night.
-20:9	The eye that saw him will see him no more, nor will his place any more behold him.
+20:9	The eye that saw him will see him no more, nor will his place see him any more.
 20:10	His children will seek the favor of the poor, and his hands will give back his wealth.
 20:11	His bones are full of his youthful vigor, but it will lie down with him in the dust.
 20:12	Though evil is sweet in his mouth, though he hides it under his tongue,
