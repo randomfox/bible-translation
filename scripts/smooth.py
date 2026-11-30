@@ -9,7 +9,8 @@ usage:
 An edits file is named after its book folder (e.g. 41_MAR.tsv) and has one edit per line,
   chapter:verse<TAB>old<TAB>new
 or, in a file for several books, BOOKDIR chapter:verse<TAB>old<TAB>new (e.g. "23_ISA 43:1").
-where `old` must occur exactly once in the verse as it stands at that point (edits to one verse apply in order).
+where `old` must occur exactly once in the verse as it stands at that point (edits to one verse apply in order), or
+start with ^ to match only at the start of the verse.
 `new` may be empty. A compare-file phrase (the `mine` column) that contains `old` is edited the same way, and a
 phrase that was in its verse before but no longer is gets reported, so it can be fixed by hand. Verses with a
 verdict in results/ambiguities.tsv are reported too: keep their contested wording as it is.
@@ -150,18 +151,25 @@ def apply(path, hot):
                 errors.append(f"{path.name}:{i}: no verse {ref}")
                 continue
             text = rows[idx[ref]][1]
-            k = text.count(old)
-            if k != 1:
-                errors.append(f"{path.name}:{i}: {ref}: {'not found' if k == 0 else f'{k} matches'}: {old!r}")
-                continue
-            rows[idx[ref]][1] = text.replace(old, new)
+            if old.startswith("^"):
+                old = old[1:]
+                if not text.startswith(old):
+                    errors.append(f"{path.name}:{i}: {ref}: does not start with {old!r}")
+                    continue
+                rows[idx[ref]][1] = new + text[len(old):]
+            else:
+                k = text.count(old)
+                if k != 1:
+                    errors.append(f"{path.name}:{i}: {ref}: {'not found' if k == 0 else f'{k} matches'}: {old!r}")
+                    continue
+                rows[idx[ref]][1] = text.replace(old, new)
             if (bdir, ref) in hot:
                 notes.append(f"contested verse edited: {bdir} {ref}")
             for r in crows[1:]:
                 if r[0] == ref and old in r[4]:
                     r[4] = r[4].replace(old, new)
         for ref, text in rows:
-            if "  " in text or text != text.strip() or not text:
+            if "  " in text or text != text.strip() or not text or re.search(r",,|,\.|\.,| ,| \.|;;|:,|,:", text):
                 errors.append(f"{path.name}: {ref}: spacing left wrong: {text!r}")
         for j, r in enumerate(crows[1:], 1):
             text = rows[idx[r[0]]][1] if r[0] in idx else ""

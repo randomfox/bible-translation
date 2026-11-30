@@ -1,5 +1,5 @@
 6:1	The sons of Levi: Gershom, Kohath, and Merari.
-6:2	And these are the names of the sons of Gershom: Libni and Shimei.
+6:2	These are the names of the sons of Gershom: Libni and Shimei.
 6:3	The sons of Kohath: Amram, Izhar, Hebron, and Uzziel.
 6:4	The sons of Merari: Mahli and Mushi. These are the clans of the Levites according to their fathers.
 6:5	Of Gershom: Libni his son, Jahath his son, Zimmah his son,
@@ -30,7 +30,7 @@
 6:30	son of Hashabiah, son of Amaziah, son of Hilkiah,
 6:31	son of Amzi, son of Bani, son of Shemer,
 6:32	son of Mahli, son of Mushi, son of Merari, son of Levi.
-6:33	And their brothers the Levites were appointed for all the service of the tabernacle of the house of God.
+6:33	Their brothers the Levites were appointed for all the service of the tabernacle of the house of God.
 6:34	But Aaron and his sons made offerings on the altar of burnt offering and on the altar of incense for all the work of the Most Holy Place, and to make atonement for Israel, according to all that Moses the servant of God had commanded.
 6:35	These are the sons of Aaron: Eleazar his son, Phinehas his son, Abishua his son,
 6:36	Bukki his son, Uzzi his son, Zerahiah his son,
@@ -48,7 +48,7 @@
 6:48	To the Merarites according to their clans were allotted twelve cities out of the tribes of Reuben, Gad, and Zebulun.
 6:49	So the people of Israel gave the Levites the cities with their pasturelands.
 6:50	They gave by lot out of the tribes of Judah, Simeon, and Benjamin these cities that are mentioned by name.
-6:51	And some of the clans of the sons of Kohath had cities of their territory out of the tribe of Ephraim.
+6:51	Some of the clans of the sons of Kohath had cities of their territory out of the tribe of Ephraim.
 6:52	They were given the cities of refuge: Shechem with its pasturelands in the hill country of Ephraim, Gezer with its pasturelands,
 6:53	Jokmeam with its pasturelands, Beth-horon with its pasturelands,
 6:54	Aijalon with its pasturelands, Gath-rimmon with its pasturelands,

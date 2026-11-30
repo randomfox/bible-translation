@@ -1,6 +1,6 @@
 13:1	Saul was [number missing] years old when he became king, and he reigned two years over Israel.
 13:2	Saul chose for himself three thousand men of Israel. Two thousand were with Saul at Michmash and in the hill country of Bethel, and a thousand were with Jonathan at Gibeah of Benjamin; the rest of the people he sent home, each to his tent.
-13:3	Jonathan struck down the Philistine garrison that was at Geba, and the Philistines heard of it. And Saul blew the ram's horn throughout all the land, saying, "Let the Hebrews hear!"
+13:3	Jonathan struck down the Philistine garrison that was at Geba, and the Philistines heard of it. And Saul blew the ram's horn throughout all the land with the message, "Let the Hebrews hear!"
 13:4	All Israel heard the news: "Saul has struck down the Philistine garrison, and Israel has also become a stench to the Philistines." And the people were called out to join Saul at Gilgal.
 13:5	The Philistines gathered to fight with Israel: thirty thousand chariots, six thousand horsemen, and troops as numerous as the sand on the seashore. They came up and encamped at Michmash, east of Beth-aven.
 13:6	When the men of Israel saw that they were in a tight spot, for the troops were hard pressed, the people hid themselves in caves, in thickets, in rocks, in tombs, and in cisterns.
@@ -20,4 +20,4 @@
 13:20	So all Israel went down to the Philistines to sharpen each his plowshare, his mattock, his axe, and his hoe.
 13:21	The charge was a pim for the plowshares and the mattocks, and a third of a shekel for the forks and the axes, and for setting the goads.
 13:22	So on the day of battle neither sword nor spear was found in the hand of any of the people who were with Saul and Jonathan; only Saul and his son Jonathan had them.
-13:23	And the Philistine garrison went out to the pass of Michmash.
+13:23	The Philistine garrison went out to the pass of Michmash.
