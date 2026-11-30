@@ -134,6 +134,7 @@ def latin_2esdras():
 KJV_SHIFT = {
     ("TOB", 10): {v: v - 1 for v in range(8, 14)},  # the KJV puts Tobias's request (Brenton 10:8) at the end of 10:7
     # The Latin of 2 Esdras: the KJV ends 10:59 with the Latin 10:60, and joins the Latin 16:18-19 as its 16:18.
+    ("SIR", 22): {9: 7, 10: 8},  # Brenton numbers the KJV's 22:7-8 as 22:9-10; the KJV's 22:9-10 are not in his text
     ("2ES", 10): {60: 59},
     ("2ES", 16): {v: v - 1 for v in range(19, 79)},
 }
