@@ -57,4 +57,4 @@
 10:57	Tu enim beatus es præ multis, et vocatus es apud Altissimum sicut et pauci.
 10:58	Nocte autem, quæ in crastinum futura est, manebis hic:
 10:59	et ostendet tibi Altissimus eas visiones supremorum, quæ faciet Altissimus his qui habitant super terram a novissimis diebus.
-10:60	Et dormivi illam noctem et aliam, sicut dixerat mihi.
+10:60 [=KJV 10:59]	Et dormivi illam noctem et aliam, sicut dixerat mihi.

@@ -133,6 +133,9 @@ def latin_2esdras():
 # Chapters where Brenton divides verses differently from the KJV: (book, chapter) -> {verse: KJV verse}.
 KJV_SHIFT = {
     ("TOB", 10): {v: v - 1 for v in range(8, 14)},  # the KJV puts Tobias's request (Brenton 10:8) at the end of 10:7
+    # The Latin of 2 Esdras: the KJV ends 10:59 with the Latin 10:60, and joins the Latin 16:18-19 as its 16:18.
+    ("2ES", 10): {60: 59},
+    ("2ES", 16): {v: v - 1 for v in range(19, 79)},
 }
 
 
@@ -194,7 +197,8 @@ def main():
         if code == "2ES":
             source = LATIN
             for c, v, t in latin_2esdras():
-                files.setdefault(c, []).append((f"{c}:{v}", t))
+                kjv_v = KJV_SHIFT.get((code, c), {}).get(int(v))
+                files.setdefault(c, []).append((f"{c}:{v}" + (f" [=KJV {c}:{kjv_v}]" if kjv_v else ""), t))
         elif code == "ESG":
             groups = {}
             for c, label, t in brenton("ESG"):
