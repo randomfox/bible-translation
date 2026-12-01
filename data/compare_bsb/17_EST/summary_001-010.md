@@ -1,8 +1,8 @@
 # Esther (10 chapters, 167 verses), compared with the BSB
 
-**Flags:** 2 flags on 2 verses.
-- By category: NAME 1, TEXT 1.
-- By severity: all 2 at sev 1.
+**Flags:** 3 flags on 3 verses.
+- By category: NAME 1, TEXT 1, LEXICAL 1.
+- By severity: all 3 at sev 1.
 
 ## Systematic
 
@@ -12,7 +12,8 @@
 ## Most important differences
 
 1. **1:1.** The king's name: Ahasuerus (Hebrew) or Xerxes (Greek).
-2. **1:22.** The last clause of the king's decree, "and speak in the language of his people", which the BSB leaves out.
+2. **10:1.** Xerxes imposed "forced labor" (Hebrew *mas*) or, with the KJV, "tribute".
+3. **1:22.** The last clause of the king's decree, "and speak in the language of his people", which the BSB leaves out.
 
 ## Assessment
 

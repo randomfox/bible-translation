@@ -1,8 +1,8 @@
 # Ezra (10 chapters, 280 verses), compared with the BSB
 
-**Flags:** 2 flags on 2 verses.
-- By category: TEXT 1, INTERP 1.
-- By severity: all 2 at sev 1.
+**Flags:** 3 flags on 3 verses.
+- By category: LEXICAL 1, TEXT 1, INTERP 1.
+- By severity: all 3 at sev 1.
 
 ## Systematic
 
@@ -13,7 +13,8 @@
 ## Most important differences
 
 1. **8:5, 8:10.** The BSB supplies the family names Zattu and Bani from the Greek Ezra; the Hebrew lacks them.
-2. **10:3.** "The counsel of the Lord" (God) or "the counsel of my lord" (Ezra).
+2. **4:9.** The list of officials in the Aramaic letter: titles (here) or, in the BSB, "Tripolis" among the places.
+3. **10:3.** "The counsel of the Lord" (God) or "the counsel of my lord" (Ezra).
 
 ## Assessment
 
