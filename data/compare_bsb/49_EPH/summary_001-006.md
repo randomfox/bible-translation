@@ -1,17 +1,17 @@
 # Ephesians (6 chapters, 155 verses), compared with the BSB
 
-**Flags:** none.
+**Flags:** 2 flags on 2 verses.
 
 ## Systematic
 
-- **"In Ephesus" (1:1).** The words are missing from the oldest manuscripts (P46, Sinaiticus, Vaticanus), so this translation prints them in brackets; the BSB prints them as ordinary text. The meaning is the same, so it is not flagged.
-- **5:22.** The oldest manuscripts have no verb ("wives, to your own husbands"), carrying "submitting" over from 5:21. This translation follows them; the BSB supplies "submit". The sense is the same.
+- **Textual base.** Both versions translate a critical text, and where it differs from the Textus Receptus they agree. Their two differences are flagged as textual, as in the KJV comparison: the bracketed "in Ephesus" (1:1) and the verb at 5:22.
 - **Wording.** The BSB writes "heavenly realms" where this translation has "heavenly places", "pledge" for "guarantee" (1:14), and "pastors" for "shepherds" (4:11). Not flagged.
 
 ## Most important differences
 
-None. The two versions differ only in wording.
+1. **1:1.** "In Ephesus", absent from the oldest manuscripts: bracketed here, ordinary text in the BSB.
+2. **5:22.** "Wives, to your own husbands" with no verb (the oldest manuscripts, tying it to the mutual submission of 5:21) or "Wives, submit".
 
 ## Assessment
 
-The BSB and this translation agree on the sense of Ephesians throughout.
+The BSB and this translation agree on the sense of Ephesians throughout. The two flags are textual: words the oldest manuscripts lack.
