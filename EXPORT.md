@@ -93,7 +93,7 @@ Every verse of the 66 books was also read against the Berean Standard Bible (BSB
 | Column | Meaning |
 |---|---|
 | `chapter` / `verse` | Source numbering, as in `verses` |
-| `kjv_chapter` / `kjv_verse` | The English numbering the BSB uses, where it differs |
+| `kjv_chapter` / `kjv_verse` | The same verse in the English (KJV) numbering, which the BSB uses |
 | `category` | `TEXT` (the BSB follows another manuscript or version), `MEANING`, `INTERP` (the original allows both), `LEXICAL` (another sense of a word), `NAME`. There is no `ARCHAIC` |
 | `severity` | As in `differences`: 1 = a nuance; 2 = a notable change in sense. None is 3 |
 | `bsb_reading` / `translation_reading` | The two wordings being compared |
