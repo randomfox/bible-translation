@@ -25,7 +25,10 @@ TAG=ct-$VERSION
 if gh release view "$TAG" --repo "$REPO" >/dev/null 2>&1; then
   echo "This translation is already released as $TAG: https://github.com/$REPO/releases/tag/$TAG"; exit 0
 fi
-NOTES="${1:-The Claude Translation as of $(git log -1 --format='%h, %ad' --date=short): $(git log -1 --format=%s).}"
+# The notes default to the newest entry of CHANGELOG.md, which the pack also carries for Bible Reader to show.
+NOTES="${1:-$(python3 -I -c 'import sys; sys.path.insert(0, "scripts"); import pack, pathlib
+n, d, title, body = pack.load_changelog(pathlib.Path("CHANGELOG.md"))[0]
+print(f"**{title}** ({d})\n\n{body}")')}"
 git tag -a "$TAG" -m "Claude Translation $VERSION"
 git push -q origin "refs/tags/$TAG"
 gh release create "$TAG" --repo "$REPO" --verify-tag --latest --title "Claude Translation $(date +%Y-%m-%d) ($VERSION)" \

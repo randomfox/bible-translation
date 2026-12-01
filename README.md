@@ -26,8 +26,9 @@ The translation is released for Bible Reader as GitHub releases tagged `ct-<vers
 
 To release a change to the translation:
 
-1. Rebuild `bible.sqlite` with `scripts/export.py`, then commit and push.
-2. Run `scripts/release.sh`, optionally with release notes as its argument. It builds the pack with `scripts/pack.py`, tags the current commit and publishes the release as the latest. If the translation hasn't changed since the last release, it does nothing.
+1. Rebuild `bible.sqlite` with `scripts/export.py`.
+2. Add an entry at the top of [CHANGELOG.md](CHANGELOG.md) saying what changed, then commit and push. The pack carries the changelog, and Bible Reader (0.10.0 and later) shows the new entries after the update and all of them under About → What's new.
+3. Run `scripts/release.sh`. Its release notes are the newest changelog entry, unless you give others as its argument. It builds the pack with `scripts/pack.py`, tags the current commit and publishes the release as the latest. If the translation hasn't changed since the last release, it does nothing.
 
 Keep the latest release a translation release: Bible Reader reads `ct.json` from whichever release GitHub marks as latest.
 

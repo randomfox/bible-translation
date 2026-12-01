@@ -1,0 +1,52 @@
+# Changelog
+
+What changed in each release of the Claude Translation. Each entry is a heading `## <number> · <date> · <title>`
+followed by Markdown. `scripts/pack.py` puts the entries into the pack, and Bible Reader (0.10.0 and later) shows the
+ones a reader hasn't seen when the Claude Translation is updated. Add a new entry at the top, with the next number,
+before running `scripts/release.sh`.
+
+## 7 · 2026-12-01 · This changelog
+
+- The Claude Translation now carries this list of changes. Bible Reader shows the new entries after each update, and
+  all of them under About → What's new.
+- The text is the same as in the previous release.
+
+## 6 · 2026-12-01 · Differences from the Berean Standard Bible
+
+- The translation is now compared with the BSB as well as the KJV, verse by verse in all 66 books and under the same
+  rules: 422 recorded differences, 6 of them major and 50 notable, with a note on each and a summary for each book.
+- Exodus 39:10–11 now name the breastpiece stones as 28:17–18 do.
+- The notes on Yahweh standing where the KJV has "the LORD" are removed, and notes on archaic English are kept only
+  where the old wording would mislead (20 notes).
+
+## 5 · 2026-12-01 · Smoother English
+
+- About 7,300 verses recast to drop Hebrew and Greek turns of phrase that English doesn't use: "behold", "and" opening
+  sentence after sentence, ", saying," before quotations, "into the hand of", "lest". "Thus says Yahweh" now reads
+  "This is what Yahweh says". The meaning is unchanged.
+- The words of Jesus are marked again to match.
+
+## 4 · 2026-11-30 · Contested readings reviewed
+
+- The 83 contested readings were checked against the passage's context, how the earliest readers and translators
+  took it, and how the same words are used in other writings of the period. Each note now gives that evidence.
+- The wording changed in 13 verses: Psalm 10:3; 2 Esdras 6:49, 6:51 and 14:9; Judith 15:9 and 16:11; Prayer of
+  Manasseh 1:8–9; Sirach 14:16, 14:20, 21:8, 24:14, 48:11 and 49:12.
+
+## 3 · 2026-11-30 · The Apocrypha
+
+- All 17 books: the 14 of the KJV of 1611, plus 3 and 4 Maccabees and Psalm 151. They are translated from Brenton's
+  Greek (2 Esdras from the Latin) and compared with the KJV, with notes on the differences.
+
+## 2 · 2026-11-29 · The words of Jesus in red
+
+- The words of Jesus are marked for red-letter display: 2,064 stretches in 2,047 verses.
+- Five speeches that ran on without a closing quotation mark are closed (Exodus 23:33, Nehemiah 9:37, Matthew 25:30,
+  John 3:21, Revelation 18:20), and a nested quotation mark in Exodus 22:8 is fixed.
+
+## 1 · 2026-11-28 · First release for Bible Reader
+
+- Pronouns that refer to God, Jesus or the Holy Spirit are capitalised.
+- Contested passages are marked, with a confidence level, the reasoning and the other possible meanings.
+- Notes on passages that span several verses (Mark 16:9–20, John 7:53–8:11, Luke 22:43–44, 1 John 5:7–8) apply to
+  every verse of the passage.

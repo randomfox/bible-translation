@@ -22,6 +22,8 @@ Pack tables (the app's library database has the same ones, plus an FTS4 table pe
                 display. Also a separate table, which apps older than 0.6.0 ignore.
   bsb_notes     differences from the Berean Standard Bible, keyed by KJV (English) reference like notes;
   bsb_book_notes  notes on a book from the BSB comparison. Apps older than 0.9.0 ignore both.
+  changelog     translation_id, id, date, title, body (Markdown): what changed in each release, from CHANGELOG.md.
+                Bible Reader 0.10.0 and later show the entries a reader hasn't seen; older apps ignore it.
   verse_labels  verse_id, label: how a verse is shown where its stored number is an encoding: the Greek additions to
                 Esther and Daniel, whose letters (1:1a, 3:72a) are stored as verse*100 + letter (1:101, 3:7201).
                 Apps older than 0.8.0 ignore it, and don't show the Apocrypha (book ids 67-83) at all.
@@ -33,6 +35,7 @@ import gzip
 import hashlib
 import json
 import pathlib
+import re
 import shutil
 import sqlite3
 import sys
@@ -76,7 +79,30 @@ CREATE TABLE bsb_notes (translation_id INTEGER NOT NULL, book_id INTEGER NOT NUL
   note TEXT NOT NULL);
 CREATE TABLE bsb_book_notes (translation_id INTEGER NOT NULL, book_id INTEGER NOT NULL,
   first_chapter INTEGER NOT NULL, last_chapter INTEGER NOT NULL, text TEXT NOT NULL);
+CREATE TABLE changelog (translation_id INTEGER NOT NULL, id INTEGER NOT NULL, date TEXT NOT NULL,
+  title TEXT NOT NULL, body TEXT NOT NULL);
 """
+
+
+def load_changelog(path):
+    """The entries of CHANGELOG.md as (id, date, title, body), newest first."""
+    out = []
+    for part in re.split(r"^## ", path.read_text(), flags=re.M)[1:]:
+        head, _, body = part.partition("\n")
+        m = re.fullmatch(r"(\d+) · (\d{4}-\d{2}-\d{2}) · (.+)", head.strip())
+        assert m, f"CHANGELOG.md: bad heading {head!r}"
+        # The app's Markdown is read line by line, so join the lines the file wraps for reading.
+        lines = []
+        for line in body.strip().splitlines():
+            s = line.strip()
+            if lines and s and lines[-1] and not re.match(r"([-*+]|\d+[.)])\s|[#>|]", s):
+                lines[-1] += " " + s
+            else:
+                lines.append(s)
+        out.append((int(m[1]), m[2], m[3], "\n".join(lines)))
+    ids = [e[0] for e in out]
+    assert ids == sorted(ids, reverse=True) and len(set(ids)) == len(ids), "CHANGELOG.md: numbers must count down"
+    return out
 
 
 @dataclass
@@ -99,6 +125,7 @@ class Translation:
     bsb_notes: list = field(default_factory=list)   # (book_id, kjv_chapter, kjv_verse, chapter, verse, severity,
                                                     #  category, bsb_reading, translation_reading, note)
     bsb_book_notes: list = field(default_factory=list)
+    changelog: list = field(default_factory=list)   # (id, date, title, body)
 
 
 def _keys(src, table_filter=""):
@@ -183,6 +210,9 @@ def write_pack(t, sort, books, out):
     db.executemany("INSERT INTO bsb_book_notes VALUES (?,?,?,?,?)", [(t.id, *bn) for bn in t.bsb_book_notes])
     if t.bsb_notes or t.bsb_book_notes:
         h.update(repr((t.bsb_notes, t.bsb_book_notes)).encode())
+    db.executemany("INSERT INTO changelog VALUES (?,?,?,?,?)", [(t.id, *e) for e in t.changelog])
+    if t.changelog:
+        h.update(repr(t.changelog).encode())
     version = h.hexdigest()[:12]
     db.execute("INSERT INTO translations VALUES (?,?,?,?,?,?,?,?,?,?,?)",
                (t.id, t.code, t.name, t.language, t.description, t.license, t.attribution, t.markup,
@@ -205,6 +235,7 @@ def main():
         kjv_ch = src.execute("SELECT max(chapter) FROM kjv_verses WHERE book_id=?", (bid,)).fetchone()[0]
         books.append((bid, code, osis, name, test, kjv_ch or ch))  # 3 and 4 Maccabees and Psalm 151 have no KJV
     t = load_ft(src, meta)
+    t.changelog = load_changelog(ROOT / "CHANGELOG.md")
     raw = dist / "CT.db"
     version = write_pack(t, 0, books, raw)
     gz = dist / "CT.db.gz"
