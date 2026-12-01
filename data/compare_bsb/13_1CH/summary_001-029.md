@@ -1,6 +1,6 @@
 # 1 Chronicles (29 chapters, 942 verses), compared with the BSB
 
-**Flags:** none.
+**Flags:** 3 flags on 3 verses.
 
 ## Systematic
 
@@ -10,8 +10,10 @@
 
 ## Most important differences
 
-None. Apart from wording and the spelling of names, the BSB and this translation agree on 1 Chronicles verse by verse.
+1. **11:20.** Abishai "chief of the thirty" (the Syriac, followed here) or "of the Three" (the Hebrew, BSB).
+2. **12:19.** The Spirit "clothed" Amasai or "came upon" him.
+3. **13:6.** God "enthroned above the cherubim" or, with the KJV, "between" them.
 
 ## Assessment
 
-1 Chronicles has no flagged differences. Both versions render the Masoretic Text closely, and where the BSB is freer it rewords the lists and genealogies without changing what they say.
+The BSB and this translation agree on 1 Chronicles almost verse by verse. Both render the Masoretic Text closely, and where the BSB is freer it rewords the lists and genealogies without changing what they say. The three flags are a textual choice and two places where the BSB keeps the KJV's rendering.
