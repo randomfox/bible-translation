@@ -13,6 +13,8 @@ Tables (see EXPORT.md for the full description):
   differences     every flagged difference from the KJV, with the reading the text most likely means
   book_notes      the per-book comparison summaries (Markdown)
   spans           differences that cover a passage of several verses, from the first KJV verse to the last
+  bsb_differences every flagged difference from the Berean Standard Bible (books 1-66)
+  bsb_book_notes  the per-book summaries of the BSB comparison (Markdown)
   words_of_jesus  where the words of Jesus are, as character offsets into verses.text (red-letter display)
 """
 import csv, datetime, json, re, sqlite3, sys
@@ -130,6 +132,24 @@ CREATE TABLE spans (                 -- a difference that covers a passage of se
   end_kjv_chapter INTEGER NOT NULL, end_kjv_verse INTEGER NOT NULL,  -- last verse of the passage
   PRIMARY KEY (book_id, kjv_chapter, kjv_verse)
 );
+CREATE TABLE bsb_differences (      -- from data/compare_bsb: differences from the Berean Standard Bible (books 1-66)
+  id INTEGER PRIMARY KEY,
+  book_id INTEGER NOT NULL REFERENCES books(id),
+  chapter INTEGER NOT NULL, verse INTEGER NOT NULL,   -- source numbering
+  kjv_chapter INTEGER, kjv_verse INTEGER,             -- the English numbering the BSB uses
+  category TEXT NOT NULL,            -- TEXT, MEANING, INTERP, LEXICAL, NAME
+  severity INTEGER NOT NULL CHECK (severity IN (1,2,3)),
+  bsb_reading TEXT NOT NULL,         -- the BSB wording in question
+  translation_reading TEXT NOT NULL, -- this translation's wording
+  note TEXT NOT NULL                 -- evidence and explanation
+);
+CREATE INDEX bsb_differences_ref ON bsb_differences (book_id, chapter, verse);
+CREATE TABLE bsb_book_notes (       -- the per-book summaries of the BSB comparison (Markdown)
+  book_id INTEGER NOT NULL REFERENCES books(id),
+  first_chapter INTEGER NOT NULL, last_chapter INTEGER NOT NULL,
+  markdown TEXT NOT NULL,
+  PRIMARY KEY (book_id, first_chapter)
+);
 CREATE TABLE words_of_jesus (        -- from data/words_of_jesus.tsv, made by scripts/words_of_jesus.py
   book_id INTEGER NOT NULL REFERENCES books(id),
   chapter INTEGER NOT NULL, verse INTEGER NOT NULL,   -- source numbering, as in verses
@@ -156,7 +176,7 @@ def main():
     ids = {b["name"]: b["n"] for b in books}
     verdicts = {(r["book"], r["ref"]): r for r in csv.DictReader(open(ROOT / "results" / "ambiguities.tsv", encoding="utf-8"), delimiter="\t")}
     used_verdicts = set()
-    n_vs = n_diff = 0
+    n_vs = n_diff = n_bsb = 0
     for b in books:
         bid, code, d = b["n"], b["code"], b["dir"]
         ot = b["testament"] == "OT"
@@ -227,6 +247,18 @@ def main():
             m = re.search(r"(\d{3})-(\d{3})", sf.name)
             first, last = (int(m[1]), int(m[2])) if m else (1, b["chapters"])
             db.execute("INSERT INTO book_notes VALUES (?,?,?,?)", (bid, first, last, sf.read_text(encoding="utf-8")))
+        for cf in sorted((DATA / "compare_bsb" / d).glob("*.tsv")):
+            for line in cf.read_text(encoding="utf-8").splitlines()[1:]:
+                ref, cat, sev, bsb, mine, note = line.split("\t")
+                c, v = map(int, ref.split(":"))
+                kc, kv = kjvmap.get((c, v), [(c, v)])[0]
+                db.execute("INSERT INTO bsb_differences (book_id,chapter,verse,kjv_chapter,kjv_verse,category,severity,"
+                           "bsb_reading,translation_reading,note) VALUES (?,?,?,?,?,?,?,?,?,?)",
+                           (bid, c, v, kc, kv, cat, int(sev), bsb, mine, note))
+                n_bsb += 1
+        for sf in sorted((DATA / "compare_bsb" / d).glob("summary*.md")):
+            m = re.search(r"(\d{3})-(\d{3})", sf.name)
+            db.execute("INSERT INTO bsb_book_notes VALUES (?,?,?,?)", (bid, int(m[1]), int(m[2]), sf.read_text(encoding="utf-8")))
     # Context verdicts with no matching difference (the translation now agrees with the KJV)
     for key, vd in verdicts.items():
         if key in used_verdicts:
@@ -260,7 +292,7 @@ def main():
     meta = {
         "title": "A fresh translation of the 66-book Bible, compared with the King James Version",
         "built": datetime.date.today().isoformat(),
-        "books": "66", "verses": str(n_vs), "differences": str(n_diff),
+        "books": "66", "verses": str(n_vs), "differences": str(n_diff), "bsb_differences": str(n_bsb),
         "source_ot": "Westminster Leningrad Codex via Open Scriptures Hebrew Bible (OSHB); public domain text",
         "source_nt": "SBL Greek New Testament (Logos Bible Software / Society of Biblical Literature), CC BY 4.0; "
                      "Romans 16:25-27 supplied from its apparatus (WH, Tregelles, NA28)",
@@ -293,7 +325,7 @@ def main():
     db.commit()
     db.execute("VACUUM")
     db.close()
-    print(f"{out.name}: {n_vs} verses, {n_diff} differences, {out.stat().st_size/1e6:.1f} MB")
+    print(f"{out.name}: {n_vs} verses, {n_diff} differences, {n_bsb} BSB differences, {out.stat().st_size/1e6:.1f} MB")
 
 
 if __name__ == "__main__":

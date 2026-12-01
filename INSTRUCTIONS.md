@@ -84,6 +84,27 @@ is the same: translate each chapter from its source, then compare with the KJV a
   spellings the KJV keeps (Mardocheus, Nabuchodonosor); a KJV name that only differs in spelling is not flagged.
 - **Pronouns:** capitalise pronouns for God as elsewhere.
 
+## The comparison with the BSB
+
+Every verse of Genesis–Revelation is also compared with the Berean Standard Bible (BSB, public domain), the modern
+translation closest to this one in aim. `scripts/bsb.py chapters` writes `data/chapters/NN_CODE/CCC.bsb.txt` (the BSB
+lined up with this translation's verses) and `scripts/bsb.py diff NN_CODE` shows the differences word by word, with
+the divine name, case, punctuation and small words set aside. Read every verse it shows, with the full verses beside
+it where the diff is not enough.
+
+- Findings go in `data/compare_bsb/NN_CODE/CCC.tsv`, header exactly `ref<TAB>category<TAB>severity<TAB>bsb<TAB>mine<TAB>note`
+  (a file only for chapters with findings), and one `summary_FFF-LLL.md` per book.
+- Flag only differences of **meaning**, as for the KJV. Most of the BSB's differences are wording: a freer or plainer
+  phrase, a different but equivalent word, a clause moved, a name supplied for a pronoun. None of those is flagged.
+- Categories: `TEXT` (the BSB follows a different reading: another manuscript, a versional reading, the ketiv or
+  the qere), `MEANING` (the two say different things and one is the likelier rendering), `INTERP` (the original
+  allows both), `LEXICAL` (a different sense of a word), `NAME`. There is no `ARCHAIC`. Severity as for the KJV.
+- The note gives the Hebrew or Greek in transliteration and says which reading the evidence favours, or that both are
+  defensible. Where the BSB shows that this translation is wrong (a missed clause, a misread word), fix the
+  translation, keep no flag, and say so in the summary.
+- Standing differences go in the summary only: "loving devotion" for hesed, "kinsman-redeemer", Hebrew and English
+  verse numbering, the BSB's capitalised pronouns, its "behold". Never note "Yahweh" against "the LORD".
+
 ## English phrasing
 
 The translation was smoothed on 2026-11-30 (scripts/smooth.py lists the verses and applies the edits). Keep the

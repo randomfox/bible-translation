@@ -20,6 +20,8 @@ Pack tables (the app's library database has the same ones, plus an FTS4 table pe
                 copy only the tables above, still install the pack and simply ignore it.
   red_letters   verse_id, start, end: the words of Jesus, as UTF-16 offsets into verses.text, for red-letter
                 display. Also a separate table, which apps older than 0.6.0 ignore.
+  bsb_notes     differences from the Berean Standard Bible, keyed by KJV (English) reference like notes;
+  bsb_book_notes  notes on a book from the BSB comparison. Apps older than 0.9.0 ignore both.
   verse_labels  verse_id, label: how a verse is shown where its stored number is an encoding: the Greek additions to
                 Esther and Daniel, whose letters (1:1a, 3:72a) are stored as verse*100 + letter (1:101, 3:7201).
                 Apps older than 0.8.0 ignore it, and don't show the Apocrypha (book ids 67-83) at all.
@@ -68,6 +70,12 @@ CREATE TABLE note_spans (translation_id INTEGER NOT NULL, book_id INTEGER NOT NU
   kjv_chapter INTEGER NOT NULL, kjv_verse INTEGER NOT NULL, end_chapter INTEGER NOT NULL, end_verse INTEGER NOT NULL);
 CREATE TABLE red_letters (verse_id INTEGER NOT NULL, start INTEGER NOT NULL, "end" INTEGER NOT NULL);
 CREATE TABLE verse_labels (verse_id INTEGER PRIMARY KEY, label TEXT NOT NULL);
+CREATE TABLE bsb_notes (translation_id INTEGER NOT NULL, book_id INTEGER NOT NULL,
+  kjv_chapter INTEGER NOT NULL, kjv_verse INTEGER NOT NULL, chapter INTEGER NOT NULL, verse INTEGER NOT NULL,
+  severity INTEGER NOT NULL, category TEXT NOT NULL, bsb_reading TEXT NOT NULL, translation_reading TEXT NOT NULL,
+  note TEXT NOT NULL);
+CREATE TABLE bsb_book_notes (translation_id INTEGER NOT NULL, book_id INTEGER NOT NULL,
+  first_chapter INTEGER NOT NULL, last_chapter INTEGER NOT NULL, text TEXT NOT NULL);
 """
 
 
@@ -88,6 +96,9 @@ class Translation:
     book_notes: list = field(default_factory=list)  # (book_id, first, last, markdown)
     spans: list = field(default_factory=list)       # (book_id, kjv_chapter, kjv_verse, end_chapter, end_verse)
     red: dict = field(default_factory=dict)         # (book_id, chapter, verse) -> [(start, end)], code-point offsets
+    bsb_notes: list = field(default_factory=list)   # (book_id, kjv_chapter, kjv_verse, chapter, verse, severity,
+                                                    #  category, bsb_reading, translation_reading, note)
+    bsb_book_notes: list = field(default_factory=list)
 
 
 def _keys(src, table_filter=""):
@@ -124,6 +135,11 @@ def load_ft(src, meta):
                                     "ORDER BY book_id, first_chapter"))
     t.spans = list(src.execute("SELECT book_id, kjv_chapter, kjv_verse, end_kjv_chapter, end_kjv_verse FROM spans "
                                "ORDER BY book_id, kjv_chapter, kjv_verse"))
+    t.bsb_notes = [(b, kc or c, kv or v, c, v, *rest) for b, kc, kv, c, v, *rest in src.execute(
+        "SELECT book_id, kjv_chapter, kjv_verse, chapter, verse, severity, category, bsb_reading, translation_reading, "
+        "note FROM bsb_differences ORDER BY book_id, chapter, verse, severity DESC")]
+    t.bsb_book_notes = list(src.execute("SELECT book_id, first_chapter, last_chapter, markdown FROM bsb_book_notes "
+                                        "ORDER BY book_id, first_chapter"))
     for b, c, v, a, z in src.execute('SELECT book_id, chapter, verse, start, "end" FROM words_of_jesus '
                                      'ORDER BY book_id, chapter, verse, start'):
         t.red.setdefault((b, c, v), []).append((a, z))
@@ -163,6 +179,10 @@ def write_pack(t, sort, books, out):
         h.update(repr(t.spans).encode())
     if t.red:  # hashed only when present, like the spans
         h.update(repr(sorted(t.red.items())).encode())
+    db.executemany(f"INSERT INTO bsb_notes VALUES ({','.join('?' * 11)})", [(t.id, *n) for n in t.bsb_notes])
+    db.executemany("INSERT INTO bsb_book_notes VALUES (?,?,?,?,?)", [(t.id, *bn) for bn in t.bsb_book_notes])
+    if t.bsb_notes or t.bsb_book_notes:
+        h.update(repr((t.bsb_notes, t.bsb_book_notes)).encode())
     version = h.hexdigest()[:12]
     db.execute("INSERT INTO translations VALUES (?,?,?,?,?,?,?,?,?,?,?)",
                (t.id, t.code, t.name, t.language, t.description, t.license, t.attribution, t.markup,
