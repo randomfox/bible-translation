@@ -4,6 +4,7 @@ usage:
   python3 -I scripts/bsb.py chapters              write data/chapters/DIR/CCC.bsb.txt, the BSB lined up with this
                                                   translation's verses (books 1-66; the BSB has no Apocrypha)
   python3 -I scripts/bsb.py diff DIR [FIRST LAST]  the differences in wording, verse by verse, for review
+  python3 -I scripts/bsb.py put WORKFILE           write a book's findings (see cmd_put) to data/compare_bsb/
   python3 -I scripts/bsb.py check                 validate data/compare_bsb/ and print totals
 
 The BSB (public domain since 2023) comes from eBible.org's VPL file, in English (KJV) numbering; bible.sqlite's
@@ -36,6 +37,8 @@ SAME = [
     ("the lord of hosts", "yahweh of armies"), ("lord of hosts", "yahweh of armies"),
     ("god of hosts", "god of armies"), ("the lord god", "the lord yahweh"), ("lord god", "lord yahweh"),
     ("loving devotion", "steadfast love"), ("the lord", "yahweh"),
+    ("had become the father of", "fathered"), ("became the father of", "fathered"), ("was the father of", "fathered"), ("the father of", "fathered"),
+    ("kinsman-redeemer", "redeemer"), ("moabitess", "moabite"), ("ammonitess", "ammonite"),
 ]
 SMALL = set("a an the and or but so then now for that this these those of to in on at by with from as is was be "
             "were are been it its he she they them him her his their we us our you your i me my who whom which what "
@@ -87,12 +90,38 @@ def cmd_chapters():
     print(f"{n} verses written")
 
 
+UNITS = {w: i for i, w in enumerate("zero one two three four five six seven eight nine ten eleven twelve thirteen "
+                                     "fourteen fifteen sixteen seventeen eighteen nineteen".split())}
+TENS = {w: 10 * i for i, w in enumerate("_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()) if w != "_"}
+NUMWORD = r"(?:a|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|" \
+          r"seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand)"
+
+
+def numbers(s):
+    """Spelled-out numbers as digits ("a hundred and fifty" -> "150"), so they compare with the BSB's figures."""
+    def value(m):
+        words = re.split(r"[\s-]+", m.group(0).replace(" and ", " "))
+        total = cur = 0
+        for w in words:
+            if w in UNITS: cur += UNITS[w]
+            elif w in TENS: cur += TENS[w]
+            elif w == "a": cur += 0  # "a hundred": the hundred supplies the 1
+            elif w == "hundred": cur = (cur or 1) * 100
+            elif w == "thousand": total += (cur or 1) * 1000; cur = 0
+        return str(total + cur)
+    rx = rf"\b(?:a(?=\s+(?:hundred|thousand)\b)|{NUMWORD[3:-1]})(?:(?:[\s-]+|\s+and\s+){NUMWORD})*\b"
+    return re.sub(rx, lambda m: value(m) if re.search(r"hundred|thousand|ty\b|teen|\b(?!a\b)\w", m.group(0))
+                  and m.group(0) != "a" else m.group(0), s)
+
+
 def norm_text(s):
+    s = re.sub(r"\b(LORD|GOD)\b", "Yahweh", s)
     s = s.lower().replace("’", "'").replace("‘", "'")
     s = re.sub(r"\((?:[^()]{1,40})\)", " ", s)  # this translation's (who is meant) clarifications
     for a, b in SAME:
         s = re.sub(rf"\b{a}\b", b, s)
-    return s
+    s = re.sub(r"(\d),(\d{3})", r"\1\2", s)
+    return numbers(s)
 
 
 def tokens(s):
@@ -162,6 +191,54 @@ def cmd_diff(bdir, first=None, last=None):
     print(f"# {shown} of {total} verses differ", file=sys.stderr)
 
 
+def cmd_put(path):
+    """Writes the findings in a working file (one per book, named DIR.tsv: ref, category, severity, bsb, mine, note)
+    to data/compare_bsb/DIR/CCC.tsv. The bsb and mine phrases may be typed in any case: each is looked up in its verse
+    and written as the verse has it, and a phrase not found there is an error ("..." may join two parts)."""
+    path = Path(path); bdir = path.stem
+    rows, errs = {}, []
+    for i, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        if not line.strip() or line.startswith("#"):
+            continue
+        r = line.split("\t")
+        if len(r) != 6:
+            errs.append(f"{path.name}:{i}: {len(r)} fields"); continue
+        ref = r[0]; ch = int(ref.split(":")[0])
+        ct = dict(read(DATA / "translation" / bdir / f"{ch:03d}.txt"))
+        bs = dict(read(DATA / "chapters" / bdir / f"{ch:03d}.bsb.txt"))
+        if ref not in ct:
+            errs.append(f"{path.name}:{i}: no verse {ref}"); continue
+        bs_text = bs.get(ref, "")
+        if bs_text == "(see above)":
+            prev = [k for k in ct if k < ref]  # the BSB verse stands at an earlier ref
+            for k in sorted(ct, key=lambda x: int(x.split(':')[1]), reverse=True):
+                if int(k.split(":")[1]) < int(ref.split(":")[1]) and bs.get(k) != "(see above)":
+                    bs_text = bs[k]; break
+        fixed = []
+        for col, text in ((3, bs_text), (4, ct[ref])):
+            parts = [p.strip() for p in r[col].split("...")]
+            out = []
+            for p in parts:
+                j = text.replace("’", "'").replace("“", '"').replace("”", '"').lower().find(p.lower().replace("’", "'"))
+                if j < 0:
+                    errs.append(f"{path.name}:{i}: {ref}: not in the {'BSB' if col == 3 else 'translation'}: {p!r}")
+                    out.append(p)
+                else:
+                    out.append(text[j:j + len(p)])
+            fixed.append(" … ".join(out))
+        r[3], r[4] = fixed
+        rows.setdefault(ch, []).append(r)
+    if errs:
+        sys.exit("\n".join(errs))
+    d = OUT / bdir; d.mkdir(parents=True, exist_ok=True)
+    for old in d.glob("*.tsv"):
+        old.unlink()
+    for ch, rs in rows.items():
+        rs.sort(key=lambda r: int(r[0].split(":")[1]))
+        (d / f"{ch:03d}.tsv").write_text(HEADER + "\n" + "".join("\t".join(r) + "\n" for r in rs), encoding="utf-8")
+    print(f"{bdir}: {sum(map(len, rows.values()))} findings in {len(rows)} chapters")
+
+
 def cmd_check():
     errs, total, sev, cat = [], 0, {}, {}
     for bk in books():
@@ -201,4 +278,5 @@ if __name__ == "__main__":
     if not a:
         sys.exit(__doc__)
     {"chapters": lambda: cmd_chapters(), "check": lambda: cmd_check(),
+     "put": lambda: cmd_put(a[1]),
      "diff": lambda: cmd_diff(a[1], *(int(x) for x in a[2:4]))}[a[0]]()
