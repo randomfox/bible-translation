@@ -697,7 +697,7 @@
     "sev2": 5
    },
    "sim": {
-    "mine_kjv": 0.667,
+    "mine_kjv": 0.666,
     "mine_web": 0.744,
     "web_kjv": 0.779
    }
