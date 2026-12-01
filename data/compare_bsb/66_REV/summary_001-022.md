@@ -1,8 +1,8 @@
 # Revelation (22 chapters, 405 verses), compared with the BSB
 
-**Flags:** 2 flags on 2 verses.
-- By category: INTERP 1, TEXT 1.
-- By severity: all 2 at sev 1.
+**Flags:** 6 flags on 6 verses.
+- By category: INTERP 3, TEXT 3.
+- By severity: 5 at sev 1, 1 at sev 2.
 
 ## Systematic
 
@@ -12,8 +12,11 @@
 ## Most important differences
 
 1. **3:14.** Christ is "the beginning of God's creation" (this translation) or "the Originator of God's creation" (the BSB). The Greek word can mean beginning, ruler or source.
-2. **21:3.** In the new Jerusalem "they will be His peoples" (this translation, with two of the oldest manuscripts, so that all the nations become God's people) or "His people" (the BSB).
+2. **18:3 (sev 2).** The nations "have fallen from" the wine of Babylon's passion (the oldest manuscripts) or "have drunk" it (the majority, BSB); the Greek words differ by one letter.
+3. **21:3.** In the new Jerusalem "they will be His peoples" (this translation, with two of the oldest manuscripts, so that all the nations become God's people) or "His people" (the BSB).
+
+4. **7:14, 19:15, 21:7.** "The ones coming out of the great tribulation" or "who have come out"; He will "shepherd" the nations with a rod of iron or "rule" them; the one who conquers "will inherit these things" or "all things". In each the BSB keeps the KJV's reading.
 
 ## Assessment
 
-The BSB and this translation agree on the sense of Revelation throughout. The two flags are a word with a range of meaning and a one-letter textual choice.
+The BSB and this translation agree on the sense of Revelation throughout. The flags are words with a range of meaning, a verb tense, and one-letter textual choices.
