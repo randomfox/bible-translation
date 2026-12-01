@@ -239,6 +239,34 @@ def cmd_put(path):
     print(f"{bdir}: {sum(map(len, rows.values()))} findings in {len(rows)} chapters")
 
 
+def cmd_counts(bdir):
+    """Rewrites the **Flags:**, By category and By severity lines of a book's BSB summaries from its findings."""
+    from collections import Counter
+    for sf in sorted((OUT / bdir).glob("summary_*.md")):
+        a, z = map(int, re.search(r"(\d+)-(\d+)", sf.name).groups())
+        rows = [line.split("\t") for f in sorted((OUT / bdir).glob("*.tsv")) if a <= int(f.stem) <= z
+                for line in f.read_text(encoding="utf-8").splitlines()[1:] if line]
+        c, sv = Counter(r[1] for r in rows), Counter(r[2] for r in rows)
+        verses = len({r[0] for r in rows})
+        flags = f"**Flags:** {len(rows)} flag{'s' if len(rows) != 1 else ''} on {verses} verse{'s' if verses != 1 else ''}."
+        cats = "- By category: " + ", ".join(f"{k} {v}" for k, v in c.most_common()) + "."
+        parts = [f"{sv[k]} at sev {k}" for k in "123" if sv[k]]
+        sevs = "- By severity: " + (f"all {len(rows)} at sev 1." if set(sv) <= {"1"} and rows else ", ".join(parts) + ".")
+        lines = sf.read_text(encoding="utf-8").split("\n")
+        out = []
+        for line in lines:
+            if line.startswith("**Flags:**"):
+                out.append(flags if rows else "**Flags:** none.")
+            elif line.startswith("- By category:"):
+                if rows: out.append(cats)
+            elif line.startswith("- By severity:"):
+                if rows: out.append(sevs)
+            else:
+                out.append(line)
+        sf.write_text("\n".join(out), encoding="utf-8")
+        print(f"{sf.name}: {flags}")
+
+
 def cmd_check():
     errs, total, sev, cat = [], 0, {}, {}
     for bk in books():
@@ -278,5 +306,5 @@ if __name__ == "__main__":
     if not a:
         sys.exit(__doc__)
     {"chapters": lambda: cmd_chapters(), "check": lambda: cmd_check(),
-     "put": lambda: cmd_put(a[1]),
+     "put": lambda: cmd_put(a[1]), "counts": lambda: cmd_counts(a[1]),
      "diff": lambda: cmd_diff(a[1], *(int(x) for x in a[2:4]))}[a[0]]()
