@@ -1,8 +1,8 @@
 # 2 Samuel (24 chapters, 695 verses), compared with the BSB
 
-**Flags:** 15 flags on 15 verses.
-- By category: TEXT 9, NAME 3, INTERP 3.
-- By severity: 14 at sev 1, 1 at sev 2.
+**Flags:** 21 flags on 21 verses.
+- By category: TEXT 10, INTERP 6, NAME 3, LEXICAL 2.
+- By severity: 18 at sev 1, 2 at sev 2, 1 at sev 3.
 
 ## Systematic
 
@@ -12,12 +12,14 @@
 
 ## Most important differences
 
-1. **21:19 (sev 2).** Who killed Goliath: in the Hebrew, Elhanan; in the BSB, following 1 Chr 20:5, Elhanan killed "the brother of Goliath".
-2. **8:13 (with 8:12).** "Arameans" (Hebrew) or "Edomites" (Chronicles, Septuagint, BSB).
-3. **24:13.** Seven years of famine (Hebrew) or three (Chronicles, BSB).
-4. **15:7.** "Forty years" (Hebrew) or "four years".
-5. **21:8.** Michal (Hebrew) or Merab, who actually married Adriel.
+1. **21:19 (sev 3).** Who killed Goliath: in the Hebrew, Elhanan; in the BSB, following 1 Chr 20:5, Elhanan killed "the brother of Goliath".
+2. **12:14 (sev 2).** David "utterly scorned Yahweh" (the Hebrew without its scribal softening) or "the word of the LORD" (a Dead Sea Scroll, BSB).
+3. **8:18 (sev 2).** David's sons were "priests" or, as the BSB softens it, "priestly leaders".
+4. **8:13 (with 8:12).** "Arameans" (Hebrew) or "Edomites" (Chronicles, Septuagint, BSB).
+5. **24:13.** Seven years of famine (Hebrew) or three (Chronicles, BSB).
+6. **15:7.** "Forty years" (Hebrew) or "four years".
+7. **21:8.** Michal (Hebrew) or Merab, who actually married Adriel.
 
 ## Assessment
 
-The BSB and this translation tell the same story in 2 Samuel. Most of their differences come from one practice: the BSB corrects the Hebrew of Samuel by Chronicles or the Septuagint where the two disagree, while this translation renders the Hebrew as it stands and gives the other reading in a note. The remaining differences (3:29, 7:19, 8:18) are of interpretation.
+The BSB and this translation tell the same story in 2 Samuel. Most of their differences come from one practice: the BSB corrects the Hebrew of Samuel by Chronicles or the Septuagint where the two disagree, while this translation renders the Hebrew as it stands and gives the other reading in a note. The remaining differences are of interpretation (3:29, 7:19, 8:18, 11:4), or places where the BSB keeps the KJV's rendering ("a robe of many colors", 13:18; "your gentleness", 22:36; "the sweet psalmist of Israel", 23:1).
