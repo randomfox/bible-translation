@@ -1,8 +1,8 @@
 # Song of Songs (8 chapters, 117 verses), compared with the BSB
 
-**Flags:** 3 flags on 3 verses.
-- By category: NAME 2, INTERP 1.
-- By severity: all 3 at sev 1.
+**Flags:** 4 flags on 4 verses.
+- By category: NAME 2, LEXICAL 1, INTERP 1.
+- By severity: all 4 at sev 1.
 
 ## Systematic
 
@@ -14,7 +14,8 @@
 
 1. **8:6.** "The very flame of Yah" or "the fiercest blaze of all": whether the Song names God once.
 2. **7:1.** "A dance before two armies" or "the dance of Mahanaim".
-3. **2:17.** "The cleft mountains" or "the mountains of Bether".
+3. **2:1.** "A crocus of Sharon" or the KJV's "rose of Sharon", which the BSB keeps.
+4. **2:17.** "The cleft mountains" or "the mountains of Bether".
 
 ## Assessment
 

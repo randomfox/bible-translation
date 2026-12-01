@@ -1,8 +1,8 @@
 # Ecclesiastes (12 chapters, 222 verses), compared with the BSB
 
-**Flags:** 1 flag on 1 verse.
-- By category: LEXICAL 1.
-- By severity: all 1 at sev 1.
+**Flags:** 3 flags on 3 verses.
+- By category: INTERP 2, LEXICAL 1.
+- By severity: all 3 at sev 1.
 
 ## Systematic
 
@@ -14,7 +14,9 @@
 ## Most important differences
 
 1. **12:5.** "Desire fails" or "the caper berry shrivels", in the poem on old age.
+2. **3:15.** God "seeks what has been driven away" (brings back the past) or "calls the past to account".
+3. **5:8.** "A king committed to cultivated fields" or, near the KJV, "the king himself profits from the fields".
 
 ## Assessment
 
-Apart from the one systematic choice of "vapor" or "futility" for hevel, the BSB and this translation agree on the sense of the whole book. The single flag is a rare plant name in the closing poem.
+Apart from the one systematic choice of "vapor" or "futility" for hevel, the BSB and this translation agree on the sense of the whole book. The flags are a rare plant name in the closing poem and two lines where the BSB takes a different reading of an obscure phrase.
