@@ -1,10 +1,10 @@
-# 3 John (1 chapter, 14 verses in this translation, 15 in the BSB), compared with the BSB
+# 3 John (1 chapter, 15 verses), compared with the BSB
 
 **Flags:** none.
 
 ## Systematic
 
-- **Verse numbering.** The BSB splits the last verse into 14 and 15; this translation keeps it as 14.
+- **Verse numbering.** This translation divides the close into 14 and 15; the BSB prints both as verse 14.
 - **Wording.** The BSB writes "malicious slander" for "wicked nonsense" (1:10). Not flagged.
 
 ## Most important differences
