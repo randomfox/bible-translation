@@ -7,7 +7,7 @@
 ## Systematic
 
 - **Wording.** The BSB writes "leaders" for *nasi'* (here "chiefs"), "families" for "fathers' houses", "numbered" for "registered" or "listed", "sin offering", "offering made by fire", "unblemished", "the sons of Gad" for "the people of Gad", and spells Ochran "Ocran". Not flagged.
-- **Chapter numbering.** Where the Hebrew begins chapter 17 at English 16:36 and chapter 30 at English 29:40, this translation keeps the Hebrew numbers; the findings use them.
+- **Verse numbering.** This translation keeps the Hebrew numbers, which differ from the English in places (17:1 is English 16:36, 30:1 is English 29:40); the findings use them.
 - **Balaam's oracles (chapters 23–24).** Many words are rare and both versions guess at some of them ("valleys" or "palm groves", "omen" or "spell", "Kittim" or "Cyprus"). Only those that change what the oracle says are flagged.
 
 ## Most important differences
