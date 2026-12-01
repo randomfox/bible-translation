@@ -94,8 +94,15 @@ it where the diff is not enough.
 
 - Findings go in `data/compare_bsb/NN_CODE/CCC.tsv`, header exactly `ref<TAB>category<TAB>severity<TAB>bsb<TAB>mine<TAB>note`
   (a file only for chapters with findings), and one `summary_FFF-LLL.md` per book.
-- Flag only differences of **meaning**, as for the KJV. Most of the BSB's differences are wording: a freer or plainer
-  phrase, a different but equivalent word, a clause moved, a name supplied for a pronoun. None of those is flagged.
+- The rules are those of the KJV comparison ("What to flag in the compare file" below), with the same threshold and
+  the same severities. Wording is not flagged: a freer or plainer phrase, a synonym, a clause moved, a name supplied
+  for a pronoun. Anything a serious reader would want to know about is flagged; a nuance a careful reader would
+  still notice is severity 1, as it is for the KJV. Severity 3 is for a substantially different meaning or a difference in a
+  historically or doctrinally significant passage (Isaiah 7:14, Genesis 49:10, Mark 16:9–20).
+- A different source text is always `TEXT`, even where the sense is close: words or clauses one has and the other
+  lacks, and the passages this translation prints in brackets as doubtful where the BSB prints them as ordinary text.
+- Check each book's KJV differences too: where the BSB reads with the KJV against this translation, the same
+  difference stands against the BSB and is recorded, usually at the same severity.
 - Categories: `TEXT` (the BSB follows a different reading: another manuscript, a versional reading, the ketiv or
   the qere), `MEANING` (the two say different things and one is the likelier rendering), `INTERP` (the original
   allows both), `LEXICAL` (a different sense of a word), `NAME`. There is no `ARCHAIC`. Severity as for the KJV.
