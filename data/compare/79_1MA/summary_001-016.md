@@ -1,6 +1,6 @@
 # 1 Maccabees (16 chapters, 924 verses)
 
-Translated from Brenton's Septuagint and compared with the KJV. 16 verses flagged: TEXT 7, ARCHAIC 3, INTERP 2, MEANING 2, LEXICAL 1, NAME 1; one of severity 2 (11:2), the rest severity 1.
+Translated from Brenton's Septuagint and compared with the KJV. 13 verses flagged: TEXT 7, INTERP 2, MEANING 2, NAME 1, LEXICAL 1; one of severity 2 (11:2), the rest severity 1.
 
 **Systematic.** κύριος is "the Lord" (the book itself mostly says "Heaven"). Names in familiar English forms: Judas Maccabeus, Mattathias, Modein, Chislev, Beth-zur, Jamnia; the Spartans for the KJV's "Lacedemonians". Dates are given as in the Greek, by the Seleucid era ("the one hundred and forty-fifth year"). φίλοι and συγγενεῖς of the king are the court titles "Friends" and "Kinsmen". Where Brenton's printed Greek is corrupt (12:19-20, "Oniares"), the CT follows the evident reading.
 

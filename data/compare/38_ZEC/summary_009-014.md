@@ -1,9 +1,9 @@
 # Zechariah 9–14 — comparison summary
 
 - **Chapters:** 9–14 (90 verses)
-- **Flagged verses:** 19 (19 rows)
-- **By category:** LEXICAL 6 · MEANING 5 · INTERP 5 · ARCHAIC 2 · TEXT 1 · NAME 0
-- **By severity:** 1 (nuance) 18 · 2 (notable) 1 · 3 (major) 0
+- **Flagged verses:** 17 (17 rows)
+- **By category:** LEXICAL 6 · INTERP 5 · MEANING 5 · TEXT 1 · NAME 0
+- **By severity:** 1 (nuance) 16 · 2 (notable) 1 · 3 (major) 0
 
 ## Systematic differences
 

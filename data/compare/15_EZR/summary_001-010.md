@@ -2,9 +2,9 @@
 
 **Coverage:** 10 chapters, 280 verses. Ezra 4:8–6:18 and 7:12–26 are in Aramaic; both versions translate them like the Hebrew.
 
-**Flags:** 15 flags.
-- By category: NAME 4, LEXICAL 4, MEANING 3, INTERP 2, TEXT 1, ARCHAIC 1.
-- By severity: 14 at sev 1, 1 at sev 2.
+**Flags:** 14 flags.
+- By category: NAME 4, LEXICAL 4, MEANING 3, INTERP 2, TEXT 1.
+- By severity: 13 at sev 1, 1 at sev 2.
 
 ## Most important difference
 

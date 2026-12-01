@@ -2,9 +2,9 @@
 
 **Coverage:** 36 chapters and 822 verses. Verse numbers follow the Hebrew text, which differs from the KJV at 1:18–2:17 and 13:23–14:14.
 
-**Flags:** 53 flags.
-- By category: INTERP 16, TEXT 14, LEXICAL 9, MEANING 8, ARCHAIC 4, NAME 2.
-- By severity: 47 at sev 1, 6 at sev 2.
+**Flags:** 49 flags.
+- By category: INTERP 16, TEXT 14, LEXICAL 9, MEANING 8, NAME 2.
+- By severity: 43 at sev 1, 6 at sev 2.
 
 ## Systematic
 

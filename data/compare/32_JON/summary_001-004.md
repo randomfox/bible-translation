@@ -2,9 +2,9 @@
 
 **Coverage:** 4 chapters, 48 verses in Hebrew numbering. Heb 2:1 is KJV 1:17, and Heb 2:2–11 is KJV 2:1–10.
 
-**Flags:** 2 flags, on 2 verses.
-- By category: ARCHAIC 1, LEXICAL 1.
-- By severity: both are severity 1.
+**Flags:** 1 flags on 1 verses.
+- By category: LEXICAL 1.
+- By severity: all 1 at sev 1.
 
 ## Systematic differences
 
@@ -30,4 +30,4 @@ Jonah is simple Hebrew narrative, and the KJV translates it with real fidelity, 
 - "hurled" in 1:4–15
 - "appointed" in 2:1 and 4:6–8
 
-Neither flag affects the story. The only point a modern reader is likely to misunderstand is the archaic phrasing of God "repenting of evil".
+The one flag does not affect the story.

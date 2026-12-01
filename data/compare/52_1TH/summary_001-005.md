@@ -2,9 +2,9 @@
 
 **Coverage:** 5 chapters, 89 verses. Same as the KJV.
 
-**Flags:** 7 flags.
-- By category: TEXT 3, MEANING 1, INTERP 1, LEXICAL 1, ARCHAIC 1.
-- By severity: all 7 at sev 1.
+**Flags:** 6 flags.
+- By category: TEXT 3, INTERP 1, LEXICAL 1, MEANING 1.
+- By severity: all 6 at sev 1.
 
 ## Systematic
 

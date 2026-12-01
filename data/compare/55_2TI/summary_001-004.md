@@ -2,14 +2,14 @@
 
 **Coverage:** 4 chapters, 83 verses. Same as the KJV.
 
-**Flags:** 7 flags.
-- By category: TEXT 3, LEXICAL 3, ARCHAIC 1.
-- By severity: all at sev 1.
+**Flags:** 6 flags.
+- By category: LEXICAL 3, TEXT 3.
+- By severity: all 6 at sev 1.
 
 ## Systematic
 
 - **Textual base.** Small TR additions: "of the Gentiles" (1:11), "Jesus Christ" and "Amen" (4:22), and "the Lord" (4:1).
-- **Wording.** The flags are mainly 1611 words that modern readers misread: "study", "dividing", "sound mind", "canker", "reprobate".
+- **Wording.** Several 1611 words are ones modern readers misread: "study", "dividing", "sound mind", "canker", "reprobate".
 
 ## Most important differences
 

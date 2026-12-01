@@ -2,11 +2,11 @@
 
 **Coverage:** 17 chapters, 297 verses. SBLGNT ends chapter 12 with 12:18, which is KJV 13:1a; otherwise the verses match the KJV.
 
-**Flags:** 33 flags.
-- By category: TEXT 24, INTERP 4, LEXICAL 3, MEANING 1, ARCHAIC 1.
-- By severity: 32 at sev 1, 1 at sev 2.
+**Flags:** 32 flags.
+- By category: TEXT 24, INTERP 4, LEXICAL 3, MEANING 1.
+- By severity: 31 at sev 1, 1 at sev 2.
 
-Together with summary_018-022 (37 differences, 2 at sev 3), this covers the whole book: 405 verses and 70 flags.
+Together with summary_018-022 (34 differences, 2 at sev 3), this covers the whole book: 405 verses and 66 flags.
 
 ## Systematic
 

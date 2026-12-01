@@ -22,7 +22,7 @@ The script writes `bible.sqlite` in the project root. You can pass a different o
 | `verse_map` | source verse ↔ KJV verse | Full mapping between the two numberings, many-to-many where they differ |
 | `kjv_verses` | KJV verse (31,102) | KJV text in KJV numbering. `[brackets]` mark the words the KJV printed in italics |
 | `source_verses` | source verse | Hebrew/Aramaic (WLC, `hbo`) or Greek (SBLGNT, `grc`). OT: `(K)` = ketiv, `[Q: ]` = qere |
-| `differences` | flagged difference (2,320) | The KJV reading, this translation's reading, **the reading the text most likely means**, and the evidence |
+| `differences` | flagged difference (2,389) | The KJV reading, this translation's reading, **the reading the text most likely means**, and the evidence |
 | `book_notes` | book summary | Markdown summary of each book's comparison |
 | `spans` | multi-verse difference (4) | A difference that covers a passage of several verses, from its first KJV verse to its last |
 | `words_of_jesus` | marked stretch (2,064) | Where the words of Jesus are in the translation, for red-letter display |

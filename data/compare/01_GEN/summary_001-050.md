@@ -2,9 +2,9 @@
 
 **Coverage:** 50 chapters, 1,533 verses (Masoretic numbering, which matches the KJV).
 
-**Flags:** 158 flags.
-- By category: INTERP 47, LEXICAL 43, ARCHAIC 33, MEANING 24, NAME 9, TEXT 2.
-- By severity: 132 at sev 1, 25 at sev 2, 1 at sev 3.
+**Flags:** 127 flags.
+- By category: INTERP 47, LEXICAL 43, MEANING 24, NAME 9, ARCHAIC 2, TEXT 2.
+- By severity: 101 at sev 1, 25 at sev 2, 1 at sev 3.
 
 ## Systematic
 
@@ -28,6 +28,6 @@
 
 ## Assessment
 
-The KJV's Genesis is a magnificent and generally faithful rendering of the Hebrew narratives. The translators made almost no textual changes. Where they diverge, it is because 17th-century Hebrew scholarship was uncertain about rare words, or because they let Christian reading shape a handful of ambiguous promise texts (3:15, 22:18, 49:10). One in ten verses carries a flag, mostly minor.
+The KJV's Genesis is a magnificent and generally faithful rendering of the Hebrew narratives. The translators made almost no textual changes. Where they diverge, it is because 17th-century Hebrew scholarship was uncertain about rare words, or because they let Christian reading shape a handful of ambiguous promise texts (3:15, 22:18, 49:10). About one in twelve verses carries a flag, mostly minor.
 
 *Caveat: KJV comparisons were checked at selected verses and known cruxes.*

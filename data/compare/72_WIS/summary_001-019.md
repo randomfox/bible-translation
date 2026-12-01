@@ -1,6 +1,6 @@
 # Wisdom of Solomon (19 chapters, 436 verses)
 
-Translated from Brenton's Septuagint and compared with the KJV. 38 verses flagged: TEXT 18, ARCHAIC 8, INTERP 4, LEXICAL 4, MEANING 4; all severity 1.
+Translated from Brenton's Septuagint and compared with the KJV. 30 verses flagged: TEXT 18, MEANING 4, INTERP 4, LEXICAL 4; all severity 1.
 
 **Systematic.** κύριος is "the Lord", ὕψιστος "the Most High", ᾅδης "Hades" (KJV "hell" or "grave"), διάβολος "the devil". τύραννοι are "monarchs", not "tyrants". Wisdom (σοφία) is "she" throughout, as in the Greek. Four TEXT flags record only a different verse division (14:16, 17:18, 18:15, and 11:9 with 11:14).
 

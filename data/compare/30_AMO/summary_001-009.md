@@ -2,18 +2,17 @@
 
 **Coverage:** 9 chapters, 146 verses. Hebrew and KJV numbering agree.
 
-**Flags:** 8 flags on 8 verses.
+**Flags:** 7 flags on 7 verses.
 
 | Category | Flags |
 |---|---|
 | LEXICAL | 3 |
 | NAME | 3 |
 | MEANING | 1 |
-| ARCHAIC | 1 |
 
 | Severity | Flags |
 |---|---|
-| 1 | 7 |
+| 1 | 6 |
 | 2 | 1 |
 | 3 | 0 |
 

@@ -1,9 +1,9 @@
 # Daniel 1–12 — summary
 
 - **Coverage:** 12 chapters, 357 verses, in Hebrew/Aramaic numbering. The source is Hebrew in 1:1–2:4a and 8–12, and Aramaic in 2:4b–7:28.
-- **Flags:** 20 verses flagged, 20 flags.
-  - **By category:** INTERP 9, MEANING 6, LEXICAL 3, ARCHAIC 1, NAME 1.
-  - **By severity:** sev 1: 11, sev 2: 8, sev 3: 1.
+- **Flags:** 19 verses flagged, 19 flags.
+  - **By category:** INTERP 9, MEANING 6, LEXICAL 3, NAME 1.
+  - **By severity:** sev 1: 10, sev 2: 8, sev 3: 1.
 
 ## Systematic
 

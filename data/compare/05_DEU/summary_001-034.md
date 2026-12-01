@@ -2,9 +2,9 @@
 
 **Coverage:** 34 chapters, 959 verses, using Masoretic numbering. Heb 12:32 = KJV 13:1, and Heb 22:30 = KJV 23:1, so the verse numbers in chapters 12–13 and 22–23 differ by one.
 
-**Flags:** 119 flags.
-- By category: LEXICAL 39, INTERP 35, MEANING 21, ARCHAIC 19, TEXT 3, NAME 2.
-- By severity: 98 at sev 1, 20 at sev 2, 1 at sev 3.
+**Flags:** 101 flags.
+- By category: LEXICAL 39, INTERP 35, MEANING 21, TEXT 3, NAME 2, ARCHAIC 1.
+- By severity: 80 at sev 1, 20 at sev 2, 1 at sev 3.
 
 ## Systematic
 

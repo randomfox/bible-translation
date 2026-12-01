@@ -2,9 +2,9 @@
 
 **Coverage:** 36 chapters, 1,289 verses.
 
-**Flags:** 96 flags.
-- By category: INTERP 31, LEXICAL 25, ARCHAIC 22, MEANING 11, NAME 7.
-- By severity: 81 at sev 1, 15 at sev 2.
+**Flags:** 77 flags.
+- By category: INTERP 31, LEXICAL 25, MEANING 11, NAME 7, ARCHAIC 3.
+- By severity: 62 at sev 1, 15 at sev 2.
 
 ## Systematic
 
@@ -22,6 +22,6 @@
 
 ## Assessment
 
-The narratives and law of Numbers are rendered faithfully in the KJV. The flags are mostly uncertain words and archaisms. The most visible legacy is the "unicorn" of Balaam's oracles. Together with Deut 33:17 and Job 39, it put a mythical animal into the English Bible. The census lists and itineraries are rendered alike in both versions.
+The narratives and law of Numbers are rendered faithfully in the KJV. The flags are mostly about uncertain words. The most visible legacy is the "unicorn" of Balaam's oracles. Together with Deut 33:17 and Job 39, it put a mythical animal into the English Bible. The census lists and itineraries are rendered alike in both versions.
 
 *Caveat: KJV comparisons were checked at selected verses and known cruxes.*

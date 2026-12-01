@@ -2,9 +2,9 @@
 
 **Coverage:** 28 chapters, 1,068 verses in the SBLGNT. The KJV has 1,071 verses. 17:21, 18:11 and 23:14 have no counterpart in the critical text.
 
-**Flags:** 66 flags on 64 verses.
-- By category: TEXT 44, INTERP 11, LEXICAL 4, MEANING 4, ARCHAIC 2, NAME 1.
-- By severity: sev 1 has 56 flags, sev 2 has 10, sev 3 has none.
+**Flags:** 64 flags on 62 verses.
+- By category: TEXT 44, INTERP 11, LEXICAL 4, MEANING 4, NAME 1.
+- By severity: sev 1 has 54 flags, sev 2 has 10, sev 3 has none.
 
 ## Systematic differences
 
@@ -33,6 +33,6 @@
 
 ## Assessment
 
-As a translation, the KJV of Matthew is excellent. Only 21 of the 66 flags concern how it renders the Greek, and none of those is severe. The meaning differences are few and small: "strain at a gnat", "the end of the world", "lunatick". The substantive gap is textual. The KJV's Greek base carries about 40 accretions that scribes added over centuries, mostly harmonisations with the other Gospels. These flatten Matthew's distinctive wording and add three verses he did not write. A reader of the KJV hears a smoothed, harmonised Matthew. On doctrine the content is essentially the same, but the 24:36 omission and the 6:13 doxology are the most consequential textual points.
+As a translation, the KJV of Matthew is excellent. Only 20 of the 64 flags concern how it renders the Greek, and none of those is severe. The meaning differences are few and small: "strain at a gnat", "the end of the world", "lunatick". The substantive gap is textual. The KJV's Greek base carries about 40 accretions that scribes added over centuries, mostly harmonisations with the other Gospels. These flatten Matthew's distinctive wording and add three verses he did not write. A reader of the KJV hears a smoothed, harmonised Matthew. On doctrine the content is essentially the same, but the 24:36 omission and the 6:13 doxology are the most consequential textual points.
 
 *Caveat: TR differences were checked at known variant sites and selected verses, not word by word.*

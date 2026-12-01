@@ -1,9 +1,9 @@
 # Malachi 1–3 (KJV 1–4) — comparison summary
 
 - **Chapters:** 1–3 in Hebrew numbering (55 verses; Hebrew 3:19–24 = KJV 4:1–6)
-- **Flagged verses:** 18 (19 rows)
-- **By category:** MEANING 6 · LEXICAL 5 · INTERP 5 · ARCHAIC 3 · TEXT 0 · NAME 0
-- **By severity:** 1 (nuance) 17 · 2 (notable) 2 · 3 (major) 0
+- **Flagged verses:** 16 (16 rows)
+- **By category:** MEANING 6 · LEXICAL 5 · INTERP 5 · TEXT 0 · NAME 0
+- **By severity:** 1 (nuance) 14 · 2 (notable) 2 · 3 (major) 0
 
 ## Systematic differences
 

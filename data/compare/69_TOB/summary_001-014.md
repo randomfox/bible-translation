@@ -1,6 +1,6 @@
 # Tobit (14 chapters, 245 verses)
 
-Translated from Brenton's Septuagint, which prints the shorter Greek text of Tobit (the Vaticanus and Alexandrinus form, also the basis of the KJV's Tobit); compared with the KJV. 15 verses flagged: TEXT 7, MEANING 4, ARCHAIC 3, NAME 1; all severity 1.
+Translated from Brenton's Septuagint, which prints the shorter Greek text of Tobit (the Vaticanus and Alexandrinus form, also the basis of the KJV's Tobit); compared with the KJV. 11 verses flagged: TEXT 7, MEANING 4, NAME 1; all severity 1.
 
 **Systematic.** κύριος is "the Lord", ὕψιστος "the Most High", ᾅδης "Hades" (KJV "hell" or "grave"). Names in familiar English forms: Shalmaneser for the Greek Enemessar, Esarhaddon for Sacherdonus, Ahikar for Achiacharus, Rages for Rhagae. δαιμόνιον is "demon" (KJV "devil" or "evil spirit"). Brenton numbers 4:8–18 as 4:7a–l and 13:8–10 as 13:7a–c; they are given the KJV's numbers. In chapter 10 Brenton's 10:8–13 are the KJV's 10:7–12.
 

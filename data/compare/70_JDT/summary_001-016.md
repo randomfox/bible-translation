@@ -1,6 +1,6 @@
 # Judith (16 chapters, 339 verses)
 
-Translated from Brenton's Septuagint and compared with the KJV. 25 verses flagged: TEXT 14, ARCHAIC 4, MEANING 3, LEXICAL 2, INTERP 2; one of severity 2 (15:13), the rest severity 1.
+Translated from Brenton's Septuagint and compared with the KJV. 20 verses flagged: TEXT 14, MEANING 3, INTERP 2, LEXICAL 2; one of severity 2 (15:13), the rest severity 1.
 
 **Systematic.** κύριος is "the Lord", παντοκράτωρ "the Almighty". Names in familiar English forms: Nebuchadnezzar, Holofernes, Ozias, Achior, Joakim, Manasseh; Asshur for the Greek Ἀσσούρ (KJV "Assur"). ὅριον is "territory" or "borders" (KJV "coasts", noted once at 14:4).
 

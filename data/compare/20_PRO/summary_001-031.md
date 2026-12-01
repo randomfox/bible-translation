@@ -2,7 +2,7 @@
 
 **Size:** 31 chapters, 915 verses.
 
-**Flags:** 53 flags on 53 verses.
+**Flags:** 50 flags on 50 verses.
 
 | Category | Count |
 |---|---|
@@ -10,9 +10,8 @@
 | LEXICAL | 14 |
 | MEANING | 10 |
 | TEXT | 3 |
-| ARCHAIC | 3 |
 
-By severity: 42 at sev 1, 11 at sev 2, 0 at sev 3.
+By severity: 39 at sev 1, 11 at sev 2, 0 at sev 3.
 
 ## Systematic differences (not flagged per verse)
 

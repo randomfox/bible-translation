@@ -2,9 +2,9 @@
 
 **Coverage:** 27 chapters, 859 verses.
 
-**Flags:** 91 flags.
-- By category: LEXICAL 38, MEANING 18, INTERP 19, ARCHAIC 14, TEXT 2.
-- By severity: 74 at sev 1, 17 at sev 2.
+**Flags:** 79 flags.
+- By category: LEXICAL 38, INTERP 19, MEANING 18, ARCHAIC 2, TEXT 2.
+- By severity: 62 at sev 1, 17 at sev 2.
 
 ## Systematic
 

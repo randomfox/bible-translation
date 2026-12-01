@@ -2,18 +2,18 @@
 
 **Size:** 150 chapters and 2,527 source verses. The Hebrew numbering counts titles as verse 1, so it differs from the KJV's in many psalms.
 
-**Flags:** 123 flags on 122 verses.
+**Flags:** 113 flags on 112 verses.
 
 | Category | Count |
 |---|---|
 | INTERP | 45 |
 | LEXICAL | 33 |
 | MEANING | 16 |
-| TEXT | 12 |
-| ARCHAIC | 12 |
+| TEXT | 11 |
 | NAME | 5 |
+| ARCHAIC | 3 |
 
-By severity: 99 at sev 1, 23 at sev 2, 1 at sev 3.
+By severity: 90 at sev 1, 23 at sev 2, 0 at sev 3.
 
 ## Systematic differences (not flagged per verse)
 

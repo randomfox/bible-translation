@@ -1,9 +1,9 @@
 # Ezekiel 1–48: summary
 
 - **Coverage:** 48 chapters, 1,273 verses (Hebrew numbering).
-- **Flags:** 47 flags on 45 verses.
-- **By category:** LEXICAL 23, INTERP 10, NAME 5, MEANING 3, TEXT 3, ARCHAIC 3.
-- **By severity:** 42 at sev 1, 5 at sev 2, none at sev 3.
+- **Flags:** 44 flags on 43 verses.
+- **By category:** LEXICAL 23, INTERP 10, NAME 5, TEXT 3, MEANING 3.
+- **By severity:** 39 at sev 1, 5 at sev 2, none at sev 3.
 
 ## Systematic differences (not flagged per verse)
 

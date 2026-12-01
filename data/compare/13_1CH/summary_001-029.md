@@ -2,9 +2,9 @@
 
 **Coverage:** 29 chapters and 943 verses, counted by Hebrew numbering. Hebrew 5:27–41 corresponds to KJV 6:1–15, so chapters 5–6 are numbered differently in the two versions.
 
-**Flags:** 42 flags.
-- By category: INTERP 15, TEXT 7, LEXICAL 6, NAME 6, ARCHAIC 5, MEANING 3.
-- By severity: 39 at sev 1, 3 at sev 2.
+**Flags:** 36 flags.
+- By category: INTERP 14, TEXT 7, NAME 6, LEXICAL 6, MEANING 3.
+- By severity: 34 at sev 1, 2 at sev 2.
 
 ## Systematic
 

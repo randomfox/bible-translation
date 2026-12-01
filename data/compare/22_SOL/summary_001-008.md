@@ -2,16 +2,15 @@
 
 **Size:** 8 chapters, 117 verses. Hebrew 7:1 is KJV 6:13.
 
-**Flags:** 13 flags on 13 verses.
+**Flags:** 11 flags on 11 verses.
 
 | Category | Count |
 |---|---|
 | LEXICAL | 6 |
 | INTERP | 4 |
-| ARCHAIC | 2 |
 | TEXT | 1 |
 
-All 13 flags are sev 1.
+All 11 flags are sev 1.
 
 ## Systematic differences (not flagged per verse)
 

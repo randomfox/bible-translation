@@ -2,9 +2,9 @@
 
 **Coverage:** 24 chapters and 1,149 SBLGNT verses. The KJV has 1,151. Two KJV verses have no counterpart in the critical text: 17:36 and 23:17.
 
-**Flags:** 74 flags.
-- By category: TEXT 56, INTERP 14, LEXICAL 2, ARCHAIC 1, NAME 1.
-- By severity: 64 at sev 1, 10 at sev 2, none at sev 3.
+**Flags:** 73 flags.
+- By category: TEXT 56, INTERP 14, LEXICAL 2, NAME 1.
+- By severity: 63 at sev 1, 10 at sev 2.
 
 ## Systematic
 
@@ -31,6 +31,6 @@
 
 ## Assessment
 
-Luke's KJV is a faithful translation of the Greek it had. Only 18 of the 73 flags concern translation rather than the underlying text, and only two of those (17:21, 16:23) carry real interpretive weight. The textual picture is different from Mark's: Luke's major problems are not additions at the end but famous passages in the middle of the passion narrative (22:43–44, 23:34) whose status is genuinely uncertain, and a Lord's Prayer that the TR has filled out from Matthew. A KJV reader meets a Luke harmonised towards Matthew, with Luke's shorter, sharper forms smoothed away.
+Luke's KJV is a faithful translation of the Greek it had. Only 17 of the 73 flags concern translation rather than the underlying text, and only two of those (17:21, 16:23) carry real interpretive weight. The textual picture is different from Mark's: Luke's major problems are not additions at the end but famous passages in the middle of the passion narrative (22:43–44, 23:34) whose status is genuinely uncertain, and a Lord's Prayer that the TR has filled out from Matthew. A KJV reader meets a Luke harmonised towards Matthew, with Luke's shorter, sharper forms smoothed away.
 
 *Caveat: TR differences were checked at known variant sites and selected verses.*

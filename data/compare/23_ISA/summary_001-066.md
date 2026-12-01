@@ -2,7 +2,7 @@
 
 **Size:** 66 chapters, 1,291 verses. Hebrew 8:23–9:20 is KJV 9:1–21, and Hebrew 63:19b–64:11 is KJV 64:1–12.
 
-**Flags:** 73 flags on 73 verses.
+**Flags:** 71 flags on 71 verses.
 
 | Category | Count |
 |---|---|
@@ -11,9 +11,8 @@
 | MEANING | 9 |
 | TEXT | 8 |
 | NAME | 6 |
-| ARCHAIC | 2 |
 
-By severity: 57 at sev 1, 14 at sev 2, 2 at sev 3.
+By severity: 55 at sev 1, 14 at sev 2, 2 at sev 3.
 
 ## Systematic differences (not flagged per verse)
 

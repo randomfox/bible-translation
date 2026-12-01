@@ -2,9 +2,9 @@
 
 **Coverage:** 22 chapters, 817 verses, counted by Hebrew numbering. The Hebrew 4:21–5:32 corresponds to KJV 4:21–5:18 (a two-verse shift between 4:21 and 5:1), and the Hebrew 22:44 is KJV 22:43b.
 
-**Flags:** 78 flags.
-- By category: LEXICAL 26, INTERP 16, MEANING 16, ARCHAIC 15, NAME 4, TEXT 1.
-- By severity: 67 at sev 1, 11 at sev 2.
+**Flags:** 63 flags.
+- By category: LEXICAL 26, INTERP 16, MEANING 16, NAME 4, TEXT 1.
+- By severity: 52 at sev 1, 11 at sev 2.
 
 ## Systematic
 

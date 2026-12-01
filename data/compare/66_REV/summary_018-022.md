@@ -1,9 +1,9 @@
 # Revelation 18–22
 
-**Scope:** 5 chapters, 108 verses. 33 verses flagged with 37 differences in total.
+**Scope:** 5 chapters, 108 verses. 30 verses flagged with 34 differences in total.
 
-- By category: TEXT 26, ARCHAIC 5, MEANING 3, INTERP 3
-- By severity: 1 (nuance) 28, 2 (notable) 7, 3 (major) 2
+- By category: TEXT 26, INTERP 3, MEANING 3, ARCHAIC 2
+- By severity: 1 (nuance) 25, 2 (notable) 7, 3 (major) 2
 
 ## Systematic differences
 

@@ -2,9 +2,9 @@
 
 **Coverage:** 4 chapters, 85 verses.
 
-**Flags:** 8 flags.
-- By category: INTERP 3, MEANING 2, TEXT 2, ARCHAIC 1.
-- By severity: 7 at sev 1, 1 at sev 2.
+**Flags:** 7 flags.
+- By category: INTERP 3, MEANING 2, TEXT 2.
+- By severity: 6 at sev 1, 1 at sev 2.
 
 ## Most important difference
 

@@ -2,9 +2,9 @@
 
 **Coverage:** 1 chapter, 25 verses. Same as the KJV.
 
-**Flags:** 3 flags.
-- By category: TEXT 2, ARCHAIC 1.
-- By severity: all at sev 1.
+**Flags:** 2 flags.
+- By category: TEXT 2.
+- By severity: all 2 at sev 1.
 
 ## Differences
 

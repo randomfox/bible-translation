@@ -2,9 +2,9 @@
 
 **Coverage:** 10 chapters, 167 verses (Hebrew text only). The Greek Additions to Esther are not part of the 66-book canon, and the KJV likewise prints only the Hebrew.
 
-**Flags:** 9 flags.
-- By category: INTERP 3, LEXICAL 3, ARCHAIC 2, MEANING 1.
-- By severity: 7 at sev 1, 2 at sev 2.
+**Flags:** 7 flags.
+- By category: LEXICAL 3, INTERP 3, MEANING 1.
+- By severity: 5 at sev 1, 2 at sev 2.
 
 ## Most important differences
 

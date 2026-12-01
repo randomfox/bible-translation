@@ -127,7 +127,8 @@ Categories:
   "unicorn", "satyr", "dragon", "cockatrice").
 - `ARCHAIC` — the KJV was accurate in 1611 but its English now misleads a modern reader ("prevent" = go before,
   "let" = hinder, "conversation" = conduct, "suffer" = allow, "meat" = food). Flag only where a reader would
-  actually get the wrong idea.
+  actually get the wrong idea. Flag it only when that makes it notable (severity 2 or 3): archaic wording that is only a
+  nuance is not recorded.
 - `NAME` — one-off name/title issues ("Lucifer", "Easter", "Jesus" for Joshua, "Jehovah" in a few verses).
   Systematic ones (Holy Ghost, Christ/Messiah) go in the summary only, never per verse. Do not
   note anywhere that this translation has Yahweh where the KJV has "the LORD" (Yahweh in place of another word, such as

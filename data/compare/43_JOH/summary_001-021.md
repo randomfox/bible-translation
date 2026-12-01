@@ -2,9 +2,9 @@
 
 **Coverage:** 21 chapters and 878 SBLGNT verses. The KJV has 879. One KJV verse has no counterpart in the critical text: 5:4.
 
-**Flags:** 48 flags.
-- By category: TEXT 30, INTERP 9, LEXICAL 7, MEANING 1, ARCHAIC 1.
-- By severity: 43 at sev 1, 4 at sev 2, 1 at sev 3.
+**Flags:** 47 flags.
+- By category: TEXT 30, INTERP 9, LEXICAL 7, MEANING 1.
+- By severity: 42 at sev 1, 4 at sev 2, 1 at sev 3.
 
 ## Systematic
 
@@ -30,6 +30,6 @@
 
 ## Assessment
 
-John's KJV is one of its finest achievements, and the comparison shows why: the Greek is simple and the KJV follows it closely. Only 18 of the 48 flags concern translation, and most are word choices whose 1611 sense has shifted ("mansions", "firkins", "reprove", "purgeth"). The textual differences are fewer than in the Synoptics but include the single largest passage in the New Testament absent from the earliest manuscripts (7:53–8:11), and a reading at 1:18 where the TR is the less exalted Christology, not the more. Readers who assume the KJV's base text always "adds" doctrine should note that case.
+John's KJV is one of its finest achievements, and the comparison shows why: the Greek is simple and the KJV follows it closely. Only 17 of the 47 flags concern translation, and most are word choices whose 1611 sense has shifted ("mansions", "firkins", "reprove", "purgeth"). The textual differences are fewer than in the Synoptics but include the single largest passage in the New Testament absent from the earliest manuscripts (7:53–8:11), and a reading at 1:18 where the TR is the less exalted Christology, not the more. Readers who assume the KJV's base text always "adds" doctrine should note that case.
 
 *Caveat: TR differences were checked at known variant sites and selected verses.*
