@@ -2,7 +2,7 @@
 
 **Flags:** 5 flags on 5 verses.
 - By category: TEXT 4, LEXICAL 1.
-- By severity: all 5 at sev 1.
+- By severity: 4 at sev 1, 1 at sev 2.
 
 ## Systematic
 
@@ -12,7 +12,7 @@
 
 ## Most important differences
 
-1. **27:16–17.** "Jesus Barabbas" (some early manuscripts) or "Barabbas".
+1. **27:16–17 (sev 2).** "Jesus Barabbas" (some early manuscripts) or "Barabbas".
 2. **6:11.** "Our bread for the coming day" or "our daily bread".
 3. **19:9.** Whether Jesus adds "and he who marries a divorced woman commits adultery".
 4. **1:7, 1:10.** Asaph and Amos (the oldest manuscripts) or Asa and Amon (the kings' names) in the genealogy.
