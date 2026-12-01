@@ -16,7 +16,6 @@ By severity: 38 at sev 1, 4 at sev 2, 0 at sev 3.
 
 ## Systematic differences (not flagged per verse)
 
-- LORD for YHWH.
 - "Groves" for the Asherim.
 - "Backsliding" for *meshubah* (apostasy, faithlessness).
 - "Lovingkindness/mercy" for *hesed*.

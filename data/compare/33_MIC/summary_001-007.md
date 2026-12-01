@@ -7,7 +7,7 @@
 
 ## Systematic
 
-- **Divine names:** YHWH is rendered "LORD", and Adonai YHWH is rendered "Lord GOD".
+- **Divine names:** Adonai YHWH is rendered "Lord GOD" in the KJV.
 - **Recurring terms:**
   - "groves" stands for the Asherah poles (5:13).
   - "mercy" stands for *hesed* (6:8, 7:18, 7:20).

@@ -7,7 +7,6 @@
 
 ## Systematic differences
 
-- **Divine names:** KJV "the LORD" / "the LORD of hosts" for YHWH / YHWH Tseva'ot; rendered here Yahweh / Yahweh of Armies (not flagged per verse).
 - **Chapter division:** the KJV (after the LXX/Vulgate) makes 3:19–24 a separate chapter 4; the text is the same.
 - **massa'** ("burden", 1:1) = "oracle"; **nora'** ("dreadful", 1:14; 3:23) = "feared, awe-inspiring".
 - **Textual base:** the KJV follows the Masoretic Text throughout; no textual divergences found.

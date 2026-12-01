@@ -7,7 +7,7 @@
 
 ## Systematic differences
 
-- **Divine names:** KJV "the LORD" / "the Lord GOD" / "the LORD of hosts" for YHWH, Adonai YHWH, YHWH Tseva'ot; rendered here Yahweh, the Lord Yahweh, Yahweh of Armies (not flagged per verse).
+- **Divine names:** the KJV has "the Lord GOD" for Adonai YHWH, rendered here the Lord Yahweh (not flagged per verse).
 - **massa'** ("burden", 9:1; 12:1) is a heading meaning "oracle".
 - **Textual base:** the KJV follows the Masoretic Text closely; its only textual divergence in this section is a qere/ketiv choice (11:2). Difficult passages (13:5; 14:5–6) are handled by guesswork in both renderings.
 

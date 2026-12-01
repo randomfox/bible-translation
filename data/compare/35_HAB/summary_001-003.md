@@ -8,7 +8,6 @@
 
 ## Systematic differences
 
-- **Divine names:** the KJV renders YHWH as "LORD", as usual.
 - **1:1:** *massa* is rendered "burden".
 - **Music terms:** *Shigionoth* (3:1) and *Selah* are left untranslated in both versions.
 - **1:12:** the Masoretic Text reads "we shall not die". Jewish tradition counts this as a scribal correction of an original "you shall not die". Both versions follow the Masoretic Text.

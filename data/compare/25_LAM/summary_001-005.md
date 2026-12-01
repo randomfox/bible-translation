@@ -14,7 +14,6 @@ All 6 flags are sev 1.
 
 ## Systematic differences (not flagged per verse)
 
-- LORD for YHWH.
 - "Bowels" for *me'ayim*, the inner parts as the seat of emotion.
 - The KJV, like most English versions, does not reproduce the alphabetic acrostics of chs. 1–4. Neither does this translation.
 

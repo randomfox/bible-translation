@@ -17,7 +17,7 @@ By severity: 99 at sev 1, 23 at sev 2, 1 at sev 3.
 
 ## Systematic differences (not flagged per verse)
 
-- LORD for YHWH, and GOD for YHWH after Adonai.
+- GOD for YHWH after Adonai.
 - "mercy" or "lovingkindness" for *hesed*.
 - Sheol is rendered "hell" or "the grave" interchangeably. One sev-2 case is flagged: 9:18.
 - Italicised supplied words fill out the Hebrew's terse poetry.

@@ -10,7 +10,6 @@
 
 ## Systematic
 
-- **Divine name:** YHWH is rendered "LORD" throughout. The KJV "the LORD" stands where my text has "Yahweh", including the much-quoted 3:5 (KJV 2:32): "whosoever shall call on the name of the LORD shall be delivered".
 - **"Spirit":** "my Spirit" in 3:1–2 is the same in both versions.
 - **Textual base:** the Masoretic Text, in both versions. In my first draft of 4:21 I had used the LXX reading "avenge"; I corrected it back to the MT, so the two versions now follow the same text.
 - **Peter's citation:** Acts 2:17–21 quotes 3:1–5. Both translations are consistent with that use.

@@ -8,7 +8,7 @@
 
 ## Systematic
 
-- **Divine names.** YHWH is rendered "the LORD"; *Elohim* is "God"; *El Shaddai* is "God Almighty". These are noted here, not flagged each time.
+- **Divine names.** *Elohim* is "God"; *El Shaddai* is "God Almighty". These are noted here, not flagged each time.
 - **Textual base.** Both versions follow the Masoretic Text, so there are only 2 textual flags.
 - **Where the differences come from.** Almost all come from three sources:
   - rare words the 1611 translators guessed at, often by following the Targums or medieval Jewish commentators;

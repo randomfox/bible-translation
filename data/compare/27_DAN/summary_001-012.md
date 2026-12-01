@@ -8,7 +8,7 @@
 ## Systematic
 
 - **Numbering:** the chapter breaks differ. Heb 3:31–33 = KJV 4:1–3, Heb 4 = KJV 4:4–37, and Heb 6:1 = KJV 5:31.
-- **Divine names:** YHWH occurs only in ch. 9; the KJV renders it "LORD". The Aramaic titles "God of heaven", "Most High" and "Ancient of Days" are rendered alike in both versions.
+- **Divine names:** The Aramaic titles "God of heaven", "Most High" and "Ancient of Days" are rendered alike in both versions.
 - **Textual base:** the KJV follows the Masoretic Text throughout. It omits the Greek Additions (the Prayer of Azariah, Susanna, Bel and the Dragon), as this translation does.
 - **Rendering of anointed-figure passages:** the main pattern is that the KJV reads Christian meanings into Daniel's visions. Wherever a phrase has no article, the KJV capitalises it into a title:
   - "the Son of God" (3:25)

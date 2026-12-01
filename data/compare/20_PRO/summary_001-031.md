@@ -16,7 +16,6 @@ By severity: 42 at sev 1, 11 at sev 2, 0 at sev 3.
 
 ## Systematic differences (not flagged per verse)
 
-- LORD for YHWH.
 - "Strange woman / stranger" for *'ishshah zarah / nokriyyah*, the adulteress or outsider woman. This is flagged once, at 2:16.
 - "Froward", "naughty" and "subtil" are archaic moral terms.
 - "Hell" or "the grave" for Sheol.

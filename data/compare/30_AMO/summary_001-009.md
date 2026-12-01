@@ -19,7 +19,7 @@
 
 ## Systematic differences
 
-- **Divine titles:** the KJV has "the LORD God of hosts" where this translation has "Yahweh, the God of Armies", and "the Lord GOD" for "the Lord Yahweh".
+- **Divine titles:** the KJV has "the Lord GOD" where this translation has "the Lord Yahweh".
 - **Recurring formula:** "I will not revoke it" (*lo ashivennu*) is rendered by the KJV as "I will not turn away [the punishment] thereof". The KJV's italic supply matches the sense, so this is not flagged.
 - **Textual base:** both versions follow the Masoretic Text. Where the New Testament quotes Amos from the LXX, the KJV Old Testament keeps the Hebrew except at 5:26. The two NT quotations are:
   - 5:25–27 in Acts 7:42–43

@@ -8,7 +8,6 @@
 
 ## Systematic
 
-- **Divine names:** YHWH is rendered "LORD", and YHWH tseva'ot is rendered "LORD of hosts".
 - **Proper names:** the KJV transliterates *kemarim* (1:4, idolatrous priests) as "Chemarims" and *malkam* (1:5) as "Malcham". Neither is flagged; both are acceptable renderings of a name.
 - **Textual base:** both versions follow the Masoretic Text. I had emended 3:17 in my first draft and corrected it back to the MT.
 

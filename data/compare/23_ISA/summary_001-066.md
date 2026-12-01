@@ -17,7 +17,7 @@ By severity: 57 at sev 1, 14 at sev 2, 2 at sev 3.
 
 ## Systematic differences (not flagged per verse)
 
-- LORD or GOD for YHWH. "LORD of hosts" for *YHWH tseba'ot*.
+- GOD for YHWH.
 - "Groves" for the Asherim.
 - "Hell" or "the grave" for Sheol.
 - "Meat offering" for the grain offering (*minchah*).

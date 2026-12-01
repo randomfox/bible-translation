@@ -8,7 +8,7 @@
 
 ## Systematic differences
 
-- **Divine names:** the KJV renders YHWH as "LORD". The narrator alternates *YHWH*, *Elohim* and *YHWH Elohim*, and both versions keep this pattern.
+- **Divine names:** the narrator alternates *YHWH*, *Elohim* and *YHWH Elohim*, and both versions keep this pattern.
 - **"Great fish":** the Hebrew is *dag gadol*, and both versions translate it that way. The KJV says "whale" only in Matt 12:40, where the Greek has *ketos*.
 - **Textual base:** the KJV follows the Masoretic Text throughout.
 

@@ -6,7 +6,6 @@
 
 ## Systematic
 
-- **Divine name:** *YHWH tseva'ot* ("Yahweh of Armies") occurs 14 times in 38 verses. The KJV renders it "the LORD of hosts".
 - **Textual base:** both versions follow the Masoretic Text. There is no textual divergence.
 
 ## Difference

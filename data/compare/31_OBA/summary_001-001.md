@@ -8,7 +8,7 @@
 
 ## Systematic differences
 
-- **Divine names.** The Hebrew *Adonai YHWH* appears in the KJV as "the Lord GOD", and YHWH appears as "the LORD".
+- **Divine names.** The Hebrew *Adonai YHWH* appears in the KJV as "the Lord GOD".
 - **Textual base.** Both versions follow the Masoretic Text.
 - **Shared material with Jeremiah.** Verses 1–9 closely parallel Jer 49:7–22, and both versions translate the two passages consistently.
 

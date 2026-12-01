@@ -9,8 +9,7 @@
 
 ## Systematic
 
-- **Divine names and recurring terms**
-  - YHWH is rendered LORD throughout the KJV.
+- **Recurring terms**
   - *hesed* ("steadfast love") is rendered "mercy"/"goodness" (6:4, 6:6).
   - "Sheol" becomes "the grave" in 13:14.
 - **The hardest Hebrew text in the prophets.** In many lines, both versions guess at a corrupt or very compressed original: 4:18–19, 5:2, 7:4–6, 8:10, 10:9–10, 11:7, 12:1. I kept the Masoretic Text (MT) where possible. Three of my first-draft renderings followed the LXX or an emendation, and I corrected them back to the MT: 6:5, 9:13, 14:3/6.

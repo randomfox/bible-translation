@@ -129,7 +129,9 @@ Categories:
   "let" = hinder, "conversation" = conduct, "suffer" = allow, "meat" = food). Flag only where a reader would
   actually get the wrong idea.
 - `NAME` — one-off name/title issues ("Lucifer", "Easter", "Jesus" for Joshua, "Jehovah" in a few verses).
-  Systematic ones (LORD for YHWH, Holy Ghost, Christ/Messiah) go in the summary only, never per verse.
+  Systematic ones (Holy Ghost, Christ/Messiah) go in the summary only, never per verse. Do not
+  note anywhere that this translation has Yahweh where the KJV has "the LORD" (Yahweh in place of another word, such as
+  "GOD" in "the Lord GOD", may be noted).
 
 Severity: `1` nuance — a careful reader gets the gist from either; `2` notable — the clause means something
 noticeably different; `3` major — substantially different meaning, or a difference in a historically /

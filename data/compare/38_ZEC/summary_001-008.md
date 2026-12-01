@@ -8,7 +8,6 @@
 
 ## Systematic
 
-- **Divine name.** *YHWH tseva'ot* appears over 40 times in these chapters. The KJV renders it "the LORD of hosts".
 - **Heavenly figures.** The KJV uses "angel" for *mal'akh* in the night visions, and so does my translation.
 - **Messianic titles.** "My servant the Branch" (3:8, 6:12) is a messianic title in both versions. I found no difference between them here.
 - **Textual base.** Both versions follow the Masoretic Text. At 5:6 the MT has *eynam*, "their appearance". Both keep it rather than the LXX's "their iniquity".

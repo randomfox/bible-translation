@@ -7,7 +7,6 @@
 
 ## Systematic
 
-- **Divine names:** YHWH appears as "LORD" and *YHWH tseva'ot* as "the LORD of hosts".
 - **1:1:** the KJV reads "The burden of Nineveh". *Massa* means "oracle" here, as it does in the other prophets.
 - **Textual base:** the Masoretic Text. Chapter 1 contains a partial acrostic (alef to kaf). Neither version shows it.
 
