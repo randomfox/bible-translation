@@ -146,7 +146,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--rule)
   <h2>What was done</h2>
   <p><b>Sources.</b> The Old Testament was translated from the Westminster Leningrad Codex (the Masoretic Text) and the New Testament from the SBL Greek New Testament. The KJV and the Greek text behind its New Testament (Scrivener's Textus Receptus) were set beside each translated chapter.</p>
   <p><b>Flags.</b> Each difference got one of six categories: <span class="mono">TEXT</span> (the underlying manuscript differs), <span class="mono">MEANING</span>, <span class="mono">INTERP</span>, <span class="mono">LEXICAL</span>, <span class="mono">ARCHAIC</span> or <span class="mono">NAME</span>. It also got a severity: 1 for nuance, 2 for a notable change in sense, 3 for a change that alters what the passage says.</p>
-  <p><b>Not flagged.</b> Consistent conventions are recorded once per book, not at every verse. These include "Holy Ghost", and "hell" for Sheol and Hades.</p>
+  <p><b>Not flagged.</b> Consistent conventions are recorded once per book, not at every verse. These include "Holy Ghost", and "hell" for Sheol and Hades. Archaic wording is flagged only where it would now mislead a reader, not where it is merely old.</p>
 </section>
 
 <section class="stack">
@@ -161,7 +161,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--rule)
     <div class="panel">
       <h3>Flags by severity</h3>
       <div class="sevs" id="sevBars"></div>
-      <p class="note">85% of flags are nuance. One in seven changes the sense noticeably. Thirteen alter what a passage says.</p>
+      <p class="note">83% of flags are nuance. One in six changes the sense noticeably. Thirteen alter what a passage says.</p>
     </div>
   </div>
 </section>
@@ -173,24 +173,29 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--rule)
 </section>
 
 <section class="stack">
-  <h2>Ambiguous readings, decided by context</h2>
-  <p class="prose">In 65 high-impact places the source can be read more than one way. For each of these, the surrounding verses were read and the likeliest meaning chosen. The context points clearly one way in 20 of them and leans one way in 38. In 7 it does not decide the question. Two translations changed as a result.</p>
+  <h2>Contested readings</h2>
+  <p class="prose">In 65 places in the Old and New Testaments the source can be read more than one way, and the choice changes the meaning. Another 18 are in the Apocrypha. Each was decided in three steps: the passage's own context, how its earliest readers and translators took it, and how the same words are used in other writings of the period. The verdict has high confidence in 21 places, medium in 32 and low in 12. The review changed the wording of ten verses.</p>
   <div class="twocol">
     <div class="panel">
-      <h3>Changed by the context</h3>
+      <h3>Changed by the review</h3>
       <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:8px;font-size:15px">
-        <li><b>Exodus 17:16.</b> Now "a hand upon the <i>banner</i> of Yah", not "throne". The verse before names the altar "Yahweh is my banner", and Moses' raised hands were the sign of the battle.</li>
-        <li><b>1 Chronicles 21:1.</b> Now "Satan", not "an adversary". Without the article the Hebrew noun behaves as a name. The figure also incites the king where 2 Samuel has God doing it, and no human enemy is in the story. This now agrees with the KJV.</li>
+        <li><b>1 Chronicles 21:1.</b> Now "Satan", not "an adversary". Without the article the Hebrew noun behaves as a name, and the figure incites the king where 2 Samuel has God doing it. This agrees with the KJV.</li>
+        <li><b>Job 13:15.</b> Now "Even if He kills me, I will hope in Him", the reading the Hebrew margin gives, not "I have no hope". This agrees with the KJV.</li>
+        <li><b>Psalm 22:16.</b> Now "they pierce My hands and My feet", with the ancient versions, not "like a lion" with the Masoretic Text. This agrees with the KJV.</li>
+        <li><b>1 Chronicles 17:17.</b> Now "regarded me as a man of high rank", as the KJV has it, not "shown me future generations".</li>
+        <li><b>Deuteronomy 6:4.</b> Now "Yahweh our God, Yahweh is one", the unity reading of the Greek and of Mark 12:29, not "Yahweh alone".</li>
+        <li><b>Job 42:6.</b> Now "I reject my words and repent", not "and am consoled".</li>
+        <li><b>Genesis 22:18 and 26:4.</b> Now the nations "find blessing", which keeps both senses of the verb, not "bless themselves".</li>
+        <li><b>Psalm 10:3 and Proverbs 26:10.</b> The greedy man "blesses himself", not "curses"; the employer "hires a fool or hires those passing by", as the Hebrew has it.</li>
       </ul>
     </div>
     <div class="panel">
-      <h3>Where the context is decisive</h3>
+      <h3>Kept, or left open</h3>
       <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:8px;font-size:15px">
-        <li><b>Isaiah 7:14.</b> The next two verses set the sign within Ahaz's own lifetime.</li>
-        <li><b>Psalm 22:16.</b> The psalm pairs its animals in a symmetrical pattern: bulls, lion, dogs, then dog, lion, wild oxen. "Like a lion" completes that pattern.</li>
-        <li><b>Job 42:6.</b> God then says Job spoke rightly, so it is not a confession of guilt.</li>
-        <li><b>Daniel 9:25.</b> The next verse puts a second anointed one after the 62 weeks.</li>
-        <li><b>Revelation 22:14, 19.</b> The book's own images are washed robes (7:14) and the tree of life (22:2).</li>
+        <li><b>Exodus 17:16.</b> "A hand upon the throne of Yah" stays. "Banner" was tried, after the altar's name "Yahweh is my banner" in the verse before. It was dropped because no ancient witness has it: the Samaritan text has "throne", and the Greek translators' Hebrew had the same letters.</li>
+        <li><b>Isaiah 7:14.</b> "The young woman is pregnant" (medium confidence). The next two verses set the sign within Ahaz's own lifetime.</li>
+        <li><b>Revelation 22:14, 19.</b> Washed robes and the tree of life (high confidence). These are the book's own images (7:14, 22:2), and the Greek manuscripts have them.</li>
+        <li><b>Low confidence.</b> In 12 places the evidence does not settle the question, among them Job 13:15, Job 42:6 and Daniel 9:25. There the other reading, often the KJV's, is just as possible.</li>
       </ul>
     </div>
   </div>
@@ -212,7 +217,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--rule)
     <div class="panel">
       <h3>New Testament</h3>
       <ul>
-        <li><b>Additions in the Greek text behind the KJV.</b> 61% of NT flags are textual. Fifteen whole verses in the KJV have no counterpart in the critical text, among them Mt 17:21, Mk 9:44 and Acts 8:37.</li>
+        <li><b>Additions in the Greek text behind the KJV.</b> 64% of NT flags are textual. Fifteen whole verses in the KJV have no counterpart in the critical text, among them Mt 17:21, Mk 9:44 and Acts 8:37.</li>
         <li><b>Three long passages.</b> The ending of Mark (16:9–20), the woman taken in adultery (John 7:53–8:11), and the Johannine Comma (1 John 5:7–8).</li>
         <li><b>Readings found in no Greek manuscript.</b> Acts 9:5–6 and Rev 22:16–21 come from Erasmus translating the Latin back into Greek. "And shalt be" at Rev 16:5 is Beza's conjecture.</li>
         <li><b>Not always the higher Christology.</b> In several places the critical text says more about Christ than the KJV does. At John 1:18 it calls him "the only God", and at Jude 5 it names Jesus as the one who led Israel out of Egypt. At Titus 2:13 and 2 Pet 1:1 the Greek names him "our God and Saviour", which the KJV's wording obscures.</li>
@@ -249,7 +254,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--rule)
 <section class="panel">
   <h3>Overall wording similarity</h3>
   <div class="sim">
-    <div><b>0.69</b><span>this translation vs the KJV</span></div>
+    <div><b>0.68</b><span>this translation vs the KJV</span></div>
     <div><b>0.77</b><span>this translation vs the World English Bible</span></div>
     <div><b>0.77</b><span>World English Bible vs the KJV</span></div>
   </div>
@@ -264,7 +269,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--rule)
 
 <footer class="stack">
   <p><b>Limits.</b> The Textus Receptus was checked at known variant sites and selected verses, not compared word by word across every verse. The SBLGNT apparatus was scanned for every place where the SBLGNT leaves out words that NA28 prints. Romans 16:25–27 is the only passage of whole verses, and it has been added. Five shorter phrases were also found and checked. The severity grades are one translator's judgement. The flag notes give the manuscript evidence or Hebrew grammar behind each grade, so each can be checked.</p>
-  <p><b>Data.</b> Every flag, with the KJV wording, the new rendering and a note, is in <span class="mono">results/flags.tsv</span>. Totals are in <span class="mono">results/stats.json</span>. The 65 context verdicts are in <span class="mono">results/ambiguities.tsv</span>, each with its reasoning and a confidence level. Each book has a short summary in <span class="mono">data/compare/&lt;book&gt;/</span>. The translation itself is in <span class="mono">data/translation/</span>.</p>
+  <p><b>Data.</b> Every flag, with the KJV wording, the new rendering and a note, is in <span class="mono">results/flags.tsv</span>. Totals are in <span class="mono">results/stats.json</span>. The contested readings are in <span class="mono">results/contested-readings.md</span> and <span class="mono">results/ambiguities.tsv</span>, each with its reasoning, the evidence from other writings of the period and a confidence level. Each book has a short summary in <span class="mono">data/compare/&lt;book&gt;/</span>. The translation itself is in <span class="mono">data/translation/</span>.</p>
   <p><b>Sources.</b> Westminster Leningrad Codex (OSHB), SBL Greek New Testament (with Romans 16:25–27, which the SBLGNT editor leaves out, supplied from its apparatus in the shared wording of Westcott–Hort, Tregelles and NA28), Scrivener's Textus Receptus (1894), KJV 1611 text, and the World English Bible (as a baseline for the similarity scores).</p>
   <p><b>Licence.</b> The translation and the comparison data are dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. The New Testament is translated from the SBL Greek New Testament, © 2010 Society of Biblical Literature and Logos Bible Software, used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; SBL and Logos do not endorse this work. Hebrew text: Westminster Leningrad Codex, via the <a href="https://github.com/openscriptures/morphhb">Open Scriptures Hebrew Bible</a>. The KJV, Textus Receptus and World English Bible are public domain (the KJV is under Crown patent in the UK).</p>
 </footer>
@@ -316,7 +321,7 @@ const cssVar = n => getComputedStyle(document.documentElement).getPropertyValue(
     box.appendChild(row);
   }
   const note = document.createElement('p'); note.className='note';
-  note.textContent = 'Manuscript differences are 6% of Old Testament flags and 61% of New Testament flags.';
+  note.textContent = 'Manuscript differences are 7% of Old Testament flags and 64% of New Testament flags.';
   box.appendChild(note);
   const lg = document.getElementById('catLegend');
   lg.innerHTML = CAT_ORDER.map(([k,l,v]) => '<span><i style="background:var('+v+')"></i>'+l+'</span>').join('');
