@@ -40,9 +40,19 @@ SAME = [
     ("had become the father of", "fathered"), ("became the father of", "fathered"), ("was the father of", "fathered"), ("the father of", "fathered"),
     ("kinsman-redeemer", "redeemer"), ("moabitess", "moabite"), ("ammonitess", "ammonite"),
 ]
+# Wording the BSB uses throughout that never changes the sense; folded only for the reading diff.
+STYLE = [
+    ("people of israel", "israelites"), ("children of israel", "israelites"), ("sons of israel", "israelites"),
+    ("purification offering", "sin offering"), ("food offerings", "offerings made by fire"),
+    ("food offering", "offering made by fire"), ("festival", "feast"), ("festivals", "feasts"),
+    ("sacred", "holy"), ("ordinances", "rules"), ("judgments", "rules"), ("soothing", "pleasing"),
+    ("is to", "shall"), ("are to", "shall"), ("am to", "shall"), ("must", "shall"), ("will", "shall"),
+]
+BRIEF = True
 SMALL = set("a an the and or but so then now for that this these those of to in on at by with from as is was be "
             "were are been it its he she they them him her his their we us our you your i me my who whom which what "
-            "when there here also even just yet indeed surely truly look see while because if not no".split())
+            "when there here also even just yet indeed surely truly look see while because if not no "
+            "shall should may might can could has have had do does did".split())
 
 
 def books():
@@ -124,6 +134,12 @@ def norm_text(s):
     return numbers(s)
 
 
+def style(s):
+    for a, b in STYLE:
+        s = re.sub(rf"\b{a}\b", b, s)
+    return s
+
+
 def tokens(s):
     """(original word, comparison key) pairs."""
     out = []
@@ -139,7 +155,7 @@ def keys(words):
 
 
 def diff(ct, bsb):
-    ct_n = norm_text(ct); bs_n = norm_text(bsb)
+    ct_n = style(norm_text(ct)); bs_n = style(norm_text(bsb))
     a = re.findall(r"[\w'-]+|\[\[|\]\]|[\[\]]", ct_n)
     b = re.findall(r"[\w'-]+|\[\[|\]\]|[\[\]]", bs_n)
     a = [w for w in a if w != "behold"]; b = [w for w in b if w != "behold"]
@@ -147,7 +163,10 @@ def diff(ct, bsb):
     out, marked = [], False
     for op, i1, i2, j1, j2 in sm.get_opcodes():
         if op == "equal":
-            out.append(" ".join(a[i1:i2]))
+            run = a[i1:i2]
+            if BRIEF and len(run) > 6:  # long agreeing stretches shortened to their ends
+                run = (run[:2] if i1 else []) + ["…"] + (run[-2:] if i2 < len(a) else [])
+            out.append(" ".join(run))
             continue
         mine, theirs = a[i1:i2], b[j1:j2]
         if all(w in SMALL for w in mine + theirs):
