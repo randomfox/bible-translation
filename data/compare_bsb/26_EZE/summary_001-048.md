@@ -1,8 +1,8 @@
 # Ezekiel (48 chapters, 1,273 verses), compared with the BSB
 
-**Flags:** 14 flags on 14 verses.
-- By category: TEXT 10, NAME 3, INTERP 1.
-- By severity: all 14 at sev 1.
+**Flags:** 18 flags on 18 verses.
+- By category: TEXT 10, LEXICAL 3, NAME 3, INTERP 2.
+- By severity: all 18 at sev 1.
 
 ## Systematic
 
@@ -17,7 +17,8 @@
 3. **3:12.** "Blessed be the glory of Yahweh from his place" (Hebrew) or "as the glory of Yahweh rose from its place" (a one-letter correction).
 4. **22:25.** "A conspiracy of her prophets" (Hebrew) or "of the princes" (Greek).
 5. **28:3.** "Wiser than Danel" (the ancient sage) or "than Daniel".
+6. **1:26, 28:13.** The gems of the vision and of the king of Tyre's covering: "lapis lazuli", "carnelian", "moonstone", or the KJV's "sapphire", "ruby" and "diamond", which the BSB keeps.
 
 ## Assessment
 
-The BSB and this translation agree on the sense of Ezekiel throughout its prophecies, laments and visions. The flags cluster in two kinds of place: the temple plan, where the BSB takes the Septuagint's numbers and this translation keeps the Hebrew, and a handful of single-letter readings and rare names where the two make different choices. None changes the book's teaching.
+The BSB and this translation agree on the sense of Ezekiel throughout its prophecies, laments and visions. The flags cluster in two kinds of place: the temple plan, where the BSB takes the Septuagint's numbers and this translation keeps the Hebrew, a handful of single-letter readings and rare names where the two make different choices, and a few words where the BSB keeps the KJV's rendering (1:26, 21:15, 28:13, 40:43). None changes the book's teaching.
