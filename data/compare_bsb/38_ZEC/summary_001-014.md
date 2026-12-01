@@ -1,8 +1,8 @@
 # Zechariah (14 chapters, 211 verses), compared with the BSB
 
-**Flags:** 3 flags on 3 verses.
-- By category: NAME 1, TEXT 1, LEXICAL 1.
-- By severity: all 3 at sev 1.
+**Flags:** 6 flags on 6 verses.
+- By category: TEXT 2, INTERP 1, NAME 1, MEANING 1, LEXICAL 1.
+- By severity: all 6 at sev 1.
 
 ## Systematic
 
@@ -13,8 +13,10 @@
 
 1. **14:21.** "No longer a trader in the house of Yahweh" or "no longer a Canaanite".
 2. **14:6.** "The glorious lights will congeal" or "no cold or frost".
-3. **6:14.** "Hen the son of Zephaniah" or "the gracious son of Zephaniah".
+3. **3:1.** "The Accuser", with the article, or "Satan" as a name.
+4. **9:8, 9:15.** God encamps "as a guard" or "because of an army"; the people "trample down the sling stones" or "conquer with slingstones".
+5. **6:14.** "Hen the son of Zephaniah" or "the gracious son of Zephaniah".
 
 ## Assessment
 
-The BSB and this translation agree on the sense of Zechariah's visions and oracles, including the texts the Gospels use (9:9, 11:12–13, 12:10, 13:7). The three flags are a word with two meanings, an uncertain line, and a name that can also be a word.
+The BSB and this translation agree on the sense of Zechariah's visions and oracles, including the texts the Gospels use (9:9, 11:12–13, 12:10, 13:7). The flags are words with two meanings, an uncertain line, a name that can also be a word, and places where the BSB keeps the KJV's reading.

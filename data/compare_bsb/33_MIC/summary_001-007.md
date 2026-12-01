@@ -2,7 +2,7 @@
 
 **Flags:** 1 flag on 1 verse.
 - By category: INTERP 1.
-- By severity: all 1 at sev 1.
+- By severity: 1 at sev 2.
 
 ## Systematic
 
@@ -12,7 +12,7 @@
 
 ## Most important differences
 
-1. **5:1.** The ruler from Bethlehem has origins "from ancient days" or "from the days of eternity".
+1. **5:1 (sev 2).** The ruler from Bethlehem has origins "from ancient days" or "from the days of eternity".
 
 ## Assessment
 

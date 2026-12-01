@@ -1,8 +1,8 @@
 # Hosea (14 chapters, 197 verses), compared with the BSB
 
-**Flags:** 2 flags on 2 verses.
-- By category: INTERP 1, TEXT 1.
-- By severity: all 2 at sev 1.
+**Flags:** 3 flags on 3 verses.
+- By category: INTERP 2, TEXT 1.
+- By severity: all 3 at sev 1.
 
 ## Systematic
 
@@ -14,7 +14,8 @@
 
 1. **13:14.** "Shall I ransom them from Sheol?" (a question before judgment) or "I will ransom them" (a promise, as Paul uses it).
 2. **14:3.** "The bulls of our lips" (Hebrew) or "the fruit of our lips" (Greek, quoted in Hebrews).
+3. **12:1.** Judah "still wanders with God" or, with the BSB, "still walks with God".
 
 ## Assessment
 
-Despite Hosea's difficult text, the BSB and this translation agree on the sense of nearly every oracle. The two flags are both places where the BSB follows the reading that the New Testament quotes.
+Despite Hosea's difficult text, the BSB and this translation agree on the sense of nearly every oracle. Two of the three flags are places where the BSB follows the reading that the New Testament quotes; the third is a verb read either as Judah's wavering or its faithfulness.

@@ -1,6 +1,6 @@
 # Jonah (4 chapters, 48 verses), compared with the BSB
 
-**Flags:** none.
+**Flags:** 1 flag on 1 verse.
 
 ## Systematic
 
@@ -9,8 +9,8 @@
 
 ## Most important differences
 
-None. The two versions differ only in wording.
+1. **4:6.** The plant that shades Jonah: a "castor-oil plant" (most likely for *qiqayon*) or, in the BSB, "a vine".
 
 ## Assessment
 
-The BSB and this translation agree on the sense of every verse of Jonah, including the psalm in chapter 2.
+The BSB and this translation agree on the sense of every verse of Jonah, including the psalm in chapter 2. The one flag is the identity of a plant.

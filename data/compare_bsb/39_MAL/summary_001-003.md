@@ -1,8 +1,8 @@
 # Malachi (3 chapters, 55 verses), compared with the BSB
 
-**Flags:** 1 flag on 1 verse.
-- By category: INTERP 1.
-- By severity: 1 at sev 2.
+**Flags:** 4 flags on 4 verses.
+- By category: INTERP 3, MEANING 1.
+- By severity: 3 at sev 1, 1 at sev 2.
 
 ## Systematic
 
@@ -11,7 +11,10 @@
 
 ## Most important differences
 
-1. **2:16.** "The man who hates and divorces covers his garment with violence" or "I hate divorce, says the LORD".
+1. **2:16 (sev 2).** "The man who hates and divorces covers his garment with violence" or "I hate divorce, says the LORD".
+2. **2:15.** "Did not the One make you?" (God, the One who made Israel) or "Has not the LORD made them one?" (husband and wife).
+3. **1:11.** The Lord's name "is great among the nations" now, or "will be great".
+4. **3:17.** "My treasured possession, on the day that I act" or "on the day when I prepare My treasured possession".
 
 ## Assessment
 
