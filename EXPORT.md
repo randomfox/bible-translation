@@ -22,10 +22,10 @@ The script writes `bible.sqlite` in the project root. You can pass a different o
 | `verse_map` | source verse ↔ KJV verse | Full mapping between the two numberings, many-to-many where they differ |
 | `kjv_verses` | KJV verse (31,102) | KJV text in KJV numbering. `[brackets]` mark the words the KJV printed in italics |
 | `source_verses` | source verse | Hebrew/Aramaic (WLC, `hbo`) or Greek (SBLGNT, `grc`). OT: `(K)` = ketiv, `[Q: ]` = qere |
-| `differences` | flagged difference (2,389) | The KJV reading, this translation's reading, **the reading the text most likely means**, and the evidence |
+| `differences` | flagged difference (2,390) | The KJV reading, this translation's reading, **the reading the text most likely means**, and the evidence |
 | `book_notes` | book summary | Markdown summary of each book's comparison |
 | `spans` | multi-verse difference (4) | A difference that covers a passage of several verses, from its first KJV verse to its last |
-| `bsb_differences` | flagged difference (236) | Differences in meaning from the Berean Standard Bible, books 1–66, with both readings and a note |
+| `bsb_differences` | flagged difference (422) | Differences from the Berean Standard Bible, books 1–66, with both readings and a note |
 | `bsb_book_notes` | book summary | Markdown summary of each book's comparison with the BSB |
 | `words_of_jesus` | marked stretch (2,064) | Where the words of Jesus are in the translation, for red-letter display |
 
@@ -88,14 +88,14 @@ WHERE s.book_id = :book
 
 ### The `bsb_differences` and `bsb_book_notes` tables
 
-Every verse of the 66 books was also read against the Berean Standard Bible (BSB, public domain). `bsb_differences` records the 236 places where the two say something different; wording alone is not recorded. The rows come from `data/compare_bsb/`, made with `scripts/bsb.py`, under the rules in [INSTRUCTIONS.md](INSTRUCTIONS.md#the-comparison-with-the-bsb).
+Every verse of the 66 books was also read against the Berean Standard Bible (BSB, public domain). `bsb_differences` records the 422 places where the two differ in meaning or in the text they follow, under the same rules and severities as the KJV comparison; wording alone is not recorded. The rows come from `data/compare_bsb/`, made with `scripts/bsb.py`, under the rules in [INSTRUCTIONS.md](INSTRUCTIONS.md#the-comparison-with-the-bsb).
 
 | Column | Meaning |
 |---|---|
 | `chapter` / `verse` | Source numbering, as in `verses` |
 | `kjv_chapter` / `kjv_verse` | The same verse in the English (KJV) numbering, which the BSB uses |
 | `category` | `TEXT` (the BSB follows another manuscript or version), `MEANING`, `INTERP` (the original allows both), `LEXICAL` (another sense of a word), `NAME`. There is no `ARCHAIC` |
-| `severity` | As in `differences`: 1 = a nuance; 2 = a notable change in sense. None is 3 |
+| `severity` | As in `differences`: 1 = a nuance; 2 = a notable change in sense; 3 = a change in what a passage says |
 | `bsb_reading` / `translation_reading` | The two wordings being compared |
 | `note` | Manuscript evidence, grammar and other explanation |
 

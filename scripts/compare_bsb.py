@@ -139,22 +139,26 @@ def main():
         name_of = {i: n for i, _, n, _ in books}
         top = per_book.most_common(6)
         md += ["", "## Verse-by-verse review", "",
-               "Every verse of the 66 books was read in both texts. A difference is recorded only where the two "
-               "say something different: a different source text (TEXT), a different reading of the same words "
-               "(INTERP), a word taken in another of its senses (LEXICAL), a different meaning (MEANING), or a "
-               "different name (NAME). Wording, word order, \"Yahweh\" against \"the LORD\" and the BSB's standing "
-               "terms are not. Each book's summary in `data/compare_bsb/` says what recurs and what was left out.", "",
+               "Every verse of the 66 books was read in both texts, under the same rules and severities as the KJV "
+               "comparison. A difference is recorded where the two follow a different source text (TEXT, including "
+               "the passages this translation brackets as doubtful), read the same words differently (INTERP), take a "
+               "word in another sense (LEXICAL), say something different (MEANING), or differ in a name (NAME). "
+               "Wording, word order, \"Yahweh\" against \"the LORD\" and the BSB's standing terms are not. Each "
+               "book's summary in `data/compare_bsb/` says what recurs and what was left out. Many of the differences "
+               "are places where the BSB keeps the KJV's reading against this translation.", "",
                f"{len(flags)} differences in {len(per_book)} of the 66 books: "
                + ", ".join(f"{c} {n}" for c, n in cats.most_common()) + "; "
                + ", ".join(f"{n} at severity {s}" for s, n in sorted(sevs.items(), reverse=True)) + ". "
                "Severity as in the KJV comparison: 1, a nuance, where a careful reader gets the gist from either; 2, "
-               "notable, where the clause means something noticeably different. None reached 3. Most are in " + ", ".join(f"{name_of[b]} ({n})" for b, n in top) + ".", "",
-               "The severity-2 differences:", "",
-               "| Passage | BSB | CT | Why |", "|---|---|---|---|"]
+               "notable, where the clause means something noticeably different; 3, major, where the meaning is "
+               "substantially different or the passage is of historic doctrinal weight. Most are in "
+               + ", ".join(f"{name_of[b]} ({n})" for b, n in top) + ".", "",
+               "The differences at severity 2 and 3:", "",
+               "| Passage | Sev | BSB | CT | Why |", "|---|---|---|---|---|"]
         cell = lambda s: s.replace("|", "\\|")
         for b, c, v, cat, sev, br, tr, note in flags:
             if sev >= 2:
-                md.append(f"| {code[b]} {c}:{v} | {cell(br)} | {cell(tr)} | {cell(note)} |")
+                md.append(f"| {code[b]} {c}:{v} | {sev} | {cell(br)} | {cell(tr)} | {cell(note)} |")
     md += ["", "## Word choices", "", "How often each term appears in each text.", "",
            "| Term | CT | BSB | KJV |", "|---|---|---|---|"]
     for name, pat, fl in TERMS:

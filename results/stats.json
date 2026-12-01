@@ -1,25 +1,25 @@
 {
  "books_touched": 66,
  "verses_translated": 31155,
- "flags": 2085,
- "flagged_verses": 2057,
- "flagged_verse_pct": 6.6,
+ "flags": 2086,
+ "flagged_verses": 2058,
+ "flagged_verse_pct": 6.61,
  "by_category": {
   "INTERP": 610,
-  "LEXICAL": 579,
+  "LEXICAL": 580,
   "TEXT": 477,
   "MEANING": 292,
   "NAME": 107,
   "ARCHAIC": 20
  },
  "by_severity": {
-  "1": 1739,
+  "1": 1740,
   "2": 333,
   "3": 13
  },
  "by_testament": {
   "OT": {
-   "LEXICAL": 497,
+   "LEXICAL": 498,
    "INTERP": 511,
    "ARCHAIC": 18,
    "NAME": 100,
@@ -74,10 +74,10 @@
    "chapters_done": 40,
    "chapters": 40,
    "verses": 1213,
-   "flagged_verses": 98,
-   "flags": 98,
+   "flagged_verses": 99,
+   "flags": 99,
    "by_category": {
-    "LEXICAL": 34,
+    "LEXICAL": 35,
     "MEANING": 31,
     "INTERP": 26,
     "NAME": 2,
@@ -85,7 +85,7 @@
     "ARCHAIC": 4
    },
    "by_severity": {
-    "sev1": 71,
+    "sev1": 72,
     "sev2": 27
    },
    "sim": {
