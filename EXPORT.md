@@ -25,6 +25,8 @@ The script writes `bible.sqlite` in the project root. You can pass a different o
 | `differences` | flagged difference (2,389) | The KJV reading, this translation's reading, **the reading the text most likely means**, and the evidence |
 | `book_notes` | book summary | Markdown summary of each book's comparison |
 | `spans` | multi-verse difference (4) | A difference that covers a passage of several verses, from its first KJV verse to its last |
+| `bsb_differences` | flagged difference (236) | Differences in meaning from the Berean Standard Bible, books 1–66, with both readings and a note |
+| `bsb_book_notes` | book summary | Markdown summary of each book's comparison with the BSB |
 | `words_of_jesus` | marked stretch (2,064) | Where the words of Jesus are in the translation, for red-letter display |
 
 ### Verse numbering
@@ -82,6 +84,27 @@ SELECT d.* FROM spans s
 JOIN differences d ON d.book_id = s.book_id AND d.kjv_chapter = s.kjv_chapter AND d.kjv_verse = s.kjv_verse
 WHERE s.book_id = :book
   AND :ch * 1000 + :v BETWEEN s.kjv_chapter * 1000 + s.kjv_verse AND s.end_kjv_chapter * 1000 + s.end_kjv_verse;
+```
+
+### The `bsb_differences` and `bsb_book_notes` tables
+
+Every verse of the 66 books was also read against the Berean Standard Bible (BSB, public domain). `bsb_differences` records the 236 places where the two say something different; wording alone is not recorded. The rows come from `data/compare_bsb/`, made with `scripts/bsb.py`, under the rules in [INSTRUCTIONS.md](INSTRUCTIONS.md#the-comparison-with-the-bsb).
+
+| Column | Meaning |
+|---|---|
+| `chapter` / `verse` | Source numbering, as in `verses` |
+| `kjv_chapter` / `kjv_verse` | The English numbering the BSB uses, where it differs |
+| `category` | `TEXT` (the BSB follows another manuscript or version), `MEANING`, `INTERP` (the original allows both), `LEXICAL` (another sense of a word), `NAME`. There is no `ARCHAIC` |
+| `severity` | As in `differences`: 1 = a nuance; 2 = a notable change in sense. None is 3 |
+| `bsb_reading` / `translation_reading` | The two wordings being compared |
+| `note` | Manuscript evidence, grammar and other explanation |
+
+`bsb_book_notes` holds each book's summary in Markdown: what recurs throughout the book without being flagged, the most important differences, and an assessment. Books with no flags still have a summary.
+
+```sql
+SELECT b.code, d.chapter, d.verse, d.bsb_reading, d.translation_reading, d.note
+FROM bsb_differences d JOIN books b ON b.id = d.book_id
+WHERE d.severity = 2 ORDER BY d.book_id, d.chapter, d.verse;
 ```
 
 ### The `words_of_jesus` table
@@ -145,7 +168,7 @@ WHERE d.severity = 3 ORDER BY b.id, d.chapter, d.verse;
 
 The full terms are in [LICENSE.md](LICENSE.md). The `meta` table carries them too: `license`, `license_spdx` (`CC0-1.0`) and the `attribution_nt`, `attribution_ot` and `attribution_kjv` keys.
 
-- **Translation and comparison data:** the English translation, the `differences`, `book_notes` and the database structure are dedicated to the public domain under **CC0 1.0**. You may use them for anything, without credit.
+- **Translation and comparison data:** the English translation, the `differences`, `book_notes`, `bsb_differences`, `bsb_book_notes` and the database structure are dedicated to the public domain under **CC0 1.0**. You may use them for anything, without credit.
 - **New Testament:** SBL Greek New Testament, © 2010 Society of Biblical Literature and Logos Bible Software, **CC BY 4.0**. Romans 16:25–27, which the SBLGNT leaves out, comes from its apparatus. The English New Testament is translated from this text, so an app that ships `source_verses` or the New Testament translation should show the `attribution_nt` credit, for example on its About screen.
 - **Old Testament:** Westminster Leningrad Codex, through the Open Scriptures Hebrew Bible. The text is in the public domain. The credit is in `attribution_ot`.
 - **KJV:** from eBible.org. It is public domain except in the UK, where printing it is under Crown patent.

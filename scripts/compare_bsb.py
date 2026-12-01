@@ -105,9 +105,9 @@ def main():
 
     md = ["# The Claude Translation compared with the BSB", "",
           "Made by `scripts/compare_bsb.py` from `bible.sqlite` and the Berean Standard Bible text from eBible.org, "
-          "with the KJV as a reference point. Per-verse scores are in `bsb-scores.tsv`. The KJV differences themselves "
-          "are recorded verse by verse in `flags.tsv` and `kjv-comparison.html`; no such review has been done against "
-          "the BSB, so this page measures rather than explains.", "",
+          "with the KJV as a reference point. Per-verse scores are in `bsb-scores.tsv`. Every verse of the 66 books "
+          "was also read against the BSB, and the differences in meaning are recorded in `data/compare_bsb/` (see "
+          "\"Verse-by-verse review\" below); Bible Reader shows them as notes.", "",
           f"Verses compared: {len(rows):,}, every verse the three texts share in KJV numbering.", "",
           "## Similarity", "",
           "Each score runs from 0 (nothing shared) to 1 (identical). *Wording* compares the words in order, so "
@@ -130,6 +130,31 @@ def main():
                   + "; its Hebrew or Greek source has no such verse.")
     if set(absent["bsb"]) - both:
         md.append("Only the BSB leaves out " + ", ".join(ref(k) for k in srt(set(absent["bsb"]) - both)) + ".")
+    flags = db.execute("select book_id, chapter, verse, category, severity, bsb_reading, translation_reading, note "
+                       "from bsb_differences order by book_id, chapter, verse").fetchall()
+    if flags:
+        cats = collections.Counter(f[3] for f in flags)
+        sevs = collections.Counter(f[4] for f in flags)
+        per_book = collections.Counter(f[0] for f in flags)
+        name_of = {i: n for i, _, n, _ in books}
+        top = per_book.most_common(6)
+        md += ["", "## Verse-by-verse review", "",
+               "Every verse of the 66 books was read in both texts. A difference is recorded only where the two "
+               "say something different: a different source text (TEXT), a different reading of the same words "
+               "(INTERP), a word taken in another of its senses (LEXICAL), a different meaning (MEANING), or a "
+               "different name (NAME). Wording, word order, \"Yahweh\" against \"the LORD\" and the BSB's standing "
+               "terms are not. Each book's summary in `data/compare_bsb/` says what recurs and what was left out.", "",
+               f"{len(flags)} differences in {len(per_book)} of the 66 books: "
+               + ", ".join(f"{c} {n}" for c, n in cats.most_common()) + "; "
+               + ", ".join(f"{n} at severity {s}" for s, n in sorted(sevs.items(), reverse=True)) + ". "
+               "Severity as in the KJV comparison: 1, a nuance, where a careful reader gets the gist from either; 2, "
+               "notable, where the clause means something noticeably different. None reached 3. Most are in " + ", ".join(f"{name_of[b]} ({n})" for b, n in top) + ".", "",
+               "The severity-2 differences:", "",
+               "| Passage | BSB | CT | Why |", "|---|---|---|---|"]
+        cell = lambda s: s.replace("|", "\\|")
+        for b, c, v, cat, sev, br, tr, note in flags:
+            if sev >= 2:
+                md.append(f"| {code[b]} {c}:{v} | {cell(br)} | {cell(tr)} | {cell(note)} |")
     md += ["", "## Word choices", "", "How often each term appears in each text.", "",
            "| Term | CT | BSB | KJV |", "|---|---|---|---|"]
     for name, pat, fl in TERMS:
@@ -153,6 +178,8 @@ def main():
            "| Book | Verses | CT ~ BSB | CT ~ KJV | BSB ~ KJV |", "|---|---|---|---|---|"]
     for _, c, name, _ in books:
         rs = [r for r in rows if r["key"][0] == c]
+        if not rs:  # the Apocrypha: the BSB has none
+            continue
         md.append(f"| {name} | {len(rs):,} | {mean(rs, 'w_ct_bsb'):.3f} | {mean(rs, 'w_ct_kjv'):.3f} | {mean(rs, 'w_bsb_kjv'):.3f} |")
     md += ["", "## Least alike", "",
            "The 20 verses where the CT and the BSB share the least content, leaving out verses with figures (one may "
