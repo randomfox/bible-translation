@@ -1,6 +1,6 @@
 # 1 Timothy (6 chapters, 113 verses), compared with the BSB
 
-**Flags:** none.
+**Flags:** 1 flag on 1 verse.
 
 ## Systematic
 
@@ -10,8 +10,8 @@
 
 ## Most important differences
 
-None. The two versions differ only in wording.
+1. **6:10.** The love of money is "a root of all kinds of evils" (the Greek has no article) or, with the KJV, "the root".
 
 ## Assessment
 
-The BSB and this translation agree on the sense of 1 Timothy throughout, including the passages on women (2:9–15) and church leaders (chapter 3).
+The BSB and this translation agree on the sense of 1 Timothy throughout, including the passages on women (2:9–15) and church leaders (chapter 3). The one flag is an article the BSB supplies.

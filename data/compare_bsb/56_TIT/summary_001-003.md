@@ -1,6 +1,6 @@
 # Titus (3 chapters, 46 verses), compared with the BSB
 
-**Flags:** none.
+**Flags:** 1 flag on 1 verse.
 
 ## Systematic
 
@@ -9,7 +9,7 @@
 
 ## Most important differences
 
-None. The two versions differ only in wording.
+1. **2:13.** "The appearing of the glory of our great God and Savior Jesus Christ" or, with the KJV, "the glorious appearance".
 
 ## Assessment
 

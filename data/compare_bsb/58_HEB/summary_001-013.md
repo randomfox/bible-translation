@@ -1,6 +1,6 @@
 # Hebrews (13 chapters, 303 verses), compared with the BSB
 
-**Flags:** none.
+**Flags:** 1 flag on 1 verse.
 
 ## Systematic
 
@@ -9,7 +9,7 @@
 
 ## Most important differences
 
-None. The two versions differ only in wording.
+1. **1:2.** Through the Son God "created the ages" or "made the universe".
 
 ## Assessment
 
