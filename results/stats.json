@@ -36,8 +36,8 @@
   }
  },
  "similarity": {
-  "mine_kjv": 0.688,
-  "mine_web": 0.77,
+  "mine_kjv": 0.683,
+  "mine_web": 0.766,
   "web_kjv": 0.766
  },
  "books": [
@@ -63,8 +63,8 @@
     "sev3": 1
    },
    "sim": {
-    "mine_kjv": 0.717,
-    "mine_web": 0.805,
+    "mine_kjv": 0.713,
+    "mine_web": 0.801,
     "web_kjv": 0.794
    }
   },
@@ -89,8 +89,8 @@
     "sev2": 27
    },
    "sim": {
-    "mine_kjv": 0.686,
-    "mine_web": 0.779,
+    "mine_kjv": 0.683,
+    "mine_web": 0.778,
     "web_kjv": 0.792
    }
   },
@@ -114,8 +114,8 @@
     "sev1": 74
    },
    "sim": {
-    "mine_kjv": 0.662,
-    "mine_web": 0.787,
+    "mine_kjv": 0.656,
+    "mine_web": 0.781,
     "web_kjv": 0.757
    }
   },
@@ -139,8 +139,8 @@
     "sev2": 15
    },
    "sim": {
-    "mine_kjv": 0.674,
-    "mine_web": 0.769,
+    "mine_kjv": 0.667,
+    "mine_web": 0.763,
     "web_kjv": 0.79
    }
   },
@@ -166,8 +166,8 @@
     "sev3": 1
    },
    "sim": {
-    "mine_kjv": 0.697,
-    "mine_web": 0.787,
+    "mine_kjv": 0.695,
+    "mine_web": 0.784,
     "web_kjv": 0.791
    }
   },
@@ -192,9 +192,9 @@
     "sev2": 3
    },
    "sim": {
-    "mine_kjv": 0.697,
-    "mine_web": 0.773,
-    "web_kjv": 0.803
+    "mine_kjv": 0.692,
+    "mine_web": 0.768,
+    "web_kjv": 0.802
    }
   },
   {
@@ -218,8 +218,8 @@
     "sev2": 12
    },
    "sim": {
-    "mine_kjv": 0.707,
-    "mine_web": 0.78,
+    "mine_kjv": 0.699,
+    "mine_web": 0.772,
     "web_kjv": 0.802
    }
   },
@@ -242,8 +242,8 @@
     "sev2": 1
    },
    "sim": {
-    "mine_kjv": 0.725,
-    "mine_web": 0.786,
+    "mine_kjv": 0.716,
+    "mine_web": 0.777,
     "web_kjv": 0.784
    }
   },
@@ -268,8 +268,8 @@
     "sev2": 5
    },
    "sim": {
-    "mine_kjv": 0.733,
-    "mine_web": 0.806,
+    "mine_kjv": 0.729,
+    "mine_web": 0.803,
     "web_kjv": 0.818
    }
   },
@@ -295,8 +295,8 @@
     "sev3": 1
    },
    "sim": {
-    "mine_kjv": 0.737,
-    "mine_web": 0.806,
+    "mine_kjv": 0.734,
+    "mine_web": 0.803,
     "web_kjv": 0.829
    }
   },
@@ -321,8 +321,8 @@
     "sev2": 11
    },
    "sim": {
-    "mine_kjv": 0.75,
-    "mine_web": 0.821,
+    "mine_kjv": 0.745,
+    "mine_web": 0.817,
     "web_kjv": 0.832
    }
   },
@@ -347,8 +347,8 @@
     "sev2": 15
    },
    "sim": {
-    "mine_kjv": 0.751,
-    "mine_web": 0.809,
+    "mine_kjv": 0.747,
+    "mine_web": 0.806,
     "web_kjv": 0.829
    }
   },
@@ -373,8 +373,8 @@
     "sev2": 2
    },
    "sim": {
-    "mine_kjv": 0.747,
-    "mine_web": 0.813,
+    "mine_kjv": 0.744,
+    "mine_web": 0.812,
     "web_kjv": 0.809
    }
   },
@@ -399,8 +399,8 @@
     "sev2": 6
    },
    "sim": {
-    "mine_kjv": 0.75,
-    "mine_web": 0.811,
+    "mine_kjv": 0.745,
+    "mine_web": 0.806,
     "web_kjv": 0.828
    }
   },
@@ -425,8 +425,8 @@
     "sev2": 1
    },
    "sim": {
-    "mine_kjv": 0.698,
-    "mine_web": 0.754,
+    "mine_kjv": 0.697,
+    "mine_web": 0.752,
     "web_kjv": 0.831
    }
   },
@@ -448,8 +448,8 @@
     "sev1": 13
    },
    "sim": {
-    "mine_kjv": 0.695,
-    "mine_web": 0.768,
+    "mine_kjv": 0.693,
+    "mine_web": 0.766,
     "web_kjv": 0.792
    }
   },
@@ -499,8 +499,8 @@
     "sev3": 2
    },
    "sim": {
-    "mine_kjv": 0.63,
-    "mine_web": 0.735,
+    "mine_kjv": 0.622,
+    "mine_web": 0.729,
     "web_kjv": 0.699
    }
   },
@@ -525,8 +525,8 @@
     "sev2": 23
    },
    "sim": {
-    "mine_kjv": 0.656,
-    "mine_web": 0.721,
+    "mine_kjv": 0.654,
+    "mine_web": 0.72,
     "web_kjv": 0.704
    }
   },
@@ -550,9 +550,9 @@
     "sev2": 11
    },
    "sim": {
-    "mine_kjv": 0.608,
-    "mine_web": 0.705,
-    "web_kjv": 0.64
+    "mine_kjv": 0.606,
+    "mine_web": 0.703,
+    "web_kjv": 0.639
    }
   },
   {
@@ -574,8 +574,8 @@
     "sev1": 10
    },
    "sim": {
-    "mine_kjv": 0.662,
-    "mine_web": 0.73,
+    "mine_kjv": 0.66,
+    "mine_web": 0.728,
     "web_kjv": 0.743
    }
   },
@@ -597,8 +597,8 @@
     "sev1": 13
    },
    "sim": {
-    "mine_kjv": 0.677,
-    "mine_web": 0.747,
+    "mine_kjv": 0.674,
+    "mine_web": 0.743,
     "web_kjv": 0.707
    }
   },
@@ -624,8 +624,8 @@
     "sev2": 14
    },
    "sim": {
-    "mine_kjv": 0.674,
-    "mine_web": 0.755,
+    "mine_kjv": 0.665,
+    "mine_web": 0.75,
     "web_kjv": 0.737
    }
   },
@@ -649,8 +649,8 @@
     "sev2": 4
    },
    "sim": {
-    "mine_kjv": 0.708,
-    "mine_web": 0.761,
+    "mine_kjv": 0.691,
+    "mine_web": 0.751,
     "web_kjv": 0.8
    }
   },
@@ -671,8 +671,8 @@
     "sev1": 6
    },
    "sim": {
-    "mine_kjv": 0.622,
-    "mine_web": 0.686,
+    "mine_kjv": 0.618,
+    "mine_web": 0.684,
     "web_kjv": 0.776
    }
   },
@@ -697,8 +697,8 @@
     "sev2": 5
    },
    "sim": {
-    "mine_kjv": 0.679,
-    "mine_web": 0.75,
+    "mine_kjv": 0.667,
+    "mine_web": 0.744,
     "web_kjv": 0.779
    }
   },
@@ -723,8 +723,8 @@
     "sev3": 1
    },
    "sim": {
-    "mine_kjv": 0.718,
-    "mine_web": 0.789,
+    "mine_kjv": 0.713,
+    "mine_web": 0.784,
     "web_kjv": 0.804
    }
   },
@@ -747,8 +747,8 @@
     "sev2": 1
    },
    "sim": {
-    "mine_kjv": 0.651,
-    "mine_web": 0.716,
+    "mine_kjv": 0.65,
+    "mine_web": 0.715,
     "web_kjv": 0.69
    }
   },
@@ -769,8 +769,8 @@
     "sev1": 3
    },
    "sim": {
-    "mine_kjv": 0.691,
-    "mine_web": 0.759,
+    "mine_kjv": 0.684,
+    "mine_web": 0.758,
     "web_kjv": 0.76
    }
   },
@@ -793,8 +793,8 @@
     "sev2": 1
    },
    "sim": {
-    "mine_kjv": 0.698,
-    "mine_web": 0.776,
+    "mine_kjv": 0.689,
+    "mine_web": 0.771,
     "web_kjv": 0.747
    }
   },
@@ -814,8 +814,8 @@
     "sev1": 2
    },
    "sim": {
-    "mine_kjv": 0.654,
-    "mine_web": 0.694,
+    "mine_kjv": 0.649,
+    "mine_web": 0.695,
     "web_kjv": 0.73
    }
   },
@@ -835,8 +835,8 @@
     "sev1": 2
    },
    "sim": {
-    "mine_kjv": 0.75,
-    "mine_web": 0.766,
+    "mine_kjv": 0.748,
+    "mine_web": 0.765,
     "web_kjv": 0.763
    }
   },
@@ -858,7 +858,7 @@
     "sev2": 1
    },
    "sim": {
-    "mine_kjv": 0.693,
+    "mine_kjv": 0.692,
     "mine_web": 0.748,
     "web_kjv": 0.711
    }
@@ -879,8 +879,8 @@
     "sev1": 3
    },
    "sim": {
-    "mine_kjv": 0.576,
-    "mine_web": 0.688,
+    "mine_kjv": 0.571,
+    "mine_web": 0.684,
     "web_kjv": 0.681
    }
   },
@@ -901,8 +901,8 @@
     "sev1": 3
    },
    "sim": {
-    "mine_kjv": 0.588,
-    "mine_web": 0.687,
+    "mine_kjv": 0.583,
+    "mine_web": 0.683,
     "web_kjv": 0.618
    }
   },
@@ -922,8 +922,8 @@
     "sev1": 2
    },
    "sim": {
-    "mine_kjv": 0.601,
-    "mine_web": 0.672,
+    "mine_kjv": 0.6,
+    "mine_web": 0.671,
     "web_kjv": 0.71
    }
   },
@@ -942,7 +942,7 @@
     "sev2": 1
    },
    "sim": {
-    "mine_kjv": 0.741,
+    "mine_kjv": 0.726,
     "mine_web": 0.838,
     "web_kjv": 0.786
    }
@@ -968,8 +968,8 @@
     "sev2": 1
    },
    "sim": {
-    "mine_kjv": 0.657,
-    "mine_web": 0.753,
+    "mine_kjv": 0.641,
+    "mine_web": 0.745,
     "web_kjv": 0.752
    }
   },
@@ -992,8 +992,8 @@
     "sev2": 2
    },
    "sim": {
-    "mine_kjv": 0.603,
-    "mine_web": 0.72,
+    "mine_kjv": 0.604,
+    "mine_web": 0.721,
     "web_kjv": 0.759
    }
   },
@@ -1018,8 +1018,8 @@
     "sev2": 10
    },
    "sim": {
-    "mine_kjv": 0.695,
-    "mine_web": 0.784,
+    "mine_kjv": 0.688,
+    "mine_web": 0.777,
     "web_kjv": 0.745
    }
   },
@@ -1043,8 +1043,8 @@
     "sev3": 1
    },
    "sim": {
-    "mine_kjv": 0.67,
-    "mine_web": 0.781,
+    "mine_kjv": 0.666,
+    "mine_web": 0.778,
     "web_kjv": 0.72
    }
   },
@@ -1068,8 +1068,8 @@
     "sev2": 10
    },
    "sim": {
-    "mine_kjv": 0.704,
-    "mine_web": 0.801,
+    "mine_kjv": 0.699,
+    "mine_web": 0.795,
     "web_kjv": 0.732
    }
   },
@@ -1094,8 +1094,8 @@
     "sev3": 1
    },
    "sim": {
-    "mine_kjv": 0.718,
-    "mine_web": 0.803,
+    "mine_kjv": 0.716,
+    "mine_web": 0.801,
     "web_kjv": 0.743
    }
   },
@@ -1119,8 +1119,8 @@
     "sev2": 10
    },
    "sim": {
-    "mine_kjv": 0.674,
-    "mine_web": 0.777,
+    "mine_kjv": 0.671,
+    "mine_web": 0.773,
     "web_kjv": 0.741
    }
   },
@@ -1166,7 +1166,7 @@
     "sev2": 1
    },
    "sim": {
-    "mine_kjv": 0.616,
+    "mine_kjv": 0.614,
     "mine_web": 0.691,
     "web_kjv": 0.691
    }
@@ -1188,8 +1188,8 @@
     "sev1": 16
    },
    "sim": {
-    "mine_kjv": 0.537,
-    "mine_web": 0.639,
+    "mine_kjv": 0.536,
+    "mine_web": 0.638,
     "web_kjv": 0.665
    }
   },
@@ -1211,7 +1211,7 @@
     "sev1": 14
    },
    "sim": {
-    "mine_kjv": 0.631,
+    "mine_kjv": 0.63,
     "mine_web": 0.734,
     "web_kjv": 0.694
    }
@@ -1235,7 +1235,7 @@
     "sev1": 16
    },
    "sim": {
-    "mine_kjv": 0.688,
+    "mine_kjv": 0.687,
     "mine_web": 0.751,
     "web_kjv": 0.754
    }
@@ -1259,9 +1259,9 @@
     "sev2": 2
    },
    "sim": {
-    "mine_kjv": 0.626,
-    "mine_web": 0.706,
-    "web_kjv": 0.708
+    "mine_kjv": 0.624,
+    "mine_web": 0.705,
+    "web_kjv": 0.709
    }
   },
   {
@@ -1282,7 +1282,7 @@
    },
    "sim": {
     "mine_kjv": 0.626,
-    "mine_web": 0.71,
+    "mine_web": 0.711,
     "web_kjv": 0.725
    }
   },
@@ -1444,8 +1444,8 @@
     "sev2": 2
    },
    "sim": {
-    "mine_kjv": 0.626,
-    "mine_web": 0.722,
+    "mine_kjv": 0.624,
+    "mine_web": 0.72,
     "web_kjv": 0.716
    }
   },
@@ -1467,8 +1467,8 @@
     "sev1": 13
    },
    "sim": {
-    "mine_kjv": 0.622,
-    "mine_web": 0.758,
+    "mine_kjv": 0.62,
+    "mine_web": 0.756,
     "web_kjv": 0.661
    }
   },
@@ -1490,7 +1490,7 @@
     "sev1": 12
    },
    "sim": {
-    "mine_kjv": 0.6,
+    "mine_kjv": 0.599,
     "mine_web": 0.708,
     "web_kjv": 0.685
    }
@@ -1599,8 +1599,8 @@
     "sev2": 1
    },
    "sim": {
-    "mine_kjv": 0.578,
-    "mine_web": 0.665,
+    "mine_kjv": 0.573,
+    "mine_web": 0.66,
     "web_kjv": 0.711
    }
   },
@@ -1625,8 +1625,8 @@
     "sev3": 2
    },
    "sim": {
-    "mine_kjv": 0.672,
-    "mine_web": 0.777,
+    "mine_kjv": 0.667,
+    "mine_web": 0.773,
     "web_kjv": 0.736
    }
   }

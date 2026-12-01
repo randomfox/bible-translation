@@ -1,5 +1,5 @@
 3:2400	And they walked about in the midst of the flame, singing hymns to God and blessing the Lord.
-3:2500	Then Azariah stood up and prayed this way; he opened his mouth in the midst of the fire and said:
+3:2500	Then Azariah stood up and prayed this way; in the midst of the fire he said:
 3:2600	"Blessed are You, Lord God of our fathers, and worthy of praise, and Your name is glorified forever.
 3:2700	For You are righteous in all that You have done; all Your works are true, Your ways are right, and all Your judgments are truth.
 3:2800	You have executed true judgments in all that You have brought upon us and upon Jerusalem, the holy city of our fathers; for in truth and justice You have brought all this upon us because of our sins.
@@ -7,7 +7,7 @@
 3:3000	We have not kept them or done as You commanded us, so that it might go well with us.
 3:3100	So all that You have brought upon us, and all that You have done to us, You have done in true judgment.
 3:3200	You have handed us over to lawless enemies, most hateful rebels, and to an unjust king, the most wicked in all the world.
-3:3300	And now we cannot open our mouths; shame and disgrace have come upon Your servants and those who worship You.
+3:3300	Now we cannot open our mouths; shame and disgrace have come upon Your servants and those who worship You.
 3:3400	For Your name's sake do not give us up forever, and do not annul Your covenant.
 3:3500	Do not withdraw Your mercy from us, for the sake of Abraham Your beloved, and for the sake of Isaac Your servant, and Israel Your holy one,
 3:3600	to whom You promised to multiply their offspring like the stars of heaven and like the sand on the seashore.
@@ -15,18 +15,18 @@
 3:3800	At this time there is no ruler, no prophet, no leader, no burnt offering, no sacrifice, no offering, no incense, no place to make an offering before You and to find mercy.
 3:3900	Yet with a crushed soul and a humble spirit may we be accepted, as though it were with burnt offerings of rams and bulls and with tens of thousands of fat lambs;
 3:4000	so let our sacrifice be in Your sight today, and may we wholly follow You, for there will be no shame for those who trust in You.
-3:4100	And now with all our heart we follow You; we fear You and seek Your face. Do not put us to shame,
+3:4100	Now with all our heart we follow You; we fear You and seek Your face. Do not put us to shame,
 3:4200	but deal with us according to Your gentleness and according to the abundance of Your mercy.
 3:4300	Rescue us according to Your marvelous works, and give glory to Your name, Lord.
 3:4400	Let all who do harm to Your servants be put to shame; let them be disgraced and deprived of all their power, and let their strength be broken,
 3:4500	and let them know that You are the Lord, the only God, glorious over the whole world."
 3:4600	Now the king's servants who had thrown them in did not stop stoking the furnace with naphtha, pitch, tow and brushwood.
-3:4700	And the flame streamed out above the furnace forty-nine cubits,
+3:4700	The flame streamed out above the furnace forty-nine cubits,
 3:4800	and it spread out and burned those of the Chaldeans whom it found around the furnace.
 3:4900	But the angel of the Lord came down into the furnace to be with Azariah and his companions, and drove the flame of the fire out of the furnace,
 3:5000	and made the inside of the furnace as though a moist wind were whistling through it. The fire did not touch them at all, and caused them no pain or distress.
-3:5100	Then the three, as with one mouth, sang hymns and glorified and blessed God in the furnace, saying:
-3:5200	"Blessed are You, Lord God of our fathers, and worthy of praise and highly exalted forever. And blessed is Your glorious, holy name, and worthy of praise and highly exalted forever.
+3:5100	Then the three, as with one mouth, sang hymns and glorified and blessed God in the furnace:
+3:5200	"Blessed are You, Lord God of our fathers, and worthy of praise and highly exalted forever. Blessed is Your glorious, holy name, and worthy of praise and highly exalted forever.
 3:5300	Blessed are You in the temple of Your holy glory, and to be extolled and highly glorified forever.
 3:5400	Blessed are You Who look upon the depths, enthroned upon the cherubim, and worthy of praise and highly exalted forever.
 3:5500	Blessed are You upon the throne of Your kingdom, and to be extolled and highly exalted forever.
@@ -54,7 +54,7 @@
 3:7900	Bless the Lord, you sea monsters and all that move in the waters; sing praise to Him and highly exalt Him forever.
 3:8000	Bless the Lord, all birds of the air; sing praise to Him and highly exalt Him forever.
 3:8100	Bless the Lord, all wild animals and cattle; sing praise to Him and highly exalt Him forever.
-3:8200	Bless the Lord, you children of men; sing praise to Him and highly exalt Him forever.
+3:8200	Bless the Lord, you children of mankind; sing praise to Him and highly exalt Him forever.
 3:8300	Bless the Lord, O Israel; sing praise to Him and highly exalt Him forever.
 3:8400	Bless the Lord, you priests; sing praise to Him and highly exalt Him forever.
 3:8500	Bless the Lord, you servants; sing praise to Him and highly exalt Him forever.

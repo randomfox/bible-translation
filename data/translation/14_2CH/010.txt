@@ -1,6 +1,6 @@
 10:1	Rehoboam went to Shechem, for all Israel had come to Shechem to make him king.
 10:2	As soon as Jeroboam the son of Nebat heard of it (for he was in Egypt, where he had fled from King Solomon), Jeroboam returned from Egypt.
-10:3	They sent and called him. And Jeroboam and all Israel came and said to Rehoboam,
+10:3	They sent and called him. Jeroboam and all Israel came and said to Rehoboam,
 10:4	"Your father made our yoke heavy. Now therefore lighten the hard service of your father and his heavy yoke on us, and we will serve you."
 10:5	He said to them, "Come to me again in three days." So the people went away.
 10:6	Then King Rehoboam took counsel with the old men, who had stood before Solomon his father while he was yet alive: "How do you advise me to answer this people?"
@@ -15,5 +15,5 @@
 10:15	So the king did not listen to the people, for it was a turn of affairs brought about by God that Yahweh might fulfill His word, which He spoke by Ahijah the Shilonite to Jeroboam the son of Nebat.
 10:16	When all Israel saw that the king did not listen to them, the people answered the king, "What portion do we have in David? We have no inheritance in the son of Jesse. Each of you to your tents, O Israel! Look now to your own house, David." So all Israel went to their tents.
 10:17	But Rehoboam reigned over the people of Israel who lived in the cities of Judah.
-10:18	Then King Rehoboam sent Hadoram, who was taskmaster over the forced labor, and the people of Israel stoned him to death with stones. And King Rehoboam quickly mounted his chariot to flee to Jerusalem.
+10:18	Then King Rehoboam sent Hadoram, who was taskmaster over the forced labor, and the people of Israel stoned him to death with stones. King Rehoboam quickly mounted his chariot to flee to Jerusalem.
 10:19	So Israel has been in rebellion against the house of David to this day.

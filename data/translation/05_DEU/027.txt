@@ -12,15 +12,15 @@
 27:12	"When you have crossed the Jordan, these shall stand on Mount Gerizim to bless the people: Simeon, Levi, Judah, Issachar, Joseph, and Benjamin.
 27:13	These shall stand on Mount Ebal for the curse: Reuben, Gad, Asher, Zebulun, Dan, and Naphtali.
 27:14	The Levites shall declare to all the men of Israel in a loud voice:
-27:15	'Cursed is the man who makes a carved or cast image, a thing detestable to Yahweh, the work of a craftsman's hands, and sets it up in secret.' And all the people shall answer and say, 'Amen.'
-27:16	'Cursed is anyone who dishonors his father or his mother.' And all the people shall say, 'Amen.'
-27:17	'Cursed is anyone who moves his neighbor's boundary marker.' And all the people shall say, 'Amen.'
-27:18	'Cursed is anyone who leads a blind man astray on the road.' And all the people shall say, 'Amen.'
-27:19	'Cursed is anyone who perverts the justice due to the resident foreigner, the fatherless, and the widow.' And all the people shall say, 'Amen.'
-27:20	'Cursed is anyone who lies with his father's wife, because he has uncovered his father's garment.' And all the people shall say, 'Amen.'
-27:21	'Cursed is anyone who lies with any kind of animal.' And all the people shall say, 'Amen.'
-27:22	'Cursed is anyone who lies with his sister, whether his father's daughter or his mother's daughter.' And all the people shall say, 'Amen.'
-27:23	'Cursed is anyone who lies with his mother-in-law.' And all the people shall say, 'Amen.'
-27:24	'Cursed is anyone who strikes down his neighbor in secret.' And all the people shall say, 'Amen.'
-27:25	'Cursed is anyone who takes a bribe to strike down an innocent person.' And all the people shall say, 'Amen.'
-27:26	'Cursed is anyone who does not uphold the words of this law by doing them.' And all the people shall say, 'Amen.'"
+27:15	'Cursed is the man who makes a carved or cast image, a thing detestable to Yahweh, the work of a craftsman's hands, and sets it up in secret.' All the people shall answer and say, 'Amen.'
+27:16	'Cursed is anyone who dishonors his father or his mother.' All the people shall say, 'Amen.'
+27:17	'Cursed is anyone who moves his neighbor's boundary marker.' All the people shall say, 'Amen.'
+27:18	'Cursed is anyone who leads a blind man astray on the road.' All the people shall say, 'Amen.'
+27:19	'Cursed is anyone who perverts the justice due to the resident foreigner, the fatherless, and the widow.' All the people shall say, 'Amen.'
+27:20	'Cursed is anyone who lies with his father's wife, because he has uncovered his father's garment.' All the people shall say, 'Amen.'
+27:21	'Cursed is anyone who lies with any kind of animal.' All the people shall say, 'Amen.'
+27:22	'Cursed is anyone who lies with his sister, whether his father's daughter or his mother's daughter.' All the people shall say, 'Amen.'
+27:23	'Cursed is anyone who lies with his mother-in-law.' All the people shall say, 'Amen.'
+27:24	'Cursed is anyone who strikes down his neighbor in secret.' All the people shall say, 'Amen.'
+27:25	'Cursed is anyone who takes a bribe to strike down an innocent person.' All the people shall say, 'Amen.'
+27:26	'Cursed is anyone who does not uphold the words of this law by doing them.' All the people shall say, 'Amen.'"

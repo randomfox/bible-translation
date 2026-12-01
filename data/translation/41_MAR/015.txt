@@ -1,5 +1,5 @@
-15:1	And as soon as it was morning, the chief priests held a consultation with the elders and scribes and the whole council. And they bound Jesus and led Him away and delivered Him over to Pilate.
-15:2	Pilate asked Him, "Are You the King of the Jews?" And He answered him, "You have said so."
+15:1	And as soon as it was morning, the chief priests held a consultation with the elders and scribes and the whole council. They bound Jesus and led Him away and delivered Him over to Pilate.
+15:2	Pilate asked Him, "Are You the King of the Jews?" He answered him, "You have said so."
 15:3	The chief priests accused Him of many things.
 15:4	Pilate again asked Him, "Have You no answer to make? See how many charges they bring against You."
 15:5	But Jesus made no further answer, so that Pilate was amazed.
@@ -17,7 +17,7 @@
 15:17	They clothed Him in a purple cloak, and twisting together a crown of thorns, they put it on Him.
 15:18	They began to salute Him, "Hail, King of the Jews!"
 15:19	They were striking His head with a reed and spitting on Him and kneeling down in homage to Him.
-15:20	When they had mocked Him, they stripped Him of the purple cloak and put His own clothes on Him. And they led Him out to crucify Him.
+15:20	When they had mocked Him, they stripped Him of the purple cloak and put His own clothes on Him. They led Him out to crucify Him.
 15:21	They compelled a passerby, Simon of Cyrene, who was coming in from the country, the father of Alexander and Rufus, to carry His cross.
 15:22	They brought Him to the place called Golgotha (which means Place of a Skull).
 15:23	They offered Him wine mixed with myrrh, but He did not take it.
@@ -40,7 +40,7 @@
 15:41	When He was in Galilee, they followed Him and ministered to Him, and there were also many other women who came up with Him to Jerusalem.
 15:42	When evening had come, since it was the day of Preparation, that is, the day before the Sabbath,
 15:43	Joseph of Arimathea, a respected member of the council, who was also himself looking for the kingdom of God, took courage and went to Pilate and asked for the body of Jesus.
-15:44	Pilate was surprised to hear that He should have already died. And summoning the centurion, he asked him whether He was already dead.
+15:44	Pilate was surprised to hear that He should have already died. Summoning the centurion, he asked him whether He was already dead.
 15:45	When he learned from the centurion that He was dead, he granted the corpse to Joseph.
-15:46	Joseph bought a linen shroud, and taking Him down, wrapped Him in the linen shroud and laid Him in a tomb that had been cut out of the rock. And he rolled a stone against the entrance of the tomb.
+15:46	Joseph bought a linen shroud, and taking Him down, wrapped Him in the linen shroud and laid Him in a tomb that had been cut out of the rock. He rolled a stone against the entrance of the tomb.
 15:47	Mary Magdalene and Mary the mother of Joses saw where He was laid.

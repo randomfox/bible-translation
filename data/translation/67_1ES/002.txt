@@ -3,7 +3,7 @@
 2:3	"This is what Cyrus king of the Persians says: The Lord of Israel, the Lord Most High, has made me king of the world,
 2:4	and he has commanded me to build him a house in Jerusalem, which is in Judea.
 2:5	If any of you, therefore, are of his people, may your Lord be with you; go up to Jerusalem, which is in Judea, and build the house of the Lord of Israel; he is the Lord who dwells in Jerusalem.
-2:6	And let all who live in the various places, those of his own place, help him with gold and silver, with gifts,
+2:6	Let all who live in the various places, those of his own place, help him with gold and silver, with gifts,
 2:7	with horses and cattle, besides the other things added as votive offerings for the temple of the Lord that is in Jerusalem."
 2:8	Then the heads of families of the tribes of Judah and Benjamin arose, and the priests and the Levites, and all whose spirit the Lord had stirred to go up and build the house in Jerusalem for the Lord;
 2:9	and their neighbors helped them in everything, with silver and gold, with horses and cattle, and with a very great number of votive offerings from many whose hearts were stirred.
@@ -27,4 +27,4 @@
 2:27	and that the men in it were given to rebellion and war, and that mighty and cruel kings ruled in Jerusalem and exacted tribute from Coelesyria and Phoenicia.
 2:28	Therefore I have now issued orders to prevent these men from building the city and to take care that nothing more be done
 2:29	and that such wicked proceedings go no further to the annoyance of kings."
-2:30	Then, when the letter from King Artaxerxes was read, Rathumus and Semellius the scribe and their associates went in haste to Jerusalem, with cavalry and a multitude in battle array, and began to hinder the builders. And the building of the temple in Jerusalem ceased until the second year of the reign of King Darius of the Persians.
+2:30	Then, when the letter from King Artaxerxes was read, Rathumus and Semellius the scribe and their associates went in haste to Jerusalem, with cavalry and a multitude in battle array, and began to hinder the builders. The building of the temple in Jerusalem ceased until the second year of the reign of King Darius of the Persians.
