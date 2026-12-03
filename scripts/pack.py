@@ -1,6 +1,6 @@
 """Build the Claude Translation pack for Bible Reader (https://github.com/randomfox/bible-reader) from bible.sqlite.
 
-Usage: python3 -I scripts/pack.py
+Usage: python3 -I scripts/pack.py [DIR]     DIR: where to write, in place of dist/ (to try a pack without touching dist/)
 
 Writes dist/CT.db.gz, the gzipped pack, and dist/ct.json: its version (a hash of everything in it), size, SHA-256,
 pack format and download URL. scripts/release.sh publishes both as a GitHub release tagged ct-<version>. Bible Reader
@@ -24,6 +24,10 @@ Pack tables (the app's library database has the same ones, plus an FTS4 table pe
   bsb_book_notes  notes on a book from the BSB comparison. Apps older than 0.9.0 ignore both.
   changelog     translation_id, id, date, title, body (Markdown): what changed in each release, from CHANGELOG.md.
                 Bible Reader 0.10.0 and later show the entries a reader hasn't seen; older apps ignore it.
+  glossary      translation_id, id, term, note: words a reader may not know, explained (data/glossary.tsv);
+  glossary_spans  verse_id, start, end, glossary_id, shown: where those words stand, as UTF-16 offsets into
+                verses.text. shown = 1 marks the place to underline: the first in each chapter, or in each book for
+                a common word (see scripts/glossary.py). Bible Reader 0.11.0 and later show them; older apps ignore both.
   verse_labels  verse_id, label: how a verse is shown where its stored number is an encoding: the Greek additions to
                 Esther and Daniel, whose letters (1:1a, 3:72a) are stored as verse*100 + letter (1:101, 3:7201).
                 Apps older than 0.8.0 ignore it, and don't show the Apocrypha (book ids 67-83) at all.
@@ -40,6 +44,9 @@ import shutil
 import sqlite3
 import sys
 from dataclasses import dataclass, field
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import glossary
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "bible.sqlite"
@@ -79,6 +86,9 @@ CREATE TABLE bsb_notes (translation_id INTEGER NOT NULL, book_id INTEGER NOT NUL
   note TEXT NOT NULL);
 CREATE TABLE bsb_book_notes (translation_id INTEGER NOT NULL, book_id INTEGER NOT NULL,
   first_chapter INTEGER NOT NULL, last_chapter INTEGER NOT NULL, text TEXT NOT NULL);
+CREATE TABLE glossary (translation_id INTEGER NOT NULL, id INTEGER NOT NULL, term TEXT NOT NULL, note TEXT NOT NULL);
+CREATE TABLE glossary_spans (verse_id INTEGER NOT NULL, start INTEGER NOT NULL, "end" INTEGER NOT NULL,
+  glossary_id INTEGER NOT NULL, shown INTEGER NOT NULL);
 CREATE TABLE changelog (translation_id INTEGER NOT NULL, id INTEGER NOT NULL, date TEXT NOT NULL,
   title TEXT NOT NULL, body TEXT NOT NULL);
 """
@@ -126,6 +136,7 @@ class Translation:
                                                     #  category, bsb_reading, translation_reading, note)
     bsb_book_notes: list = field(default_factory=list)
     changelog: list = field(default_factory=list)   # (id, date, title, body)
+    glossary: list = field(default_factory=list)    # glossary.load(): (id, term, pattern, book ids, note)
 
 
 def _keys(src, table_filter=""):
@@ -213,6 +224,15 @@ def write_pack(t, sort, books, out):
     db.executemany("INSERT INTO changelog VALUES (?,?,?,?,?)", [(t.id, *e) for e in t.changelog])
     if t.changelog:
         h.update(repr(t.changelog).encode())
+    if t.glossary:
+        ids = {(b, c, v): (t.id * VERSE_ID_BASE + n, text) for n, (b, c, v, text, _) in enumerate(t.verses, 1)}
+        places = glossary.place(t.glossary, [(b, c, v, text) for b, c, v, text, _ in t.verses])
+        db.executemany("INSERT INTO glossary VALUES (?,?,?,?)", [(t.id, gid, term, note) for gid, term, _, _, note in t.glossary])
+        for b, c, v, a, z, gid, shown in places:
+            vid, text = ids[(b, c, v)]
+            u16 = lambda i: len(text[:i].encode("utf-16-le")) // 2
+            db.execute("INSERT INTO glossary_spans VALUES (?,?,?,?,?)", (vid, u16(a), u16(z), gid, shown))
+        h.update(repr(([(gid, term, note) for gid, term, _, _, note in t.glossary], places)).encode())
     version = h.hexdigest()[:12]
     db.execute("INSERT INTO translations VALUES (?,?,?,?,?,?,?,?,?,?,?)",
                (t.id, t.code, t.name, t.language, t.description, t.license, t.attribution, t.markup,
@@ -226,8 +246,8 @@ def write_pack(t, sort, books, out):
 
 
 def main():
-    dist = ROOT / "dist"
-    dist.mkdir(exist_ok=True)
+    dist = pathlib.Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else ROOT / "dist"
+    dist.mkdir(parents=True, exist_ok=True)
     src = sqlite3.connect(SRC)
     meta = dict(src.execute("SELECT key, value FROM meta"))
     books = []
@@ -236,6 +256,7 @@ def main():
         books.append((bid, code, osis, name, test, kjv_ch or ch))  # 3 and 4 Maccabees and Psalm 151 have no KJV
     t = load_ft(src, meta)
     t.changelog = load_changelog(ROOT / "CHANGELOG.md")
+    t.glossary = glossary.load()
     raw = dist / "CT.db"
     version = write_pack(t, 0, books, raw)
     gz = dist / "CT.db.gz"
@@ -248,7 +269,7 @@ def main():
         "pack_format": PACK_FORMAT, "verses": len(t.verses),
         "url": f"https://github.com/{REPO}/releases/download/ct-{version}/CT.db.gz",
     }, indent=1) + "\n")
-    print(f"CT {len(t.verses)} verses, version {version}, {gz.relative_to(ROOT)} {len(data) / 1e6:.1f} MB")
+    print(f"CT {len(t.verses)} verses, version {version}, {gz} {len(data) / 1e6:.1f} MB")
 
 
 if __name__ == "__main__":
