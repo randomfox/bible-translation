@@ -81,3 +81,5 @@ VERSION-ECHO	DAN 1:1	Daniel follows the ESV wording closely (for example 2:20–
 VERSION-ECHO	HOS 1:1	Hosea follows the ESV wording closely throughout.
 SOURCE	ZEP 1:5	"Milcom" reads the consonants as the Ammonite god's name, as in Jeremiah 49:1; the Masoretic vowels give "their king". Kept.
 VERSION-ECHO	ZEC 1:1	Zechariah 1–8 follows the ESV wording closely; chapters 9–14 read as a fresh rendering. The shorter prophets from Joel to Haggai also track the ESV closely.
+VERSION-ECHO	MAT 1:1	Matthew follows the ESV wording closely (for example the Beatitudes and 6:19–34), with a few changes ("magi", "Gehenna", "bread for the coming day").
+INCONSISTENT	MAT 24:45	The Greek doulos is "slave" in Matthew 8:9, 10:24–25, 18:23–33 and 20:27 but "servant" in 13:27–28, 21:34–36, 22:3–10, 24:45–50 and 25:14–30, with no difference in the Greek.
