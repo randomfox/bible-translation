@@ -102,3 +102,5 @@ VERSION-ECHO	1TI 1:1	1 Timothy follows the ESV wording closely throughout.
 VERSION-ECHO	2TI 1:1	2 Timothy follows the ESV wording closely throughout.
 VERSION-ECHO	TIT 1:1	Titus follows the ESV wording closely throughout.
 VERSION-ECHO	PHM 1:1	Philemon follows the ESV wording closely throughout.
+VERSION-ECHO	HEB 1:1	Hebrews follows the ESV wording closely throughout.
+SOURCE	HEB 2:9	SBLGNT's "apart from God" is a minority reading (0243, 1739, known to Origen); nearly all manuscripts and versions have "by the grace of God". The CT now follows its stated source.
