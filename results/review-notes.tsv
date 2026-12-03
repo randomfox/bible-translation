@@ -104,3 +104,6 @@ VERSION-ECHO	TIT 1:1	Titus follows the ESV wording closely throughout.
 VERSION-ECHO	PHM 1:1	Philemon follows the ESV wording closely throughout.
 VERSION-ECHO	HEB 1:1	Hebrews follows the ESV wording closely throughout.
 SOURCE	HEB 2:9	SBLGNT's "apart from God" is a minority reading (0243, 1739, known to Origen); nearly all manuscripts and versions have "by the grace of God". The CT now follows its stated source.
+VERSION-ECHO	JAM 1:1	James follows the ESV wording closely throughout.
+SOURCE	JAM 2:1	SBLGNT punctuates the verse as a question ("do you, with acts of partiality, hold the faith...?"); the CT keeps it as a command. Punctuation is the editor's, so left as is.
+SOURCE	JAM 5:6	SBLGNT punctuates the last clause as a question ("Does he not resist you?"); the CT has the statement "He does not resist you." Punctuation is the editor's, so left as is.
