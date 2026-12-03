@@ -129,3 +129,5 @@ SOURCE	2ES 12:32	The Clementine Latin reads "this is the wind (ventus)" and, in 
 INCONSISTENT	2ES 13:3	Pronouns for the man from the sea are left lower case in the vision (13:3-13) and capitalised in its interpretation, where he is called God's Son (13:26-52).
 SOURCE	JDT 2:5	Brenton's Greek has "twelve myriads" (120,000) of horses with riders; the CT has twelve thousand, which agrees with 2:15 and 7:2 and with other editions of the Greek. Left as is.
 INCONSISTENT	JDT 15:1	Judith 15-16 reads as the work of a different hand from chapters 1-14 (Ozias, Asshur, "for ever", lower-case pronouns for God); aligned to the earlier chapters.
+VERSION-ECHO	WIS 1:1	Wisdom of Solomon follows the RSV/NRSV wording closely, including lower-case pronouns for God, which break the house rule; pronouns corrected.
+SOURCE	WIS 18:22	Brenton's Greek reads ochlon ("the crowd"); the CT has "the wrath", following the reading cholon of other editions. Left as is.
