@@ -131,3 +131,6 @@ SOURCE	JDT 2:5	Brenton's Greek has "twelve myriads" (120,000) of horses with rid
 INCONSISTENT	JDT 15:1	Judith 15-16 reads as the work of a different hand from chapters 1-14 (Ozias, Asshur, "for ever", lower-case pronouns for God); aligned to the earlier chapters.
 VERSION-ECHO	WIS 1:1	Wisdom of Solomon follows the RSV/NRSV wording closely, including lower-case pronouns for God, which break the house rule; pronouns corrected.
 SOURCE	WIS 18:22	Brenton's Greek reads ochlon ("the crowd"); the CT has "the wrath", following the reading cholon of other editions. Left as is.
+INCONSISTENT	SIR 1:1	Sirach is translated directly and literally from Brenton's Greek (it does not follow the NRSV), but with lower-case pronouns for God throughout, against the house rule; pronouns corrected verse by verse.
+SOURCE	SIR 43:23	Brenton's Greek reads "Jesus planted it" (iesous, a copyist's slip for nesous, "islands") and, at 43:26, "his end" (telos) where other editions have "his messenger" (angelos); the CT has "planted islands in it" and "his messenger". Left as is.
+SOURCE	SIR 48:17	In several places the CT follows the usual Greek text where Brenton's printed Greek has a slip: 48:17 "Gog" (for the water conduit), 50:3 "was diminished" (elattothe, for "was hewn out"), 51:19 "famine" (limou, for nomou, "law"). The CT's wording gives the intended sense. Left as is.
