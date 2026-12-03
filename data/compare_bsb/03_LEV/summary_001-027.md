@@ -7,7 +7,7 @@
 ## Systematic
 
 - **Wording.** The BSB writes "sprinkle" for *zaraq* (here "dash" or "splash"), "is to" and "must" for the legal "shall", and "have sexual relations with" for "uncover the nakedness of" (chapters 18 and 20). Not flagged.
-- **Sacrificial terms.** The BSB keeps the KJV's "sin offering" for *chatta't* (here "purification offering"), "offering made by fire" for *'ishsheh* (here "food offering"), and "abomination" for *piggul*, and it splits *tsara'at* into "infectious skin disease" and "mildew" where this translation keeps the one word. As in the KJV comparison, each is flagged where it first matters (1:9, 7:18, 12:6, 14:34), not at every recurrence.
+- **Sacrificial terms.** The BSB keeps the KJV's "offering made by fire" for *'ishsheh* (here "food offering"), and "abomination" for *piggul*, and it splits *tsara'at* into "infectious skin disease" and "mildew" where this translation keeps the one word. As in the KJV comparison, each is flagged where it first matters (1:9, 7:18, 14:34), not at every recurrence.
 - **Unclean animals.** Several of the animals and birds of chapter 11 are identified differently (rock hyrax or rock badger, hare or rabbit, and many of the birds); the Hebrew names are uncertain in every version. Not flagged.
 - **Azazel.** At 16:8, 16:10 and 16:26 the BSB writes "the scapegoat" for *'aza'zel*, which this translation keeps as a name. All three flagged.
 

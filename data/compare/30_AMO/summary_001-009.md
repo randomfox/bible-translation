@@ -62,6 +62,6 @@ Amos is vigorous, mostly clear Hebrew, and the KJV is faithful to it. The well-k
 - "I was no prophet" (7:14)
 - "a famine … of hearing the words of the LORD" (8:11)
 
-The flags are mostly about the KJV translating proper names as common words, or the reverse: Lo-debar, Ashimah, Damascus, Harmon. They also include a few rare architectural and cosmological terms. Only 5:26, a textual mixture with theological colour, rises to severity 2.
+The flags are mostly about the KJV translating proper names as common words, or the reverse: Lo-debar, Damascus, Harmon. They also include a few rare architectural and cosmological terms. Only 5:26, a textual mixture with theological colour, rises to severity 2.
 
 **Caveat:** the KJV was checked only at selected verses.

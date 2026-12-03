@@ -10,8 +10,8 @@ Each score runs from 0 (nothing shared) to 1 (identical). *Wording* compares the
 
 | | CT ~ BSB | CT ~ KJV | BSB ~ KJV |
 |---|---|---|---|
-| Whole Bible, wording | **0.700** | 0.627 | 0.546 |
-| Old Testament, wording | **0.691** | 0.631 | 0.549 |
+| Whole Bible, wording | **0.700** | 0.628 | 0.546 |
+| Old Testament, wording | **0.691** | 0.632 | 0.549 |
 | New Testament, wording | **0.725** | 0.616 | 0.539 |
 | Whole Bible, content | **0.723** | 0.652 | 0.569 |
 | Old Testament, content | **0.719** | 0.662 | 0.575 |
@@ -34,7 +34,7 @@ Only the BSB leaves out ROM 16:24, 1ES 1:1, 1ES 1:2, 1ES 1:3, 1ES 1:4, 1ES 1:5, 
 
 Every verse of the 66 books was read in both texts, under the same rules and severities as the KJV comparison. A difference is recorded where the two follow a different source text (TEXT, including the passages this translation brackets as doubtful), read the same words differently (INTERP), take a word in another sense (LEXICAL), say something different (MEANING), or differ in a name (NAME). Wording, word order, "Yahweh" against "the LORD" and the BSB's standing terms are not. Each book's summary in `data/compare_bsb/` says what recurs and what was left out. Many of the differences are places where the BSB keeps the KJV's reading against this translation.
 
-422 differences in 55 of the 66 books: INTERP 171, TEXT 129, LEXICAL 73, NAME 28, MEANING 21; 6 at severity 3, 50 at severity 2, 366 at severity 1. Severity as in the KJV comparison: 1, a nuance, where a careful reader gets the gist from either; 2, notable, where the clause means something noticeably different; 3, major, where the meaning is substantially different or the passage is of historic doctrinal weight. Most are in Genesis (42), Exodus (25), Psalms (25), 2 Samuel (21), Deuteronomy (19), Ezekiel (18).
+392 differences in 54 of the 66 books: INTERP 165, TEXT 109, LEXICAL 73, NAME 24, MEANING 21; 6 at severity 3, 49 at severity 2, 337 at severity 1. Severity as in the KJV comparison: 1, a nuance, where a careful reader gets the gist from either; 2, notable, where the clause means something noticeably different; 3, major, where the meaning is substantially different or the passage is of historic doctrinal weight. Most are in Genesis (42), Exodus (24), Psalms (23), 2 Samuel (21), Deuteronomy (19), Isaiah (16).
 
 The differences at severity 2 and 3:
 
@@ -64,7 +64,7 @@ The differences at severity 2 and 3:
 | RUT 4:5 | 2 | from Naomi and also from Ruth the Moabitess, you must also acquire the widow | from the hand of Naomi, you also acquire Ruth the Moabite, the widow | The ketiv qaniti "I acquire" and qere qanitah "you acquire", and the consonants umeet, read either "and from Ruth" or "and you acquire Ruth". This translation reads "and Ruth ... you acquire", so the land and the widow come together, which is why the redeemer then refuses (v. 6). The BSB combines both readings: it buys the land from Naomi and from Ruth, and then also acquires "the widow" without naming her. |
 | 1SA 13:1 | 2 | Saul was thirty years old when he became king, and he reigned over Israel forty-two years | Saul was [number missing] years old when he became king, and he reigned two years over Israel | The Masoretic Text reads "Saul was a son of ... year(s) when he began to reign, and two years he reigned over Israel"; the age is missing and two years is far too short (Acts 13:21 gives forty). The BSB supplies thirty (from a few late Septuagint manuscripts) and forty-two. This translation marks the gap and keeps "two years", as the Hebrew has it. |
 | 2SA 8:18 | 2 | priestly leaders | priests | Hebrew kohanim, the ordinary word for priests. Since David's sons were not Levites, the BSB softens it to "priestly leaders"; the parallel 1 Chr 18:17 has "chief officials at the king's side". This translation keeps the plain word. |
-| 2SA 12:14 | 2 | shown utter contempt for the word of the LORD | utterly scorned Yahweh | The Masoretic Text reads "scorned the enemies of Yahweh", a scribal softening to avoid saying David scorned God; this translation removes it. A Dead Sea Scroll (4QSam-a) has "the word of Yahweh", which the BSB follows. |
+| 2SA 12:14 | 2 | shown utter contempt for the word of the LORD | given the enemies of Yahweh great cause to scorn | The Masoretic Text reads "you have utterly scorned the enemies of Yahweh", usually explained as a scribal softening to avoid saying that David scorned Yahweh. This translation keeps the Masoretic wording, taken as "given the enemies of Yahweh great cause to scorn" (so the KJV). A Dead Sea Scroll (4QSam-a) has "the word of Yahweh", which the BSB follows. |
 | 2SA 21:19 | 3 | killed the brother of Goliath the Gittite | struck down Goliath the Gittite | The Masoretic Text says Elhanan son of Jaare-oregim killed Goliath, though 1 Sam 17 gives the victory to David. The parallel 1 Chr 20:5 has "Elhanan son of Jair killed Lahmi the brother of Goliath", and the BSB brings Samuel into line with it ("son of Jair ... the brother of Goliath"). This translation keeps the Hebrew of Samuel; the note gives the explanations (a second Goliath, or Elhanan as another name for David, or a copying error). |
 | 1KI 19:12 | 2 | a still, small voice | the sound of a thin silence | Hebrew qol demamah daqqah, "a sound (or voice) of thin (or fine) silence". The BSB keeps the KJV's "still small voice", which makes it a quiet speaking voice; the Hebrew points rather to a near silence after the wind, earthquake and fire, out of which the voice then speaks (v. 13). |
 | JOB 1:6 | 2 | Satan also came with them | the Satan also came among them | Hebrew hassatan has the article: "the adversary, the accuser", a title for a member of the heavenly court, not yet a proper name. The BSB, with the KJV, writes "Satan"; the same through 1:6–2:7. |
@@ -75,7 +75,6 @@ The differences at severity 2 and 3:
 | PSA 110:1 | 2 | The LORD said to my Lord | Yahweh says to my lord | Hebrew ne'um YHWH la'doni, "the declaration of Yahweh to my lord": 'adoni is the ordinary address to a superior (the king). The BSB capitalizes "Lord", reading it, as Jesus does (Mark 12:36), of the Messiah; this translation leaves the Hebrew's form. |
 | PSA 145:13 | 2 | The LORD is faithful in all His words | throughout all generations | Psalm 145 is an alphabet poem, and the Masoretic Text has no line for the letter nun. A Dead Sea Scroll (11QPsa), the Septuagint and one medieval manuscript have it: "The LORD is faithful in all his words and kind in all his deeds". The BSB adds the line; this translation follows the Masoretic Text, which lacks it. |
 | PRO 8:22 | 2 | The LORD created me | Yahweh possessed me | Hebrew qanani can mean "acquired, possessed" or "created, brought forth". The Septuagint and the BSB have "created"; the Vulgate and KJV have "possessed". The verse was argued over in the Arian controversy, since wisdom here was read as Christ. |
-| PRO 30:1 | 2 | declared to Ithiel | I am weary, O God; I am weary, O God | The Masoretic Text has le'iti'el le'iti'el we'ukal, read by the vowels as names: "to Ithiel, to Ithiel and Ucal". Divided differently, the same letters read "I am weary, O God; I am weary, O God, and I am worn out". This translation takes the second reading for both lines; the BSB names Ithiel and then takes the second reading. |
 | ISA 7:14 | 3 | the virgin will be with child | the young woman is pregnant | Hebrew ha'almah is "the young woman" (of marriageable age), and harah can be read "is pregnant" or "will conceive". The Septuagint has parthenos, "virgin", which Matthew 1:23 quotes of Jesus' birth, and the BSB follows it. This translation renders the Hebrew of Isaiah's own setting. |
 | ISA 28:10 | 2 | Order on order, order on order, line on line | tsav la-tsav, tsav la-tsav, qav la-qav | The Hebrew syllables tsav and qav may be baby talk or the drunkards' mockery of the prophet, or the words "command" and "measuring line". This translation transliterates them, as it does again in 28:13; the BSB translates them as words. |
 | ISA 34:14 | 2 | the night creature | Lilith | Hebrew lilit is a night demon of Mesopotamian lore, Lilith. This translation keeps the name; the BSB has "the night creature". |
@@ -103,26 +102,26 @@ How often each term appears in each text.
 
 | Term | CT | BSB | KJV |
 |---|---|---|---|
-| Yahweh | 6,846 | 0 | 0 |
+| Yahweh | 6,843 | 0 | 0 |
 | LORD (small capitals in print) | 0 | 6,487 | 6,570 |
 | Holy Spirit | 94 | 94 | 2 |
 | Holy Ghost | 0 | 0 | 90 |
 | Christ | 533 | 547 | 572 |
 | Messiah | 2 | 4 | 2 |
-| Sheol | 66 | 66 | 0 |
+| Sheol | 65 | 66 | 0 |
 | Hades | 37 | 10 | 0 |
 | hell | 2 | 13 | 64 |
 | steadfast love | 201 | 1 | 0 |
 | loving devotion | 0 | 188 | 0 |
-| lovingkindness / mercy | 256 | 139 | 399 |
-| slave(s) | 226 | 111 | 6 |
-| servant(s) | 1,062 | 946 | 1,088 |
+| lovingkindness / mercy | 248 | 139 | 399 |
+| slave(s) | 209 | 111 | 6 |
+| servant(s) | 1,079 | 946 | 1,088 |
 | saints | 64 | 86 | 107 |
 | holy ones | 29 | 9 | 1 |
 | behold | 0 | 326 | 1,434 |
-| truly / verily | 147 | 138 | 191 |
+| truly / verily | 149 | 138 | 191 |
 | thee / thou / thy / thine | 0 | 0 | 17,221 |
-| He / Him / His mid-sentence | 6,143 | 5,442 | 104 |
+| He / Him / His mid-sentence | 6,750 | 5,442 | 104 |
 
 ## The 13 major KJV differences
 
@@ -153,71 +152,71 @@ Wording scores.
 | Book | Verses | CT ~ BSB | CT ~ KJV | BSB ~ KJV |
 |---|---|---|---|---|
 | Genesis | 1,533 | 0.716 | 0.655 | 0.546 |
-| Exodus | 1,213 | 0.693 | 0.615 | 0.531 |
-| Leviticus | 859 | 0.668 | 0.593 | 0.501 |
+| Exodus | 1,213 | 0.694 | 0.616 | 0.531 |
+| Leviticus | 859 | 0.669 | 0.594 | 0.501 |
 | Numbers | 1,288 | 0.663 | 0.618 | 0.509 |
-| Deuteronomy | 959 | 0.684 | 0.575 | 0.514 |
-| Joshua | 658 | 0.714 | 0.644 | 0.559 |
+| Deuteronomy | 959 | 0.684 | 0.576 | 0.514 |
+| Joshua | 658 | 0.713 | 0.644 | 0.559 |
 | Judges | 618 | 0.678 | 0.642 | 0.546 |
 | Ruth | 85 | 0.680 | 0.642 | 0.529 |
 | 1 Samuel | 810 | 0.688 | 0.657 | 0.559 |
-| 2 Samuel | 695 | 0.707 | 0.668 | 0.570 |
+| 2 Samuel | 695 | 0.708 | 0.669 | 0.570 |
 | 1 Kings | 816 | 0.701 | 0.679 | 0.575 |
-| 2 Kings | 719 | 0.708 | 0.703 | 0.605 |
-| 1 Chronicles | 942 | 0.738 | 0.699 | 0.626 |
+| 2 Kings | 719 | 0.708 | 0.704 | 0.605 |
+| 1 Chronicles | 942 | 0.737 | 0.700 | 0.626 |
 | 2 Chronicles | 822 | 0.691 | 0.698 | 0.603 |
-| Ezra | 280 | 0.700 | 0.670 | 0.568 |
-| Nehemiah | 405 | 0.728 | 0.684 | 0.585 |
+| Ezra | 280 | 0.699 | 0.672 | 0.568 |
+| Nehemiah | 405 | 0.729 | 0.684 | 0.585 |
 | Esther | 167 | 0.631 | 0.655 | 0.526 |
-| Job | 1,070 | 0.658 | 0.603 | 0.490 |
-| Psalms | 2,461 | 0.707 | 0.601 | 0.566 |
+| Job | 1,070 | 0.658 | 0.604 | 0.490 |
+| Psalms | 2,461 | 0.707 | 0.602 | 0.566 |
 | Proverbs | 915 | 0.694 | 0.587 | 0.538 |
-| Ecclesiastes | 222 | 0.652 | 0.627 | 0.519 |
-| Song of Songs | 117 | 0.722 | 0.640 | 0.568 |
-| Isaiah | 1,292 | 0.663 | 0.609 | 0.524 |
-| Jeremiah | 1,364 | 0.684 | 0.630 | 0.565 |
-| Lamentations | 154 | 0.697 | 0.565 | 0.526 |
-| Ezekiel | 1,273 | 0.684 | 0.613 | 0.528 |
-| Daniel | 357 | 0.673 | 0.675 | 0.544 |
-| Hosea | 197 | 0.689 | 0.606 | 0.551 |
-| Joel | 73 | 0.698 | 0.666 | 0.600 |
-| Amos | 146 | 0.675 | 0.652 | 0.547 |
+| Ecclesiastes | 222 | 0.651 | 0.627 | 0.519 |
+| Song of Songs | 117 | 0.721 | 0.641 | 0.568 |
+| Isaiah | 1,292 | 0.663 | 0.610 | 0.524 |
+| Jeremiah | 1,364 | 0.684 | 0.631 | 0.565 |
+| Lamentations | 154 | 0.699 | 0.567 | 0.526 |
+| Ezekiel | 1,273 | 0.684 | 0.614 | 0.528 |
+| Daniel | 357 | 0.674 | 0.675 | 0.544 |
+| Hosea | 197 | 0.691 | 0.607 | 0.551 |
+| Joel | 73 | 0.699 | 0.666 | 0.600 |
+| Amos | 146 | 0.676 | 0.652 | 0.547 |
 | Obadiah | 21 | 0.665 | 0.576 | 0.523 |
 | Jonah | 48 | 0.632 | 0.672 | 0.551 |
-| Micah | 105 | 0.684 | 0.625 | 0.542 |
-| Nahum | 47 | 0.626 | 0.491 | 0.464 |
+| Micah | 105 | 0.682 | 0.627 | 0.542 |
+| Nahum | 47 | 0.625 | 0.491 | 0.464 |
 | Habakkuk | 56 | 0.641 | 0.538 | 0.486 |
-| Zephaniah | 53 | 0.652 | 0.566 | 0.574 |
+| Zephaniah | 53 | 0.655 | 0.566 | 0.574 |
 | Haggai | 38 | 0.737 | 0.647 | 0.641 |
-| Zechariah | 211 | 0.706 | 0.589 | 0.568 |
+| Zechariah | 211 | 0.707 | 0.590 | 0.568 |
 | Malachi | 55 | 0.732 | 0.530 | 0.572 |
-| Matthew | 1,068 | 0.759 | 0.641 | 0.569 |
-| Mark | 673 | 0.703 | 0.625 | 0.520 |
+| Matthew | 1,068 | 0.759 | 0.642 | 0.569 |
+| Mark | 673 | 0.703 | 0.624 | 0.520 |
 | Luke | 1,149 | 0.729 | 0.644 | 0.542 |
-| John | 878 | 0.748 | 0.651 | 0.556 |
+| John | 878 | 0.749 | 0.651 | 0.556 |
 | Acts | 1,003 | 0.681 | 0.617 | 0.509 |
 | Romans | 432 | 0.732 | 0.586 | 0.543 |
-| 1 Corinthians | 437 | 0.727 | 0.583 | 0.523 |
+| 1 Corinthians | 437 | 0.726 | 0.583 | 0.523 |
 | 2 Corinthians | 257 | 0.677 | 0.522 | 0.484 |
-| Galatians | 149 | 0.739 | 0.598 | 0.544 |
-| Ephesians | 155 | 0.735 | 0.651 | 0.581 |
-| Philippians | 104 | 0.708 | 0.588 | 0.545 |
-| Colossians | 95 | 0.716 | 0.586 | 0.542 |
+| Galatians | 149 | 0.738 | 0.599 | 0.544 |
+| Ephesians | 155 | 0.734 | 0.650 | 0.581 |
+| Philippians | 104 | 0.708 | 0.587 | 0.545 |
+| Colossians | 95 | 0.715 | 0.586 | 0.542 |
 | 1 Thessalonians | 89 | 0.732 | 0.609 | 0.530 |
 | 2 Thessalonians | 47 | 0.731 | 0.620 | 0.561 |
 | 1 Timothy | 113 | 0.697 | 0.526 | 0.498 |
-| 2 Timothy | 83 | 0.732 | 0.552 | 0.535 |
+| 2 Timothy | 83 | 0.731 | 0.553 | 0.535 |
 | Titus | 46 | 0.689 | 0.534 | 0.485 |
 | Philemon | 25 | 0.761 | 0.523 | 0.490 |
-| Hebrews | 303 | 0.704 | 0.585 | 0.517 |
-| James | 108 | 0.707 | 0.590 | 0.496 |
+| Hebrews | 303 | 0.703 | 0.584 | 0.517 |
+| James | 108 | 0.706 | 0.590 | 0.496 |
 | 1 Peter | 105 | 0.692 | 0.554 | 0.502 |
-| 2 Peter | 61 | 0.641 | 0.539 | 0.493 |
-| 1 John | 105 | 0.814 | 0.684 | 0.647 |
-| 2 John | 13 | 0.776 | 0.601 | 0.564 |
+| 2 Peter | 61 | 0.639 | 0.537 | 0.493 |
+| 1 John | 105 | 0.814 | 0.685 | 0.647 |
+| 2 John | 13 | 0.774 | 0.599 | 0.564 |
 | 3 John | 14 | 0.707 | 0.489 | 0.490 |
 | Jude | 25 | 0.687 | 0.520 | 0.487 |
-| Revelation | 404 | 0.771 | 0.622 | 0.589 |
+| Revelation | 404 | 0.770 | 0.621 | 0.589 |
 
 ## Least alike
 

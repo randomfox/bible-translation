@@ -8,7 +8,7 @@
 
 - **Wording.** The BSB writes "LORD of Hosts" for Yahweh of armies, "maidservant" for Hannah's "servant", "delivered into your hand" for "handed over to you", "outpost" for the Philistine garrison, "harp" for the lyre, and "men of valor" for valiant men. Not flagged.
 - **"An evil spirit from Yahweh".** The BSB writes "a spirit of distress" throughout (16:14–23, 18:10, 19:9). Flagged once, at 16:14.
-- **The text of Samuel.** The Hebrew of 1–2 Samuel is the most damaged in the Old Testament, and the Septuagint and the Dead Sea Scrolls often preserve better readings. Both versions follow the Septuagint in places (both read "a three-year-old bull" at 1:24); the BSB does so more often, and this translation keeps the Masoretic Text unless it cannot be read. Each place where they part is flagged.
+- **The text of Samuel.** The Hebrew of 1–2 Samuel is the most damaged in the Old Testament, and the Septuagint and the Dead Sea Scrolls often preserve better readings. The BSB follows the Septuagint in places (it reads "a three-year-old bull" at 1:24, where this translation keeps the Hebrew's "three bulls"); this translation keeps the Masoretic Text unless its wording is impossible. Each place where they part is flagged.
 
 - **With the KJV.** In several places the BSB keeps the KJV's reading against this translation: "the gods have entered" (4:7), "the desire of Israel" (9:20), "rescued" for "ransomed" (14:45), Samuel "distressed" rather than "angry" (15:11), Saul "prophesied" rather than "raved" (18:10). Each is flagged, as in the KJV comparison.
 
