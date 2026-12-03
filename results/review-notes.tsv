@@ -88,3 +88,4 @@ VERSION-ECHO	LUK 1:1	Luke follows the ESV wording closely throughout, with a few
 VERSION-ECHO	JOH 1:1	John follows the ESV wording for the most part, with more departures than the other Gospels (1:3 "came into being", 1:14 "pitched His tent", 3:3 "born from above").
 VERSION-ECHO	ACT 1:1	Acts follows the ESV wording closely throughout, with a few changes.
 SOURCE-DISCREPANCY	ACT 22:9	Acts 9:7 says Paul's companions stood "hearing the voice but seeing no one"; here Paul says they "saw the light but did not hear the voice". The Greek verb is the same in both; many versions render it "understand" here to remove the tension.
+VERSION-ECHO	ROM 1:1	Romans follows the ESV wording closely throughout, with a few changes (3:25 "mercy seat").
