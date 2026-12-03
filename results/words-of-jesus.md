@@ -25,10 +25,10 @@ Verses with words of Jesus: 2,047 (WEB 2,052, KJV 2,020). By book: LUK 583, MAT 
 - **LUK 22:61** The Lord turned and looked at Peter. Peter remembered the saying of the Lord, how He had said to him, "Before the rooster crows today, you will deny Me three times."
 - **JOH 4:53** The father knew that was the hour when Jesus had said to him, "Your son will live." He himself believed, and all his household.
 - **JOH 5:11** But he answered them, "The man who healed me, that man said to me, 'Take up your mat, and walk.'"
-- **JOH 5:12** They asked him, "Who is the man who said to you, 'Take up your mat and walk'?"
+- **JOH 5:12** They asked him, "Who is the man who said to you, 'Take it up and walk'?"
 - **JOH 6:41** So the Jews grumbled about Him, because He said, "I am the bread that came down from heaven."
 - **JOH 6:42** They said, "Is not this Jesus, the son of Joseph, Whose father and mother we know? How does He now say, 'I have come down from heaven'?"
-- **JOH 7:36** What does he mean by saying, 'You will seek Me and you will not find Me,' and, 'Where I am you cannot come'?"
+- **JOH 7:36** What does He mean by saying, 'You will seek Me and you will not find Me,' and, 'Where I am you cannot come'?"
 - **JOH 8:22** So the Jews said, "Will He kill Himself, since He says, 'Where I am going, you cannot come'?"
 - **JOH 8:33** They answered Him, "We are offspring of Abraham and have never been enslaved to anyone. How is it that You say, 'You will become free'?"
 - **JOH 8:52** The Jews said to Him, "Now we know that You have a demon! Abraham died, as did the prophets, yet You say, 'If anyone keeps My word, he will never taste death.'

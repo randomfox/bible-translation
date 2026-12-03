@@ -75,7 +75,7 @@ MAT 6:21	0	58	For where your treasure is, there your heart will be also.
 MAT 6:22	0	99	The eye is the lamp of the body. So, if your eye is healthy, your whole body will be full of light,
 MAT 6:23	0	130	but if your eye is bad, your whole body will be full of darkness. If then the light in you is darkness, how great is the darkness!
 MAT 6:24	0	170	No one can serve two masters, for either he will hate the one and love the other, or he will be devoted to the one and despise the other. You cannot serve God and wealth.
-MAT 6:25	0	202	Therefore I tell you, do not be anxious about your life, what you will eat or what you will drink, nor about your body, what you will put on. Is not life more than food, and the body more than clothing?
+MAT 6:25	0	179	Therefore I tell you, do not be anxious about your life, what you will eat, nor about your body, what you will put on. Is not life more than food, and the body more than clothing?
 MAT 6:26	0	156	Look at the birds of the air: they neither sow nor reap nor gather into barns, and yet your heavenly Father feeds them. Are you not of more value than they?
 MAT 6:27	0	72	Which of you by being anxious can add a single hour to his span of life?
 MAT 6:28	0	112	Why are you anxious about clothing? Consider the lilies of the field, how they grow: they neither toil nor spin,
@@ -160,8 +160,8 @@ MAT 10:20	0	80	For it is not you who speak, but the Spirit of your Father speaki
 MAT 10:21	0	136	Brother will deliver brother over to death, and the father his child, and children will rise against parents and have them put to death,
 MAT 10:22	0	98	and you will be hated by all for My name's sake. But the one who endures to the end will be saved.
 MAT 10:23	0	163	When they persecute you in one town, flee to the next, for truly, I say to you, you will not have gone through all the towns of Israel before the Son of Man comes.
-MAT 10:24	0	66	A disciple is not above his teacher, nor a slave above his master.
-MAT 10:25	0	194	It is enough for the disciple to be like his teacher, and the slave like his master. If they have called the master of the house Beelzebul, how much more will they malign those of His household.
+MAT 10:24	0	68	A disciple is not above his teacher, nor a servant above his master.
+MAT 10:25	0	196	It is enough for the disciple to be like his teacher, and the servant like his master. If they have called the master of the house Beelzebul, how much more will they malign those of His household.
 MAT 10:26	0	108	So have no fear of them, for nothing is covered that will not be revealed, or hidden that will not be known.
 MAT 10:27	0	102	What I tell you in the dark, say in the light, and what you hear whispered, proclaim on the housetops.
 MAT 10:28	0	124	Do not fear those who kill the body but cannot kill the soul. Rather fear Him Who can destroy both soul and body in Gehenna.
@@ -255,7 +255,7 @@ MAT 13:18	0	35	Hear then the parable of the sower:
 MAT 13:19	0	177	When anyone hears the word of the kingdom and does not understand it, the evil one comes and snatches away what has been sown in his heart. This is what was sown along the path.
 MAT 13:20	0	110	As for what was sown on rocky ground, this is the one who hears the word and immediately receives it with joy,
 MAT 13:21	0	149	yet he has no root in himself, but endures for a while, and when tribulation or persecution arises on account of the word, immediately he falls away.
-MAT 13:22	0	169	As for what was sown among thorns, this is the one who hears the word, but the cares of the age and the deceitfulness of riches choke the word, and it proves unfruitful.
+MAT 13:22	0	170	As for what was sown among thorns, this is the one who hears the word, but the cares of this age and the deceitfulness of riches choke the word, and it proves unfruitful.
 MAT 13:23	0	192	As for what was sown on good soil, this is the one who hears the word and understands it. He indeed bears fruit and yields, in one case a hundredfold, in another sixty, and in another thirty."
 MAT 13:24	36	117	"The kingdom of heaven may be compared to a man who sowed good seed in his field,
 MAT 13:25	0	95	but while his men were sleeping, his enemy came and sowed darnel among the wheat and went away.
@@ -299,7 +299,7 @@ MAT 15:9	0	76	in vain do they worship Me, teaching as doctrines the commandments
 MAT 15:10	46	67	"Hear and understand:
 MAT 15:11	0	114	it is not what goes into the mouth that defiles a person, but what comes out of the mouth; this defiles a person."
 MAT 15:13	13	84	"Every plant that My heavenly Father has not planted will be rooted up.
-MAT 15:14	0	95	Let them alone; they are blind guides. If the blind lead the blind, both will fall into a pit."
+MAT 15:14	0	108	Let them alone; they are blind guides of the blind. If the blind lead the blind, both will fall into a pit."
 MAT 15:16	9	51	"Are you also still without understanding?
 MAT 15:17	0	89	Do you not see that whatever goes into the mouth passes into the stomach and is expelled?
 MAT 15:18	0	83	But what comes out of the mouth proceeds from the heart, and this defiles a person.
@@ -314,7 +314,7 @@ MAT 16:2	18	94	"When it is evening, you say, 'It will be fair weather, for the s
 MAT 16:3	0	180	In the morning, 'It will be stormy today, for the sky is red and threatening.' You know how to interpret the appearance of the sky, but you cannot interpret the signs of the times.
 MAT 16:4	0	110	An evil and adulterous generation seeks for a sign, but no sign will be given to it except the sign of Jonah."
 MAT 16:6	20	84	"Watch and beware of the leaven of the Pharisees and Sadducees."
-MAT 16:8	32	128	"O you of little faith, why are you discussing among yourselves the fact that you have no bread?
+MAT 16:8	32	131	"O you of little faith, why are you discussing among yourselves the fact that you brought no bread?
 MAT 16:9	0	118	Do you not yet perceive? Do you not remember the five loaves for the five thousand, and how many baskets you gathered?
 MAT 16:10	0	77	Or the seven loaves for the four thousand, and how many baskets you gathered?
 MAT 16:11	0	125	How is it that you fail to understand that I did not speak about bread? Beware of the leaven of the Pharisees and Sadducees."
@@ -355,20 +355,20 @@ MAT 18:15	0	139	If your brother sins against you, go and tell him his fault, bet
 MAT 18:16	0	145	But if he does not listen, take one or two others along with you, that every charge may be established by the evidence of two or three witnesses.
 MAT 18:17	0	151	If he refuses to listen to them, tell it to the church. If he refuses to listen even to the church, let him be to you as a Gentile and a tax collector.
 MAT 18:18	0	132	Truly, I say to you, whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven.
-MAT 18:19	0	122	Again I say to you, if two of you agree on earth about anything they ask, it will be done for them by My Father in heaven.
+MAT 18:19	0	130	Again, truly, I say to you, if two of you agree on earth about anything they ask, it will be done for them by My Father in heaven.
 MAT 18:20	0	71	For where two or three are gathered in My name, there am I among them."
 MAT 18:22	19	77	"I do not say to you seven times, but seventy-seven times.
-MAT 18:23	0	104	Therefore the kingdom of heaven may be compared to a king who wished to settle accounts with his slaves.
+MAT 18:23	0	106	Therefore the kingdom of heaven may be compared to a king who wished to settle accounts with his servants.
 MAT 18:24	0	82	When he began to settle, one was brought to him who owed him ten thousand talents.
 MAT 18:25	0	130	Since he could not pay, his master ordered him to be sold, with his wife and children and all that he had, and payment to be made.
-MAT 18:26	0	102	So the slave fell on his knees, imploring him, 'Have patience with me, and I will pay you everything.'
-MAT 18:27	0	84	Out of pity for him, the master of that slave released him and forgave him the debt.
-MAT 18:28	0	168	But when that same slave went out, he found one of his fellow slaves who owed him a hundred denarii, and seizing him, he began to choke him, saying, 'Pay what you owe.'
-MAT 18:29	0	96	So his fellow slave fell down and pleaded with him, 'Have patience with me, and I will pay you.'
+MAT 18:26	0	104	So the servant fell on his knees, imploring him, 'Have patience with me, and I will pay you everything.'
+MAT 18:27	0	86	Out of pity for him, the master of that servant released him and forgave him the debt.
+MAT 18:28	0	172	But when that same servant went out, he found one of his fellow servants who owed him a hundred denarii, and seizing him, he began to choke him, saying, 'Pay what you owe.'
+MAT 18:29	0	98	So his fellow servant fell down and pleaded with him, 'Have patience with me, and I will pay you.'
 MAT 18:30	0	71	He refused and went and put him in prison until he should pay the debt.
-MAT 18:31	0	147	When his fellow slaves saw what had taken place, they were greatly distressed, and they went and reported to their master all that had taken place.
-MAT 18:32	0	121	Then his master summoned him and said to him, 'You wicked slave! I forgave you all that debt because you pleaded with me.
-MAT 18:33	0	75	Should not you have had mercy on your fellow slave, as I had mercy on you?'
+MAT 18:31	0	149	When his fellow servants saw what had taken place, they were greatly distressed, and they went and reported to their master all that had taken place.
+MAT 18:32	0	123	Then his master summoned him and said to him, 'You wicked servant! I forgave you all that debt because you pleaded with me.
+MAT 18:33	0	77	Should not you have had mercy on your fellow servant, as I had mercy on you?'
 MAT 18:34	0	83	In anger his master delivered him to the jailers, until he should pay all his debt.
 MAT 18:35	0	108	So also My heavenly Father will do to every one of you, if you do not forgive your brother from your heart."
 MAT 19:4	13	102	"Have you not read that He Who created them from the beginning made them male and female,
@@ -387,7 +387,7 @@ MAT 19:23	29	119	"Truly, I say to you, only with difficulty will a rich person e
 MAT 19:24	0	129	Again I tell you, it is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God."
 MAT 19:26	35	103	"With man this is impossible, but with God all things are possible."
 MAT 19:28	20	219	"Truly, I say to you, in the renewal of all things, when the Son of Man will sit on His glorious throne, you who have followed Me will also sit on twelve thrones, judging the twelve tribes of Israel.
-MAT 19:29	0	171	Everyone who has left houses or brothers or sisters or father or mother or children or lands, for My name's sake, will receive a hundredfold and will inherit eternal life.
+MAT 19:29	0	179	Everyone who has left houses or brothers or sisters or father or mother or wife or children or lands, for My name's sake, will receive a hundredfold and will inherit eternal life.
 MAT 19:30	0	57	But many who are first will be last, and the last first."
 MAT 20:1	0	123	"For the kingdom of heaven is like a master of a house who went out early in the morning to hire laborers for his vineyard.
 MAT 20:2	0	86	After agreeing with the laborers for a denarius a day, he sent them into his vineyard.
@@ -451,7 +451,7 @@ MAT 22:6	0	77	while the rest seized his servants, treated them shamefully, and k
 MAT 22:7	0	95	The king was angry, and he sent his troops and destroyed those murderers and burned their city.
 MAT 22:8	0	93	Then he said to his servants, 'The wedding feast is ready, but those invited were not worthy.
 MAT 22:9	0	84	Go therefore to the main roads and invite to the wedding feast as many as you find.'
-MAT 22:10	0	135	Those servants went out into the roads and gathered all whom they found, both bad and good. So the wedding hall was filled with guests.
+MAT 22:10	0	136	Those servants went out into the roads and gathered all whom they found, both bad and good. So the wedding feast was filled with guests.
 MAT 22:11	0	95	But when the king came in to look at the guests, he saw there a man who had no wedding garment.
 MAT 22:12	0	95	He said to him, 'Friend, how did you get in here without a wedding garment?' He was speechless.
 MAT 22:13	0	159	Then the king said to the attendants, 'Bind him hand and foot and cast him into the outer darkness. In that place there will be weeping and gnashing of teeth.'
@@ -474,7 +474,7 @@ MAT 22:44	0	91	'The Lord said to my Lord, Sit at My right hand, until I put Your
 MAT 22:45	0	49	If then David calls Him Lord, how is He his son?"
 MAT 23:2	0	50	"The scribes and the Pharisees sit on Moses' seat,
 MAT 23:3	0	106	so do and observe whatever they tell you, but not the works they do. For they preach, but do not practice.
-MAT 23:4	0	144	They tie up heavy burdens, hard to bear, and lay them on people's shoulders, but they themselves are not willing to move them with their finger.
+MAT 23:4	0	129	They tie up heavy burdens and lay them on people's shoulders, but they themselves are not willing to move them with their finger.
 MAT 23:5	0	108	They do all their deeds to be seen by others. For they make their phylacteries broad and their fringes long,
 MAT 23:6	0	79	and they love the place of honor at feasts and the best seats in the synagogues
 MAT 23:7	0	67	and greetings in the marketplaces and being called rabbi by others.
@@ -614,7 +614,7 @@ MAT 26:21	30	79	"Truly, I say to you, one of you will betray Me."
 MAT 26:23	13	76	"He who has dipped his hand in the dish with Me will betray Me.
 MAT 26:24	0	165	The Son of Man goes as it is written of Him, but woe to that man by whom the Son of Man is betrayed! It would have been better for that man if he had not been born."
 MAT 26:25	73	92	"You have said so."
-MAT 26:26	114	143	"Take, eat; this is my body."
+MAT 26:26	114	143	"Take, eat; this is My body."
 MAT 26:27	77	102	"Drink of it, all of you,
 MAT 26:28	0	95	for this is My blood of the covenant, which is poured out for many for the forgiveness of sins.
 MAT 26:29	0	128	I tell you I will not drink again of this fruit of the vine until that day when I drink it new with you in My Father's kingdom."
@@ -730,7 +730,7 @@ MAR 6:50	84	124	"Take heart; it is I. Do not be afraid."
 MAR 7:6	17	151	"Well did Isaiah prophesy of you hypocrites, as it is written, 'This people honors Me with their lips, but their heart is far from Me;
 MAR 7:7	0	75	in vain do they worship Me, teaching as doctrines the commandments of men.'
 MAR 7:8	0	67	You leave the commandment of God and hold to the tradition of men."
-MAR 7:9	17	111	"You have a fine way of rejecting the commandment of God in order to establish your tradition!
+MAR 7:9	17	106	"You have a fine way of rejecting the commandment of God in order to keep your tradition!
 MAR 7:10	0	109	For Moses said, 'Honor your father and your mother'; and, 'Whoever reviles father or mother must surely die.'
 MAR 7:11	0	129	But you say, 'If a man tells his father or his mother, Whatever you would have gained from me is Corban' (that is, given to God)—
 MAR 7:12	0	70	then you no longer permit him to do anything for his father or mother,
@@ -791,7 +791,7 @@ MAR 9:49	0	38	For everyone will be salted with fire.
 MAR 9:50	0	147	Salt is good, but if the salt has lost its saltiness, how will you make it salty again? Have salt in yourselves, and be at peace with one another."
 MAR 10:3	18	47	"What did Moses command you?"
 MAR 10:5	20	85	"Because of your hardness of heart he wrote you this commandment.
-MAR 10:6	0	68	But from the beginning of creation, 'God made them male and female.'
+MAR 10:6	0	67	But from the beginning of creation, 'He made them male and female.'
 MAR 10:7	0	77	'Therefore a man shall leave his father and mother and hold fast to his wife,
 MAR 10:8	0	77	and the two shall become one flesh.' So they are no longer two but one flesh.
 MAR 10:9	0	62	What therefore God has joined together, let not man separate."
@@ -816,7 +816,7 @@ MAR 10:38	20	163	"You do not know what you are asking. Are you able to drink the
 MAR 10:39	53	159	"The cup that I drink you will drink, and with the baptism with which I am baptized, you will be baptized,
 MAR 10:40	0	115	but to sit at My right hand or at My left is not Mine to grant, but it is for those for whom it has been prepared."
 MAR 10:42	43	175	"You know that those who are considered rulers of the Gentiles lord it over them, and their great ones exercise authority over them.
-MAR 10:43	0	92	But it shall not be so among you. But whoever would be great among you must be your servant,
+MAR 10:43	0	86	But it is not so among you. But whoever would be great among you must be your servant,
 MAR 10:44	0	58	and whoever would be first among you must be slave of all.
 MAR 10:45	0	103	For even the Son of Man came not to be served but to serve, and to give His life as a ransom for many."
 MAR 10:49	24	35	"Call him."
@@ -930,7 +930,7 @@ MAR 15:34	94	137	"My God, My God, why have You forsaken Me?"
 MAR 16:15	17	86	"Go into all the world and proclaim the gospel to the whole creation.
 MAR 16:16	0	95	Whoever believes and is baptized will be saved, but whoever does not believe will be condemned.
 MAR 16:17	0	115	These signs will accompany those who believe: in My name they will cast out demons; they will speak in new tongues;
-MAR 16:18	0	167	they will pick up serpents with their hands; and if they drink any deadly poison, it will not hurt them; they will lay their hands on the sick, and they will recover."
+MAR 16:18	0	150	they will pick up serpents; and if they drink any deadly poison, it will not hurt them; they will lay their hands on the sick, and they will recover."
 LUK 2:49	17	101	"Why were you looking for Me? Did you not know that I must be in My Father's house?"
 LUK 4:4	20	73	"It is written, 'Man shall not live by bread alone.'"
 LUK 4:8	20	105	"It is written, 'You shall worship the Lord your God, and Him only shall you serve.'"
@@ -1069,7 +1069,7 @@ LUK 9:50	23	88	"Do not stop him, for the one who is not against you is for you."
 LUK 9:58	19	119	"Foxes have holes, and birds of the air have nests, but the Son of Man has nowhere to lay His head."
 LUK 9:59	20	32	"Follow Me."
 LUK 9:60	19	111	"Leave the dead to bury their own dead. But as for you, go and proclaim the kingdom of God."
-LUK 9:62	19	103	"No one who puts his hand to the plow and looks back is fit for the kingdom of God."
+LUK 9:62	12	96	"No one who puts his hand to the plow and looks back is fit for the kingdom of God."
 LUK 10:2	17	160	"The harvest is plentiful, but the laborers are few. Therefore pray earnestly to the Lord of the harvest to send out laborers into His harvest.
 LUK 10:3	0	66	Go your way; I am sending you out as lambs in the midst of wolves.
 LUK 10:4	0	73	Carry no moneybag, no knapsack, no sandals, and greet no one on the road.
@@ -1230,7 +1230,7 @@ LUK 13:30	0	70	Some are last who will be first, and some are first who will be l
 LUK 13:32	17	134	"Go and tell that fox, 'I cast out demons and perform cures today and tomorrow, and the third day I finish My course.
 LUK 13:33	0	143	Nevertheless, I must go on My way today and tomorrow and the day following, for it cannot be that a prophet should perish away from Jerusalem.'
 LUK 13:34	0	218	O Jerusalem, Jerusalem, the city that kills the prophets and stones those who are sent to it! How often would I have gathered your children together as a hen gathers her brood under her wings, and you were not willing!
-LUK 13:35	0	139	See, your house is left to you desolate. I tell you, you will not see Me until you say, 'Blessed is He Who comes in the name of the Lord!'"
+LUK 13:35	0	130	See, your house is left to you. I tell you, you will not see Me until you say, 'Blessed is He Who comes in the name of the Lord!'"
 LUK 14:3	39	85	"Is it lawful to heal on the Sabbath, or not?"
 LUK 14:5	17	135	"Which of you, having a son or an ox that has fallen into a well on a Sabbath day, will not immediately pull him out?"
 LUK 14:8	0	159	"When you are invited by someone to a wedding feast, do not sit down in a place of honor, for someone more distinguished than you may have been invited by him,
@@ -1429,7 +1429,7 @@ LUK 20:46	0	173	"Beware of the scribes, who like to walk around in long robes, a
 LUK 20:47	0	108	who devour widows' houses and for a pretense make long prayers. They will receive the greater condemnation."
 LUK 21:3	9	78	"Truly, I tell you, this poor widow has put in more than all of them.
 LUK 21:4	0	107	For they all contributed out of their abundance, but she out of her poverty put in all she had to live on."
-LUK 21:6	0	140	"As for these things that you see, the days will come when there will not be left here one stone upon another that will not be thrown down."
+LUK 21:6	0	135	"As for these things that you see, the days will come when there will not be left one stone upon another that will not be thrown down."
 LUK 21:8	9	142	"See that you are not led astray. For many will come in My name and say, 'I am he!' and, 'The time is at hand!' Do not go after them.
 LUK 21:9	0	129	When you hear of wars and tumults, do not be terrified, for these things must first take place, but the end will not be at once."
 LUK 21:10	22	84	"Nation will rise against nation, and kingdom against kingdom.
@@ -1513,15 +1513,15 @@ LUK 24:39	0	133	See My hands and My feet, that it is I Myself. Touch Me, and see
 LUK 24:41	78	110	"Have you anything here to eat?"
 LUK 24:44	22	194	"These are My words that I spoke to you while I was still with you, that everything written about Me in the Law of Moses and the Prophets and the Psalms must be fulfilled."
 LUK 24:46	18	109	"Thus it is written, that the Christ should suffer and on the third day rise from the dead,
-LUK 24:47	0	122	and that repentance for the forgiveness of sins should be proclaimed in His name to all nations, beginning from Jerusalem.
+LUK 24:47	0	118	and that repentance and forgiveness of sins should be proclaimed in His name to all nations, beginning from Jerusalem.
 LUK 24:48	0	34	You are witnesses of these things.
 LUK 24:49	0	116	I am sending the promise of My Father upon you. But stay in the city until you are clothed with power from on high."
-JOH 1:38	54	77	"What are You seeking?"
+JOH 1:38	54	77	"What are you seeking?"
 JOH 1:39	17	41	"Come and you will see."
 JOH 1:42	55	114	"You are Simon the son of John. You shall be called Cephas"
 JOH 1:43	78	90	"Follow Me."
 JOH 1:47	55	110	"Here is a true Israelite, in whom there is no deceit!"
-JOH 1:48	65	137	"Before Philip called You, when You were under the fig tree, I saw You."
+JOH 1:48	65	137	"Before Philip called you, when you were under the fig tree, I saw you."
 JOH 1:50	20	132	"Because I said to you, 'I saw you under the fig tree,' do you believe? You will see greater things than these."
 JOH 1:51	16	139	"Truly, truly, I say to you, you will see heaven opened, and the angels of God ascending and descending on the Son of Man."
 JOH 2:4	19	96	"Woman, what does that have to do with Me and you? My hour has not yet come."
@@ -1557,7 +1557,7 @@ JOH 4:21	19	133	"Believe Me, woman, the hour is coming when neither on this moun
 JOH 4:22	0	90	You worship what you do not know; we worship what we know, for salvation is from the Jews.
 JOH 4:23	0	164	But the hour is coming, and is now here, when the true worshipers will worship the Father in spirit and truth, for the Father is seeking such people to worship Him.
 JOH 4:24	0	75	God is spirit, and those who worship Him must worship in spirit and truth."
-JOH 4:26	19	61	"I am He, the one who is speaking to you."
+JOH 4:26	19	61	"I am He, the one Who is speaking to you."
 JOH 4:32	21	69	"I have food to eat that you do not know about."
 JOH 4:34	20	93	"My food is to do the will of Him Who sent Me and to accomplish His work.
 JOH 4:35	0	160	Do you not say, 'There are yet four months, then comes the harvest'? Look, I tell you, lift up your eyes, and see that the fields are white for harvest. Already
@@ -1570,7 +1570,7 @@ JOH 4:53	62	83	"Your son will live."
 JOH 5:6	100	127	"Do you want to be healed?"
 JOH 5:8	19	56	"Get up, take up your mat, and walk."
 JOH 5:11	67	96	'Take up your mat, and walk.'
-JOH 5:12	49	76	'Take up your mat and walk'
+JOH 5:12	49	70	'Take it up and walk'
 JOH 5:14	57	128	"See, you are well! Sin no more, that nothing worse may happen to you."
 JOH 5:17	25	76	"My Father is working until now, and I am working."
 JOH 5:19	23	191	"Truly, truly, I say to you, the Son can do nothing of His own accord, but only what He sees the Father doing. For whatever the Father does, that the Son does likewise.
@@ -1586,13 +1586,13 @@ JOH 5:28	0	94	Do not marvel at this, for an hour is coming when all who are in t
 JOH 5:29	0	129	and come out, those who have done good to the resurrection of life, and those who have done evil to the resurrection of judgment.
 JOH 5:30	0	136	I can do nothing on My own. As I hear, I judge, and My judgment is just, because I seek not My own will but the will of Him Who sent Me.
 JOH 5:31	0	63	If I alone bear witness about Myself, My testimony is not true.
-JOH 5:32	0	106	There is another who bears witness about Me, and I know that the testimony that He bears about Me is true.
+JOH 5:32	0	106	There is another Who bears witness about Me, and I know that the testimony that He bears about Me is true.
 JOH 5:33	0	56	You sent to John, and he has borne witness to the truth.
 JOH 5:34	0	99	Not that the testimony that I receive is from man, but I say these things so that you may be saved.
 JOH 5:35	0	92	He was a burning and shining lamp, and you were willing to rejoice for a while in his light.
 JOH 5:36	0	200	But the testimony that I have is greater than that of John. For the works that the Father has given Me to accomplish, the very works that I am doing, bear witness about Me that the Father has sent Me.
 JOH 5:37	0	120	The Father Who sent Me has Himself borne witness about Me. His voice you have never heard, His form you have never seen,
-JOH 5:38	0	93	and you do not have His word abiding in you, for you do not believe the one whom He has sent.
+JOH 5:38	0	93	and you do not have His word abiding in you, for you do not believe the one Whom He has sent.
 JOH 5:39	0	122	You search the Scriptures because you think that in them you have eternal life; and it is they that bear witness about Me,
 JOH 5:40	0	52	yet you refuse to come to Me that you may have life.
 JOH 5:41	0	35	I do not receive glory from people.
@@ -1661,20 +1661,20 @@ JOH 7:36	79	107	'Where I am you cannot come'
 JOH 7:37	75	124	"If anyone thirsts, let him come to Me and drink.
 JOH 7:38	0	104	Whoever believes in Me, as the Scripture has said, 'Out of his belly will flow rivers of living water.'"
 JOH 8:7	60	136	"Let him who is without sin among you be the first to throw a stone at her."
-JOH 8:10	62	121	"Woman, where are your accusers? Has no one condemned you?"
-JOH 8:11	38	98	"Neither do I condemn you; go, and from now on sin no more."
+JOH 8:10	62	124	"Where are those accusers of yours? Has no one condemned you?"
+JOH 8:11	38	86	"Neither do I condemn you; go, and sin no more."
 JOH 8:12	26	135	"I am the light of the world. Whoever follows Me will not walk in darkness, but will have the light of life."
 JOH 8:14	16	188	"Even if I do bear witness about Myself, My testimony is true, for I know where I came from and where I am going, but you do not know where I come from or where I am going.
 JOH 8:15	0	49	You judge according to the flesh; I judge no one.
 JOH 8:16	0	111	Yet even if I do judge, My judgment is true, for it is not I alone Who judge, but I and the Father Who sent Me.
 JOH 8:17	0	67	In your Law it is written that the testimony of two people is true.
-JOH 8:18	0	96	I am the one who bears witness about Myself, and the Father Who sent Me bears witness about Me."
+JOH 8:18	0	96	I am the one Who bears witness about Myself, and the Father Who sent Me bears witness about Me."
 JOH 8:19	68	151	"You know neither Me nor My Father. If you knew Me, you would know My Father also."
 JOH 8:21	26	131	"I am going away, and you will seek Me, and you will die in your sin. Where I am going, you cannot come."
 JOH 8:22	56	91	'Where I am going, you cannot come'
 JOH 8:23	17	101	"You are from below; I am from above. You are of this world; I am not of this world.
 JOH 8:24	0	107	I told you that you would die in your sins, for unless you believe that I am He you will die in your sins."
-JOH 8:25	56	91	"Why do I even speak to You at all?
+JOH 8:25	56	91	"Why do I even speak to you at all?
 JOH 8:26	0	131	I have much to say about you and much to judge, but He Who sent Me is true, and I declare to the world what I have heard from Him."
 JOH 8:28	23	179	"When you have lifted up the Son of Man, then you will know that I am He, and that I do nothing on My own authority, but speak just as the Father taught Me.
 JOH 8:29	0	106	He Who sent Me is with Me. He has not left Me alone, for I always do the things that are pleasing to Him."
@@ -1687,7 +1687,7 @@ JOH 8:36	0	53	So if the Son sets you free, you will be free indeed.
 JOH 8:37	0	104	I know that you are offspring of Abraham; yet you seek to kill Me because My word finds no place in you.
 JOH 8:38	0	93	I speak of what I have seen with the Father, and you do what you have heard from the Father."
 JOH 8:39	64	138	"If you were Abraham's children, you would be doing the works Abraham did,
-JOH 8:40	0	114	but now you seek to kill Me, a man who has told you the truth that I heard from God. This is not what Abraham did.
+JOH 8:40	0	114	but now you seek to kill Me, a man Who has told you the truth that I heard from God. This is not what Abraham did.
 JOH 8:41	0	41	You are doing the works your father did."
 JOH 8:42	20	144	"If God were your Father, you would love Me, for I came from God and I am here. I came not of My own accord, but He sent Me.
 JOH 8:43	0	84	Why do you not understand what I say? It is because you cannot bear to hear My word.
@@ -1790,7 +1790,7 @@ JOH 13:16	0	123	Truly, truly, I say to you, a servant is not greater than his ma
 JOH 13:17	0	57	If you know these things, blessed are you if you do them.
 JOH 13:18	0	150	I am not speaking of all of you; I know whom I have chosen. But the Scripture will be fulfilled, 'He who ate My bread has lifted his heel against Me.'
 JOH 13:19	0	108	I am telling you this now, before it takes place, that when it does take place you may believe that I am He.
-JOH 13:20	0	127	Truly, truly, I say to you, whoever receives the one I send receives Me, and whoever receives Me receives the one who sent Me."
+JOH 13:20	0	123	Truly, truly, I say to you, whoever receives the one I send receives Me, and whoever receives Me receives Him Who sent Me."
 JOH 13:21	76	132	"Truly, truly, I say to you, one of you will betray Me."
 JOH 13:26	16	90	"It is he to whom I will give this morsel of bread when I have dipped it."
 JOH 13:27	79	118	"What you are going to do, do quickly."
@@ -1827,7 +1827,7 @@ JOH 14:26	0	160	But the Advocate, the Holy Spirit, Whom the Father will send in 
 JOH 14:27	0	149	Peace I leave with you; My peace I give to you. Not as the world gives do I give to you. Let not your hearts be troubled, neither let them be afraid.
 JOH 14:28	0	177	You heard Me say to you, 'I am going away, and I will come to you.' If you loved Me, you would have rejoiced, because I am going to the Father, for the Father is greater than I.
 JOH 14:29	0	91	Now I have told you before it takes place, so that when it does take place you may believe.
-JOH 14:30	0	98	I will no longer talk much with you, for the ruler of this world is coming. He has no claim on Me,
+JOH 14:30	0	97	I will no longer talk much with you, for the ruler of the world is coming. He has no claim on Me,
 JOH 14:31	0	118	but I do as the Father has commanded Me, so that the world may know that I love the Father. Rise, let us go from here.
 JOH 15:1	0	54	"I am the true vine, and My Father is the vinedresser.
 JOH 15:2	0	136	Every branch in Me that does not bear fruit He takes away, and every branch that does bear fruit He prunes, that it may bear more fruit.
@@ -1860,7 +1860,7 @@ JOH 16:1	0	67	"I have said all these things to you to keep you from falling away
 JOH 16:2	0	132	They will put you out of the synagogues. Indeed, the hour is coming when whoever kills you will think he is offering service to God.
 JOH 16:3	0	73	They will do these things because they have not known the Father, nor Me.
 JOH 16:4	0	183	But I have said these things to you, that when their hour comes you may remember that I told them to you. I did not say these things to you from the beginning, because I was with you.
-JOH 16:5	0	86	But now I am going to Him Who sent Me, and none of You asks Me, 'Where are You going?'
+JOH 16:5	0	86	But now I am going to Him Who sent Me, and none of you asks Me, 'Where are You going?'
 JOH 16:6	0	74	But because I have said these things to you, sorrow has filled your heart.
 JOH 16:7	0	172	Nevertheless, I tell you the truth: it is to your advantage that I go away, for if I do not go away, the Advocate will not come to you. But if I go, I will send Him to you.
 JOH 16:8	0	87	When He comes, He will convict the world concerning sin and righteousness and judgment:
@@ -1879,7 +1879,7 @@ JOH 16:19	60	212	"Is this what you are asking yourselves, what I meant by saying
 JOH 16:20	0	140	Truly, truly, I say to you, you will weep and lament, but the world will rejoice. You will be sorrowful, but your sorrow will turn into joy.
 JOH 16:21	0	202	When a woman is giving birth, she has sorrow because her hour has come, but when she has delivered the baby, she no longer remembers the anguish, for joy that a human being has been born into the world.
 JOH 16:22	0	124	So also you have sorrow now, but I will see you again, and your hearts will rejoice, and no one will take your joy from you.
-JOH 16:23	0	134	In that day you will ask nothing of Me. Truly, truly, I say to you, whatever you ask of the Father in My name, He will give it to you.
+JOH 16:23	0	134	In that day you will ask nothing of Me. Truly, truly, I say to you, whatever you ask of the Father, He will give it to you in My name.
 JOH 16:24	0	98	Until now you have asked nothing in My name. Ask, and you will receive, that your joy may be full.
 JOH 16:25	0	172	I have said these things to you in figures of speech. The hour is coming when I will no longer speak to you in figures of speech but will tell you plainly about the Father.
 JOH 16:26	0	103	In that day you will ask in My name, and I do not say to you that I will ask the Father on your behalf;
@@ -1932,7 +1932,7 @@ JOH 19:26	97	123	"Woman, here is your son!"
 JOH 19:27	30	52	"Here is your mother!"
 JOH 19:28	87	98	"I thirst."
 JOH 19:30	48	65	"It is finished,"
-JOH 20:15	19	70	"Woman, why are You weeping? Whom are You seeking?"
+JOH 20:15	19	70	"Woman, why are you weeping? Whom are you seeking?"
 JOH 20:16	19	26	"Mary."
 JOH 20:17	19	193	"Do not cling to Me, for I have not yet ascended to the Father; but go to My brothers and say to them, 'I am ascending to My Father and your Father, to My God and your God.'"
 JOH 20:19	175	195	"Peace be with you."
@@ -2025,11 +2025,11 @@ REV 2:23	0	161	and I will strike her children dead. All the churches will know t
 REV 2:24	0	180	But to the rest of you in Thyatira, who do not hold this teaching, who have not learned what some call the deep things of Satan, to you I say, I do not lay on you any other burden.
 REV 2:25	0	42	Only hold fast what you have until I come.
 REV 2:26	0	105	The one who conquers and who keeps My works until the end, to him I will give authority over the nations,
-REV 2:27	0	141	and he will rule them with a rod of iron, as when earthen pots are broken in pieces, even as I Myself have received authority from My Father.
-REV 2:28	0	33	I will give him the morning star.
+REV 2:27	0	84	and he will rule them with a rod of iron, as when earthen pots are broken in pieces,
+REV 2:28	0	90	even as I Myself have received authority from My Father. I will give him the morning star.
 REV 2:29	0	70	He who has an ear, let him hear what the Spirit says to the churches.'
 REV 3:1	0	199	"And to the angel of the church in Sardis write: 'The words of Him Who has the seven spirits of God and the seven stars. "'I know your works. You have the reputation of being alive, but you are dead.
-REV 3:2	0	122	Wake up, and strengthen what remains and is about to die, for I have not found your works complete in the sight of My God.
+REV 3:2	0	123	Wake up, and strengthen what remains and was about to die, for I have not found your works complete in the sight of My God.
 REV 3:3	0	176	Remember, then, what you received and heard. Keep it, and repent. If you will not wake up, I will come like a thief, and you will not know at what hour I will come against you.
 REV 3:4	0	142	Yet you have still a few names in Sardis, people who have not soiled their garments, and they will walk with Me in white, for they are worthy.
 REV 3:5	0	180	The one who conquers will be clothed thus in white garments, and I will never blot his name out of the book of life. I will confess his name before My Father and before His angels.
