@@ -136,7 +136,7 @@ class Translation:
                                                     #  category, bsb_reading, translation_reading, note)
     bsb_book_notes: list = field(default_factory=list)
     changelog: list = field(default_factory=list)   # (id, date, title, body)
-    glossary: list = field(default_factory=list)    # glossary.load(): (id, term, pattern, book ids, note)
+    glossary: list = field(default_factory=list)    # glossary.load(): (id, term, pattern, book ids, note, at)
 
 
 def _keys(src, table_filter=""):
@@ -227,12 +227,12 @@ def write_pack(t, sort, books, out):
     if t.glossary:
         ids = {(b, c, v): (t.id * VERSE_ID_BASE + n, text) for n, (b, c, v, text, _) in enumerate(t.verses, 1)}
         places = glossary.place(t.glossary, [(b, c, v, text) for b, c, v, text, _ in t.verses])
-        db.executemany("INSERT INTO glossary VALUES (?,?,?,?)", [(t.id, gid, term, note) for gid, term, _, _, note in t.glossary])
+        db.executemany("INSERT INTO glossary VALUES (?,?,?,?)", [(t.id, gid, term, note) for gid, term, _, _, note, _ in t.glossary])
         for b, c, v, a, z, gid, shown in places:
             vid, text = ids[(b, c, v)]
             u16 = lambda i: len(text[:i].encode("utf-16-le")) // 2
             db.execute("INSERT INTO glossary_spans VALUES (?,?,?,?,?)", (vid, u16(a), u16(z), gid, shown))
-        h.update(repr(([(gid, term, note) for gid, term, _, _, note in t.glossary], places)).encode())
+        h.update(repr(([(gid, term, note) for gid, term, _, _, note, _ in t.glossary], places)).encode())
     version = h.hexdigest()[:12]
     db.execute("INSERT INTO translations VALUES (?,?,?,?,?,?,?,?,?,?,?)",
                (t.id, t.code, t.name, t.language, t.description, t.license, t.attribution, t.markup,
