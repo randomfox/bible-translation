@@ -53,3 +53,4 @@ VERSION-ECHO	2CH 9:1	2 Chronicles 9-24 reads as the English Standard Version doe
 VERSION-ECHO	EZR 1:1	Ezra 1-7 reads as the English Standard Version does (numbers as digits, "the province Beyond the River"), though it keeps the Aramaic at 5:4 where the ESV follows the Septuagint. Recognised from memory.
 SOURCE	NEH 4:17	The last clause of the verse (KJV 4:23) is obscure in Hebrew: "each, his weapon, the water". It is rendered as it stands; many versions emend to "at his right hand".
 VERSION-ECHO	NEH 1:1	Nehemiah 1-8 reads as the English Standard Version does (for example 1:5-11, 2:17-20, 4:14, 8:10, and the digits of chapter 7). Recognised from memory. Apart from 4:17 it keeps the Hebrew.
+VERSION-ECHO	EST 1:1	Esther reads as the English Standard Version does throughout (numbers as digits, "Susa the citadel", "for such a time as this"). Recognised from memory. It keeps the Hebrew throughout.
