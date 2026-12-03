@@ -89,3 +89,5 @@ VERSION-ECHO	JOH 1:1	John follows the ESV wording for the most part, with more d
 VERSION-ECHO	ACT 1:1	Acts follows the ESV wording closely throughout, with a few changes.
 SOURCE-DISCREPANCY	ACT 22:9	Acts 9:7 says Paul's companions stood "hearing the voice but seeing no one"; here Paul says they "saw the light but did not hear the voice". The Greek verb is the same in both; many versions render it "understand" here to remove the tension.
 VERSION-ECHO	ROM 1:1	Romans follows the ESV wording closely throughout, with a few changes (3:25 "mercy seat").
+VERSION-ECHO	1CO 1:1	1 Corinthians follows the ESV wording closely throughout, with a few changes.
+SOURCE-DISCREPANCY	1CO 10:8	Paul gives 23,000 fallen in one day; Numbers 25:9 gives 24,000 dead in the plague. Both numbers are in the source texts.
