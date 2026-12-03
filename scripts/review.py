@@ -13,6 +13,8 @@ second look: numbers, a negation on one side only, or a length well off the BSB'
 EDITS, one per line, tab-separated:
   fix   CODE c:v   old   new   reason      replace `old` (found once in the verse) with `new`; logged in
                                            results/review-corrections.tsv
+  cap   CODE c:vv  classes                 capitalise the pronouns for God in those verses (5-7,9 for several);
+                                           classes: 1 me/my, 2 you/your, 3 he/him/his, w who/whom/whose
   note  KIND   CODE c:v   text             a finding left unchanged; logged in results/review-notes.tsv
 Progress is kept in cache/review/progress.json.
 """
@@ -103,6 +105,10 @@ def cmd_show(d, first=None, last=None):
         print(chapter(bk, f)[0])
 
 
+CAP_CLASSES = {"1": ["me", "my", "mine", "myself"], "2": ["you", "your", "yours", "yourself"],
+               "3": ["he", "him", "his", "himself"], "w": ["who", "whom", "whose"]}
+
+
 def append(path, header, row):
     if not path.exists():
         path.write_text(header + "\n", encoding="utf-8")
@@ -140,6 +146,35 @@ def cmd_apply(text):
                 continue
             f.write_text(re.sub(rf"\b{re.escape(old)}", new, text), encoding="utf-8")
             append(FIXES, "ref\told\tnew\treason", [f"{ref} ({n} places)", old, new, reason])
+        elif p[0] == "cap" and len(p) == 3:
+            # capitals for pronouns that mean God: cap || CODE c:5-7,9 || 12w
+            _, ref, classes = p
+            code, cv = ref.split()
+            c, vv = cv.split(":")
+            verses = set()
+            for part in vv.split(","):
+                a, _, b = part.partition("-")
+                verses.update(str(v) for v in range(int(a), int(b or a) + 1))
+            words = [w for k in classes for w in CAP_CLASSES[k]]
+            f = DATA / "translation" / BY_CODE[code]["dir"] / f"{int(c):03d}.txt"
+            rows = read(f)
+            pat = re.compile(r"\b(" + "|".join(words) + r")\b")
+            done = set()
+            for r in rows:
+                rc, _, rv = r[0].partition(":")
+                if rc != c or rv not in verses:
+                    continue
+                found = pat.findall(r[1])
+                if not found:
+                    continue
+                r[1] = pat.sub(lambda m: m.group(1).capitalize(), r[1])
+                done.add(rv)
+                uniq = list(dict.fromkeys(found))
+                append(FIXES, "ref\told\tnew\treason", [f"{code} {r[0]}", ", ".join(uniq),
+                       ", ".join(w.capitalize() for w in uniq), "Capital pronouns for God (house rule)."])
+            f.write_text("".join(f"{r}\t{t}\n" for r, t in rows), encoding="utf-8")
+            if verses - done:
+                print(f"NOTE {ref}: nothing to capitalise in verse(s) {sorted(verses - done, key=int)}")
         elif p[0] == "note" and len(p) == 4:
             append(NOTES, "kind\tref\tnote", p[1:])
         else:

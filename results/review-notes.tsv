@@ -118,3 +118,12 @@ VERSION-ECHO	REV 19:1	Revelation 19-22 does not follow the ESV wording (slaves, 
 VERSION-ECHO	1ES 1:1	1 Esdras follows the NRSV wording closely (ancestors, kindred, Gentlemen, Coelesyria, for ever), including NRSV lower-case pronouns for God, which break the house rule; pronouns corrected verse by verse.
 SOURCE	1ES 1:43	Brenton's Greek names this king Joakim; the CT gives Jehoiachin, identifying him from 2 Kings 24:8. His age is eight in the Greek, as translated (2 Kings has eighteen).
 INCONSISTENT	1ES 5:9	Names in the 1 Esdras lists follow the NRSV's mix of Hebrew-equivalent and Greek forms (Sheshbazzar for Samanassar, Hanani for Ananias) rather than Brenton's Greek spellings; the numbers were checked against Brenton and agree.
+VERSION-ECHO	2ES 1:1	2 Esdras follows the NRSV wording closely where the Latin allows, including NRSV lower-case pronouns for God; pronouns corrected. Where the Clementine Latin differs from the NRSV's text (1:38 "brother") the CT follows the Latin.
+INCONSISTENT	2ES 4:23	Rule applied for capitals in 2 Esdras: pronouns are capitalised in God's own speech, in Ezra's prayers to the Most High and for "he/his" of the Most High; "you" said to the angel Uriel stays lower case even where the angel speaks in God's name.
+SOURCE	2ES 7:37	The Clementine Latin reads "in the days of Achaz" (Ahaz); the CT has "Achan" with the KJV and NRSV, correcting what is taken as a copyist's slip (Joshua 7). Left as is.
+INCONSISTENT	2ES 5:38	Capitals in the dialogues of 2 Esdras: where the speaker claims God's own acts (my judgment, the world created by me, my Son) or Ezra addresses him as "O Lord", pronouns are now capitalised; where Ezra says "my lord" to the angel they stay lower case.
+VERSION-ECHO	2ES 5:1	2 Esdras 5-7 is translated directly from the Latin and does not follow the NRSV; chapters 1-4 do.
+SOURCE	2ES 9:32	The Latin has "my statutes" (legitima mea), although Ezra is speaking to God; the CT writes "Your statutes", as the sense requires. Left as is.
+SOURCE	2ES 11:23	The Clementine Latin reads "two heads at rest"; the CT has "three", which the vision itself requires (11:29-31) and other Latin copies read. Left as is.
+SOURCE	2ES 12:32	The Clementine Latin reads "this is the wind (ventus)" and, in 12:34, "with misery (miseria)"; the CT has "the anointed one" and "with mercy", the usual corrections (unctus, misericordia). Left as is.
+INCONSISTENT	2ES 13:3	Pronouns for the man from the sea are left lower case in the vision (13:3-13) and capitalised in its interpretation, where he is called God's Son (13:26-52).
