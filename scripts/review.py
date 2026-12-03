@@ -128,6 +128,18 @@ def cmd_apply(text):
             hit[0][1] = hit[0][1].replace(old, new)
             f.write_text("".join(f"{r}\t{t}\n" for r, t in rows), encoding="utf-8")
             append(FIXES, "ref\told\tnew\treason", [ref, old, new, reason])
+        elif p[0] == "sub" and len(p) == 5:
+            # every occurrence in one chapter: sub || CODE c || old || new || reason
+            _, ref, old, new, reason = p
+            code, c = ref.split()
+            f = DATA / "translation" / BY_CODE[code]["dir"] / f"{int(c):03d}.txt"
+            text = f.read_text(encoding="utf-8")
+            n = len(re.findall(rf"\b{re.escape(old)}", text))
+            if not n:
+                print(f"NOT APPLIED {ref}: `{old}` not found"); ok = False
+                continue
+            f.write_text(re.sub(rf"\b{re.escape(old)}", new, text), encoding="utf-8")
+            append(FIXES, "ref\told\tnew\treason", [f"{ref} ({n} places)", old, new, reason])
         elif p[0] == "note" and len(p) == 4:
             append(NOTES, "kind\tref\tnote", p[1:])
         else:
