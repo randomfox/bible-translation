@@ -1,0 +1,210 @@
+term	match	books	at	note
+cubit	cubits?			A length of about 45 cm (18 inches): a forearm, from the elbow to the fingertips.
+span	(?<=\ba )span|(?<=\bone )span			A length of about 23 cm (9 inches): a spread hand, from thumb to little finger. Half a cubit.
+handbreadth	handbreadths?			A length of about 7.5 cm (3 inches): the width of a hand across the four fingers.
+fathom	fathoms?			A depth of about 1.8 metres (6 feet).
+stadia	stadia			A Greek stadion was about 185 metres (600 feet), so eight stadia are roughly a mile.
+Sabbath day's journey	Sabbath day's journey			The distance it was thought lawful to walk on the Sabbath: about one kilometre (two thousand cubits).
+ephah	ephahs?			A dry measure of about 22 litres (a little over half a bushel).
+omer	omers?		EXO 16:36	About 2.2 litres: roughly 2 quarts, in US dry measure and in imperial measure alike, or a little under 4 imperial pints.
+seah	seahs?			A dry measure, one third of an ephah: about 7 litres.
+homer	homers?			A large dry measure, ten ephahs: about 220 litres (6 bushels), a donkey's load. A hundred times an omer.
+cor	cors?			A large measure, the same size as a homer: about 220 litres.
+kab	kab			A small dry measure of about 1.2 litres (1 quart).
+hin	hin			A liquid measure of about 3.7 litres (1 US gallon).
+bath	baths?			A liquid measure of about 22 litres (6 US gallons), the same size as the ephah for dry goods.
+log	log(?= of oil)			The smallest liquid measure, about a third of a litre (two thirds of a pint).
+shekel	shekels?			A weight of about 11 grams (0.4 ounce). Silver was weighed out as money, so a shekel is also a sum of money.
+gerah	gerahs?			A small weight, one twentieth of a shekel: about half a gram.
+beka	beka			Half a shekel: about 6 grams.
+pim	pim			Two thirds of a shekel: about 8 grams of silver.
+mina	minas?			A weight of about 570 grams (1¼ pounds), usually fifty shekels. As money in Jesus' parable, a mina was about three months' wages.
+talent	talents?			A large weight of about 34 kg (75 pounds). As money, a talent of silver was worth about six thousand days' wages.
+qesitah	qesitahs?			An old unit of money whose value is no longer known.
+daric	darics?			A Persian gold coin of about 8.4 grams.
+denarius	denarius|denarii			A Roman silver coin, a day's wage for a labourer.
+drachma	drachmas?			A Greek silver coin worth about the same as a denarius: a day's wage.
+two-drachma tax	two-drachma tax			The yearly tax every Jewish man paid for the upkeep of the temple, about two days' wages.
+hour of the day	(?:third|sixth|seventh|ninth|tenth|eleventh) hour	NT		Hours were counted from sunrise, about 6 a.m. The third hour is about 9 a.m., the sixth is noon, the ninth is 3 p.m., and the eleventh is 5 p.m.
+watch of the night	(?:first|second|third|fourth|middle|morning) watch|watch(?:es)? of the night			The night was divided into watches, the guards' turns of duty: three in the Old Testament, and four of about three hours each in the New.
+Sheol	Sheol			The place of the dead in the Old Testament: the grave or underworld, where all the dead were thought to go.
+Hades	Hades			The Greek name for the place of the dead, like Sheol in the Old Testament.
+Gehenna	Gehenna			The Valley of Hinnom outside Jerusalem, where children had once been burned in sacrifice. It became the name for the place of final punishment, and is often translated "hell".
+Abaddon	Abaddon			"Destruction": a name for the place of the dead. In Revelation it is the name of the angel of the abyss.
+Tartarus	Tartarus			In Greek thought, the deepest pit of the underworld, a prison for rebel powers.
+Negev	Negev			The dry southern region of the land of Israel.
+Arabah	Arabah			The deep, dry valley that runs from the Sea of Galilee, along the Jordan and the Dead Sea, down to the Red Sea.
+the River	the River(?! [A-Z])	OT		The Euphrates, the great river of Mesopotamia (today's Iraq and Syria).
+Salt Sea	Salt Sea|Sea of the Arabah			The Dead Sea.
+Great Sea	Great Sea			The Mediterranean Sea.
+Sea of Chinnereth	Sea of Chinnereth|Chinnereth|Chinneroth			The Sea of Galilee.
+wadi	[Ww]adis?			A valley or stream bed that is dry except after rain.
+Zion	Zion			The hill in Jerusalem where David's fortress stood, and later the temple hill. Often a name for Jerusalem itself.
+Chaldeans	Chaldeans?|Chaldea			The Babylonians, from the south of today's Iraq.
+Cush	Cush|Cushites?			The land south of Egypt: Nubia, in today's Sudan.
+Aram	Aram(?!-)|Arameans?			Syria and its people, north-east of Israel, with Damascus as the chief city.
+Aram-naharaim	Aram-naharaim			"Aram of the two rivers": northern Mesopotamia, around the upper Euphrates.
+Paddan-aram	Paddan-aram|Paddan			Northern Mesopotamia, the region around Haran, where Abraham's relatives lived.
+Kittim	Kittim			Cyprus, and by extension the lands across the sea to the west.
+Tarshish	Tarshish			A distant port in the far west, perhaps in Spain. "Ships of Tarshish" are large sea-going trading ships.
+Asia	Asia	NT		The Roman province of Asia, the western part of today's Turkey. Not the continent.
+Decapolis	Decapolis			"Ten Cities": a league of Greek cities, most of them east of the Jordan.
+Golgotha	Golgotha			Aramaic for "skull": the place outside Jerusalem where Jesus was crucified.
+governor's headquarters	governor's headquarters|headquarters	NT		The Praetorium: the Roman governor's official residence, where he held court and soldiers were stationed.
+Areopagus	Areopagus			A hill in Athens where the city's council met, and the council itself.
+Jeshurun	Jeshurun			A poetic name for Israel, meaning "the upright one".
+Baal	Baals?(?!-)			The storm and fertility god of the Canaanites. The word means "lord" or "master", and each place had its own Baal.
+Asherah	Asherah poles?|Asherahs?|Asherim			A Canaanite goddess, and the wooden pole or tree set up beside an altar as her sign.
+Molech	Molech			A god of the Ammonites, to whom children were sacrificed by fire.
+Chemosh	Chemosh			The national god of Moab.
+Dagon	Dagon			The chief god of the Philistines.
+Ashtoreth	Ashtoreth|the Ashtaroth			A goddess of love and war worshipped by the Canaanites and Sidonians (Astarte).
+Beelzebul	Beelzebul			A name for the ruler of the demons, Satan.
+Nephilim	Nephilim			Mighty men of ancient times, remembered as giants. The meaning of the word is uncertain.
+Rephaim	Rephaim			An ancient people of Canaan remembered as giants. The Valley of Rephaim, near Jerusalem, is named after them.
+Anakim	Anakim			A people of southern Canaan known for their great height.
+cherubim	cherub(?:im|s)?			Winged heavenly beings who guard God's presence and carry His throne. Not the chubby infants of later art.
+seraphim	seraph(?:im|s)?			Fiery winged beings who attend God's throne in Isaiah's vision.
+Leviathan	Leviathan			A great sea monster or dragon, a picture of the chaos that God overcomes.
+Behemoth	Behemoth			A huge beast described in Job 40, perhaps the hippopotamus.
+Rahab (the monster)	Rahab	JOB,PSA,ISA		A name for the sea monster of chaos, and a poetic nickname for Egypt. Not the woman Rahab of Jericho.
+Azazel	Azazel			A word of uncertain meaning: perhaps a desert demon, or "the goat that goes away" (the scapegoat).
+goat-demons	goat-demons			Spirits of the wild places, imagined in the form of goats, to which some Israelites sacrificed.
+Yah	Yah			A short form of the name Yahweh.
+Hallelujah	Hallelujah			Hebrew for "Praise Yah", that is, "Praise Yahweh".
+Hosanna	Hosanna			A Hebrew shout meaning "Save, please!", which had become a cry of praise.
+Abba	Abba			Aramaic for "father", the word a child used at home.
+Rabbi	Rabbi|Rabboni			"My teacher": a title of respect for a teacher of the law.
+Messiah	Messiah			Hebrew for "anointed one": the promised king. "Christ" is the same title in Greek.
+Christ	Christ			Greek for "anointed one": the promised king, the same title as the Hebrew "Messiah". It is a title, not a surname.
+Son of Man	Son of Man	NT		The name Jesus most often used for Himself. It echoes Daniel 7:13, where "one like a son of man" is given everlasting rule.
+Alpha and Omega	Alpha and (?:the )?Omega			The first and last letters of the Greek alphabet: the beginning and the end.
+apostle	apostles?			"One who is sent": the twelve whom Jesus chose and sent out, and others, such as Paul, sent with His authority.
+overseer	overseers?	NT		A leader who watches over a local church. The Greek word, episkopos, is the origin of "bishop".
+deacon	deacons?			"Servant": a church officer who looks after practical needs.
+Gentiles	Gentiles?			People who are not Jews. The same word also means "the nations".
+Hellenists	Hellenists?			Greek-speaking Jews.
+Samaritans	Samaritans?			The people of Samaria, between Judea and Galilee. They worshipped on Mount Gerizim and kept only the books of Moses, and Jews and Samaritans avoided each other.
+Pharisees	Pharisees?			A Jewish movement devoted to keeping the law of Moses, and the traditions built around it, in every detail of daily life.
+Sadducees	Sadducees?			The party of the leading priestly families. They accepted only the written law and denied the resurrection.
+scribes	scribes?	NT		Experts in the law of Moses, who copied, taught and interpreted it.
+the council	the (?:whole )?council	MAT,MAR,LUK,JOH,ACT		The Sanhedrin: the Jewish high court in Jerusalem, made up of chief priests, elders and scribes and led by the high priest.
+synagogue	synagogues?			The local Jewish meeting house for prayer and the reading of Scripture.
+tax collectors	tax collectors?			Jews who collected taxes and tolls for the Roman rulers. They were despised as collaborators and were often dishonest.
+Zealot	Zealot			A member of a movement that wanted to drive the Romans out by force.
+Herodians	Herodians			Supporters of the family of Herod, the rulers Rome had appointed.
+Epicureans	Epicureans?			Followers of the philosopher Epicurus, who taught that the gods take no interest in the world and that a calm, pleasant life is the goal.
+Stoics	Stoics?			Followers of the philosopher Zeno, who taught self-control and a life ruled by reason.
+Nicolaitans	Nicolaitans			A group in the early churches, otherwise unknown, whose teaching seems to have allowed compromise with idol worship.
+the Way	the Way	ACT		An early name for the Christian faith and those who followed it.
+centurion	centurions?			A Roman officer in command of about a hundred soldiers.
+tetrarch	tetrarch			The ruler of part of a province under Rome, ranking below a king.
+proconsul	proconsuls?			The governor of a Roman province.
+ethnarch	ethnarch			The ruler of a people, ranking below a king.
+legion	legions?			A Roman army unit of about five thousand soldiers.
+satrap	satraps?			The governor of a province of the Persian empire.
+eunuch	eunuchs?			A castrated man serving at a royal court, often as a high official. Sometimes the word simply means a court official.
+concubine	concubines?			A wife of lower rank, often a slave, whose children had fewer rights.
+cupbearer	cupbearers?			A trusted court official who served the king's wine and tasted it first.
+armor-bearer	armor-bearers?			A warrior's attendant, who carried his shield and weapons.
+Levite	Levites?			A member of the tribe of Levi, set apart to assist the priests and care for the sanctuary.
+Nazirite	Nazirites?			Someone under a special vow to God: no wine, no cutting of the hair, and no contact with the dead (Numbers 6).
+choirmaster	choirmaster			The leader of the temple singers, named in the headings of many psalms.
+gatekeepers	gatekeepers?			Levites who guarded the gates and storerooms of the temple.
+sojourner	sojourners?|resident aliens?|resident foreigners?			A foreigner living among the people of Israel, with some rights but no land of his own.
+avenger of blood	avengers? of blood			The nearest male relative of someone who had been killed, whose duty was to put the killer to death.
+city of refuge	cit(?:y|ies) of refuge			One of six towns where someone who had killed by accident was safe from the avenger of blood until his case was heard.
+redeemer	kinsman-redeemers?|redeemers?	LEV,RUT		A close relative with the duty to buy back family land, to free a relative from slavery, or to marry a childless widow.
+duty of a husband's brother	duty of a (?:husband's brother|brother-in-law)			When a man died childless, his brother was to marry the widow and raise a son to carry on the dead man's name.
+birthright	birthright			The firstborn son's right to a double share of the inheritance and to lead the family.
+bride-price	bride-price			A payment made by the groom or his family to the bride's father.
+bloodguilt	bloodguilt			The guilt of having shed innocent blood, which called for punishment.
+covenant	covenants?			A solemn, binding agreement sealed with an oath; above all, the bond God makes with His people.
+circumcision	circumcis(?:e|ed|es|ing|ion)|uncircumcised|uncircumcision			The cutting away of the foreskin, done to boys on the eighth day as the sign of God's covenant with Abraham.
+anoint	anoint(?:s|ed|ing)?			To pour oil on someone's head, setting him apart as king, priest or prophet.
+unclean	unclean(?:ness)?(?! spirit)	OT		Not fit to take part in worship: a state caused by certain foods, diseases, bodily discharges or contact with the dead. It is not the same as sinful.
+skin disease	skin diseases?			Hebrew tsara'at: a range of skin conditions that made a person unclean. Traditionally translated "leprosy", though it is not the disease now called by that name.
+leper	lepers?|leprosy|leprous			In the Bible, someone with any of several skin diseases that made a person unclean and an outcast. Not only the disease called leprosy today.
+devoted to destruction	devot(?:e|ed|es|ing) (?:\w+ ){0,4}?to destruction|devoted things?			Hebrew herem: given over to God so completely that it could not be kept or bought back. It was destroyed, or handed to the sanctuary.
+cast lots	cast(?:ing)? lots|by lot|lots? (?:was|were) cast			A way of deciding by chance, like drawing straws, which was trusted to show God's choice.
+tabernacle	tabernacle			The tent sanctuary that Israel carried through the wilderness: God's dwelling among the people before the temple was built.
+tent of meeting	tent of meeting			The tabernacle: the tent where God met with Moses and the priests.
+ark of the covenant	ark of (?:the )?(?:testimony|covenant)			A gold-covered wooden chest holding the stone tablets of the law. It was the holiest object in the sanctuary and stood for God's throne.
+the testimony	(?<=the )testimony	EXO,LEV,NUM		The two stone tablets of the Ten Commandments, kept in the ark.
+atonement cover	atonement cover|mercy seat			The gold lid of the ark, where blood was sprinkled on the Day of Atonement. Traditionally "mercy seat".
+bread of the Presence	bread of the Presence|showbread			Twelve loaves set out before God on a table in the sanctuary and replaced every Sabbath.
+Most Holy Place	Most Holy Place|Holy of Holies			The inner room of the sanctuary, where the ark stood. Only the high priest entered it, once a year.
+Holy Place	Holy Place			The outer room of the sanctuary, with the lampstand, the table and the altar of incense.
+lampstand	lampstands?			A stand holding oil lamps. The one in the sanctuary had seven lamps (the menorah).
+ephod	ephod			A priestly garment worn over the robe, like an apron or vest. Sometimes an object used to ask God for guidance.
+breastpiece	breastpiece			A square pouch set with twelve gemstones, one for each tribe, worn on the high priest's chest.
+Urim and Thummim	Urim(?: and (?:the )?Thummim)?|Thummim			Objects kept in the high priest's breastpiece and used to learn God's decision, probably by lot.
+high places	high places?			Local hilltop shrines, used for the worship of Yahweh and of other gods. The law and the prophets condemned them.
+standing stone	standing stones?|sacred pillars?			An upright stone set up as a memorial, or as the sign of a god's presence.
+household gods	household gods			Small images of the family's gods (teraphim), kept in the home.
+burnt offering	burnt offerings?			A sacrifice burned whole on the altar, with nothing kept back to eat.
+grain offering	grain offerings?			An offering of flour, bread or roasted grain, with oil and frankincense.
+peace offering	(?:sacrifices? of )?peace offerings?			A sacrifice shared as a meal: part was burned, part went to the priest, and the rest was eaten by the worshipper's family.
+sin offering	sin offerings?			A sacrifice to cleanse a person or thing from sin or uncleanness.
+guilt offering	guilt offerings?			A sacrifice for a wrong that called for repayment, made together with the repayment.
+drink offering	drink offerings?			Wine poured out beside the altar with a sacrifice.
+wave offering	wave offerings?			A portion lifted and moved before the altar to present it to God. It then went to the priests.
+freewill offering	freewill offerings?			A gift given beyond what was required.
+food offering	food offerings?|fire offerings?			The part of a sacrifice that was burned on the altar. The Hebrew word may mean "offering by fire" or "gift".
+firstfruits	firstfruits			The first of the harvest, given to God as a sign that all of it belongs to Him.
+tithe	tithes?			A tenth of one's produce or income, given to God.
+Passover	Passover			The yearly spring feast that remembers Israel's rescue from Egypt, when death passed over the houses marked with a lamb's blood.
+Feast of Unleavened Bread	(?:Feast|Festival) of Unleavened Bread			The seven days after Passover, when no bread made with yeast is eaten.
+Feast of Weeks	(?:Feast|Festival) of Weeks			The wheat-harvest feast, seven weeks after Passover. The New Testament calls it Pentecost.
+Pentecost	Pentecost			"Fiftieth": the Feast of Weeks, fifty days after Passover.
+Feast of Booths	(?:Feast|Festival) of (?:Booths|Tabernacles)			The autumn harvest feast, when Israel lives for a week in shelters made of branches to remember the years in the wilderness.
+Day of Atonement	Day of Atonement			The yearly day of fasting when the high priest entered the Most Holy Place to make atonement for the whole nation.
+Feast of Dedication	Feast of (?:the )?Dedication|Festival of (?:the )?Dedication			Hanukkah: the winter feast that remembers the cleansing of the temple in 164 BC.
+Purim	Purim			The feast that remembers the rescue of the Jews in the days of Esther. It is named from pur, "the lot".
+day of Preparation	day of Preparation|Preparation			The day before the Sabbath (Friday), when food was made ready.
+Sabbath	[Ss]abbaths?			The seventh day of the week (Saturday): a day of rest, on which no work is done.
+Jubilee	[Jj]ubilee			Every fiftieth year, when land went back to the family that had owned it and Israelite slaves went free.
+new moon	new moons?			The first day of each month, kept as a feast day.
+Abib	Abib			The first month of the Hebrew year, in spring (March–April). It was later called Nisan.
+Nisan	Nisan			The first month of the Hebrew year (March–April).
+Ziv	Ziv			The second month of the Hebrew year (April–May).
+Sivan	Sivan			The third month of the Hebrew year (May–June).
+Elul	Elul			The sixth month of the Hebrew year (August–September).
+Ethanim	Ethanim			The seventh month of the Hebrew year (September–October).
+Bul	Bul			The eighth month of the Hebrew year (October–November).
+Chislev	Chislev			The ninth month of the Hebrew year (November–December).
+Tebeth	Tebeth			The tenth month of the Hebrew year (December–January).
+Shebat	Shebat			The eleventh month of the Hebrew year (January–February).
+Adar	Adar			The twelfth month of the Hebrew year (February–March).
+Selah	Selah			A word of uncertain meaning in the Psalms, probably a direction to the musicians or a pause.
+Maskil	Maskil			A kind of psalm. The word may mean a skilful song or a song that teaches.
+Miktam	Miktam			A kind of psalm. The meaning of the word is not known.
+Shiggaion	Shiggaion|Shigionoth			A musical term of uncertain meaning, perhaps a passionate song.
+musical terms in the Psalms	Higgaion|Sheminith|Gittith|Alamoth|Muth-labben|Mahalath(?: Leannoth)?|Jeduthun	PSA		A term from the headings of the Psalms, probably the name of a tune, an instrument or a group of singers. Its exact meaning is not known.
+shofar	shofars?|ram's horns?			A trumpet made from a ram's horn, blown as a signal and at feasts.
+lyre	lyres?			A small harp held in the arm.
+phylacteries	phylacteries			Small leather boxes holding verses of Scripture, strapped to the forehead and arm during prayer.
+sackcloth	sackcloth			Rough cloth of goat or camel hair, worn as a sign of mourning or repentance.
+signet	signet rings?|signets?			A ring or seal engraved with its owner's mark, pressed into clay or wax as a signature.
+threshing floor	threshing floors?			A hard, flat place where harvested grain was beaten or trampled to separate the kernels from the stalks.
+winnow	winnow(?:s|ed|ing)?(?: fork| shovel)?			To toss threshed grain into the wind, so that the chaff blows away and the grain falls.
+chaff	chaff			The husks and bits of straw separated from grain, light enough to blow away.
+glean	glean(?:s|ed|ing|ings)?			To gather the grain left behind by the harvesters. The law left it for the poor.
+cistern	cisterns?			A pit cut in rock to store rainwater.
+millstone	millstones?			One of a pair of heavy stones between which grain was ground into flour.
+winepress	winepress(?:es)?			A stone vat in which grapes were trodden to press out the juice.
+wineskin	wineskins?			A bag of goatskin for holding wine.
+siegeworks	siegeworks			Ramps, towers and walls built by an army to attack a walled city.
+manna	manna			The bread-like food God gave Israel in the wilderness. The name sounds like the Hebrew for "What is it?"
+hyssop	hyssop			A small bushy plant whose branches were used to sprinkle water or blood.
+myrrh	myrrh			A fragrant resin used in perfume, in anointing oil and in preparing bodies for burial.
+frankincense	frankincense			A fragrant resin burned as incense.
+nard	nard			A costly perfumed oil from a plant of the Himalayas.
+bdellium	bdellium(?: resin)?			A fragrant, pale yellow resin.
+lapis lazuli	lapis lazuli			A deep blue stone. Traditionally "sapphire".
+darnel	darnel			A weed that looks like wheat until the ears form. Traditionally "tares".
+terebinth	terebinths?			A large, spreading tree of the dry hills, often a landmark.
+tamarisk	tamarisk(?: tree)?			A small desert tree with feathery leaves.
+acacia	acacia(?: wood)?			A hard, long-lasting wood from a desert tree.
+gopher wood	gopher wood			An unknown kind of wood. The Hebrew word occurs only here.
+almsgiving	almsgiving|alms			Gifts of money or food to the poor.

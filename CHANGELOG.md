@@ -5,6 +5,13 @@ followed by Markdown. `scripts/pack.py` puts the entries into the pack, and Bibl
 ones a reader hasn't seen when the Claude Translation is updated. Add a new entry at the top, with the next number,
 before running `scripts/release.sh`.
 
+## 8 · 2026-12-02 · Unfamiliar words explained
+Short notes on about 200 words a first-time reader may not know: measures and money (omer, cubit, shekel, denarius),
+feasts and offerings, peoples and offices (Pharisees, centurion), places (Negev, Sheol) and objects (ephod, ark of the
+covenant). In Bible Reader 0.11.0 and later the word has a dotted underline where it first comes up; tap it to read
+the note. The notes are a reading aid, kept apart from the text, which is unchanged. Sizes and values are modern
+estimates.
+
 ## 7 · 2026-12-01 · This changelog
 
 - The Claude Translation now carries this list of changes. Bible Reader shows the new entries after each update, and
