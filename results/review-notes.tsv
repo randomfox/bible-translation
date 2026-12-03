@@ -57,3 +57,7 @@ VERSION-ECHO	EST 1:1	Esther reads as the English Standard Version does throughou
 VERSION-ECHO	JOB 1:1	Job 1-14 reads as the English Standard Version does almost word for word (1:21, 3:3-26, 5:7, 13:15, 14:1-2), including its versional readings at 6:14 and 9:19 (now corrected). Recognised from memory.
 VERSION-ECHO	JOB 15:1	Job 15-29 reads as the English Standard Version does almost word for word (16:2, 19:25-27, 23:10, 28:12-28), including its versional readings at 22:17 and 27:19 (now corrected). Recognised from memory.
 VERSION-ECHO	JOB 30:1	Job 30-41 reads as the English Standard Version does almost word for word (31:1, 38:1-11, 40:4, 41:1), including its Septuagint-based readings at 33:16 and 41:7 (now corrected). Recognised from memory.
+SOURCE	PSA 22:17	"They pierce My hands and My feet" (KJV 22:16) follows the Septuagint and a Dead Sea scroll; the Masoretic text reads "like a lion, my hands and my feet", which has no verb. Kept, as in most versions.
+VERSION-ECHO	PSA 1:1	Psalms 1-23 read as the English Standard Version does almost word for word (Psalms 1, 8, 19, 22), with "Yahweh" for "the LORD". Recognised from memory. Against the ESV they keep the Hebrew at 19:5 ("their line") and 23:6 ("I shall return").
+SOURCE	PSA 58:2	"You gods" reads the consonants as elim; the Masoretic vowels give elem, "in silence" (KJV 58:1). Kept, as in most modern versions.
+SOURCE	PSA 103:5	"as long as you live" reads the Hebrew word "your ornament" with different vowels; the word is uncertain and the versions differ ("your desire", "your mouth", "your years"). Kept.
