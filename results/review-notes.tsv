@@ -85,3 +85,4 @@ VERSION-ECHO	MAT 1:1	Matthew follows the ESV wording closely (for example the Be
 INCONSISTENT	MAT 24:45	The Greek doulos is "slave" in Matthew 8:9, 10:24–25, 18:23–33 and 20:27 but "servant" in 13:27–28, 21:34–36, 22:3–10, 24:45–50 and 25:14–30, with no difference in the Greek.
 VERSION-ECHO	MAR 1:1	Mark follows the ESV wording closely throughout, with a few changes.
 VERSION-ECHO	LUK 1:1	Luke follows the ESV wording closely throughout, with a few changes.
+VERSION-ECHO	JOH 1:1	John follows the ESV wording for the most part, with more departures than the other Gospels (1:3 "came into being", 1:14 "pitched His tent", 3:3 "born from above").
