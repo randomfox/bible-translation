@@ -14,12 +14,17 @@ Open items after the review against the source texts (December 2026). The accoun
       is 0.73 like the ESV on the same verses (`results/borrowed-wording.md`). The summaries, the notes, the
       red-letter table and the database follow the new text. Committed, not yet pushed or released.
       **Old Testament and Apocrypha: not started**; the owner's word was "New Testament only for now".
-      Still open for the New Testament: the second reading against the Greek is partial. On 2026-12-04 the 264
-      verses that agree least in content with both the BSB and the KJV were read against the Greek, and 60 more
-      drawn at random; none reversed the sense, 15 were freer than the Greek and were tightened, and the random
-      60 had no fault of meaning. The other 7,600 verses have had the machine checks only (numbers, names,
-      length, capitals, quotation marks, kept decisions); likeness to the NIV, NASB and other versions of
-      which there is no copy cannot be measured here.
+      **Second reading of the New Testament: done on 2026-12-04.** Every verse was read against the Greek, in
+      two rounds. First the 264 verses that agree least in content with both the BSB and the KJV, and 60 drawn at
+      random: none reversed the sense, 15 were freer than the Greek and were tightened. Then the whole of the
+      rest, Matthew to Revelation in order: 67 more verses were corrected (`results/review-corrections.tsv`).
+      None reversed the sense. They were small things: a clause the Greek has and the English had dropped
+      (Acts 13:27), a reading that followed another edition where no decision recorded it (Acts 28:13;
+      Romans 10:5), phrases freer than the Greek (Acts 9:21; Romans 9:3; 1 Peter 1:20), a few that leaned on
+      a familiar English wording (Romans 8:19, 12:2; Ephesians 6:12; Hebrews 11:1), and punctuation at verse
+      ends. Where the reading met a recorded text decision, the decision was kept (Acts 7:46;
+      1 Corinthians 13:3; John 20:31). Still not possible here: a reading by a person or an independent model,
+      and measuring likeness to the NIV, NASB and other versions of which there is no copy.
 
 - [ ] **Borrowed wording: decide what to do.** Measured on 2026-12-04 (`results/borrowed-wording.md`): in a
       sample of a tenth of the Bible, 74% of New Testament verses and 35% of Old Testament verses have the same

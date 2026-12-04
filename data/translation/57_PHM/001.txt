@@ -1,4 +1,4 @@
-1:1	Paul, a prisoner of Christ Jesus, and Timothy our brother, to Philemon, our dear friend and coworker,
+1:1	Paul, a prisoner of Christ Jesus, and Timothy our brother, to Philemon, our dear friend and co-worker,
 1:2	to Apphia our sister, to Archippus who soldiers alongside us, and to the church that meets in your house:
 1:3	Grace to you and peace from God our Father and the Lord Jesus Christ.
 1:4	I am always thanking my God as I mention you in my prayers,
@@ -21,5 +21,5 @@
 1:21	I write to you sure of your obedience, knowing that you will do even more than I ask.
 1:22	And one thing more: get a guest room ready for me, for I hope that through your prayers I will be given back to you.
 1:23	Epaphras, my fellow prisoner in Christ Jesus, greets you,
-1:24	as do Mark, Aristarchus, Demas, and Luke, who work alongside me.
+1:24	as do Mark, Aristarchus, Demas, and Luke, my co-workers.
 1:25	The grace of the Lord Jesus Christ be with your spirit.

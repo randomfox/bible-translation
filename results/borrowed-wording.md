@@ -37,7 +37,10 @@ On the same sampled chapters (1,044 verses):
   and every translation converges there. The BSB is 0.81 and 0.76 like the ESV in the same chapters.
 - What was kept: every textual decision, correction and note from the review; the readings the comparisons
   describe; numbers, names, brackets and capital pronouns, each checked by machine against the old text.
-- What it has not had: a second reading against the Greek by a person or an independent model.
+- A second reading: every verse was then read against the Greek by the same model (2026-12-04), and 82 verses
+  were corrected in all (15 in a first round on the weakest verses, 67 in the full reading); none had reversed
+  the sense. The figures above did not move.
+- What it has not had: a reading against the Greek by a person or an independent model.
 - Not measurable here: likeness to the NIV, NASB, NRSV (outside the sample) and other versions of which there is
   no copy.
 

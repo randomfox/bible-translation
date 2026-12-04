@@ -140,7 +140,7 @@ MAT 9:22	26	49	"Take heart, daughter,"
 MAT 9:22	59	90	"your faith has made you well."
 MAT 9:24	9	59	"Leave, for the girl has not died; she is asleep."
 MAT 9:28	75	118	"Do you believe that I am able to do this?"
-MAT 9:29	37	85	"Let it be done for you as your faith deserves."
+MAT 9:29	37	86	"Let it be done for you according to your faith."
 MAT 9:30	55	83	"See that no one finds out."
 MAT 9:37	31	78	"The harvest is great, but the workers are few.
 MAT 9:38	0	69	So ask the Lord of the harvest to send workers out into His harvest."
@@ -270,7 +270,7 @@ MAT 13:30	0	180	Let both grow together until the harvest. At harvest time I will
 MAT 13:31	36	121	"The kingdom of heaven is like a mustard seed that a man took and sowed in his field.
 MAT 13:32	0	171	It is the smallest of all seeds, yet when it has grown it is larger than the garden plants and becomes a tree, so that the birds of the sky come and nest in its branches."
 MAT 13:33	30	155	"The kingdom of heaven is like yeast that a woman took and worked into three measures of flour until all of it was leavened."
-MAT 13:37	12	58	"The sower of the good seed is the Son of Man;
+MAT 13:37	12	58	"The sower of the good seed is the Son of Man.
 MAT 13:38	0	118	The field is the world. The good seed stands for the sons of the kingdom, and the darnel for the sons of the evil one.
 MAT 13:39	0	99	The enemy who sowed it is the devil. The harvest is the end of the age, and the reapers are angels.
 MAT 13:40	0	95	So just as the darnel is collected and burned in the fire, so it will be at the end of the age.
@@ -511,7 +511,7 @@ MAT 23:31	0	108	In saying so you bear witness against yourselves that you are th
 MAT 23:32	0	49	Go on, then, fill up the measure of your fathers!
 MAT 23:33	0	84	You snakes, you offspring of vipers! How will you escape being condemned to Gehenna?
 MAT 23:34	0	172	This is why I am sending you prophets, wise men, and scribes. Some of them you will kill and crucify, and some you will flog in your synagogues and hound from town to town,
-MAT 23:35	0	210	And so all the righteous blood poured out on the earth will come upon you, from the blood of Abel the righteous to the blood of Zechariah son of Barachiah, whom you murdered between the sanctuary and the altar.
+MAT 23:35	0	210	and so all the righteous blood poured out on the earth will come upon you, from the blood of Abel the righteous to the blood of Zechariah son of Barachiah, whom you murdered between the sanctuary and the altar.
 MAT 23:36	0	61	Truly I tell you, all of this will come upon this generation.
 MAT 23:37	0	210	Jerusalem, Jerusalem, you who kill the prophets and stone those sent to you! How often I have wanted to gather your children together, the way a hen gathers her chicks under her wings, and you were not willing!
 MAT 23:38	0	40	See, your house is left to you deserted.
@@ -1299,7 +1299,7 @@ LUK 14:33	0	91	In the same way, then, none of you who does not give up all that 
 LUK 14:34	0	78	Salt is good; but if even salt loses its taste, with what will it be seasoned?
 LUK 14:35	0	114	It is fit neither for the soil nor for the manure heap; it is thrown out. Whoever has ears to hear, let him hear."
 LUK 15:4	0	159	"Which of you, if he has a hundred sheep and loses one of them, does not leave the ninety-nine in the open country and go after the lost one until he finds it?
-LUK 15:5	0	55	Once he finds it, he joyfully puts it on his shoulders,
+LUK 15:5	0	55	Once he finds it, he joyfully puts it on his shoulders.
 LUK 15:6	0	131	When he gets home he calls his friends and neighbors together and says, 'Rejoice with me, for I have found my sheep that was lost.'
 LUK 15:7	0	159	I tell you, in the same way there will be more joy in heaven over one sinner who repents than over ninety-nine righteous people who have no need of repentance.
 LUK 15:8	0	134	Or what woman, if she has ten drachmas and loses one, does not light a lamp, sweep the house, and search carefully until she finds it?
@@ -1396,7 +1396,7 @@ LUK 18:6	19	57	"Listen to what the unjust judge says.
 LUK 18:7	0	120	Will not God, then, bring about justice for His chosen ones who cry out to Him day and night? Will He keep them waiting?
 LUK 18:8	0	122	I tell you, He will bring about justice for them quickly. Yet when the Son of Man comes, will He find faith on the earth?"
 LUK 18:10	0	85	"Two men went up to the temple to pray, one a Pharisee and the other a tax collector.
-LUK 18:11	0	161	The Pharisee stood and prayed about himself, 'God, I thank You that I am not like other people—swindlers, wrongdoers, adulterers—or even like this tax collector.
+LUK 18:11	0	158	The Pharisee stood and prayed to himself, 'God, I thank You that I am not like other people—swindlers, wrongdoers, adulterers—or even like this tax collector.
 LUK 18:12	0	58	Twice a week I fast, and I give tithes of all that I get.'
 LUK 18:13	0	159	But the tax collector, standing far off, would not even raise his eyes to heaven, but kept beating his breast and saying, 'God, be merciful to me, the sinner!'
 LUK 18:14	0	180	I tell you, this man went down to his house justified, and not the other. For everyone who raises himself up will be brought low, but whoever brings himself low will be raised up."
@@ -1558,13 +1558,13 @@ LUK 24:38	42	81	"Why are doubts arising in your hearts?
 LUK 24:39	0	116	See My hands and My feet—it is I Myself! Handle Me and see; a spirit has no flesh and bones, as you can see I have."
 LUK 24:41	81	116	"Do you have anything here to eat?"
 LUK 24:44	17	171	"This is what I told you while I was still with you: all that is written about Me in the Law of Moses and in the Prophets and Psalms had to be fulfilled."
-LUK 24:46	18	111	"This is what is written: the Christ is to suffer and to rise from the dead on the third day,
+LUK 24:46	14	107	"This is what is written: the Christ is to suffer and to rise from the dead on the third day,
 LUK 24:47	0	120	and repentance for the forgiveness of sins is to be proclaimed in His name to all the nations, beginning from Jerusalem.
 LUK 24:48	0	34	You are witnesses of these things.
 LUK 24:49	0	119	And I am sending upon you what My Father promised. But stay in the city until you are clothed with power from on high."
 JOH 1:38	50	77	"What are you looking for?"
 JOH 1:39	0	25	"Come, and you will see,"
-JOH 1:42	54	112	"You are Simon the son of John; you will be called Cephas"
+JOH 1:42	53	111	"You are Simon the son of John; you will be called Cephas"
 JOH 1:43	82	94	"Follow Me."
 JOH 1:47	54	113	"Here is a real Israelite, in whom there is nothing false!"
 JOH 1:48	55	128	"Before Philip called you, while you were under the fig tree, I saw you."
@@ -1644,7 +1644,7 @@ JOH 5:34	0	84	Not that I accept testimony from a human being; I say this so that
 JOH 5:35	0	103	John was the lamp that burned and gave light, and for a while you were willing to rejoice in his light.
 JOH 5:36	0	168	But the testimony I have is greater than John's. The works the Father has given Me to complete, the very works I am doing, testify about Me that the Father has sent Me.
 JOH 5:37	0	107	And the Father Who sent Me has Himself testified about Me. You have never heard His voice or seen His form,
-JOH 5:38	0	88	and you do not have His word abiding in you, because you do not believe the One He sent.
+JOH 5:38	0	90	and you do not have His word remaining in you, because you do not believe the One He sent.
 JOH 5:39	0	126	You search the Scriptures, supposing that in them you have eternal life; yet they are the very writings that testify about Me.
 JOH 5:40	0	51	Yet you are not willing to come to Me to have life.
 JOH 5:41	0	34	I do not accept glory from people.
@@ -1739,7 +1739,7 @@ JOH 8:35	0	72	The slave does not stay in the household forever; the son stays fo
 JOH 8:36	0	53	If, then, the Son frees you, you will really be free.
 JOH 8:37	0	104	I know you are Abraham's offspring. Yet you are trying to kill Me, because My word finds no room in you.
 JOH 8:38	0	97	I speak of what I have seen with the Father; you, then, do what you have heard from your father."
-JOH 8:39	60	116	"If you are Abraham's children, do the works of Abraham.
+JOH 8:39	60	132	"If you are Abraham's children, you would be doing the works of Abraham.
 JOH 8:40	0	123	As it is, you are trying to kill Me, a man who has told you the truth that I heard from God. Abraham did nothing like that.
 JOH 8:41	0	44	You are doing the works of your own father."
 JOH 8:42	20	140	"If God were your Father, you would love Me, for I came from God and now am here. I have not come on My own; He sent Me.
@@ -1786,7 +1786,7 @@ JOH 10:17	0	81	This is why the Father loves Me: I lay down My life in order to t
 JOH 10:18	0	164	No one takes it from Me; I lay it down of My own accord. I have authority to lay it down and authority to take it up again. This command I received from My Father."
 JOH 10:25	21	114	"I did tell you, and you do not believe. The works I do in My Father's name testify about Me,
 JOH 10:26	0	56	but you do not believe, because you are not of My sheep.
-JOH 10:27	0	61	My sheep listen to My voice; I know them, and they follow Me.
+JOH 10:27	0	61	My sheep listen to My voice; I know them, and they follow Me,
 JOH 10:28	0	96	and I give them eternal life. They will never be lost, and nobody will snatch them from My hand.
 JOH 10:29	0	108	What My Father has given Me is greater than all, and from the Father's hand no one can snatch anything away.
 JOH 10:30	0	26	I and the Father are one."
@@ -1827,7 +1827,7 @@ JOH 12:31	0	82	Now is the judgment of this world; now the ruler of this world wi
 JOH 12:32	0	78	As for Me, when I am lifted up from the earth I will draw everyone to Myself."
 JOH 12:35	20	200	"The light is among you for a little while longer. Walk while you have the light, so that darkness does not overtake you. Whoever walks in the dark does not know where he is going.
 JOH 12:36	0	86	While you have the light, believe in the light, so that you may become sons of light."
-JOH 12:44	17	87	"Whoever believes in Me believes not in Me but in the One Who sent Me,
+JOH 12:44	17	87	"Whoever believes in Me believes not in Me but in the One Who sent Me.
 JOH 12:45	0	62	And the one who looks at Me is looking at the One Who sent Me.
 JOH 12:46	0	95	I have come into the world as light, so that no one who believes in Me should stay in darkness.
 JOH 12:47	0	130	If someone hears My words and does not keep them, it is not I who judge him; for I did not come to judge the world but to save it.
@@ -2002,8 +2002,8 @@ JOH 21:5	25	64	"Children, you have no fish, have you?"
 JOH 21:6	9	82	"Throw the net out on the right side of the boat and you will find some."
 JOH 21:10	17	62	"Bring some of the fish you caught just now."
 JOH 21:12	20	42	"Come, eat breakfast."
-JOH 21:15	57	113	"Simon, son of John, do you love Me more than these do?"
-JOH 21:15	166	182	"Feed My lambs,"
+JOH 21:15	57	110	"Simon, son of John, do you love Me more than these?"
+JOH 21:15	163	179	"Feed My lambs,"
 JOH 21:16	35	72	"Simon, son of John, do you love Me?"
 JOH 21:16	125	145	"Shepherd My sheep,"
 JOH 21:17	27	64	"Simon, son of John, do you love Me?"

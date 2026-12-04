@@ -34,7 +34,7 @@ Only the BSB leaves out ROM 16:24, 1ES 1:1, 1ES 1:2, 1ES 1:3, 1ES 1:4, 1ES 1:5, 
 
 Every verse of the 66 books was read in both texts, under the same rules and severities as the KJV comparison. A difference is recorded where the two follow a different source text (TEXT, including the passages this translation brackets as doubtful), read the same words differently (INTERP), take a word in another sense (LEXICAL), say something different (MEANING), or differ in a name (NAME). Wording, word order, "Yahweh" against "the LORD" and the BSB's standing terms are not. Each book's summary in `data/compare_bsb/` says what recurs and what was left out. Many of the differences are places where the BSB keeps the KJV's reading against this translation.
 
-405 differences in 55 of the 66 books: INTERP 166, TEXT 122, LEXICAL 73, NAME 23, MEANING 21; 5 at severity 3, 47 at severity 2, 353 at severity 1. Severity as in the KJV comparison: 1, a nuance, where a careful reader gets the gist from either; 2, notable, where the clause means something noticeably different; 3, major, where the meaning is substantially different or the passage is of historic doctrinal weight. Most are in Genesis (40), Psalms (26), Exodus (24), Deuteronomy (18), 1 Samuel (16), 2 Samuel (16).
+404 differences in 55 of the 66 books: INTERP 165, TEXT 122, LEXICAL 73, NAME 23, MEANING 21; 5 at severity 3, 47 at severity 2, 352 at severity 1. Severity as in the KJV comparison: 1, a nuance, where a careful reader gets the gist from either; 2, notable, where the clause means something noticeably different; 3, major, where the meaning is substantially different or the passage is of historic doctrinal weight. Most are in Genesis (40), Psalms (26), Exodus (24), Deuteronomy (18), 1 Samuel (16), 2 Samuel (16).
 
 The differences at severity 2 and 3:
 
@@ -118,7 +118,7 @@ How often each term appears in each text.
 | behold | 0 | 326 | 1,434 |
 | truly / verily | 153 | 138 | 191 |
 | thee / thou / thy / thine | 0 | 0 | 17,221 |
-| He / Him / His mid-sentence | 6,590 | 5,442 | 104 |
+| He / Him / His mid-sentence | 6,589 | 5,442 | 104 |
 
 ## The 12 major KJV differences
 
@@ -195,24 +195,24 @@ Wording scores.
 | 1 Corinthians | 437 | 0.696 | 0.487 | 0.523 |
 | 2 Corinthians | 257 | 0.658 | 0.433 | 0.484 |
 | Galatians | 149 | 0.707 | 0.502 | 0.544 |
-| Ephesians | 155 | 0.717 | 0.533 | 0.581 |
-| Philippians | 104 | 0.675 | 0.480 | 0.545 |
-| Colossians | 95 | 0.704 | 0.502 | 0.542 |
+| Ephesians | 155 | 0.718 | 0.534 | 0.581 |
+| Philippians | 104 | 0.675 | 0.479 | 0.545 |
+| Colossians | 95 | 0.706 | 0.502 | 0.542 |
 | 1 Thessalonians | 89 | 0.697 | 0.494 | 0.530 |
 | 2 Thessalonians | 47 | 0.679 | 0.535 | 0.561 |
-| 1 Timothy | 113 | 0.701 | 0.467 | 0.498 |
+| 1 Timothy | 113 | 0.702 | 0.467 | 0.498 |
 | 2 Timothy | 83 | 0.673 | 0.480 | 0.535 |
 | Titus | 46 | 0.656 | 0.461 | 0.485 |
-| Philemon | 25 | 0.736 | 0.464 | 0.490 |
-| Hebrews | 303 | 0.734 | 0.500 | 0.517 |
-| James | 108 | 0.707 | 0.485 | 0.496 |
-| 1 Peter | 105 | 0.717 | 0.484 | 0.502 |
+| Philemon | 25 | 0.746 | 0.469 | 0.490 |
+| Hebrews | 303 | 0.733 | 0.500 | 0.517 |
+| James | 108 | 0.707 | 0.486 | 0.496 |
+| 1 Peter | 105 | 0.719 | 0.485 | 0.502 |
 | 2 Peter | 61 | 0.692 | 0.499 | 0.493 |
 | 1 John | 105 | 0.797 | 0.618 | 0.647 |
 | 2 John | 13 | 0.661 | 0.477 | 0.564 |
 | 3 John | 14 | 0.596 | 0.437 | 0.490 |
 | Jude | 25 | 0.710 | 0.497 | 0.487 |
-| Revelation | 404 | 0.734 | 0.559 | 0.589 |
+| Revelation | 404 | 0.734 | 0.560 | 0.589 |
 
 ## Least alike
 
@@ -248,9 +248,6 @@ The 20 verses where the CT and the BSB share the least content, leaving out vers
 - **1CO 10:23** (content 0.00)
   - CT: "All things are lawful," but not all things are helpful. "All things are lawful," but not all things build up.
   - BSB: “Everything is permissible,” but not everything is beneficial. “Everything is permissible,” but not everything is edifying.
-- **1CO 13:5** (content 0.00)
-  - CT: It does not behave improperly or insist on its own way; it is not irritable or resentful.
-  - BSB: It is not rude, it is not self-seeking, it is not easily angered, it keeps no account of wrongs.
 - **1CO 13:9** (content 0.00)
   - CT: For our knowledge is partial and our prophesying is partial,
   - BSB: For we know in part and we prophesy in part,
@@ -278,5 +275,8 @@ The 20 verses where the CT and the BSB share the least content, leaving out vers
 - **1CO 6:12** (content 0.11)
   - CT: "All things are lawful for me," but not all things are helpful. "All things are lawful for me," but I will not let anything make itself my master.
   - BSB: “Everything is permissible for me,” but not everything is beneficial. “Everything is permissible for me,” but I will not be mastered by anything.
+- **PSA 39:2** (content 0.11)
+  - CT: I was mute and silent; I held my peace to no avail, and my distress grew worse.
+  - BSB: I was speechless and still; I remained silent, even from speaking good, and my sorrow was stirred.
 
 The BSB text is from eBible.org's edition, which has no footnotes or brackets.

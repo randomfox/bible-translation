@@ -21,7 +21,7 @@
 2. **2:16 (sev 2).** KJV "he took not on him the nature of angels". The italic words are supplied by the translators. The Greek says Christ "takes hold of", that is, helps, Abraham's offspring, not angels. The KJV turns a statement about whom Christ rescues into one about the incarnation.
 3. **10:23.** KJV "the profession of our faith". The Greek in every edition reads "hope". This is a plain mistranslation.
 4. **6:6.** KJV "If they shall fall away". The Greek states that they have fallen away; it is not a hypothesis. The KJV softens one of the NT's sternest warnings.
-5. **11:1.** KJV "substance … evidence". This is defensible but now abstract; "assurance … conviction" is more natural.
+5. **11:1.** KJV "substance … evidence". This is defensible but now abstract; "assurance … proof" is more natural.
 6. **12:2.** KJV "author and finisher of our faith". The "our" is supplied in italics.
 7. **9:11.** KJV "good things to come". The early text reads "that have come".
 
