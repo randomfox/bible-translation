@@ -1,47 +1,47 @@
-20:1	One day, as Jesus was teaching the people in the temple and preaching the gospel, the chief priests and the scribes with the elders came up
-20:2	and said to Him, "Tell us by what authority You do these things, or who it is that gave You this authority."
-20:3	He answered them, "I also will ask you a question. Now tell Me,
-20:4	was the baptism of John from heaven or from man?"
-20:5	They discussed it with one another: "If we say, 'From heaven,' He will say, 'Why did you not believe him?'
-20:6	But if we say, 'From man,' all the people will stone us to death, for they are convinced that John was a prophet."
-20:7	So they answered that they did not know where it came from.
-20:8	Jesus said to them, "Neither will I tell you by what authority I do these things."
-20:9	He began to tell the people this parable: "A man planted a vineyard and let it out to tenants and went into another country for a long while.
-20:10	When the time came, he sent a servant to the tenants, so that they would give him some of the fruit of the vineyard. But the tenants beat him and sent him away empty-handed.
-20:11	He sent another servant. But they also beat and treated him shamefully, and sent him away empty-handed.
-20:12	He sent yet a third. This one also they wounded and cast out.
+20:1	One day, as He was teaching the people in the temple and proclaiming the good news, the chief priests and the scribes came up with the elders
+20:2	and said to Him, "Tell us by what authority You are doing these things, or who it is that gave You this authority."
+20:3	He answered them, "I too will ask you a question. Tell Me:
+20:4	John's baptism, was it from heaven, or from men?"
+20:5	They reasoned it out among themselves: "If we say, 'From heaven,' He will ask, 'Why did you not believe him?'
+20:6	But if we say, 'From men,' all the people will stone us, for they are convinced that John was a prophet."
+20:7	So they answered that they did not know where it was from.
+20:8	Jesus said to them, "Neither am I telling you by what authority I do these things."
+20:9	Then He began to tell the people this parable: "A man planted a vineyard, leased it to tenant farmers, and went abroad for a long time.
+20:10	At harvest time he sent a slave to the tenants so that they would give him some of the fruit of the vineyard. But the tenants beat him and sent him away with nothing.
+20:11	He went on to send another slave, and that one too they beat and treated shamefully and sent away with nothing.
+20:12	He went on to send a third, and this one they wounded and threw out.
 20:13	Then the owner of the vineyard said, 'What shall I do? I will send my beloved son; perhaps they will respect him.'
-20:14	But when the tenants saw him, they said to one another, 'This is the heir. Let us kill him, so that the inheritance may be ours.'
-20:15	They threw him out of the vineyard and killed him. What then will the owner of the vineyard do to them?
-20:16	He will come and destroy those tenants and give the vineyard to others." When they heard this, they said, "Surely not!"
-20:17	But He looked directly at them and said, "What then is this that is written: 'The stone that the builders rejected has become the cornerstone'?
-20:18	Everyone who falls on that stone will be broken to pieces, and when it falls on anyone, it will crush him."
-20:19	The scribes and the chief priests sought to lay hands on Him at that very hour, for they perceived that He had told this parable against them, but they feared the people.
-20:20	So they watched Him and sent spies, who pretended to be sincere, that they might catch Him in something He said, so as to deliver Him up to the authority and jurisdiction of the governor.
-20:21	So they asked Him, "Teacher, we know that You speak and teach rightly, and show no partiality, but truly teach the way of God.
-20:22	Is it lawful for us to give tribute to Caesar, or not?"
-20:23	But He perceived their craftiness, and said to them,
-20:24	"Show Me a denarius. Whose likeness and inscription does it have?" They said, "Caesar's."
-20:25	He said to them, "Then render to Caesar the things that are Caesar's, and to God the things that are God's."
-20:26	They were not able in the presence of the people to catch Him in what He said, but marveling at His answer they became silent.
-20:27	There came to Him some Sadducees, those who deny that there is a resurrection,
-20:28	and they asked Him a question: "Teacher, Moses wrote for us that if a man's brother dies, having a wife but no children, the man must take the widow and raise up offspring for his brother.
-20:29	Now there were seven brothers. The first took a wife, and died without children.
-20:30	The second
-20:31	and the third took her, and likewise all seven left no children and died.
-20:32	Afterward the woman also died.
-20:33	In the resurrection, therefore, whose wife will the woman be? For the seven had her as wife."
+20:14	But when the tenants saw him they reasoned with one another, 'This is the heir. Let us kill him, so that the inheritance may be ours.'
+20:15	So they threw him out of the vineyard and killed him. What, then, will the owner of the vineyard do to them?
+20:16	He will come and destroy those tenants and give the vineyard to others." When the people heard this they said, "May it never be!"
+20:17	But He looked straight at them and said, "Then what does this Scripture mean: 'The stone the builders rejected has become the cornerstone'?
+20:18	Everyone who falls on that stone will be shattered, and anyone it falls on it will crush."
+20:19	The scribes and the chief priests wanted to lay hands on Him that very hour, because they knew He had told this parable against them, but they were afraid of the people.
+20:20	So they watched Him closely and sent spies who pretended to be honest men, in order to catch Him in something He said and so hand Him over to the rule and authority of the governor.
+20:21	They put a question to Him: "Teacher, we know that You speak and teach rightly and show no partiality, but truly teach the way of God.
+20:22	Is it permitted for us to pay tribute to Caesar or not?"
+20:23	But He saw through their trickery and said to them,
+20:24	"Show Me a denarius. Whose image and inscription does it bear?" "Caesar's," they answered.
+20:25	He said to them, "Then give back to Caesar what is Caesar's, and to God what is God's."
+20:26	They were unable to catch Him in what He said in front of the people, and, amazed at His answer, they fell silent.
+20:27	Some of the Sadducees, who deny that there is a resurrection, came to Him with a question.
+20:28	"Teacher," they said, "Moses wrote for us that if a man's brother dies leaving a wife but no children, the man is to take the widow and raise up offspring for his brother.
+20:29	Now there were seven brothers. The first took a wife and died childless.
+20:30	Then the second
+20:31	and the third took her, and in the same way all seven died and left no children.
+20:32	Finally the woman died as well.
+20:33	In the resurrection, then, whose wife will the woman be? For all seven had her as wife."
 20:34	Jesus said to them, "The sons of this age marry and are given in marriage,
-20:35	but those who are considered worthy to attain to that age and to the resurrection from the dead neither marry nor are given in marriage,
-20:36	for they cannot die anymore, because they are equal to angels and are sons of God, being sons of the resurrection.
-20:37	But that the dead are raised, even Moses showed, in the passage about the bush, where he calls the Lord the God of Abraham and the God of Isaac and the God of Jacob.
-20:38	Now He is not God of the dead, but of the living, for all live to Him."
-20:39	Then some of the scribes answered, "Teacher, You have spoken well."
-20:40	For they no longer dared to ask Him any question.
-20:41	But He said to them, "How can they say that the Christ is David's son?
-20:42	For David himself says in the Book of Psalms, 'The Lord said to my Lord, Sit at My right hand,
-20:43	until I make Your enemies Your footstool.'
-20:44	David thus calls Him Lord, so how is He his son?"
-20:45	In the hearing of all the people He said to His disciples,
-20:46	"Beware of the scribes, who like to walk around in long robes, and love greetings in the marketplaces and the best seats in the synagogues and the places of honor at feasts,
-20:47	who devour widows' houses and for a pretense make long prayers. They will receive the greater condemnation."
+20:35	but those who are counted worthy of a place in that age and in the resurrection from the dead neither marry nor are given in marriage.
+20:36	They cannot die any more, for they are like angels, and they are sons of God, being sons of the resurrection.
+20:37	That the dead are raised, even Moses showed in the passage about the bush, where he calls the Lord 'the God of Abraham, the God of Isaac, and the God of Jacob.'
+20:38	He is not the God of the dead but of the living, for to Him all are alive."
+20:39	Some of the scribes responded, "Teacher, You have spoken well."
+20:40	For they no longer dared to ask Him anything.
+20:41	Then He said to them, "How can they say that the Christ is David's son?
+20:42	For David himself says in the Book of Psalms, 'The Lord said to my Lord: Sit at My right hand
+20:43	until I make Your enemies a footstool for Your feet.'
+20:44	David, then, calls Him Lord; so how can He be his son?"
+20:45	In the hearing of all the people He said to the disciples,
+20:46	"Beware of the scribes, who like to walk about in long robes and love greetings in the marketplaces, the front seats in the synagogues, and the places of honor at banquets.
+20:47	They devour widows' houses and for show make long prayers. They will receive the greater condemnation."
