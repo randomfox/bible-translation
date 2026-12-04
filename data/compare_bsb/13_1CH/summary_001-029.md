@@ -12,6 +12,7 @@
 
 1. **12:19.** The Spirit "clothed" Amasai or "came upon" him.
 2. **13:6.** God "enthroned above the cherubim" or, with the KJV, "between" them.
+3. **11:20–21.** Abishai "chief of the thirty" (the Syriac, followed here) or "of the Three" (the Masoretic Text, BSB).
 
 ## Assessment
 

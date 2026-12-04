@@ -15,10 +15,9 @@
 ## Most important differences
 
 1. **13:1 (sev 2).** Saul's age and reign: the Hebrew lacks the age and gives "two years"; the BSB supplies "thirty" and "forty-two".
-2. **14:41.** Saul's prayer: "Give a perfect answer" (Hebrew) or the Septuagint's longer prayer naming Urim and Thummim (BSB).
-3. **6:19.** "Seventy men, fifty thousand men" (Hebrew) or seventy alone.
-4. **13:5.** Thirty thousand chariots (Hebrew) or three thousand.
-5. **12:11.** Bedan (Hebrew) or Barak.
+2. **13:5.** Thirty thousand chariots (Hebrew) or three thousand.
+3. **12:11.** Bedan (Hebrew) or Barak.
+4. **17:4 (sev 2).** Goliath's height: four cubits and a span (a Dead Sea Scroll, the Septuagint and Josephus, followed here) or six (the Masoretic Text, BSB).
 
 ## Assessment
 

@@ -5,6 +5,16 @@ followed by Markdown. `scripts/pack.py` puts the entries into the pack, and Bibl
 ones a reader hasn't seen when the Claude Translation is updated. Add a new entry at the top, with the next number,
 before running `scripts/release.sh`.
 
+## 12 · 2026-12-04 · More readings weighed; three checks by machine
+
+- The best-known disputed readings were weighed where the translation had simply followed its source. It now reads
+  with the older witnesses at 27 verses, among them Genesis 4:8 ("Let us go out to the field"), Deuteronomy 32:8
+  ("the sons of God"), 1 Samuel 17:4 (Goliath is four cubits and a span), Psalm 145:13 (the missing line), Isaiah
+  53:11 ("He shall see light"), Mark 1:1 ("the Son of God") and 1 Corinthians 13:3 ("that I may boast"). Each has
+  a note giving the witnesses.
+- Every verse's numbers, proper names and length were compared by machine with the KJV and the BSB. One slip was
+  found and mended: Jeremiah 52:34 had lost "of Babylon".
+
 ## 11 · 2026-12-04 · Readings chosen on the evidence
 
 - Where the ancient witnesses differ, each reading was judged again on its evidence instead of following one edition

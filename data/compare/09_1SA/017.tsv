@@ -1,4 +1,5 @@
 ref	category	severity	kjv	mine	note
+17:4	TEXT	2	six cubits and a span	four cubits and a span	MT gives six cubits and a span (about 2.9 metres). The Samuel scroll from Qumran (4QSam-a), the LXX and Josephus give four cubits and a span (about 2 metres), which I follow as the older reading. The KJV follows the MT.
 17:6	LEXICAL	1	a target of brass between his (Goliath's) shoulders	a bronze javelin slung between his (Goliath's) shoulders	Hebrew kidon is a javelin or curved sword (the War Scroll uses it of a sword); "target" (a small shield) is a guess, and the KJV itself renders kidon "spear" in v. 45 margin and "shield" in v. 45 text.
 17:20	LEXICAL	1	he (David) came to the trench	He (David) came to the encampment	Hebrew ma'gal (from 'agol, "round") means the circular camp or wagon ring, not a dug trench.
 17:29	INTERP	1	Is there not a cause?	Was it not just a word?	Hebrew halo' davar hu' most naturally means "it was only a word / I was only talking"; the KJV takes davar as "reason, cause", making David justify his intervention.

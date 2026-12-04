@@ -17,10 +17,9 @@
 1. **19:26–27 (sev 2).** "From my flesh I shall see God" (open: within the body or apart from it) or "in my flesh"; and "my eyes shall see, and not another" or "not as a stranger".
 2. **1:6 (sev 2).** "The Satan", the accuser of the heavenly court, or "Satan" as a proper name.
 3. **4:17 (sev 2).** "Can mortal man be in the right before God?" or "more righteous than God". "My eyes shall see, and not another" or "not as a stranger", in Job's confession of his Redeemer.
-4. **7:20.** "A burden to myself" (Hebrew, a scribal correction) or "a burden to you".
-5. **38:36.** "The ibis ... the rooster" or "the heart ... the mind".
-6. **31:33.** "As others do" or "like Adam".
+4. **38:36.** "The ibis ... the rooster" or "the heart ... the mind".
+5. **31:33.** "As others do" or "like Adam".
 
 ## Assessment
 
-For a book of such difficult Hebrew, the BSB and this translation agree remarkably often on what each line means. Their differences are confined to rare words (38:36, 39:13), one scribal correction (7:20), one Septuagint reading (15:23), a handful of ambiguous lines where each takes a different side, and several where the BSB keeps the KJV's reading.
+For a book of such difficult Hebrew, the BSB and this translation agree remarkably often on what each line means. Their differences are confined to rare words (38:36, 39:13), one Septuagint reading (15:23), a handful of ambiguous lines where each takes a different side, and several where the BSB keeps the KJV's reading.

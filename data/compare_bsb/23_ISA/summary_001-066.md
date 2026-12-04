@@ -13,13 +13,12 @@
 ## Most important differences
 
 1. **7:14 (sev 3).** "The young woman is pregnant" (Hebrew) or "the virgin will be with child" (Septuagint, quoted in Matthew 1:23).
-2. **53:11.** The servant "shall see" (Hebrew) or "shall see the light of life" (the Isaiah scrolls and the Septuagint).
-3. **52:15 (sev 2).** He shall "startle" or "sprinkle" many nations.
-4. **40:3 (sev 2).** "A voice cries: in the wilderness prepare" or "a voice of one calling in the wilderness" (the Gospels).
-5. **40:6.** "All its loyalty" or "all its glory" (1 Peter 1:24).
-6. **53:8, 53:10.** In the fourth Servant Song: "as for His generation, who considered" or "who can recount His descendants" (the Septuagint, Acts 8:33); "when His soul makes an offering for guilt" or "is made a guilt offering".
-7. **28:10, 34:14 (sev 2).** "Tsav la-tsav" (the prophet's mocking syllables) or "order on order"; "Lilith" or "the night creature".
+2. **52:15 (sev 2).** He shall "startle" or "sprinkle" many nations.
+3. **40:3 (sev 2).** "A voice cries: in the wilderness prepare" or "a voice of one calling in the wilderness" (the Gospels).
+4. **40:6.** "All its loyalty" or "all its glory" (1 Peter 1:24).
+5. **53:8, 53:10.** In the fourth Servant Song: "as for His generation, who considered" or "who can recount His descendants" (the Septuagint, Acts 8:33); "when His soul makes an offering for guilt" or "is made a guilt offering".
+6. **28:10, 34:14 (sev 2).** "Tsav la-tsav" (the prophet's mocking syllables) or "order on order"; "Lilith" or "the night creature".
 
 ## Assessment
 
-Across 66 chapters the BSB and this translation agree on the sense of nearly every line of Isaiah. Where they differ, the BSB usually takes the reading the New Testament quotes (7:14, 40:3, 40:6) or the Great Isaiah Scroll (33:8, 53:11), while this translation keeps the Masoretic Text. Others are names that one version transliterates and the other translates (28:10, 30:33, 34:14, 57:9, 62:4), and a few are lines where the BSB keeps the KJV's reading (41:2, 53:8).
+Across 66 chapters the BSB and this translation agree on the sense of nearly every line of Isaiah. Where they differ, the BSB usually takes the reading the New Testament quotes (7:14, 40:3, 40:6) , while this translation keeps the Hebrew; both follow the Great Isaiah Scroll at 33:8 and 53:11. Others are names that one version transliterates and the other translates (28:10, 30:33, 34:14, 57:9, 62:4), and a few are lines where the BSB keeps the KJV's reading (41:2, 53:8).

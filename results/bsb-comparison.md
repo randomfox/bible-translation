@@ -13,7 +13,7 @@ Each score runs from 0 (nothing shared) to 1 (identical). *Wording* compares the
 | Whole Bible, wording | **0.700** | 0.627 | 0.546 |
 | Old Testament, wording | **0.691** | 0.631 | 0.549 |
 | New Testament, wording | **0.725** | 0.616 | 0.539 |
-| Whole Bible, content | **0.723** | 0.652 | 0.569 |
+| Whole Bible, content | **0.724** | 0.652 | 0.569 |
 | Old Testament, content | **0.720** | 0.662 | 0.575 |
 | New Testament, content | **0.735** | 0.623 | 0.551 |
 
@@ -34,7 +34,7 @@ Only the BSB leaves out ROM 16:24, 1ES 1:1, 1ES 1:2, 1ES 1:3, 1ES 1:4, 1ES 1:5, 
 
 Every verse of the 66 books was read in both texts, under the same rules and severities as the KJV comparison. A difference is recorded where the two follow a different source text (TEXT, including the passages this translation brackets as doubtful), read the same words differently (INTERP), take a word in another sense (LEXICAL), say something different (MEANING), or differ in a name (NAME). Wording, word order, "Yahweh" against "the LORD" and the BSB's standing terms are not. Each book's summary in `data/compare_bsb/` says what recurs and what was left out. Many of the differences are places where the BSB keeps the KJV's reading against this translation.
 
-398 differences in 54 of the 66 books: INTERP 165, TEXT 115, LEXICAL 73, NAME 24, MEANING 21; 5 at severity 3, 50 at severity 2, 343 at severity 1. Severity as in the KJV comparison: 1, a nuance, where a careful reader gets the gist from either; 2, notable, where the clause means something noticeably different; 3, major, where the meaning is substantially different or the passage is of historic doctrinal weight. Most are in Genesis (42), Exodus (24), Psalms (23), Deuteronomy (19), 2 Samuel (19), 1 Samuel (17).
+382 differences in 54 of the 66 books: INTERP 165, TEXT 100, LEXICAL 73, NAME 23, MEANING 21; 5 at severity 3, 47 at severity 2, 330 at severity 1. Severity as in the KJV comparison: 1, a nuance, where a careful reader gets the gist from either; 2, notable, where the clause means something noticeably different; 3, major, where the meaning is substantially different or the passage is of historic doctrinal weight. Most are in Genesis (40), Exodus (24), Psalms (22), Deuteronomy (18), 1 Samuel (16), 2 Samuel (16).
 
 The differences at severity 2 and 3:
 
@@ -43,7 +43,6 @@ The differences at severity 2 and 3:
 | GEN 22:18 | 2 | will be blessed | shall find blessing | Hebrew wehitbarakhu is hithpael, which can be reflexive ("bless themselves by your offspring", i.e. use it as a byword of blessing) or passive ("be blessed"). This translation's "find blessing" leaves the agent open; the BSB takes it as passive, as the Septuagint and Acts 3:25 do. |
 | GEN 26:4 | 2 | all nations of the earth will be blessed | all the nations of the earth shall find blessing | As in 22:18, the verb is the reflexive hitbarakhu ("bless themselves, find blessing"), not the passive niphal of 12:3 and 28:14. The BSB, with the KJV and Acts 3:25, reads the passive "be blessed". |
 | GEN 37:3 | 2 | a robe of many colors | a long robe with sleeves | Hebrew ketonet passim (also 2 Sam 13:18, the royal daughters' robe) most likely means a robe reaching to the palms and soles (pas, "palm, sole"), that is, long and sleeved. "Of many colors" comes from the Septuagint poikilos. |
-| GEN 47:21 | 2 | Joseph reduced the people to servitude | he moved them into the cities | The Masoretic Text reads he'evir 'oto le'arim, "he moved them (the people) into the cities", to be near the stored grain. The Samaritan Pentateuch and the Septuagint read he'evid 'oto la'avadim, "he made them slaves", which the BSB follows. The two differ by one letter (resh and dalet) and the word division. The reading "slaves" fits v. 19 and v. 25 ("we will be servants to Pharaoh"); this translation keeps the Masoretic Text. |
 | GEN 49:10 | 3 | until Shiloh comes | until the One to Whom it belongs comes | Hebrew shiloh is read as a name or title (the BSB, with the KJV) or as shelloh, "he to whom it belongs" (the Septuagint, the Syriac, the Targums, and Ezek 21:32). See the contested readings for the full verdict. |
 | EXO 21:6 | 2 | before the judges | to God | Hebrew 'el-ha'elohim is literally "to God": the master brings the servant to God, perhaps to the sanctuary or the household gods by the door. The BSB, with the Targum and ancient Jewish interpretation, reads ha'elohim as "the judges". Both are ancient readings. |
 | EXO 21:22 | 2 | her child is born prematurely | her children come out | Hebrew weyats'u yeladeha, "her children come out", does not say whether they live. The BSB reads a live premature birth; the other ancient readers and the law collections of the period take it as a miscarriage. This is a contested reading; see its verdict. |
@@ -56,13 +55,12 @@ The differences at severity 2 and 3:
 | LEV 21:4 | 2 | for those related to him by marriage | as a husband among his people | Hebrew lo yittamma ba'al be'ammav, "he shall not make himself unclean, a husband (or master) among his people", is obscure. This translation keeps "as a husband"; the BSB reads it as relatives by marriage (in-laws), others as his wife or as a leader among his people. |
 | LEV 25:35 | 2 | help him as you would a foreigner or stranger | as a foreigner and resident alien he shall live with you | Hebrew ger wetoshav wachai 'immakh, "(as) a stranger and sojourner, and he shall live with you": the impoverished brother is to be kept as a resident alien would be. The BSB makes the foreigner the standard of the help given. |
 | DEU 22:9 | 2 | will be defiled | will be forfeited | Hebrew pen tiqdash, "lest it become holy", that is, forfeited to the sanctuary. The BSB's "defiled" gives the opposite picture (unclean rather than set apart); the result, that the owner may not use the crop, is the same. |
-| DEU 32:8 | 2 | according to the number of the sons of God | according to the number of the sons of Israel | The Masoretic Text has bene Yisra'el, "the sons of Israel". A Dead Sea Scroll (4QDeut-j) has bene 'Elohim, "the sons of God", and the Septuagint "the angels of God"; the BSB follows them, so the nations are divided among heavenly beings, with Israel kept as Yahweh's own (v. 9). Many scholars think the scroll's reading is the older; this translation follows the Masoretic Text, as the KJV does. |
-| DEU 32:43 | 2 | Rejoice, O heavens, with Him, and let all God’s angels worship Him | Rejoice, O nations, with His people | The Masoretic Text has four lines. A Dead Sea Scroll (4QDeut-q) and the Septuagint have more: "Rejoice, O heavens, with him, and let all God's angels (or sons) worship him", and later "and repay those who hate him". The BSB adds them, with "his children" for "his servants"; Heb 1:6 quotes the Greek line. This translation follows the Masoretic Text. |
 | DEU 33:6 | 2 | nor his men be few | though his men be few | Hebrew wihi metav mispar, "and let his men be (a) number", that is, few: "though his men be few". The BSB, with the KJV, supplies "not", reversing the sense. |
 | JDG 11:40 | 2 | to lament the daughter of Jephthah | to commemorate the daughter of Jephthah | Hebrew letannot, "to recount, commemorate" (as in 5:11, "they recount the righteous acts of Yahweh"), not "to lament". The BSB keeps the KJV's "lament". |
 | JDG 18:30 | 2 | the son of Moses | son of Manasseh | The Masoretic Text writes Moses' name (Mosheh) with a small nun raised above the line, making it Menasheh, Manasseh, so as to spare Moses the shame of a grandson who served an idol. The Septuagint (in some manuscripts) and Vulgate have Moses, and Gershom is Moses' son (Exod 2:22); the BSB reads Moses. This translation reads the Hebrew as written, with the note. |
 | RUT 4:5 | 2 | from Naomi and also from Ruth the Moabitess, you must also acquire the widow | from the hand of Naomi, you also acquire Ruth the Moabite, the widow | The ketiv qaniti "I acquire" and qere qanitah "you acquire", and the consonants umeet, read either "and from Ruth" or "and you acquire Ruth". This translation reads "and Ruth ... you acquire", so the land and the widow come together, which is why the redeemer then refuses (v. 6). The BSB combines both readings: it buys the land from Naomi and from Ruth, and then also acquires "the widow" without naming her. |
 | 1SA 13:1 | 2 | Saul was thirty years old when he became king, and he reigned over Israel forty-two years | Saul was [number missing] years old when he became king, and he reigned two years over Israel | The Masoretic Text reads "Saul was a son of ... year(s) when he began to reign, and two years he reigned over Israel"; the age is missing and two years is far too short (Acts 13:21 gives forty). The BSB supplies thirty (from a few late Septuagint manuscripts) and forty-two. This translation marks the gap and keeps "two years", as the Hebrew has it. |
+| 1SA 17:4 | 2 | six cubits and a span | four cubits and a span | The Masoretic Text gives Goliath's height as six cubits and a span (about 2.9 metres, nine and a half feet). The Samuel scroll from Qumran (4QSam-a), the Septuagint and Josephus give four cubits and a span (about 2 metres, six and a half feet), which this translation follows as the older reading. The BSB keeps the Masoretic figure. |
 | 2SA 8:18 | 2 | priestly leaders | priests | Hebrew kohanim, the ordinary word for priests. Since David's sons were not Levites, the BSB softens it to "priestly leaders"; the parallel 1 Chr 18:17 has "chief officials at the king's side". This translation keeps the plain word. |
 | 2SA 12:14 | 2 | shown utter contempt for the word of the LORD | utterly scorned Yahweh | The Masoretic Text reads "scorned the enemies of Yahweh", a scribal softening to avoid saying David scorned God; this translation removes it. A Dead Sea Scroll (4QSam-a) has "the word of Yahweh", which the BSB follows. |
 | 1KI 19:12 | 2 | a still, small voice | the sound of a thin silence | Hebrew qol demamah daqqah, "a sound (or voice) of thin (or fine) silence". The BSB keeps the KJV's "still small voice", which makes it a quiet speaking voice; the Hebrew points rather to a near silence after the wind, earthquake and fire, out of which the voice then speaks (v. 13). |
@@ -72,7 +70,6 @@ The differences at severity 2 and 3:
 | PSA 8:6 | 2 | a little lower than the angels | a little lower than God | Hebrew me'elohim, "than God" (or "than gods, divine beings"). The Septuagint has "than angels", which Heb 2:7 quotes and the BSB follows. This translation renders 'elohim as it usually does. English 8:5. |
 | PSA 16:10 | 2 | see decay | see the pit | Hebrew shachat is "the pit" (the grave); the Septuagint has diaphthora, "corruption, decay", which Peter and Paul quote of the resurrection (Acts 2:27, 13:35) and the BSB follows. This translation keeps the Hebrew word. The BSB also has "Your Holy One" for chasidekha, "your faithful one". English 16:10. |
 | PSA 110:1 | 2 | The LORD said to my Lord | Yahweh says to my lord | Hebrew ne'um YHWH la'doni, "the declaration of Yahweh to my lord": 'adoni is the ordinary address to a superior (the king). The BSB capitalizes "Lord", reading it, as Jesus does (Mark 12:36), of the Messiah; this translation leaves the Hebrew's form. |
-| PSA 145:13 | 2 | The LORD is faithful in all His words | throughout all generations | Psalm 145 is an alphabet poem, and the Masoretic Text has no line for the letter nun. A Dead Sea Scroll (11QPsa), the Septuagint and one medieval manuscript have it: "The LORD is faithful in all his words and kind in all his deeds". The BSB adds the line; this translation follows the Masoretic Text, which lacks it. |
 | PRO 8:22 | 2 | The LORD created me | Yahweh possessed me | Hebrew qanani can mean "acquired, possessed" or "created, brought forth". The Septuagint and the BSB have "created"; the Vulgate and KJV have "possessed". The verse was argued over in the Arian controversy, since wisdom here was read as Christ. |
 | PRO 30:1 | 2 | declared to Ithiel | I am weary, O God; I am weary, O God | The Masoretic Text has le'iti'el le'iti'el we'ukal, read by the vowels as names: "to Ithiel, to Ithiel and Ucal". Divided differently, the same letters read "I am weary, O God; I am weary, O God, and I am worn out". This translation takes the second reading for both lines; the BSB names Ithiel and then takes the second reading. |
 | ISA 7:14 | 3 | the virgin will be with child | the young woman is pregnant | Hebrew ha'almah is "the young woman" (of marriageable age), and harah can be read "is pregnant" or "will conceive". The Septuagint has parthenos, "virgin", which Matthew 1:23 quotes of Jesus' birth, and the BSB follows it. This translation renders the Hebrew of Isaiah's own setting. |
@@ -102,7 +99,7 @@ How often each term appears in each text.
 
 | Term | CT | BSB | KJV |
 |---|---|---|---|
-| Yahweh | 6,844 | 0 | 0 |
+| Yahweh | 6,846 | 0 | 0 |
 | LORD (small capitals in print) | 0 | 6,487 | 6,570 |
 | Holy Spirit | 94 | 94 | 2 |
 | Holy Ghost | 0 | 0 | 90 |
@@ -114,14 +111,14 @@ How often each term appears in each text.
 | steadfast love | 201 | 1 | 0 |
 | loving devotion | 0 | 188 | 0 |
 | lovingkindness / mercy | 248 | 139 | 399 |
-| slave(s) | 209 | 111 | 6 |
+| slave(s) | 210 | 111 | 6 |
 | servant(s) | 1,079 | 946 | 1,088 |
 | saints | 64 | 86 | 107 |
 | holy ones | 29 | 9 | 1 |
 | behold | 0 | 326 | 1,434 |
 | truly / verily | 149 | 138 | 191 |
 | thee / thou / thy / thine | 0 | 0 | 17,221 |
-| He / Him / His mid-sentence | 6,753 | 5,442 | 104 |
+| He / Him / His mid-sentence | 6,756 | 5,442 | 104 |
 
 ## The 12 major KJV differences
 
@@ -154,11 +151,11 @@ Wording scores.
 | Exodus | 1,213 | 0.694 | 0.615 | 0.531 |
 | Leviticus | 859 | 0.669 | 0.593 | 0.501 |
 | Numbers | 1,288 | 0.663 | 0.618 | 0.509 |
-| Deuteronomy | 959 | 0.684 | 0.576 | 0.514 |
+| Deuteronomy | 959 | 0.684 | 0.575 | 0.514 |
 | Joshua | 658 | 0.713 | 0.644 | 0.559 |
-| Judges | 618 | 0.678 | 0.642 | 0.546 |
+| Judges | 618 | 0.678 | 0.641 | 0.546 |
 | Ruth | 85 | 0.680 | 0.642 | 0.529 |
-| 1 Samuel | 810 | 0.688 | 0.657 | 0.559 |
+| 1 Samuel | 810 | 0.688 | 0.656 | 0.559 |
 | 2 Samuel | 695 | 0.708 | 0.668 | 0.570 |
 | 1 Kings | 816 | 0.701 | 0.679 | 0.575 |
 | 2 Kings | 719 | 0.709 | 0.703 | 0.605 |
@@ -190,7 +187,7 @@ Wording scores.
 | Zechariah | 211 | 0.707 | 0.590 | 0.568 |
 | Malachi | 55 | 0.732 | 0.530 | 0.572 |
 | Matthew | 1,068 | 0.759 | 0.642 | 0.569 |
-| Mark | 673 | 0.703 | 0.624 | 0.520 |
+| Mark | 673 | 0.703 | 0.625 | 0.520 |
 | Luke | 1,149 | 0.729 | 0.644 | 0.542 |
 | John | 878 | 0.749 | 0.651 | 0.556 |
 | Acts | 1,003 | 0.681 | 0.617 | 0.509 |

@@ -18,7 +18,6 @@
 3. **25:4.** "Impale them" or "execute them": the rare word *hoqa'*.
 4. **10:29.** Whether Hobab or Reuel is called Moses' father-in-law.
 5. **24:22.** "How long until Asshur takes you captive?" (a question in the Hebrew) or the BSB's statement that Kain will be destroyed when Asshur takes Israel captive.
-6. **2:14.** "Reuel" (the Hebrew here) or "Deuel" (as elsewhere in Numbers).
 
 ## Assessment
 

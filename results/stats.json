@@ -1,20 +1,20 @@
 {
  "books_touched": 66,
  "verses_translated": 31155,
- "flags": 2056,
- "flagged_verses": 2028,
- "flagged_verse_pct": 6.51,
+ "flags": 2076,
+ "flagged_verses": 2046,
+ "flagged_verse_pct": 6.57,
  "by_category": {
   "INTERP": 602,
   "LEXICAL": 577,
-  "TEXT": 460,
+  "TEXT": 479,
   "MEANING": 292,
-  "NAME": 105,
+  "NAME": 106,
   "ARCHAIC": 20
  },
  "by_severity": {
-  "1": 1710,
-  "2": 334,
+  "1": 1725,
+  "2": 339,
   "3": 12
  },
  "by_testament": {
@@ -22,9 +22,9 @@
    "LEXICAL": 496,
    "INTERP": 504,
    "ARCHAIC": 18,
-   "NAME": 98,
+   "NAME": 99,
    "MEANING": 268,
-   "TEXT": 87
+   "TEXT": 106
   },
   "NT": {
    "TEXT": 373,
@@ -36,7 +36,7 @@
   }
  },
  "similarity": {
-  "mine_kjv": 0.683,
+  "mine_kjv": 0.682,
   "mine_web": 0.766,
   "web_kjv": 0.766
  },
@@ -47,19 +47,19 @@
    "chapters_done": 50,
    "chapters": 50,
    "verses": 1533,
-   "flagged_verses": 123,
-   "flags": 127,
+   "flagged_verses": 125,
+   "flags": 129,
    "by_category": {
     "LEXICAL": 43,
     "INTERP": 47,
     "ARCHAIC": 2,
     "NAME": 9,
     "MEANING": 24,
-    "TEXT": 2
+    "TEXT": 4
    },
    "by_severity": {
-    "sev1": 101,
-    "sev2": 25,
+    "sev1": 102,
+    "sev2": 26,
     "sev3": 1
    },
    "sim": {
@@ -125,22 +125,22 @@
    "chapters_done": 36,
    "chapters": 36,
    "verses": 1289,
-   "flagged_verses": 75,
-   "flags": 77,
+   "flagged_verses": 76,
+   "flags": 78,
    "by_category": {
     "INTERP": 31,
-    "NAME": 7,
+    "NAME": 8,
     "ARCHAIC": 3,
     "LEXICAL": 25,
     "MEANING": 11
    },
    "by_severity": {
-    "sev1": 62,
+    "sev1": 63,
     "sev2": 15
    },
    "sim": {
     "mine_kjv": 0.667,
-    "mine_web": 0.764,
+    "mine_web": 0.763,
     "web_kjv": 0.79
    }
   },
@@ -150,24 +150,24 @@
    "chapters_done": 34,
    "chapters": 34,
    "verses": 959,
-   "flagged_verses": 98,
-   "flags": 101,
+   "flagged_verses": 99,
+   "flags": 102,
    "by_category": {
     "INTERP": 35,
     "LEXICAL": 39,
     "MEANING": 21,
     "NAME": 2,
     "ARCHAIC": 1,
-    "TEXT": 3
+    "TEXT": 4
    },
    "by_severity": {
     "sev1": 80,
-    "sev2": 20,
+    "sev2": 21,
     "sev3": 1
    },
    "sim": {
-    "mine_kjv": 0.696,
-    "mine_web": 0.785,
+    "mine_kjv": 0.695,
+    "mine_web": 0.784,
     "web_kjv": 0.791
    }
   },
@@ -203,23 +203,23 @@
    "chapters_done": 21,
    "chapters": 21,
    "verses": 618,
-   "flagged_verses": 69,
-   "flags": 71,
+   "flagged_verses": 70,
+   "flags": 72,
    "by_category": {
     "INTERP": 29,
     "LEXICAL": 20,
     "MEANING": 13,
     "NAME": 6,
     "ARCHAIC": 2,
-    "TEXT": 1
+    "TEXT": 2
    },
    "by_severity": {
-    "sev1": 59,
+    "sev1": 60,
     "sev2": 12
    },
    "sim": {
-    "mine_kjv": 0.699,
-    "mine_web": 0.772,
+    "mine_kjv": 0.698,
+    "mine_web": 0.771,
     "web_kjv": 0.802
    }
   },
@@ -252,22 +252,22 @@
    "chapters_done": 31,
    "chapters": 31,
    "verses": 811,
-   "flagged_verses": 62,
-   "flags": 62,
+   "flagged_verses": 64,
+   "flags": 65,
    "by_category": {
     "INTERP": 25,
     "NAME": 5,
-    "TEXT": 7,
+    "TEXT": 10,
     "LEXICAL": 16,
     "MEANING": 9
    },
    "by_severity": {
-    "sev1": 57,
-    "sev2": 5
+    "sev1": 59,
+    "sev2": 6
    },
    "sim": {
-    "mine_kjv": 0.729,
-    "mine_web": 0.803,
+    "mine_kjv": 0.728,
+    "mine_web": 0.802,
     "web_kjv": 0.818
    }
   },
@@ -277,17 +277,17 @@
    "chapters_done": 24,
    "chapters": 24,
    "verses": 695,
-   "flagged_verses": 65,
-   "flags": 66,
+   "flagged_verses": 69,
+   "flags": 70,
    "by_category": {
     "INTERP": 26,
     "LEXICAL": 21,
     "MEANING": 9,
-    "TEXT": 7,
+    "TEXT": 11,
     "NAME": 3
    },
    "by_severity": {
-    "sev1": 53,
+    "sev1": 57,
     "sev2": 13
    },
    "sim": {
@@ -302,17 +302,17 @@
    "chapters_done": 22,
    "chapters": 22,
    "verses": 817,
-   "flagged_verses": 61,
-   "flags": 63,
+   "flagged_verses": 62,
+   "flags": 64,
    "by_category": {
     "INTERP": 16,
     "MEANING": 16,
+    "TEXT": 2,
     "LEXICAL": 26,
-    "NAME": 4,
-    "TEXT": 1
+    "NAME": 4
    },
    "by_severity": {
-    "sev1": 52,
+    "sev1": 53,
     "sev2": 11
    },
    "sim": {
@@ -352,22 +352,22 @@
    "chapters_done": 29,
    "chapters": 29,
    "verses": 943,
-   "flagged_verses": 33,
-   "flags": 33,
+   "flagged_verses": 34,
+   "flags": 34,
    "by_category": {
     "MEANING": 3,
     "INTERP": 13,
     "NAME": 6,
-    "TEXT": 5,
+    "TEXT": 6,
     "LEXICAL": 6
    },
    "by_severity": {
-    "sev1": 31,
+    "sev1": 32,
     "sev2": 2
    },
    "sim": {
     "mine_kjv": 0.744,
-    "mine_web": 0.813,
+    "mine_web": 0.812,
     "web_kjv": 0.809
    }
   },
@@ -391,7 +391,7 @@
     "sev2": 7
    },
    "sim": {
-    "mine_kjv": 0.74,
+    "mine_kjv": 0.739,
     "mine_web": 0.802,
     "web_kjv": 0.828
    }
@@ -474,17 +474,17 @@
    "chapters": 42,
    "verses": 1070,
    "flagged_verses": 65,
-   "flags": 65,
+   "flags": 66,
    "by_category": {
     "INTERP": 17,
     "LEXICAL": 30,
-    "TEXT": 2,
+    "TEXT": 3,
     "MEANING": 15,
     "NAME": 1
    },
    "by_severity": {
     "sev2": 17,
-    "sev1": 46,
+    "sev1": 47,
     "sev3": 2
    },
    "sim": {
@@ -499,19 +499,19 @@
    "chapters_done": 150,
    "chapters": 150,
    "verses": 2527,
-   "flagged_verses": 108,
-   "flags": 109,
+   "flagged_verses": 109,
+   "flags": 110,
    "by_category": {
     "INTERP": 43,
     "ARCHAIC": 3,
     "LEXICAL": 33,
     "NAME": 5,
     "MEANING": 16,
-    "TEXT": 9
+    "TEXT": 10
    },
    "by_severity": {
     "sev1": 86,
-    "sev2": 23
+    "sev2": 24
    },
    "sim": {
     "mine_kjv": 0.654,
@@ -594,19 +594,19 @@
    "chapters_done": 66,
    "chapters": 66,
    "verses": 1291,
-   "flagged_verses": 70,
-   "flags": 70,
+   "flagged_verses": 73,
+   "flags": 73,
    "by_category": {
     "MEANING": 9,
     "LEXICAL": 22,
     "INTERP": 25,
-    "TEXT": 8,
+    "TEXT": 11,
     "NAME": 6
    },
    "by_severity": {
-    "sev1": 54,
+    "sev1": 56,
     "sev3": 2,
-    "sev2": 14
+    "sev2": 15
    },
    "sim": {
     "mine_kjv": 0.664,
@@ -667,17 +667,17 @@
    "chapters_done": 48,
    "chapters": 48,
    "verses": 1273,
-   "flagged_verses": 41,
-   "flags": 42,
+   "flagged_verses": 42,
+   "flags": 43,
    "by_category": {
     "LEXICAL": 23,
-    "TEXT": 2,
+    "TEXT": 3,
     "INTERP": 10,
     "NAME": 4,
     "MEANING": 3
    },
    "by_severity": {
-    "sev1": 37,
+    "sev1": 38,
     "sev2": 5
    },
    "sim": {
@@ -1007,16 +1007,16 @@
    "chapters_done": 16,
    "chapters": 16,
    "verses": 673,
-   "flagged_verses": 39,
-   "flags": 39,
+   "flagged_verses": 38,
+   "flags": 38,
    "by_category": {
-    "TEXT": 32,
+    "TEXT": 31,
     "INTERP": 5,
     "NAME": 1,
     "LEXICAL": 1
    },
    "by_severity": {
-    "sev2": 12,
+    "sev2": 11,
     "sev1": 26,
     "sev3": 1
    },
@@ -1129,16 +1129,16 @@
    "chapters_done": 16,
    "chapters": 16,
    "verses": 437,
-   "flagged_verses": 28,
-   "flags": 28,
+   "flagged_verses": 29,
+   "flags": 29,
    "by_category": {
     "INTERP": 8,
     "LEXICAL": 8,
-    "TEXT": 12
+    "TEXT": 13
    },
    "by_severity": {
     "sev1": 27,
-    "sev2": 1
+    "sev2": 2
    },
    "sim": {
     "mine_kjv": 0.614,

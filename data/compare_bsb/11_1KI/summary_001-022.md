@@ -17,8 +17,7 @@
 3. **18:26.** The prophets of Baal "limped" around the altar (the verb of Elijah's taunt in v. 21) or "leaped".
 4. **17:1.** Elijah "of Tishbe in Gilead" (Septuagint, followed here) or "of the settlers of Gilead" (Masoretic Text, BSB).
 5. **9:8.** The temple "exalted as it is" (Hebrew) or "a heap of rubble".
-6. **5:6.** Forty thousand stalls (Hebrew) or four thousand (Chronicles).
-7. **15:10, 15:13.** Maacah as Asa's "mother" (Hebrew) or "grandmother".
+6. **15:10, 15:13.** Maacah as Asa's "mother" (Hebrew) or "grandmother".
 
 ## Assessment
 

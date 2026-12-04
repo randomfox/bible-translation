@@ -8,15 +8,13 @@
 
 - **Wording.** The BSB writes "LORD of Hosts", "delivered into your hand", "mighty men" for the warriors, "descendants of Rapha" for the giants (21:16–22), "palace" for the king's house, and "maidservant" for the woman of Tekoa's "servant". Not flagged.
 - **Verse numbering.** This translation keeps the Hebrew numbers, which run one ahead of the English in chapter 19 (19:1 is English 18:33).
-- **Parallels in Chronicles.** Many of the BSB's differences bring Samuel into line with 1 Chronicles 11–21 (8:4, 8:13, 10:18, 23:8, 24:13), or with the Septuagint where the Hebrew is damaged (13:34, 15:7, 17:3). This translation keeps the Hebrew of Samuel and notes the parallel. Each is flagged.
+- **Parallels in Chronicles.** Many of the BSB's differences bring Samuel into line with 1 Chronicles 11–21 (10:18, 23:8), or with the Septuagint where the Hebrew is damaged (13:34, 17:3). This translation does the same where the evidence is strong (8:4, 8:13, 15:7, 24:13) and otherwise keeps the Hebrew of Samuel. Each remaining difference is flagged.
 
 ## Most important differences
 
 1. **12:14 (sev 2).** David "utterly scorned Yahweh" (the Hebrew without its scribal softening) or "the word of the LORD" (a Dead Sea Scroll, BSB).
 2. **8:18 (sev 2).** David's sons were "priests" or, as the BSB softens it, "priestly leaders".
-3. **8:13 (with 8:12).** "Arameans" (Hebrew) or "Edomites" (Chronicles, Septuagint, BSB).
-4. **24:13.** Seven years of famine (Hebrew) or three (Chronicles, BSB).
-5. **15:7.** "Forty years" (Hebrew) or "four years".
+3. **23:18–19.** Abishai "chief of the thirty" (two Hebrew manuscripts and the Syriac, followed here) or "of the Three" (the Masoretic Text, BSB).
 
 ## Assessment
 

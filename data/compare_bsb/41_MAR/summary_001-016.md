@@ -13,8 +13,7 @@
 
 1. **16:9–20 (sev 3).** The longer ending: printed in double brackets as not original here, as ordinary text in the BSB.
 2. **1:41 (sev 2).** Jesus is "moved with anger" (Codex Bezae) or "moved with compassion" (most manuscripts) at the leper's request.
-3. **1:1.** Whether the opening title includes "the Son of God".
-4. **16:8 (sev 2).** Whether the shorter ending is printed.
+3. **16:8 (sev 2).** Whether the shorter ending is printed.
 
 ## Assessment
 

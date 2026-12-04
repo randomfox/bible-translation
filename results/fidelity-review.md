@@ -150,6 +150,52 @@ think that mere words are strategy and power for war?") and 37:18 ("all the land
 Left as found and noted: numbers written as digits in much of 2 Chronicles, "the son of" against "son of" between
 books, and Matthew's fulfilment formula, which follows the sentence it stands in.
 
+## First passes run on 2026-12-04
+
+**Three checks by script** (`scripts/crosscheck.py`), each comparing every verse of the 66 books with the KJV and the
+BSB and listing only the verses where the translation stands apart from both.
+
+- *Numbers.* 42 verses listed and read. None is a slip of the translation: most are a matter of wording ("on all
+  fours", "sevenfold") or of where a verse is divided, and four are disputed readings, taken up below.
+- *Proper names.* 274 verses listed; the 70 that involve a real person or place were read. One slip: Jeremiah 52:34
+  had lost "of Babylon" ("by the king of Babylon"). The rest are names the other versions supply for clearness, or
+  different English forms of one name.
+- *Length.* 24 verses listed and read. All are differences in where a verse is divided; nothing was dropped or added.
+
+**Well-known disputed readings where the translation had always followed its stated source.** A first list of some
+forty was weighed, by the same tests as above. The translation now reads otherwise at 27 verses:
+
+| Verse | Was | Now | Witnesses |
+|---|---|---|---|
+| Genesis 4:8 | Cain spoke to Abel | adds "Let us go out to the field." | Samaritan, Septuagint, Syriac, Vulgate |
+| Genesis 47:21 | he moved them into the cities | he made them slaves | Samaritan, Septuagint |
+| Numbers 2:14 | son of Reuel | son of Deuel | many manuscripts; 1:14 and three other places |
+| Deuteronomy 32:8 | the sons of Israel | the sons of God | 4QDeut-j, Septuagint |
+| Deuteronomy 32:43 | the short form | the fuller form ("Rejoice, O heavens, with Him") | 4QDeut-q, Septuagint; Hebrews 1:6 |
+| Judges 16:13–14 | breaks off in mid-sentence | the sentence and the weaving completed | Septuagint |
+| 1 Samuel 6:19 | seventy men, fifty thousand men | seventy men | a few manuscripts, Josephus |
+| 1 Samuel 14:41 | "Give a perfect answer." | Saul's whole prayer, with Urim and Thummim | Septuagint |
+| 1 Samuel 17:4 | six cubits and a span | four cubits and a span | 4QSam-a, Septuagint, Josephus |
+| 2 Samuel 8:4 | 1,700 horsemen | 1,000 chariots, 7,000 horsemen | 4QSam-a, Septuagint; 1 Chronicles 18:4 |
+| 2 Samuel 8:13 | Arameans | Edomites | manuscripts, Septuagint, Syriac; 1 Chronicles 18:12 |
+| 2 Samuel 15:7 | forty years | four years | Lucianic Septuagint, Syriac, Vulgate, Josephus |
+| 2 Samuel 23:18–19; 1 Chronicles 11:20–21 | chief of the three | chief of the thirty | two manuscripts, Syriac |
+| 2 Samuel 24:13 | seven years of famine | three years | Septuagint; 1 Chronicles 21:12 |
+| 1 Kings 5:6 | 40,000 stalls | 4,000 stalls | 2 Chronicles 9:25; some Septuagint manuscripts |
+| Job 7:20 | a burden to myself | a burden to You | Septuagint; a scribal change by tradition |
+| Psalm 145:13 | one line | the missing line of the acrostic added | 11QPs-a, Septuagint, Syriac |
+| Isaiah 33:8 | cities are despised | witnesses are despised | great Isaiah scroll |
+| Isaiah 49:24 | of a righteous man | of a tyrant | great Isaiah scroll, Syriac, Vulgate |
+| Isaiah 53:11 | He shall see | He shall see light | three Isaiah scrolls, Septuagint |
+| Ezekiel 45:5 | twenty chambers | cities to live in | Septuagint |
+| Mark 1:1 | Jesus Christ. | Jesus Christ, the Son of God. | Vaticanus, Bezae and nearly all manuscripts |
+| 1 Corinthians 13:3 | my body to be burned | my body so that I may boast | Papyrus 46, Sinaiticus, Alexandrinus, Vaticanus |
+
+Weighed and left as they were: Exodus 1:5 (seventy); 1 Samuel 10:27–11:1 (the paragraph about Nahash found in one
+Dead Sea Scroll) and 13:1 ("[number missing]"); Jeremiah 8:5; Habakkuk 1:12; Zechariah 12:10; Mark 1:41 ("moved with
+anger", with the SBL edition); John 1:18 and 1:34; Romans 5:1; 2 Peter 3:10; Jude 5. This was a first list from
+memory, not a complete one.
+
 ## Inconsistencies recorded and left
 
 - **GEN 16:1.** shifchah/amah is "slave woman" for Hagar (16:1-8; 21:10-13) and at 30:3, but "female servant" for Zilpah and Bilhah (29:24, 29; 30:4-18; 30:43); eved is "slaves" at 12:16 and 20:14 and "servants" at 24:35 and 30:43. Same Hebrew words, same social status.
@@ -271,10 +317,10 @@ not in the repository. There are 68 notes of this kind in the log, one per book 
 
 ## Effect on the comparisons
 
-- KJV comparison: 2,056 recorded differences in the 66 books (2,086 before the review). Notes were removed where
+- KJV comparison: 2,076 recorded differences in the 66 books (2,086 before the review). Notes were removed where
   the translation came to agree with the KJV and put back where a reading was restored on the evidence. Twelve
   differences change what a passage says (thirteen before): 2 Samuel 21:19 now reads as the KJV does.
-- BSB comparison: 398 recorded differences (422 before).
+- BSB comparison: 382 recorded differences (422 before).
 - Contested readings: one of the 83 verdicts changed, 2 Samuel 21:19 ("the brother of Goliath"; it kept "Goliath").
   Proverbs 30:1 was moved to the Hebrew as pointed during the review and then put back to its verdict, "I am weary,
   O God".

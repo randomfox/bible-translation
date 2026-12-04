@@ -14,13 +14,12 @@
 
 ## Most important differences
 
-1. **32:8 (sev 2).** "The sons of Israel" (Masoretic Text, followed here) or "the sons of God" (a Dead Sea Scroll and the Septuagint, followed by the BSB).
-2. **32:43 (sev 2).** The BSB adds two lines from the Dead Sea Scroll and the Septuagint, among them "let all God's angels worship him", which Hebrews 1:6 quotes.
-3. **33:6 (sev 2).** "Let Reuben live and not die, though his men be few" (the Hebrew) or "nor his men be few" (the BSB, with the KJV, adding "not").
-4. **33:2.** "A fiery law" (the Hebrew as read) or "flaming fire" (a common correction).
-5. **23:19.** "The price of a dog" or, interpreted, the wages of a male prostitute.
-6. **22:9 (sev 2).** A mixed crop is "forfeited" (literally "becomes holy") or "defiled".
+1. **32:43 (sev 2).** The BSB adds two lines from the Dead Sea Scroll and the Septuagint, among them "let all God's angels worship him", which Hebrews 1:6 quotes.
+2. **33:6 (sev 2).** "Let Reuben live and not die, though his men be few" (the Hebrew) or "nor his men be few" (the BSB, with the KJV, adding "not").
+3. **33:2.** "A fiery law" (the Hebrew as read) or "flaming fire" (a common correction).
+4. **23:19.** "The price of a dog" or, interpreted, the wages of a male prostitute.
+5. **22:9 (sev 2).** A mixed crop is "forfeited" (literally "becomes holy") or "defiled".
 
 ## Assessment
 
-In the laws of Deuteronomy the BSB and this translation differ only in wording. The real differences are in the Song of Moses, where the BSB twice follows the Dead Sea Scrolls and the Septuagint against the Masoretic Text (32:8, 32:43); this translation keeps the Masoretic Text there and the notes give the other readings.
+In the laws of Deuteronomy the BSB and this translation differ only in wording. In the Song of Moses both leave the Masoretic Text at 32:8 and 32:43 for the reading of the Dead Sea Scrolls; at 32:43 the BSB follows the fuller Septuagint form and this translation the scroll itself.

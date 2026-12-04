@@ -10,14 +10,13 @@ Open items after the review against the source texts (December 2026). The accoun
       ESV closely; 1 Esdras, 2 Esdras 1–4, Wisdom, Baruch and 1–4 Maccabees follow the NRSV or RSV. This was judged
       from memory. First measure it (the ESV and NRSV are not in the repository, so fetching them needs an OK), then
       decide what to do with the passages that are too close.
-- [ ] **Contradictions between passages still in the text** (`SOURCE-DISCREPANCY` in the notes). The choice of
-      text is now the translator's, so judge these the same way. A manuscript reading would resolve Numbers 2:14
-      (Deuel, as at 1:14 and in many manuscripts), 2 Samuel 8:4 (the figures of 1 Chronicles 18:4, with the
-      Septuagint and 4QSam-a), 1 Kings 5:6 (4,000 stalls, as 2 Chronicles 9:25) and 1 Chronicles 11:20–21 with 2
-      Samuel 23:18–19 ("thirty", with the Syriac). The others have no variant that settles them: Numbers 3:39;
-      8:24; Deuteronomy 10:6; Judges 4:11; 2 Samuel 24:1; 1 Kings 7:15; 15:14; 16:8; 22:50; 2 Kings 1:17; 8:25;
-      15:30; 25:8; 1 Chronicles 23:3; 2 Chronicles 13:2; Jeremiah 32:12; Acts 22:9; 1 Corinthians 10:8; Isaiah
-      7:14 with Matthew 1:23; Micah 5:1 with Matthew 2:6.
+- [ ] **Contradictions between passages still in the text** (`SOURCE-DISCREPANCY` in the notes). Those a
+      manuscript reading could settle have been settled (Numbers 2:14; 2 Samuel 8:4, 21:8, 21:19, 23:18–19; 1
+      Kings 5:6; 2 Chronicles 22:2, 36:9; Jeremiah 27:1). The others have no variant that settles them and stand
+      as the sources have them: Numbers 3:39; 8:24; Deuteronomy 10:6; Judges 4:11; 2 Samuel 24:1; 1 Kings 7:15;
+      15:14; 16:8; 22:50; 2 Kings 1:17; 8:25; 15:30; 25:8; 1 Chronicles 23:3; 2 Chronicles 13:2; Jeremiah 32:12;
+      Acts 22:9; 1 Corinthians 10:8; Isaiah 7:14 with Matthew 1:23; Micah 5:1 with Matthew 2:6. Nothing to do
+      unless the owner wants them harmonised.
 - [ ] **Tobit.** The translation follows Brenton's shorter form of the book. The longer form (Sinaiticus), which
       modern versions translate, is generally thought the older. Changing would mean retranslating the book.
 - [ ] **Number style.** Digits in much of 2 Chronicles and in Numbers 31, words elsewhere. Pick one.
@@ -52,7 +51,7 @@ Open items after the review against the source texts (December 2026). The accoun
 
 ## Checks that deserve a second pass
 
-- [ ] **The judgements about the text.** 81 readings were put back on the evidence and about 190 kept with the
+- [ ] **The judgements about the text.** 108 readings (81 put back, 27 newly chosen) rest on the evidence and about 190 kept with the
       stated source (`grep "Reading chosen" results/review-corrections.tsv` lists the first group with its
       evidence; the report lists the chief ones kept). The evidence was cited from knowledge of the editions.
       Check each against a critical apparatus (BHS or BHQ, Nestle-Aland, Rahlfs or Göttingen).
@@ -87,22 +86,14 @@ Open items after the review against the source texts (December 2026). The accoun
 The review read every verse against its source by eye. None of the following has been looked at as a question of
 its own.
 
-- [ ] **Well-known disputed readings where the translation has always followed its stated source.** The second look
-      at the text covered only the places the review had changed. Never weighed: Genesis 4:8 (no "Let us go out
-      to the field"); Deuteronomy 32:8 ("sons of Israel", where a Dead Sea Scroll and the Septuagint have "sons of
-      God") and 32:43; 1 Samuel 10:27–11:1, 13:1 ("[number missing]") and 14:41; 2 Samuel 15:7 ("forty years") and
-      24:13 ("seven years"); Psalm 145:13 (the missing line of the acrostic); Isaiah 53:11; Mark 1:1 (no "the Son of
-      God") and 1:41 ("moved with anger"); John 1:18; Romans 5:1; Jude 5 ("Jesus"); 1 Corinthians 13:3 ("to be
-      burned", with the SBL edition, where the Nestle-Aland text has "that I may boast"). A list of such places from a
-      handbook of textual criticism would be the way to do this properly.
+- [ ] **Disputed readings: the rest.** A first list of about forty well-known places was weighed on 2026-12-04
+      and 27 verses changed (the report has the table). The list was made from memory. Work through a handbook
+      of textual criticism for the remainder, and settle the ones weighed and left: Exodus 1:5; 1 Samuel
+      10:27–11:1 and 13:1; Jeremiah 8:5 (the translation drops "Jerusalem" with the Septuagint and has no note);
+      Habakkuk 1:12; Zechariah 12:10; Mark 1:41; 2 Peter 3:10.
 - [ ] **The Apocrypha against the critical Greek text as a whole.** Only the verses the review had changed were
       compared; everywhere else the translation still follows Brenton, whatever his text is worth there.
 - [ ] **2 Esdras against a critical Latin text.** It follows the Clementine Vulgate's appendix.
-- [ ] **Numbers, by machine.** Compare every number in each verse with the KJV and WEB (both are in the cache). The
-      read-through checked numbers by eye only.
-- [ ] **Proper names, by machine.** Compare the names in each verse with the KJV and WEB to catch a name dropped,
-      added or swapped.
-- [ ] **Dropped or added clauses, by machine.** Flag verses much shorter or longer than their source or the WEB.
 - [ ] **Key theological words, by source word.** Only cultic Old Testament terms and *doulos* were counted. Not
       counted: *chesed* ("steadfast love" 197 times, "mercy" 258, "loving kindness" once), *nephesh*, *torah*,
       *dikaiosyne*, *hilasterion* ("propitiation" 3 times), *sarx*, *hagioi* ("saints" 63, "holy ones" 29), and
@@ -150,6 +141,8 @@ These do not change the meaning. Each is an `INCONSISTENT` line in `results/revi
 ## Tools
 
 - `python3 -I scripts/parallels.py` rewrites `results/near-parallels.md`.
+- `python3 -I scripts/crosscheck.py numbers|names|length` lists verses whose numbers, names or length stand apart
+  from both the KJV and the BSB. Run on 2026-12-04; rerun after large changes.
 - `python3 -I scripts/review.py apply` takes `fix`, `sub`, `cap` and `note` lines on standard input and logs them.
 - After any change to the text: `scripts/export.py`, `scripts/words_of_jesus.py`, `scripts/export.py` again,
   `scripts/check.py`, `scripts/report.py`, `scripts/compare_bsb.py`; then regenerate the tables in

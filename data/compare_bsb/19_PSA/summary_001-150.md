@@ -15,13 +15,12 @@
 ## Most important differences
 
 1. **8:6 (sev 2).** "A little lower than God" (Hebrew) or "than the angels" (Septuagint, quoted in Hebrews 2:7).
-2. **145:13.** The BSB adds the missing nun line of the alphabet psalm from a Dead Sea Scroll and the Septuagint.
-3. **23:6.** "Return to the house of Yahweh" (Hebrew) or "dwell in the house" (Septuagint).
-4. **105:28.** "They did not rebel against His words" (Hebrew) or "they defied His words" (Septuagint).
-5. **16:10 (sev 2).** "See the pit" (Hebrew) or "see decay" (Septuagint, quoted in Acts).
-6. **110:1 (sev 2).** "Yahweh says to my lord" (the Hebrew form of address to the king) or "to my Lord" (the BSB, reading it of the Messiah, as Jesus does).
-7. **78:25, 116:10.** "The bread of the mighty ones" or "of angels"; "I believed, even when I spoke" or "therefore I said". In both the BSB keeps the Septuagint's reading, which the KJV also follows.
+2. **23:6.** "Return to the house of Yahweh" (Hebrew) or "dwell in the house" (Septuagint).
+3. **105:28.** "They did not rebel against His words" (Hebrew) or "they defied His words" (Septuagint).
+4. **16:10 (sev 2).** "See the pit" (Hebrew) or "see decay" (Septuagint, quoted in Acts).
+5. **110:1 (sev 2).** "Yahweh says to my lord" (the Hebrew form of address to the king) or "to my Lord" (the BSB, reading it of the Messiah, as Jesus does).
+6. **78:25, 116:10.** "The bread of the mighty ones" or "of angels"; "I believed, even when I spoke" or "therefore I said". In both the BSB keeps the Septuagint's reading, which the KJV also follows.
 
 ## Assessment
 
-Across 150 psalms the BSB and this translation say the same thing in almost every line; most of the differences are word choice ("pursue" or "follow", "steadfast love" or "mercy"). Where they part, the BSB usually takes the Septuagint or the reading quoted in the New Testament (8:6, 16:10, 19:5, 23:6, 105:28, 145:13), while this translation keeps the Masoretic Text. A few flags are rare words where each takes a different scholarly reading (29:9, 46:10, 58:2, 68:5), and some are lines where the BSB keeps the KJV's reading (10:3, 17:14, 27:13, 44:3, 89:23, 144:14).
+Across 150 psalms the BSB and this translation say the same thing in almost every line; most of the differences are word choice ("pursue" or "follow", "steadfast love" or "mercy"). Where they part, the BSB usually takes the Septuagint or the reading quoted in the New Testament (8:6, 16:10, 19:5, 23:6, 105:28), while this translation keeps the Masoretic Text. A few flags are rare words where each takes a different scholarly reading (29:9, 46:10, 58:2, 68:5), and some are lines where the BSB keeps the KJV's reading (10:3, 17:14, 27:13, 44:3, 89:23, 144:14).

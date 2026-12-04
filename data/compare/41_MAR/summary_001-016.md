@@ -20,13 +20,12 @@
 ## Most important differences
 
 1. **16:9–20 (sev 3).** The KJV prints the longer ending as Mark's own text, with no comment. It is absent from Sinaiticus and Vaticanus and differs from Mark in style. SBLGNT double-brackets it. The KJV also omits the shorter ending (16:8).
-2. **1:1.** The KJV reads "Jesus Christ, the Son of God". SBLGNT reads only "Jesus Christ". The manuscripts are genuinely divided.
-3. **1:41.** The KJV reads "moved with compassion". SBLGNT reads "moved with anger". The harder reading was adopted, and the choice is disputed.
-4. **1:2.** The KJV reads "in the prophets". The earliest manuscripts read "in Isaiah the prophet". Scribes apparently corrected Mark, who credits a quotation of Malachi plus Isaiah to Isaiah alone.
-5. **7:19.** The KJV reads "purging all meats", which makes the words part of a description of digestion. The best text reads "(Thus he declared all foods clean)", which is Mark's comment on the food laws.
-6. **9:29.** The KJV reads "by prayer and fasting". The earliest text has "by prayer" only.
-7. **10:24.** The KJV reads "for them that trust in riches". This addition softens a hard saying.
-8. **7:16, 9:44, 9:46, 11:26, 15:28.** These are whole verses absent from the earliest manuscripts.
+2. **1:41.** The KJV reads "moved with compassion". SBLGNT reads "moved with anger". The harder reading was adopted, and the choice is disputed.
+3. **1:2.** The KJV reads "in the prophets". The earliest manuscripts read "in Isaiah the prophet". Scribes apparently corrected Mark, who credits a quotation of Malachi plus Isaiah to Isaiah alone.
+4. **7:19.** The KJV reads "purging all meats", which makes the words part of a description of digestion. The best text reads "(Thus he declared all foods clean)", which is Mark's comment on the food laws.
+5. **9:29.** The KJV reads "by prayer and fasting". The earliest text has "by prayer" only.
+6. **10:24.** The KJV reads "for them that trust in riches". This addition softens a hard saying.
+7. **7:16, 9:44, 9:46, 11:26, 15:28.** These are whole verses absent from the earliest manuscripts.
 
 ## Assessment
 

@@ -12,11 +12,10 @@
 ## Most important differences
 
 1. **18:30 (sev 2).** Jonathan's grandfather: "Manasseh" (the Hebrew as written, with a raised letter) or "Moses" (the name under the correction), which the BSB reads.
-2. **16:13–14.** The BSB fills a gap in the Hebrew from the Septuagint (the pin, and Delilah weaving the hair while Samson slept).
-3. **11:40 (sev 2).** The daughters of Israel go "to commemorate" Jephthah's daughter (the Hebrew verb, as in 5:11) or, with the BSB and KJV, "to lament" her.
-4. **3:15, 6:34, 11:9, 20:43.** Places where the BSB keeps the KJV's reading: Ehud "left-handed" (or "restricted in his right hand"), the Spirit "came upon" Gideon (or "clothed" him), Jephthah's answer as a question, and "easily" for "at their resting place".
-5. **14:15.** "The seventh day" (Hebrew) or "the fourth day" (Septuagint, BSB).
-6. **17:1.** Micaiah, the long form of the name in vv. 1 and 4, or Micah throughout.
+2. **11:40 (sev 2).** The daughters of Israel go "to commemorate" Jephthah's daughter (the Hebrew verb, as in 5:11) or, with the BSB and KJV, "to lament" her.
+3. **3:15, 6:34, 11:9, 20:43.** Places where the BSB keeps the KJV's reading: Ehud "left-handed" (or "restricted in his right hand"), the Spirit "came upon" Gideon (or "clothed" him), Jephthah's answer as a question, and "easily" for "at their resting place".
+4. **14:15.** "The seventh day" (Hebrew) or "the fourth day" (Septuagint, BSB).
+5. **17:1.** Micaiah, the long form of the name in vv. 1 and 4, or Micah throughout.
 
 ## Assessment
 
