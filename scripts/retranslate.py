@@ -14,7 +14,9 @@ results/borrowed-wording.md. This tool is for translating each chapter again fro
 
 The gate measures each new verse against the wording it replaces (data/retranslate-base, the text as it stood before
 the retranslation, which was 0.99 like the ESV), against the BSB, the KJV and the WEB, and against the ESV where a
-sample chapter is in cache/. Likeness is the word-sequence ratio used in results/borrowed-wording.md. It also checks
+sample chapter is in cache/. Likeness is the word-sequence ratio used in results/borrowed-wording.md. For scale it
+prints how close the BSB and the WEB, two independent translations, stand to the old wording in the same chapter:
+the new text should be no closer than they are. It also checks
 the new chapter against the old one for slips: numbers, proper names, length, capital pronouns for God, words the
 house style avoids, glossary words, and comparison notes whose quoted phrase is no longer in the verse.
 """
@@ -203,11 +205,16 @@ def gate(bdir, ch, quiet=False, only=None):
     for kind in "KB":
         for r in rows(kind, bdir, ch)[1]:
             if len(r) >= 6 and r[0] in new and stale(r[4], new[r[0]]): msgs.append(f"FLAG {kind} {code} {r[0]} | {r[4]}")
+    scale = {}
+    for name in ("BSB", "WEB"):
+        xs = [sim(o, oth[name][vm[r]]) for r, o in old.items() if vm.get(r) in oth[name]]
+        if xs: scale[name] = xs
     q = sum(t.count('"') for t in new.values())
     md = lambda xs: f"{statistics.median(xs):.2f}" if xs else "-"
     head = (f"{code} {ch}: {len(new)} verses | old median {md(so)}, >=.95 {sum(x >= .95 for x in so)}, >=.85 {sum(x >= .85 for x in so)}"
             + "".join(f" | {n} {md(v)}" for n, v in per.items()) + (f" | {en} {md(pe)}, >=.95 {sum(x >= .95 for x in pe)}" if pe else "")
-            + (" | quotes odd" if q % 2 else ""))
+            + (" | quotes odd" if q % 2 else "")
+            + "".join(f"\n   for scale, {n} against the old wording: median {md(v)}, >=.95 {sum(x >= .95 for x in v)}, >=.85 {sum(x >= .85 for x in v)}" for n, v in scale.items()))
     if not quiet:
         print(head)
         if only is not None: msgs = [m_ for m_ in msgs if m_.split(" ")[1] in only or m_.split(" ")[0] == "FLAG" and m_.split(" ")[3] in only]

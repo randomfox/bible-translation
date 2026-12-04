@@ -1,20 +1,20 @@
-28:1	Now after the Sabbath, toward the dawn of the first day of the week, Mary Magdalene and the other Mary went to see the tomb.
-28:2	Suddenly there was a great earthquake, for an angel of the Lord descended from heaven and came and rolled back the stone and sat on it.
-28:3	His appearance was like lightning, and his clothing white as snow.
-28:4	For fear of him the guards trembled and became like dead men.
-28:5	But the angel said to the women, "Do not be afraid, for I know that you seek Jesus Who was crucified.
-28:6	He is not here, for He has risen, as He said. Come, see the place where He lay.
-28:7	Then go quickly and tell His disciples that He has risen from the dead, and He is going ahead of you to Galilee; there you will see Him. See, I have told you."
-28:8	So they departed quickly from the tomb with fear and great joy, and ran to tell His disciples.
-28:9	Suddenly Jesus met them and said, "Greetings!" They came up and took hold of His feet and worshiped Him.
-28:10	Then Jesus said to them, "Do not be afraid; go and tell My brothers to go to Galilee, and there they will see Me."
-28:11	While they were going, some of the guard went into the city and told the chief priests all that had taken place.
-28:12	When they had assembled with the elders and taken counsel, they gave a sufficient sum of money to the soldiers
-28:13	and said, "Tell people, 'His disciples came by night and stole Him away while we were asleep.'
-28:14	If this comes to the governor's ears, we will satisfy him and keep you out of trouble."
-28:15	So they took the money and did as they were directed. This story has been spread among the Jews to this day.
-28:16	Now the eleven disciples went to Galilee, to the mountain to which Jesus had directed them.
-28:17	When they saw Him they worshiped Him, but some doubted.
-28:18	Jesus came and said to them, "All authority in heaven and on earth has been given to Me.
-28:19	Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit,
-28:20	teaching them to observe all that I have commanded you. Surely I am with you always, to the end of the age."
+28:1	After the Sabbath, as the first day of the week was dawning, Mary Magdalene and the other Mary went to look at the tomb.
+28:2	Suddenly there was a great earthquake, for an angel of the Lord came down from heaven, went up to the stone, rolled it away, and sat on it.
+28:3	He looked like lightning, and his clothes were as white as snow.
+28:4	The guards shook with fear of him and became like dead men.
+28:5	But the angel said to the women, "You have no need to be afraid. I know that you are looking for Jesus, Who was crucified.
+28:6	He is not here, for He has been raised, just as He said. Come and see the place where He was lying.
+28:7	Then go quickly and tell His disciples, 'He has been raised from the dead and is going ahead of you into Galilee; there you will see Him.' That is my message for you."
+28:8	They hurried away from the tomb, afraid yet full of joy, and ran to bring the news to His disciples.
+28:9	Suddenly Jesus met them. "Greetings!" He said. They came up to Him, clasped His feet, and worshiped Him.
+28:10	Then Jesus said to them, "Do not be afraid. Go and tell My brothers to leave for Galilee, and they will see Me there."
+28:11	While the women were on their way, some of the guard went into the city and reported to the chief priests everything that had happened.
+28:12	The chief priests met with the elders and agreed on a plan. They gave the soldiers a large sum of money
+28:13	and told them, "You are to say, 'His disciples came during the night and stole Him while we were asleep.'
+28:14	If this reaches the governor's ears, we will satisfy him and see that you have nothing to worry about."
+28:15	So the soldiers took the money and did as they were instructed, and this story has been spread among the Jews to this very day.
+28:16	The eleven disciples went to Galilee, to the mountain where Jesus had told them to go.
+28:17	When they saw Him they worshiped Him, though some doubted.
+28:18	Then Jesus came up and spoke to them: "All authority in heaven and on earth has been given to Me.
+28:19	Go, then, and make disciples of all the nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit,
+28:20	and teaching them to keep everything I have commanded you. And remember, I am with you always, to the end of the age."
