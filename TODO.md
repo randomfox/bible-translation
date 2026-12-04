@@ -92,8 +92,8 @@ its own.
       to the field"); Deuteronomy 32:8 ("sons of Israel", where a Dead Sea Scroll and the Septuagint have "sons of
       God") and 32:43; 1 Samuel 10:27–11:1, 13:1 ("[number missing]") and 14:41; 2 Samuel 15:7 ("forty years") and
       24:13 ("seven years"); Psalm 145:13 (the missing line of the acrostic); Isaiah 53:11; Mark 1:1 (no "the Son of
-      God") and 1:41 ("moved with anger"); John 1:18; Romans 5:1; Jude 5 ("Jesus"). At 1 Corinthians 13:3 the
-      translation has "to be burned" where the SBL edition has "that I may boast". A list of such places from a
+      God") and 1:41 ("moved with anger"); John 1:18; Romans 5:1; Jude 5 ("Jesus"); 1 Corinthians 13:3 ("to be
+      burned", with the SBL edition, where the Nestle-Aland text has "that I may boast"). A list of such places from a
       handbook of textual criticism would be the way to do this properly.
 - [ ] **The Apocrypha against the critical Greek text as a whole.** Only the verses the review had changed were
       compared; everywhere else the translation still follows Brenton, whatever his text is worth there.
