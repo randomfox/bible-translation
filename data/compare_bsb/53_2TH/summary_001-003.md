@@ -6,7 +6,7 @@
 
 ## Systematic
 
-- **Wording.** The BSB writes "undisciplined" where this translation has "idle" (3:6–11), "perseverance" for "steadfastness", and "the lie" for "what is false" (2:11). Not flagged.
+- **Wording.** The BSB writes "undisciplined" where this translation has "in idleness" (3:6–11), and "perseverance" for "endurance". Not flagged.
 
 ## Most important differences
 

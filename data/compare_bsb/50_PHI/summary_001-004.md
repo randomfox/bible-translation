@@ -6,11 +6,11 @@
 
 ## Systematic
 
-- **Wording.** The BSB writes "chains" where this translation has "imprisonment", "palace guard" for "imperial guard" (1:13), "gentleness" for "reasonableness" (4:5), and "yokefellow" for "companion" (4:3). Not flagged.
+- **Wording.** The BSB writes "chains" where this translation has "imprisonment", "palace guard" for "imperial guard" (1:13), and "gentleness" for "reasonableness" (4:5). Not flagged.
 
 ## Most important differences
 
-1. **2:5.** The verse that opens the hymn about Christ. "Have this mind among yourselves, which is yours in Christ Jesus" (this translation) or "Let this mind be in you which was also in Christ Jesus" (the BSB). The Greek leaves out the verb, so the reader must choose between Christ's mind as an example to copy and the mind believers share by being in Christ.
+1. **2:5.** The verse that opens the hymn about Christ. "Have this attitude among yourselves, which is yours in Christ Jesus" (this translation) or "Let this mind be in you which was also in Christ Jesus" (the BSB). The Greek leaves out the verb, so the reader must choose between Christ's mind as an example to copy and the mind believers share by being in Christ.
 
 2. **4:13.** "Through Him Who strengthens me" (the oldest manuscripts) or "through Christ who gives me strength" (later ones, BSB).
 

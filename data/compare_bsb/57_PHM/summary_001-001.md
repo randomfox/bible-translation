@@ -4,7 +4,7 @@
 
 ## Systematic
 
-- **Wording.** The BSB writes "chains" where this translation has "imprisonment", and "aged" for "an old man" (1:9). Not flagged.
+- **Wording.** The BSB writes "aged" for "an old man" (1:9). Not flagged.
 
 ## Most important differences
 

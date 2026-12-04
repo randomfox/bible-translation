@@ -7,7 +7,7 @@
 ## Systematic
 
 - **Verse numbering (12:18–13:1).** This translation numbers "He stood on the sand of the sea" as 12:18 and begins chapter 13 with the beast; the BSB puts the dragon on the shore at the end of 12:17 and numbers the beast's appearance 12:18. The words are the same.
-- **Wording.** The BSB writes "overcomes" for "conquers" (chapters 2–3, 21:7), "servants" for "slaves", "perseverance" for "patient endurance", "tongue" for "language", and "iron scepter" for "rod of iron". Not flagged.
+- **Wording.** The BSB writes "overcomes" for "conquers" (chapters 2–3, 21:7), "servants" for "slaves", "perseverance" for "endurance", "tongue" for "language", and "iron scepter" for "iron rod". Not flagged.
 
 ## Most important differences
 

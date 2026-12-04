@@ -20,7 +20,7 @@
 
 ## Most important differences
 
-1. **11:2–4, the Lord's Prayer (sev 2).** The KJV gives Matthew's longer form ("Our Father which art in heaven … Thy will be done … deliver us from evil"). Luke's own text is short: "Father, may your name be kept holy. Your kingdom come."
+1. **11:2–4, the Lord's Prayer (sev 2).** The KJV gives Matthew's longer form ("Our Father which art in heaven … Thy will be done … deliver us from evil"). Luke's own text is short: "Father, may Your name be held holy; may Your kingdom come."
 2. **2:14 (sev 2).** KJV "good will toward men" against "peace among those with whom he is pleased". One letter (*eudokia/eudokias*) changes the angels' message from general goodwill to God's favour.
 3. **22:43–44 and 23:34 (sev 2).** The bloody sweat and the prayer for the executioners are absent from the earliest papyrus (P75) and Vaticanus. The KJV presents both as plain text.
 4. **9:55 (sev 2).** The KJV adds "Ye know not what manner of spirit ye are of. For the Son of man is not come to destroy men's lives, but to save them." This is a later expansion of "he turned and rebuked them".

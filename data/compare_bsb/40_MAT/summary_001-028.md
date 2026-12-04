@@ -7,7 +7,7 @@
 ## Systematic
 
 - **Greek text.** Both versions translate a critical text of the Greek New Testament and omit the verses that later manuscripts add (17:21, 18:11, 23:14) and the doxology of the Lord's Prayer (6:13). Where they choose different readings, the verse is flagged.
-- **Wording.** The BSB writes "hell" for "Gehenna", "Sanhedrin" for "council", "servant" for "slave", "worry" for "be anxious", "I tell you" for "I say to you", and "Raca" (5:22) where this translation has "insults". Not flagged.
+- **Wording.** The BSB writes "hell" for "Gehenna", "Sanhedrin" for "council", and "servant" for "slave". Not flagged.
 - **Old Testament quotations.** Where Matthew quotes the Old Testament, both versions follow Matthew's Greek, not the Hebrew. This translation prints the divine name as Yahweh where the Greek has "Lord" for it; the BSB has "the Lord". Not flagged.
 
 ## Most important differences

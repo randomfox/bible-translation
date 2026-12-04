@@ -8,7 +8,7 @@
 
 - **Missing verses.** Neither version prints 8:37, 15:34, 24:7 or 28:29, which are absent from the oldest manuscripts.
 - **The Western text.** Acts survives in a longer "Western" form (Codex Bezae). Both versions follow the shorter text throughout.
-- **Wording.** The BSB writes "commander" for "tribune", "Sanhedrin" for "council", "regiment" for "cohort", "judgment seat" for "tribunal", and "Grecian Jews" for "Hellenists". Not flagged.
+- **Wording.** The BSB writes "Sanhedrin" for "council", "regiment" for "cohort", and "Grecian Jews" for "Hellenists". Not flagged.
 
 ## Most important differences
 

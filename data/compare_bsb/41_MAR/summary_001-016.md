@@ -7,7 +7,7 @@
 ## Systematic
 
 - **Greek text.** Both versions translate a critical text and omit the verses that later manuscripts add (7:16, 9:44, 9:46, 11:26, 15:28). Both print the longer ending (16:9–20); this translation sets it, with the shorter ending after 16:8, in double brackets as later additions. As in the KJV comparison, the bracketing is flagged (16:9, sev 3).
-- **Wording.** The BSB writes "hell" for "Gehenna", "Sanhedrin" for "council", "the poor you will always have" for "you always have the poor", and "Thus all foods are clean" for "Thus He declared all foods clean" (7:19). Not flagged.
+- **Wording.** The BSB writes "hell" for "Gehenna", "Sanhedrin" for "council", and "Thus all foods are clean" for "Thus He declared all foods clean" (7:19). Not flagged.
 
 ## Most important differences
 

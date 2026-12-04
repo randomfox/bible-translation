@@ -9,7 +9,7 @@
 ## Most important differences
 
 1. **2:13.** "the great God and our Saviour Jesus Christ". In the Greek, one article governs both nouns, so the phrase most naturally names Jesus Christ as "our great God and Savior". The KJV's wording allows a reading with two persons. On this point the KJV is less explicit about Christ's deity than the Greek, which is the reverse of 1 Tim 3:16.
-2. **2:14.** "a peculiar people". In 1611 "peculiar" meant "his own possession". Today it means "odd".
+2. **2:14.** "a peculiar people". In 1611 "peculiar" meant belonging to someone as his own ("a people of His very own"). Today it means "odd".
 3. **3:10.** "an heretick". The Greek describes a divisive person, not someone who holds false doctrine.
 4. **1:4.** The TR adds "mercy" to the greeting, borrowed from 1–2 Timothy.
 

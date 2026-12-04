@@ -23,8 +23,8 @@ Everything noticed and left alone is in [review-notes.tsv](review-notes.tsv).
   number, person or punctuation.
 - 26 inconsistencies and 27 contradictions between passages are recorded below. The contradictions are in the
   source texts themselves.
-- Most of the translation follows the ESV's wording, and five Apocrypha books the NRSV's, nearly word for word
-  (measured; see "Borrowed wording").
+- Most of the Old Testament follows the ESV's wording, and five Apocrypha books the NRSV's, nearly word for word
+  (measured; see "Borrowed wording"). The New Testament did too, and was retranslated from the Greek on 2026-12-04.
 
 ## Corrections of meaning
 
@@ -315,7 +315,11 @@ this was measured on a sample of 115 chapters against the ESV and 24 against the
 - **For scale:** two independent modern translations (the ESV and the BSB) are about 0.71 alike on the same verses
   by this measure. The translation is 0.72 like the BSB and 0.99 like the ESV.
 
-So in most of the Bible the text is the ESV's wording with this project's changes laid over it, not an independent
+**Since then:** the New Testament was retranslated from the Greek on 2026-12-04. On the same sample it is now 0.72
+like the ESV (1% of verses the same words in the same order), where the BSB is 0.73 like the ESV. The figures above
+are those of the earlier text; for the Old Testament and the Apocrypha they still hold.
+
+So in the Old Testament and five Apocrypha books the text is still the ESV's or NRSV's wording with this project's changes laid over it, not an independent
 translation, and both versions are under copyright. The wording was checked against the sources like everything
 else, so this does not make it inaccurate; it bears on the claim that the books were translated afresh, on the
 public-domain dedication, and on whether the text may be distributed.

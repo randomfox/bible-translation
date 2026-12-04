@@ -5,7 +5,7 @@
 ## Systematic
 
 - **Verse 5.** Both versions read that "Jesus" saved a people out of Egypt, following the oldest manuscripts rather than the later "the Lord".
-- **Wording.** The BSB writes "strange flesh" for "unnatural desire" (1:7) and "myriads" for "ten thousands" (1:14). Not flagged.
+- **Wording.** The BSB writes "strange flesh" for "other flesh" (1:7). Not flagged.
 
 ## Most important differences
 

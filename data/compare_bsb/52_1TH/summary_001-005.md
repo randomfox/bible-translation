@@ -5,7 +5,7 @@
 ## Systematic
 
 - **2:7.** Both versions read "we were gentle among you". Many early manuscripts have "we were infants" (the Greek differs by one letter); neither version follows them.
-- **Wording.** The BSB writes "sleep in death" for "are asleep" (4:13), "unruly" for "idle" (5:14), and "the coming wrath" for "the wrath to come". Not flagged.
+- **Wording.** The BSB writes "sleep in death" for "have fallen asleep" (4:13) and "unruly" for "idle" (5:14). Not flagged.
 
 ## Most important differences
 

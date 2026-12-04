@@ -6,7 +6,7 @@
 
 ## Systematic
 
-- **Wording.** The BSB writes "foreigners" for "sojourners" (2:11), "king" for "emperor" (2:13, 2:17), "the church in Babylon" for "she who is at Babylon" (5:13), and "stripes" for "wounds" (2:24). Not flagged.
+- **Wording.** The BSB writes "foreigners and exiles" for "sojourners and foreigners" (2:11), "the church in Babylon" for "she who is in Babylon" (5:13), and "stripes" for "wounds" (2:24). Not flagged.
 
 ## Most important differences
 

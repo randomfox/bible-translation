@@ -8,14 +8,15 @@ Open items after the review against the source texts (December 2026). The accoun
 
 - [ ] **Retranslation from the source (started 2026-12-04, at the owner's direction).** Each chapter is translated
       again from the Hebrew, Greek or Latin with the wording chosen on purpose, and measured as it goes
-      (`scripts/retranslate.py`; the list of chapters done is `data/retranslated.txt`). Done so far: Philemon,
-      Matthew, Mark, Luke and John 1–6 (75 chapters, 3,198 verses). Median likeness to the old wording 0.77, and
-      0.73 to the ESV on the sampled chapters, where it was 1.00; the BSB and the WEB stand at 0.70 to 0.85 to the
-      old wording in the same chapters. Still to do for the books already retranslated: the book summaries in
-      `data/compare/*/summary_*.md` still quote the old wording in places; the new text has had the machine checks
-      against the old one (numbers, names, length, capitals, quotation marks, notes) but no second reading against
-      the Greek. Not measurable here: likeness to the NIV, NASB, NRSV and other versions of which there is no
-      copy.
+      (`scripts/retranslate.py`; the list of chapters done is `data/retranslated.txt`).
+      **New Testament: done on 2026-12-04** (260 chapters, 7,942 verses). On the sampled chapters it is 0.72 like
+      the ESV, where it was 1.00, and 1% of verses have the ESV's words in the same order, where 74% did; the BSB
+      is 0.73 like the ESV on the same verses (`results/borrowed-wording.md`). The summaries, the notes, the
+      red-letter table and the database follow the new text. Committed, not yet pushed or released.
+      **Old Testament and Apocrypha: not started**; the owner's word was "New Testament only for now".
+      Still open for the New Testament: no second reading against the Greek (the machine checks only: numbers,
+      names, length, capitals, quotation marks, kept decisions); likeness to the NIV, NASB and other versions of
+      which there is no copy cannot be measured here.
 
 - [ ] **Borrowed wording: decide what to do.** Measured on 2026-12-04 (`results/borrowed-wording.md`): in a
       sample of a tenth of the Bible, 74% of New Testament verses and 35% of Old Testament verses have the same
@@ -23,8 +24,8 @@ Open items after the review against the source texts (December 2026). The accoun
       stand the same way to the NRSV. The cause was tested the same day: the model recalled the ESV; the source
       text does not force the wording (same file, "Why the wording matches"). Both versions are under
       copyright, and the text is published here as a fresh translation dedicated to the public domain. To decide: whether the repository, the released packs
-      and the app's bundled text stay public meanwhile; whether to retranslate the affected books from the
-      Hebrew and Greek without that wording; and what the README, the comparison page and the licence should
+      and the app's bundled text stay public meanwhile (owner, 2026-12-04: leave it up); whether to retranslate the
+      Old Testament and the five Apocrypha books as the New Testament has been; and what the README, the comparison page and the licence should
       say.
 - [ ] **Contradictions between passages still in the text** (`SOURCE-DISCREPANCY` in the notes). Those a
       manuscript reading could settle have been settled (Numbers 2:14; 2 Samuel 8:4, 21:8, 21:19, 23:18–19; 1

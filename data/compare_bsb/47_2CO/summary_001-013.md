@@ -6,7 +6,7 @@
 
 ## Systematic
 
-- **Wording.** The BSB writes "troubles" where this translation has "affliction", "pledge" for "guarantee" (1:22, 5:5), "masquerade" for "disguise" (11:13–15), and "sorrow" for "grief" (chapter 7). Not flagged.
+- **Wording.** The BSB writes "pledge" where this translation has "guarantee" (1:22, 5:5), and "sorrow" for "grief" (chapter 7). Not flagged.
 - **Verse numbering.** Both versions end at 13:13; some English Bibles split it into 13:13–14.
 
 ## Most important differences

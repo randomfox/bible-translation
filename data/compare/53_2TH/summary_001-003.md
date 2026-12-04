@@ -17,7 +17,7 @@
 ## Most important differences
 
 1. **2:2.** KJV: "the day of Christ is at hand". The Thessalonians were being told the day of the Lord *had already come*; that is the error Paul corrects. "At hand" says something close to the opposite and undermines the point of the chapter.
-2. **2:7.** KJV: "he who now letteth will let". This means "he who now restrains". A modern reader hears "allows".
+2. **2:7.** KJV: "he who now letteth will let". This means "the one who now holds it back". A modern reader hears "allows".
 3. **2:3.** KJV: "man of sin". The critical text reads "man of lawlessness", which ties the figure to "the mystery of lawlessness" (2:7) and "the lawless one" (2:8).
 4. **3:5.** KJV: "patient waiting for Christ". The Greek refers to Christ's own steadfastness.
 

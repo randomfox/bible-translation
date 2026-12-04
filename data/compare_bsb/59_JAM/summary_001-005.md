@@ -7,7 +7,7 @@
 ## Systematic
 
 - **"Works" or "deeds".** In 2:14–26 the BSB writes "deeds" or "actions" where this translation keeps "works", the word Paul uses in Romans and Galatians. The meaning is the same. Not flagged.
-- **Wording.** The BSB writes "perseverance" for "steadfastness" and "favoritism" for "partiality". Not flagged.
+- **Wording.** The BSB writes "perseverance" for "endurance". Not flagged.
 
 ## Most important differences
 

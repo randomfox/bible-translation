@@ -11,7 +11,7 @@
 - **Textual base.** Three minor TR differences:
   - an expanded greeting (1:1);
   - "their own prophets" (2:15);
-  - a softened "minister of God" in place of the bold "God's coworker" (3:2).
+  - a softened "minister of God" in place of the bold "God's co-worker" (3:2).
 
 ## Most important differences
 

@@ -6,7 +6,7 @@
 
 ## Systematic
 
-- **Wording.** The BSB writes "everything is permissible" where this translation has "all things are lawful" (6:12, 10:23), "worldly" for "of the flesh", "foolishness" for "folly", "edify" for "build up", and "virgin" for "betrothed" (7:25–38). Not flagged.
+- **Wording.** The BSB writes "everything is permissible" where this translation has "all things are lawful" (6:12, 10:23), "worldly" for "of the flesh", "foolishness" for "folly", "edify" for "build up", and "virgin" for "betrothed" (7:37–38). Not flagged.
 - **Women silent in church.** Both versions print 14:34–35 in its usual place.
 
 ## Most important differences

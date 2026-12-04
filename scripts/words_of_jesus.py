@@ -21,7 +21,10 @@ import usfm  # noqa: E402
 NT = range(40, 67)
 # Decisions from reviewing results/words-of-jesus.md: ref -> True (all of the verse's quotations are His),
 # False (none are), or a list of exact substrings that are His.
-OVERRIDES: dict[str, object] = {}
+OVERRIDES: dict[str, object] = {
+    # "Stop weeping ... asleep" shares no word with the WEB's "Don't weep. She isn't dead, but sleeping."
+    "LUK 8:52": ['"Stop weeping,"', '"she has not died but is asleep."'],
+}
 
 WORD = re.compile(r"[a-z]+")
 STOP = set("the a an and of to in that is was be it for on with as by he she they them his her their i you we me my our "

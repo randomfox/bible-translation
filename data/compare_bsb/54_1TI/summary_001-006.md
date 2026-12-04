@@ -6,7 +6,7 @@
 
 - **"The saying is trustworthy."** The BSB writes "This is a trustworthy saying" (1:15, 3:1, 4:9). Not flagged.
 - **2:15.** The Greek verb is singular, "she shall be saved through childbearing"; this translation keeps "she", the BSB writes "women". Both mean women in general, so it is not flagged.
-- **Wording.** The BSB writes "worst" for "foremost" of sinners (1:15–16) and "foundation" for "buttress" of the truth (3:15). Not flagged.
+- **Wording.** The BSB writes "worst" for "foremost" of sinners (1:15–16). Not flagged.
 
 ## Most important differences
 

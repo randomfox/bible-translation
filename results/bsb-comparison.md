@@ -10,18 +10,18 @@ Each score runs from 0 (nothing shared) to 1 (identical). *Wording* compares the
 
 | | CT ~ BSB | CT ~ KJV | BSB ~ KJV |
 |---|---|---|---|
-| Whole Bible, wording | **0.700** | 0.627 | 0.546 |
+| Whole Bible, wording | **0.699** | 0.604 | 0.546 |
 | Old Testament, wording | **0.691** | 0.631 | 0.549 |
-| New Testament, wording | **0.725** | 0.616 | 0.539 |
-| Whole Bible, content | **0.724** | 0.652 | 0.569 |
+| New Testament, wording | **0.722** | 0.525 | 0.539 |
+| Whole Bible, content | **0.721** | 0.628 | 0.569 |
 | Old Testament, content | **0.720** | 0.662 | 0.575 |
-| New Testament, content | **0.735** | 0.623 | 0.551 |
+| New Testament, content | **0.723** | 0.531 | 0.551 |
 
 Share of verses where the CT and the BSB reach each wording score:
 
 | at least | 0.9 | 0.7 | 0.5 | 0.3 |
 |---|---|---|---|---|
-| verses | 8.9% | 53.0% | 90.6% | 99.0% |
+| verses | 8.3% | 53.0% | 90.7% | 99.1% |
 
 ## Which verses each leaves out
 
@@ -86,7 +86,7 @@ The differences at severity 2 and 3:
 | MAT 27:16 | 2 | a notorious prisoner named Barabbas | a notorious prisoner called Jesus Barabbas | Some early manuscripts and Origen give Barabbas's personal name, Jesus, here and in 27:17 ("Jesus Barabbas, or Jesus who is called Christ"). Most manuscripts lack it, perhaps from reverence; this translation includes it, the BSB omits it. |
 | MAR 1:41 | 2 | Moved with compassion | Moved with anger | Most manuscripts read splanchnistheis, "moved with compassion". Codex Bezae and some Old Latin manuscripts read orgistheis, "moved with anger", which many scholars think original because a scribe would more easily soften it than invent it (compare 1:43, "sternly charged him"). This translation follows "anger", the BSB "compassion". |
 | MAR 16:8 | 2 | in their fear they did not say a word to anyone | [[But they reported briefly to Peter | The oldest manuscripts end Mark at 16:8. A few later ones add the two-sentence "shorter ending", which this translation prints in double brackets after 16:8; the BSB omits it. Both versions print the longer ending (16:9–20), this translation in double brackets to mark it as not original. |
-| MAR 16:9 | 3 | Early on the first day of the week, after Jesus had risen | [[Now when He rose early on the first day of the week | The longer ending (16:9–20) is absent from the two oldest Greek manuscripts (Sinaiticus, Vaticanus), from early translations, and from manuscripts known to Eusebius and Jerome; its style and vocabulary differ from Mark's. This translation prints it in double brackets as not original; the BSB prints it as ordinary text (its printed editions bracket it with a note). As in the KJV comparison, the most significant textual question in the Gospels. |
+| MAR 16:9 | 3 | Early on the first day of the week, after Jesus had risen | [[After He rose, early on the first day of the week | The longer ending (16:9–20) is absent from the two oldest Greek manuscripts (Sinaiticus, Vaticanus), from early translations, and from manuscripts known to Eusebius and Jerome; its style and vocabulary differ from Mark's. This translation prints it in double brackets as not original; the BSB prints it as ordinary text (its printed editions bracket it with a note). As in the KJV comparison, the most significant textual question in the Gospels. |
 | LUK 22:43 | 2 | Then an angel from heaven appeared to Him | [[And there appeared to Him an angel from heaven | Verses 43–44 (the angel and the sweat like drops of blood) are absent from P75, Vaticanus, Alexandrinus and others, though known in the second century. This translation prints them in double brackets as not original; the BSB as ordinary text. |
 | LUK 23:34 | 2 | Father, forgive them | [[And Jesus said, "Father, forgive them | The prayer is absent from P75, Vaticanus, Bezae (first hand) and others. This translation prints it in double brackets; the BSB as ordinary text. |
 | JOH 7:53 | 3 | Then each went to his own home. | [[And each went to his own house. | The story of the woman caught in adultery (7:53–8:11) is absent from the oldest manuscripts (P66, P75, Sinaiticus, Vaticanus) and from early commentators, and appears in different places in later ones. This translation prints it in double brackets as not original; the BSB as ordinary text. As in the KJV comparison, severity 3. |
@@ -103,22 +103,22 @@ How often each term appears in each text.
 | LORD (small capitals in print) | 0 | 6,487 | 6,570 |
 | Holy Spirit | 94 | 94 | 2 |
 | Holy Ghost | 0 | 0 | 90 |
-| Christ | 533 | 547 | 572 |
+| Christ | 536 | 547 | 572 |
 | Messiah | 2 | 4 | 2 |
 | Sheol | 66 | 66 | 0 |
 | Hades | 37 | 10 | 0 |
-| hell | 2 | 13 | 64 |
+| hell | 1 | 13 | 64 |
 | steadfast love | 201 | 1 | 0 |
 | loving devotion | 0 | 188 | 0 |
-| lovingkindness / mercy | 248 | 139 | 399 |
-| slave(s) | 210 | 111 | 6 |
-| servant(s) | 1,079 | 946 | 1,088 |
+| lovingkindness / mercy | 249 | 139 | 399 |
+| slave(s) | 332 | 111 | 6 |
+| servant(s) | 974 | 946 | 1,088 |
 | saints | 64 | 86 | 107 |
-| holy ones | 29 | 9 | 1 |
+| holy ones | 28 | 9 | 1 |
 | behold | 0 | 326 | 1,434 |
-| truly / verily | 149 | 138 | 191 |
+| truly / verily | 152 | 138 | 191 |
 | thee / thou / thy / thine | 0 | 0 | 17,221 |
-| He / Him / His mid-sentence | 6,756 | 5,442 | 104 |
+| He / Him / His mid-sentence | 6,591 | 5,442 | 104 |
 
 ## The 12 major KJV differences
 
@@ -135,7 +135,7 @@ The comparison with the KJV marked 12 differences as changing what a passage say
 | DAN 9:25 | unto the Messiah the Prince [shall be] seven weeks, and threescore and two weeks | until an anointed one, a prince, there shall be seven weeks. Then for sixty-two weeks it (Jerusalem) shall be built again | Know and understand this: From the issuance of the decree to restore and rebuild Jerusalem, until the Messiah, the Prince, there will be seven weeks and sixty-two weeks. It will be rebuilt with streets and a trench, but in times of distress. | KJV |
 | MAR 16:9 | Now when Jesus was risen early ... (16:9-20, printed as part of Mark without comment) | [[16:9-20 in double brackets]] | prints 16:9–20 with no brackets | KJV |
 | JOH 7:53 | And every man went unto his own house. | [[And each went to his own house. | prints 7:53–8:11 with no brackets | KJV |
-| 1JO 5:7 | For there are three that bear record in heaven, the Father, the Word, and the Holy Ghost: and these three are one. And there are three that bear witness in earth | For there are three that testify: the Spirit and the water and the blood | For there are three that testify: | CT |
+| 1JO 5:7 | For there are three that bear record in heaven, the Father, the Word, and the Holy Ghost: and these three are one. And there are three that bear witness in earth | For there are three that testify: | For there are three that testify: | CT |
 | REV 22:14 | Blessed are they that do his commandments | Blessed are those who wash their robes | Blessed are those who wash their robes, so that they may have the right to the tree of life and may enter the city by its gates. | CT |
 | REV 22:19 | God shall take away his part out of the book of life | God will take away his share in the tree of life | And if anyone takes away from the words of this book of prophecy, God will take away his share in the tree of life and the holy city, which are described in this book. | CT |
 
@@ -186,33 +186,33 @@ Wording scores.
 | Haggai | 38 | 0.737 | 0.647 | 0.641 |
 | Zechariah | 211 | 0.707 | 0.590 | 0.568 |
 | Malachi | 55 | 0.732 | 0.530 | 0.572 |
-| Matthew | 1,068 | 0.759 | 0.642 | 0.569 |
-| Mark | 673 | 0.703 | 0.625 | 0.520 |
-| Luke | 1,149 | 0.729 | 0.644 | 0.542 |
-| John | 878 | 0.749 | 0.651 | 0.556 |
-| Acts | 1,003 | 0.681 | 0.617 | 0.509 |
-| Romans | 432 | 0.732 | 0.586 | 0.543 |
-| 1 Corinthians | 437 | 0.726 | 0.583 | 0.523 |
-| 2 Corinthians | 257 | 0.677 | 0.522 | 0.484 |
-| Galatians | 149 | 0.738 | 0.599 | 0.544 |
-| Ephesians | 155 | 0.734 | 0.650 | 0.581 |
-| Philippians | 104 | 0.708 | 0.587 | 0.545 |
-| Colossians | 95 | 0.715 | 0.586 | 0.542 |
-| 1 Thessalonians | 89 | 0.732 | 0.609 | 0.530 |
-| 2 Thessalonians | 47 | 0.731 | 0.620 | 0.561 |
-| 1 Timothy | 113 | 0.697 | 0.526 | 0.498 |
-| 2 Timothy | 83 | 0.731 | 0.553 | 0.535 |
-| Titus | 46 | 0.689 | 0.534 | 0.485 |
-| Philemon | 25 | 0.761 | 0.523 | 0.490 |
-| Hebrews | 303 | 0.703 | 0.584 | 0.517 |
-| James | 108 | 0.706 | 0.590 | 0.496 |
-| 1 Peter | 105 | 0.692 | 0.554 | 0.502 |
-| 2 Peter | 61 | 0.639 | 0.537 | 0.493 |
-| 1 John | 105 | 0.814 | 0.685 | 0.647 |
-| 2 John | 13 | 0.774 | 0.599 | 0.564 |
-| 3 John | 14 | 0.707 | 0.489 | 0.490 |
-| Jude | 25 | 0.687 | 0.520 | 0.487 |
-| Revelation | 404 | 0.770 | 0.621 | 0.589 |
+| Matthew | 1,068 | 0.745 | 0.538 | 0.569 |
+| Mark | 673 | 0.725 | 0.531 | 0.520 |
+| Luke | 1,149 | 0.745 | 0.550 | 0.542 |
+| John | 878 | 0.748 | 0.560 | 0.556 |
+| Acts | 1,003 | 0.701 | 0.517 | 0.509 |
+| Romans | 432 | 0.697 | 0.507 | 0.543 |
+| 1 Corinthians | 437 | 0.695 | 0.487 | 0.523 |
+| 2 Corinthians | 257 | 0.655 | 0.431 | 0.484 |
+| Galatians | 149 | 0.707 | 0.502 | 0.544 |
+| Ephesians | 155 | 0.717 | 0.533 | 0.581 |
+| Philippians | 104 | 0.675 | 0.480 | 0.545 |
+| Colossians | 95 | 0.704 | 0.502 | 0.542 |
+| 1 Thessalonians | 89 | 0.695 | 0.492 | 0.530 |
+| 2 Thessalonians | 47 | 0.679 | 0.535 | 0.561 |
+| 1 Timothy | 113 | 0.697 | 0.465 | 0.498 |
+| 2 Timothy | 83 | 0.673 | 0.479 | 0.535 |
+| Titus | 46 | 0.656 | 0.461 | 0.485 |
+| Philemon | 25 | 0.736 | 0.464 | 0.490 |
+| Hebrews | 303 | 0.733 | 0.500 | 0.517 |
+| James | 108 | 0.707 | 0.485 | 0.496 |
+| 1 Peter | 105 | 0.717 | 0.484 | 0.502 |
+| 2 Peter | 61 | 0.692 | 0.499 | 0.493 |
+| 1 John | 105 | 0.797 | 0.618 | 0.647 |
+| 2 John | 13 | 0.661 | 0.477 | 0.564 |
+| 3 John | 14 | 0.595 | 0.429 | 0.490 |
+| Jude | 25 | 0.710 | 0.497 | 0.487 |
+| Revelation | 404 | 0.733 | 0.559 | 0.589 |
 
 ## Least alike
 
@@ -248,12 +248,15 @@ The 20 verses where the CT and the BSB share the least content, leaving out vers
 - **1CO 10:23** (content 0.00)
   - CT: "All things are lawful," but not all things are helpful. "All things are lawful," but not all things build up.
   - BSB: “Everything is permissible,” but not everything is beneficial. “Everything is permissible,” but not everything is edifying.
+- **1CO 13:5** (content 0.00)
+  - CT: It does not behave improperly or insist on its own way; it is not irritable or resentful.
+  - BSB: It is not rude, it is not self-seeking, it is not easily angered, it keeps no account of wrongs.
+- **1CO 13:9** (content 0.00)
+  - CT: For our knowledge is partial and our prophesying is partial,
+  - BSB: For we know in part and we prophesy in part,
 - **2CO 6:12** (content 0.00)
-  - CT: You are not restricted by us, but you are restricted in your own affections.
+  - CT: There is no lack of room for you in us; the lack of room is in your own feelings.
   - BSB: It is not our affection, but yours, that is restrained.
-- **ROM 12:8** (content 0.06)
-  - CT: the one who exhorts, in his exhortation; the one who contributes, in generosity; the one who leads, with zeal; the one who does acts of mercy, with cheerfulness.
-  - BSB: if it is encouraging, let him encourage; if it is giving, let him give generously; if it is leading, let him lead with diligence; if it is showing mercy, let him do it cheerfully.
 - **JOB 36:18** (content 0.09)
   - CT: Beware that wrath does not entice you into scoffing, and let not the greatness of the ransom turn you aside.
   - BSB: Be careful that no one lures you with riches; do not let a large bribe lead you astray.
@@ -272,11 +275,8 @@ The 20 verses where the CT and the BSB share the least content, leaving out vers
 - **PRO 17:7** (content 0.11)
   - CT: Fine speech is not becoming to a fool; still less is false speech to a noble.
   - BSB: Eloquent words are unfit for a fool; how much worse are lying lips to a ruler!
-- **TIT 3:10** (content 0.11)
-  - CT: As for a person who stirs up division, after warning him once and then twice, have nothing more to do with him,
-  - BSB: Reject a divisive man after a first and second admonition,
-- **PSA 39:2** (content 0.11)
-  - CT: I was mute and silent; I held my peace to no avail, and my distress grew worse.
-  - BSB: I was speechless and still; I remained silent, even from speaking good, and my sorrow was stirred.
+- **1CO 6:12** (content 0.11)
+  - CT: "All things are lawful for me," but not all things are helpful. "All things are lawful for me," but I will not let anything make itself my master.
+  - BSB: “Everything is permissible for me,” but not everything is beneficial. “Everything is permissible for me,” but I will not be mastered by anything.
 
 The BSB text is from eBible.org's edition, which has no footnotes or brackets.

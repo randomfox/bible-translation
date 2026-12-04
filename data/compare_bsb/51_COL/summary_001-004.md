@@ -7,7 +7,7 @@
 ## Systematic
 
 - **3:6.** "Upon the sons of disobedience" is missing from some of the oldest manuscripts, so this translation prints it in brackets; the BSB prints it as ordinary text. Flagged as textual, as in the KJV comparison.
-- **Wording.** The BSB writes "spiritual forces of the world" where this translation has "elemental spirits" (2:8, 2:20), "sinful nature" for "flesh" (2:11, 2:13), and "the elect of God" for "God's chosen ones" (3:12). Not flagged.
+- **Wording.** The BSB writes "spiritual forces of the world" where this translation has "elemental powers of the world" (2:8, 2:20), "sinful nature" for "flesh" (2:11, 2:13), and "the elect of God" for "God's chosen people" (3:12). Not flagged.
 
 ## Most important differences
 

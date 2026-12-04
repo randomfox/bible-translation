@@ -5,7 +5,7 @@
 ## Systematic
 
 - **Verse numbering.** This translation divides the close into 14 and 15; the BSB prints both as verse 14.
-- **Wording.** The BSB writes "malicious slander" for "wicked nonsense" (1:10). Not flagged.
+- **Wording.** The BSB writes "malicious slander" for "malicious nonsense" (1:10). Not flagged.
 
 ## Most important differences
 

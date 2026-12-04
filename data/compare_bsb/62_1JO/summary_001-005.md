@@ -5,7 +5,7 @@
 ## Systematic
 
 - **The "three witnesses" (5:7–8).** Neither version prints the later Latin addition about the Father, the Word and the Holy Spirit.
-- **Wording.** The BSB writes "atoning sacrifice" where this translation has "propitiation" (2:2, 4:10), and "remain" for "abide". Not flagged.
+- **Wording.** The BSB writes "abide" where this translation has "remain", and "overcome" for "conquer" (5:4–5). Not flagged.
 
 ## Most important differences
 

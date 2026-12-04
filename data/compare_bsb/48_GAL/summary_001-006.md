@@ -7,7 +7,7 @@
 ## Systematic
 
 - **"Offspring" or "seed".** In 3:16–29 the BSB writes "seed", which keeps Paul's argument about the singular noun; this translation writes "offspring". Not flagged.
-- **Wording.** The BSB writes "acts of the flesh" for "works of the flesh" and "basic principles" for "elementary principles". Not flagged.
+- **Wording.** The BSB writes "acts of the flesh" for "works of the flesh" and "basic principles" for "elemental powers" (4:3, 4:9). Not flagged.
 
 ## Most important differences
 

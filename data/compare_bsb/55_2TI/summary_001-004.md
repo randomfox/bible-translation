@@ -6,7 +6,7 @@
 
 ## Systematic
 
-- **Wording.** The BSB writes "God-breathed" where this translation has "breathed out by God" (3:16), "make every effort" for "do your best", and "perseverance" for "steadfastness". Not flagged.
+- **Wording.** The BSB writes "perseverance" where this translation has "endurance" (3:10). Not flagged.
 
 ## Most important differences
 

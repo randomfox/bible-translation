@@ -4,12 +4,72 @@ Measured on 2026-12-04, with the owner's permission to fetch sample chapters of 
 
 ## Result
 
+*The New Testament has since been retranslated; see "After the New Testament was retranslated" below. These figures describe the text before that.*
+
 - **New Testament:** in the sample, 74% of verses have the same words in the same order as the ESV, and 93% are at least 95% alike. The median verse is identical.
 - **Old Testament:** 35% of sampled verses have the same words in the same order as the ESV, 56% are at least 95% alike and 89% at least 80% alike.
 - **For scale:** the translation's median likeness to the BSB on the same verses is 0.72, and the ESV's own likeness to the BSB is 0.71. Two independent modern translations of the same verse are about that alike. The translation's likeness to the ESV is 0.99.
 - **Apocrypha:** 1 Esdras and 1–4 Maccabees stand to the NRSV as the New Testament stands to the ESV. Wisdom and Baruch are close in part. Tobit, Judith, Sirach and 2 Esdras 3 and 10 are not close.
 - **Why:** the model that drafted the text reproduced the ESV from memory; the Hebrew and Greek do not force this wording (see "Why the wording matches").
 - **What this means:** across most of the Bible the text is the ESV's wording with the changes this project has made to it (Yahweh for "the LORD", capital pronouns, smoother phrasing, the corrections of the review), and in five Apocrypha books the NRSV's. It is not an independent translation in those parts. Both versions are under copyright.
+
+## After the New Testament was retranslated
+
+On 2026-12-04, at the owner's direction, every New Testament chapter (260 chapters, 7,942 verses) was translated
+again from the Greek, with the wording chosen on purpose and measured chapter by chapter (`scripts/retranslate.py`).
+The figures in the rest of this file describe the text as it stood before that; for the New Testament they are now
+history. The Old Testament and the Apocrypha have not been retranslated, and their figures stand.
+
+On the same sampled chapters (1,044 verses):
+
+| | Median likeness to the ESV | Same words in the same order | At least 95% alike | At least 80% alike |
+|---|---|---|---|---|
+| New Testament before | 1.00 | 74% | 93% | 100% |
+| **New Testament now** | **0.72** | **1%** | **1%** | **31%** |
+| For scale: the BSB against the ESV | 0.73 | 3% | 5% | 33% |
+
+- The New Testament now stands to the ESV as one independent modern translation stands to another.
+- Its median likeness to the BSB is 0.72, where it was 0.73 before.
+- Across all 7,942 verses, the median likeness of the new wording to the old is 0.75; 3% of verses are at least 95%
+  like the old wording and 2% are identical. The identical verses are mostly short ones, lists of names, and
+  phrases kept on purpose because the comparison with the KJV or the BSB rests on them.
+- Revelation and 1 John stay closest (0.80 and 0.77 to the ESV on the sample): the Greek is plain and repetitive
+  and every translation converges there. The BSB is 0.81 and 0.76 like the ESV in the same chapters.
+- What was kept: every textual decision, correction and note from the review; the readings the comparisons
+  describe; numbers, names, brackets and capital pronouns, each checked by machine against the old text.
+- What it has not had: a second reading against the Greek by a person or an independent model.
+- Not measurable here: likeness to the NIV, NASB, NRSV (outside the sample) and other versions of which there is
+  no copy.
+
+| Book | Chapters sampled | Verses | Median likeness before | Median likeness now | Same words in the same order | Nearly so (95% or more) | Close (80% or more) | Median likeness to the BSB | The BSB's likeness to the ESV |
+|---|---|---|---|---|---|---|---|---|---|
+| Matthew | 7, 14 | 65 | 1.00 | 0.70 | 0% | 0% | 28% | 0.73 | 0.76 |
+| Mark | 4, 8 | 79 | 0.98 | 0.71 | 3% | 3% | 28% | 0.70 | 0.70 |
+| Luke | 6, 12 | 108 | 1.00 | 0.78 | 0% | 1% | 44% | 0.79 | 0.75 |
+| John | 3, 5, 11 | 139 | 1.00 | 0.75 | 1% | 1% | 42% | 0.77 | 0.75 |
+| Acts | 7, 14 | 88 | 1.00 | 0.72 | 0% | 1% | 28% | 0.74 | 0.71 |
+| Romans | 4, 8 | 64 | 1.00 | 0.72 | 0% | 0% | 36% | 0.72 | 0.79 |
+| 1 Corinthians | 4, 8 | 34 | 1.00 | 0.62 | 0% | 0% | 21% | 0.68 | 0.70 |
+| 2 Corinthians | 3, 7 | 34 | 1.00 | 0.62 | 0% | 0% | 18% | 0.64 | 0.70 |
+| Galatians | 3 | 29 | 1.00 | 0.69 | 0% | 0% | 21% | 0.69 | 0.70 |
+| Ephesians | 3 | 21 | 1.00 | 0.75 | 5% | 5% | 29% | 0.72 | 0.79 |
+| Philippians | 2 | 30 | 1.00 | 0.66 | 0% | 0% | 23% | 0.70 | 0.73 |
+| Colossians | 2 | 23 | 1.00 | 0.61 | 4% | 4% | 17% | 0.67 | 0.67 |
+| 1 Thessalonians | 3 | 13 | 1.00 | 0.67 | 0% | 0% | 15% | 0.62 | 0.76 |
+| 2 Thessalonians | 2 | 17 | 1.00 | 0.69 | 0% | 0% | 18% | 0.72 | 0.71 |
+| 1 Timothy | 3 | 16 | 1.00 | 0.73 | 0% | 0% | 25% | 0.74 | 0.69 |
+| 2 Timothy | 2 | 26 | 1.00 | 0.68 | 4% | 4% | 15% | 0.65 | 0.67 |
+| Titus | 2 | 15 | 1.00 | 0.68 | 0% | 0% | 20% | 0.65 | 0.74 |
+| Philemon | 1 | 25 | 1.00 | 0.69 | 8% | 8% | 20% | 0.73 | 0.76 |
+| Hebrews | 3, 7 | 47 | 1.00 | 0.69 | 0% | 2% | 30% | 0.74 | 0.68 |
+| James | 3 | 18 | 1.00 | 0.66 | 0% | 6% | 33% | 0.70 | 0.70 |
+| 1 Peter | 3 | 22 | 1.00 | 0.67 | 0% | 0% | 23% | 0.70 | 0.62 |
+| 2 Peter | 2 | 22 | 1.00 | 0.70 | 0% | 0% | 32% | 0.69 | 0.58 |
+| 1 John | 3 | 24 | 1.00 | 0.77 | 0% | 0% | 38% | 0.75 | 0.76 |
+| 2 John | 1 | 13 | 1.00 | 0.70 | 0% | 0% | 8% | 0.67 | 0.80 |
+| 3 John | 1 | 14 | 1.00 | 0.55 | 0% | 0% | 7% | 0.58 | 0.70 |
+| Jude | 1 | 25 | 1.00 | 0.73 | 0% | 4% | 36% | 0.72 | 0.70 |
+| Revelation | 5, 11 | 33 | 0.98 | 0.80 | 3% | 6% | 52% | 0.77 | 0.81 |
 
 ## Why the wording matches
 

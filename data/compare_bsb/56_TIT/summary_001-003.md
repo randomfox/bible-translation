@@ -5,7 +5,7 @@
 ## Systematic
 
 - **2:13.** Both versions read "our great God and Savior Jesus Christ", calling Jesus God.
-- **Wording.** The BSB writes "new birth" for "regeneration" (3:5) and "deeds" for "works". Not flagged.
+- **Wording.** The BSB writes "new birth" for "rebirth" (3:5) and "good deeds" for "good works" (3:8). Not flagged.
 
 ## Most important differences
 

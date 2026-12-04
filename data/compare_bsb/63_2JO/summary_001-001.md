@@ -4,7 +4,7 @@
 
 ## Systematic
 
-- **Wording.** The BSB writes "chosen lady" for "elect lady" (1:1) and "remain" for "abide". Not flagged.
+- **Wording.** The two versions use the same key terms here ("chosen lady", "remain"). Nothing to note.
 
 ## Most important differences
 

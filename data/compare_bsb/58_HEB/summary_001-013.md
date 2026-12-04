@@ -5,7 +5,7 @@
 ## Systematic
 
 - **"Begotten".** In 1:5 and 5:5 (quoting Psalm 2:7) the BSB writes "today I have become your Father"; this translation writes "today I have begotten you". Not flagged.
-- **Wording.** The BSB writes "tabernacle" for "tent", "most holy place" for "holy places", "atonement" for "propitiation" (2:17), "author" for "founder" (2:10, 12:2), and "universe" for "ages" (1:2). Not flagged.
+- **Wording.** The BSB writes "tabernacle" for "tent", "Most Holy Place" for "sanctuary" (9:12), "author" for "founder" (2:10, 12:2), and "universe" for "ages" (1:2). Not flagged.
 
 ## Most important differences
 

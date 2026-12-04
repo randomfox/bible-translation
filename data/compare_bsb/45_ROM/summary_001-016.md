@@ -6,7 +6,7 @@
 
 ## Systematic
 
-- **Wording.** The BSB writes "credited" where this translation has "counted" (Romans 4), "certainly not" for "by no means", "decay" for "corruption", and "holiness" for "sanctification". Not flagged.
+- **Wording.** The BSB writes "Certainly not!" where this translation has "Far from it!". Not flagged.
 - **The doxology.** Both versions print 16:25–27 at the end of the letter.
 
 ## Most important differences
@@ -20,4 +20,4 @@
 
 ## Assessment
 
-The BSB and this translation agree on the sense of Romans throughout, including the disputed 9:5 ("Christ, who is God over all"). The flags are two textual choices and several words and phrases with a range of meaning.
+The BSB and this translation agree on the sense of Romans throughout, including the disputed 9:5, where both apply the word "God" to Christ. The flags are two textual choices and several words and phrases with a range of meaning.
