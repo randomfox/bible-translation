@@ -28,12 +28,12 @@ Open items after the review against the source texts (December 2026). The accoun
       look. Notes that became moot were removed, but those verses were not compared afresh, so where the BSB
       follows the Septuagint and the translation no longer does there may be a difference with no note. Compare
       them again with `scripts/bsb.py diff`.
-- [ ] **Restored readings with no KJV note.** 45 of the 81 readings put back on the evidence differ from the
-      KJV's text and never had a note: Judges 9:29; 1 Samuel 20:25; 2 Samuel 13:16, 15:20; 1 Kings 6:8; 2 Kings
+- [ ] **Restored readings with no KJV note.** 45 of the 81 readings put back on the evidence have no KJV note; some agree
+      with the KJV and need none (Hebrews 2:9; 2 Kings 12:22), the others should have one: Judges 9:29; 1 Samuel 20:25; 2 Samuel 13:16, 15:20; 1 Kings 6:8; 2 Kings
       12:22; 1 Chronicles 4:3, 4:13, 9:41, 15:18, 24:23; 2 Chronicles 8:16, 32:22; Ezra 10:6; Job 9:19; Psalms
       68:29; Isaiah 7:11, 49:17, 51:19; Jeremiah 15:14, 41:9, 46:17; Ezekiel 8:2, 42:4; 1 Timothy 4:10; Hebrews
       2:9; 1 Maccabees 2:42, 6:38; 2 Maccabees 5:20, 15:22; 3 Maccabees 1:16, 3:14, 5:8; 4 Maccabees 1:7, 1:26,
-      5:4, 7:23, 8:1, 9:2, 9:6, 9:8, 10:15, 12:12, 16:3, 17:16. Write one for each.
+      5:4, 7:23, 8:1, 9:2, 9:6, 9:8, 10:15, 12:12, 16:3, 17:16. Check each and write the notes.
 - [ ] **Apocrypha notes against the KJV.** Corrections to Brenton's Greek in 3 and 4 Maccabees, Tobit and
       2 Maccabees were checked only for notes that quote changed wording, not for new differences.
 - [ ] **Book summaries.** The "most important differences" items for removed notes were deleted or reworded. The
