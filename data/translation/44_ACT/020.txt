@@ -1,38 +1,38 @@
-20:1	After the uproar ceased, Paul sent for the disciples, and after encouraging them, he said farewell and departed for Macedonia.
-20:2	When he had gone through those regions and had given them much encouragement, he came to Greece.
-20:3	There he spent three months, and when a plot was made against him by the Jews as he was about to set sail for Syria, he decided to return through Macedonia.
-20:4	Sopater the Berean, son of Pyrrhus, accompanied him; and of the Thessalonians, Aristarchus and Secundus; and Gaius of Derbe, and Timothy; and the Asians, Tychicus and Trophimus.
-20:5	These went on ahead and were waiting for us at Troas,
-20:6	but we sailed away from Philippi after the days of Unleavened Bread, and in five days we came to them at Troas, where we stayed for seven days.
-20:7	On the first day of the week, when we were gathered together to break bread, Paul talked with them, intending to depart on the next day, and he prolonged his speech until midnight.
-20:8	There were many lamps in the upper room where we were gathered.
-20:9	A young man named Eutychus, sitting at the window, sank into a deep sleep as Paul talked still longer. Being overcome by sleep, he fell down from the third story and was taken up dead.
-20:10	But Paul went down and bent over him, and taking him in his arms, said, "Do not be alarmed, for his life is in him."
-20:11	When Paul had gone up and had broken bread and eaten, he conversed with them a long while, until daybreak, and so departed.
-20:12	They took the youth away alive, and were not a little comforted.
-20:13	But going ahead to the ship, we set sail for Assos, intending to take Paul aboard there, for so he had arranged, intending himself to go by land.
-20:14	When he met us at Assos, we took him on board and went to Mitylene.
-20:15	Sailing from there we came the following day opposite Chios; the next day we touched at Samos; and the day after that we went to Miletus.
-20:16	For Paul had decided to sail past Ephesus, so that he might not have to spend time in Asia, for he was hastening to be at Jerusalem, if possible, on the day of Pentecost.
-20:17	Now from Miletus he sent to Ephesus and called the elders of the church to come to him.
-20:18	When they came to him, he said to them: "You yourselves know how I lived among you the whole time from the first day that I set foot in Asia,
-20:19	serving the Lord with all humility and with tears and with trials that happened to me through the plots of the Jews;
-20:20	how I did not shrink from declaring to you anything that was profitable, and teaching you in public and from house to house,
-20:21	testifying both to Jews and to Greeks of repentance toward God and of faith in our Lord Jesus.
-20:22	Now, I am going to Jerusalem, constrained by the Spirit, not knowing what will happen to me there,
-20:23	except that the Holy Spirit testifies to me in every city that imprisonment and afflictions await me.
-20:24	But I do not account my life of any value nor as precious to myself, if only I may finish my course and the ministry that I received from the Lord Jesus, to testify to the gospel of the grace of God.
-20:25	Now, I know that none of you among whom I have gone about proclaiming the kingdom will see my face again.
-20:26	Therefore I testify to you this day that I am innocent of the blood of all,
-20:27	for I did not shrink from declaring to you the whole counsel of God.
-20:28	Pay careful attention to yourselves and to all the flock, in which the Holy Spirit has made you overseers, to care for the church of God, which He obtained with the blood of His own.
-20:29	I know that after my departure fierce wolves will come in among you, not sparing the flock;
-20:30	and from among your own selves will arise men speaking twisted things, to draw away the disciples after them.
-20:31	Therefore be alert, remembering that for three years I did not cease night or day to admonish every one with tears.
-20:32	Now I commend you to God and to the word of His grace, which is able to build you up and to give you the inheritance among all those who are sanctified.
-20:33	I coveted no one's silver or gold or apparel.
-20:34	You yourselves know that these hands ministered to my necessities and to those who were with me.
-20:35	In all things I have shown you that by working hard in this way we must help the weak and remember the words of the Lord Jesus, how He Himself said, 'It is more blessed to give than to receive.'"
-20:36	When he had said these things, he knelt down and prayed with them all.
-20:37	There was much weeping on the part of all; they embraced Paul and kissed him,
-20:38	being sorrowful most of all because of the word he had spoken, that they would not see his face again. They accompanied him to the ship.
+20:1	When the uproar had died down, Paul sent for the disciples, and after encouraging them he said goodbye and set out for Macedonia.
+20:2	He went through that region, giving the believers much encouragement, and arrived in Greece,
+20:3	where he stayed three months. He was about to sail for Syria when the Jews hatched a plot against him, so he decided to go back through Macedonia.
+20:4	With him went Sopater son of Pyrrhus, from Berea; Aristarchus and Secundus, from Thessalonica; Gaius of Derbe; Timothy; and Tychicus and Trophimus, from Asia.
+20:5	These men went on ahead and waited for us at Troas,
+20:6	while we sailed from Philippi after the days of Unleavened Bread and joined them at Troas five days later. We stayed there seven days.
+20:7	On the first day of the week we met to break bread. Paul, who meant to leave the next day, talked with them and went on speaking until midnight.
+20:8	There were plenty of lamps in the upper room where we had gathered.
+20:9	A young man named Eutychus was sitting on the windowsill, and as Paul talked on and on he sank into a deep sleep. Overcome by sleep, he fell from the third floor to the ground and was picked up dead.
+20:10	Paul went down, bent over him, and took him in his arms. "Stop this commotion," he said. "His life is still in him."
+20:11	Then he went back upstairs, broke bread, and ate. He talked with them a long while, right up to dawn, and then he left.
+20:12	They took the boy home alive and were comforted beyond measure.
+20:13	We went ahead to the ship and set sail for Assos, where we were to take Paul on board; he had arranged it this way because he meant to go there by land.
+20:14	When he met us at Assos, we took him aboard and went on to Mitylene.
+20:15	Sailing from there, we came the next day to a point opposite Chios. The day after that we crossed over to Samos, and on the following day we reached Miletus.
+20:16	Paul had decided to sail past Ephesus so that he would not have to spend time in Asia, for he was in a hurry to be in Jerusalem by the day of Pentecost, if he possibly could.
+20:17	From Miletus he sent to Ephesus and called for the elders of the church.
+20:18	When they came to him, he said to them, "You know how I lived among you the whole time, from the first day I set foot in Asia.
+20:19	I served the Lord as His slave in all humility, with tears, and through the trials that the plots of the Jews brought on me.
+20:20	You know that I kept back nothing that was for your good, but told it to you and taught you in public and from house to house.
+20:21	To Jews and Greeks alike I bore witness about turning to God in repentance and about faith in our Lord Jesus.
+20:22	And now, as a captive of the Spirit, I am on my way to Jerusalem, not knowing what will happen to me there.
+20:23	I know only that in city after city the Holy Spirit warns me that chains and hardships are waiting for me.
+20:24	But I do not count my life of any value, nor as precious to myself, if only I may finish my course and the ministry I received from the Lord Jesus: to bear witness to the gospel of the grace of God.
+20:25	And now I know that none of you will see my face again, you among whom I went about proclaiming the kingdom.
+20:26	So I declare to you this very day that I am clear of the blood of all,
+20:27	for I did not shrink from telling you the whole purpose of God.
+20:28	Keep watch over yourselves and over the whole flock, in which the Holy Spirit has made you overseers, to shepherd the church of God, which He obtained with the blood of His own.
+20:29	I know that after I am gone savage wolves will come in among you and will not spare the flock.
+20:30	Even from your own number men will arise and distort the truth in order to draw the disciples away after them.
+20:31	So stay awake, and remember that for three years, night and day, I never stopped warning each of you with tears.
+20:32	And now I entrust you to God and to the message of His grace, which has power to build you up and to give you your inheritance among all who are made holy.
+20:33	I have not wanted anyone's silver or gold or clothing.
+20:34	You yourselves know that these hands of mine supplied my own needs and the needs of those with me.
+20:35	In every way I showed you that by working hard like this we must help the weak, keeping in mind the words of the Lord Jesus, for He Himself said, 'It is more blessed to give than to receive.'"
+20:36	When he had said this, he knelt down with them all and prayed.
+20:37	There was loud weeping from everyone, and they threw their arms around Paul's neck and kissed him.
+20:38	What grieved them most was his saying that they would never see his face again. Then they went with him to the ship.

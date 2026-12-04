@@ -1,40 +1,40 @@
-19:1	While Apollos was at Corinth, Paul passed through the inland country and came to Ephesus. There he found some disciples.
-19:2	He said to them, "Did you receive the Holy Spirit when you believed?" They said, "No, we have not even heard that there is a Holy Spirit."
-19:3	He said, "Into what then were you baptized?" They said, "Into John's baptism."
-19:4	Paul said, "John baptized with the baptism of repentance, telling the people to believe in the one Who was to come after him, that is, Jesus."
-19:5	On hearing this, they were baptized in the name of the Lord Jesus.
-19:6	When Paul had laid his hands on them, the Holy Spirit came on them, and they began speaking in tongues and prophesying.
-19:7	There were about twelve men in all.
-19:8	He entered the synagogue and for three months spoke boldly, reasoning and persuading them about the kingdom of God.
-19:9	But when some became stubborn and continued in unbelief, speaking evil of the Way before the congregation, he withdrew from them and took the disciples with him, reasoning daily in the hall of Tyrannus.
-19:10	This continued for two years, so that all the residents of Asia heard the word of the Lord, both Jews and Greeks.
-19:11	God was doing extraordinary miracles by the hands of Paul,
-19:12	so that even handkerchiefs or aprons that had touched his skin were carried away to the sick, and their diseases left them and the evil spirits came out of them.
-19:13	Then some of the itinerant Jewish exorcists undertook to invoke the name of the Lord Jesus over those who had evil spirits: "I adjure you by the Jesus Whom Paul proclaims."
-19:14	Seven sons of a Jewish high priest named Sceva were doing this.
-19:15	But the evil spirit answered them, "Jesus I know, and Paul I recognize, but who are you?"
-19:16	The man in whom was the evil spirit leaped on them, mastered all of them and overpowered them, so that they fled out of that house naked and wounded.
-19:17	This became known to all the residents of Ephesus, both Jews and Greeks. Fear fell upon them all, and the name of the Lord Jesus was extolled.
-19:18	Also many of those who were now believers came, confessing and divulging their practices.
-19:19	A number of those who had practiced magic arts brought their books together and burned them in the sight of all. They counted the value of them and found it came to fifty thousand pieces of silver.
-19:20	So the word of the Lord continued to increase and prevail mightily.
-19:21	Now after these events Paul resolved in the Spirit to pass through Macedonia and Achaia and go to Jerusalem. He said, "After I have been there, I must also see Rome."
-19:22	Having sent into Macedonia two of his helpers, Timothy and Erastus, he himself stayed in Asia for a while.
-19:23	About that time there arose no little disturbance concerning the Way.
-19:24	For a man named Demetrius, a silversmith, who made silver shrines of Artemis, brought no little business to the craftsmen.
-19:25	These he gathered together, with the workmen in similar trades, and said, "Men, you know that from this business we have our wealth.
-19:26	You see and hear that not only in Ephesus but in almost all of Asia this Paul has persuaded and turned away a great many people, saying that gods made with hands are not gods.
-19:27	There is danger not only that this trade of ours may come into disrepute but also that the temple of the great goddess Artemis may be counted as nothing, and that she may even be deposed from her magnificence, she whom all Asia and the world worship."
-19:28	When they heard this they were enraged and were crying out, "Great is Artemis of the Ephesians!"
-19:29	So the city was filled with the confusion, and they rushed together into the theater, dragging with them Gaius and Aristarchus, Macedonians who were Paul's companions in travel.
-19:30	But when Paul wished to go in among the crowd, the disciples would not let him.
-19:31	Even some of the Asiarchs, who were friends of his, sent to him and were urging him not to venture into the theater.
-19:32	Now some cried out one thing, some another, for the assembly was in confusion, and most of them did not know why they had come together.
-19:33	Some of the crowd prompted Alexander, whom the Jews had put forward. Alexander, motioning with his hand, wanted to make a defense to the crowd.
-19:34	But when they recognized that he was a Jew, for about two hours they all cried out with one voice, "Great is Artemis of the Ephesians!"
-19:35	When the town clerk had quieted the crowd, he said, "Men of Ephesus, who is there who does not know that the city of the Ephesians is temple keeper of the great Artemis, and of the sacred stone that fell from the sky?
-19:36	Seeing then that these things cannot be denied, you ought to be quiet and do nothing rash.
-19:37	For you have brought these men here who are neither sacrilegious nor blasphemers of our goddess.
-19:38	If therefore Demetrius and the craftsmen with him have a complaint against anyone, the courts are open, and there are proconsuls. Let them bring charges against one another.
-19:39	But if you seek anything further, it shall be settled in the regular assembly.
-19:40	For we really are in danger of being charged with rioting today, since there is no cause that we can give to justify this commotion." When he had said these things, he dismissed the assembly.
+19:1	While Apollos was at Corinth, Paul took the road through the upland country and came to Ephesus, where he found some disciples.
+19:2	He asked them, "Did you receive the Holy Spirit when you believed?" "No," they told him, "we have not even heard that there is a Holy Spirit."
+19:3	"Then what baptism did you receive?" he asked. "John's baptism," they said.
+19:4	Paul said, "John's baptism was a baptism of repentance. He told the people to believe in the One Who was to come after him, that is, in Jesus."
+19:5	When they heard this, they were baptized into the name of the Lord Jesus,
+19:6	and when Paul laid his hands on them the Holy Spirit came upon them, and they began to speak in tongues and to prophesy.
+19:7	In all there were about twelve men.
+19:8	Paul went to the synagogue, and for three months he spoke out boldly there, reasoning with people and trying to convince them about the kingdom of God.
+19:9	But some became stubborn; they refused to believe and spoke ill of the Way in front of the whole gathering. So Paul left them, taking the disciples with him, and held his discussions every day in the lecture hall of Tyrannus.
+19:10	This went on for two years, until everyone who lived in Asia, Jew and Greek alike, had heard the word of the Lord.
+19:11	God worked uncommon miracles through Paul's hands.
+19:12	Even handkerchiefs and aprons that had touched his skin were taken to the sick, and their diseases left them and the evil spirits went out of them.
+19:13	Some Jewish exorcists who traveled from place to place also tried to use the name of the Lord Jesus over people with evil spirits. They would say, "I command you by the Jesus Whom Paul preaches."
+19:14	Those doing this were the seven sons of a Jewish chief priest named Sceva.
+19:15	But the evil spirit answered them, "Jesus I know, and I know about Paul, but who are you?"
+19:16	Then the man with the evil spirit sprang at them, overpowered them all, and handled them so roughly that they ran out of that house naked and wounded.
+19:17	This became known to everyone living in Ephesus, both Jews and Greeks. Fear fell on them all, and the name of the Lord Jesus was held in great honor.
+19:18	Many of those who had become believers came forward, confessing and making their practices known.
+19:19	A good number of those who had practiced magic collected their books and burned them in front of everyone. When the value of the books was added up, it came to fifty thousand silver coins.
+19:20	In this way the word of the Lord grew in power and prevailed.
+19:21	When all this was over, Paul resolved in the Spirit to travel through Macedonia and Achaia and go on to Jerusalem. "After I have been there," he said, "I must see Rome as well."
+19:22	He sent two of his helpers, Timothy and Erastus, ahead to Macedonia, while he himself stayed on in Asia for a time.
+19:23	About that time a serious disturbance broke out over the Way.
+19:24	A silversmith named Demetrius, who made silver shrines of Artemis, provided a great deal of business for the craftsmen.
+19:25	He called them together, along with the workmen in allied trades, and said, "Men, you know that we owe our prosperity to this business.
+19:26	You also see and hear how this Paul has persuaded a great many people and turned them away, not in Ephesus only but in nearly the whole of Asia, by saying that gods made with hands are no gods at all.
+19:27	The danger is not only that our line of work will be discredited, but that the temple of the great goddess Artemis will count for nothing, and that she herself, whom all Asia and the whole world worship, will be robbed of her majesty."
+19:28	When they heard this, they were filled with fury and began to shout, "Great is Artemis of the Ephesians!"
+19:29	The confusion spread through the whole city. They rushed together into the theater, dragging along Gaius and Aristarchus, Macedonians who were traveling with Paul.
+19:30	Paul wanted to go in and face the people, but the disciples would not let him.
+19:31	Some of the Asiarchs too, who were friendly to him, sent him a message begging him not to risk going into the theater.
+19:32	Meanwhile some were shouting one thing and some another, for the assembly was in an uproar, and most of the people had no idea why they had come together.
+19:33	Some of the crowd gave instructions to Alexander, whom the Jews had pushed to the front. He motioned with his hand, wanting to make a defense before the people.
+19:34	But when they realized he was a Jew, a single cry went up from them all, and for about two hours they shouted, "Great is Artemis of the Ephesians!"
+19:35	When the city clerk had calmed the crowd, he said, "Men of Ephesus, who in the world does not know that the city of the Ephesians is guardian of the temple of the great Artemis and of the image that fell from the sky?
+19:36	Since this is beyond dispute, you ought to keep calm and do nothing reckless.
+19:37	You have brought these men here who are neither sacrilegious nor blasphemers of our goddess.
+19:38	So if Demetrius and his fellow craftsmen have a case against anyone, the courts are in session and there are proconsuls. Let them bring their charges against each other there.
+19:39	If there is anything further you want to know, it will be settled in the regular assembly.
+19:40	As it is, we run the risk of being charged with rioting over what happened today, for there is no cause we could give to account for this disorderly gathering." With that he dismissed the assembly.
