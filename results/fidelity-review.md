@@ -23,7 +23,8 @@ Everything noticed and left alone is in [review-notes.tsv](review-notes.tsv).
   number, person or punctuation.
 - 26 inconsistencies and 27 contradictions between passages are recorded below. The contradictions are in the
   source texts themselves.
-- Large parts of the translation follow an existing English version closely (see "Borrowed wording").
+- Most of the translation follows the ESV's wording, and five Apocrypha books the NRSV's, nearly word for word
+  (measured; see "Borrowed wording").
 
 ## Corrections of meaning
 
@@ -301,26 +302,30 @@ above.
 
 ## Borrowed wording
 
-The read-through kept meeting wording that follows an existing English version almost word for word. This does not
-make the translation wrong (the wording was checked against the sources like everything else), but it bears on how
-independent the translation is and on the rights in its text.
+The read-through kept meeting wording that follows an existing English version almost word for word. On 2026-12-04
+this was measured on a sample of 115 chapters against the ESV and 24 against the NRSV; the figures are in
+[borrowed-wording.md](borrowed-wording.md).
 
-- **New Testament:** every book follows the ESV closely, except Revelation 19–22.
-- **Old Testament:** Deuteronomy to Esther, Job, Psalms, Proverbs, Ecclesiastes, Song of Songs, Isaiah, Jeremiah,
-  Lamentations, Ezekiel, Daniel, Hosea and Zechariah follow the ESV closely, in whole or in part; most of the
-  non-Hebrew readings above came in that way. Genesis to Numbers and most of the minor prophets do not.
-- **Apocrypha:** 1 Esdras, 2 Esdras 1–4, Wisdom, Baruch with the Letter of Jeremiah, and 1–4 Maccabees follow the
-  NRSV or RSV closely. Tobit, Judith 1–14, Greek Esther, Sirach, 2 Esdras 5–16 and the additions to Daniel do not.
+- **New Testament:** 74% of sampled verses have the same words in the same order as the ESV, and 93% are at least
+  95% alike.
+- **Old Testament:** 35% have the same words in the same order as the ESV, 56% are at least 95% alike and 89% at
+  least 80% alike. No book is free of it; Numbers, Deuteronomy and Judges are the least alike.
+- **Apocrypha:** 1 Esdras and 1–4 Maccabees stand to the NRSV as the New Testament stands to the ESV; Wisdom and
+  Baruch are close in part; Tobit, Judith, Sirach and most of 2 Esdras are not.
+- **For scale:** two independent modern translations (the ESV and the BSB) are about 0.71 alike on the same verses
+  by this measure. The translation is 0.72 like the BSB and 0.99 like the ESV.
 
-The closeness was judged by reading, from memory of those versions; it was not measured, because the ESV and NRSV are
-not in the repository. There are 68 notes of this kind in the log, one per book or section.
+So in most of the Bible the text is the ESV's wording with this project's changes laid over it, not an independent
+translation, and both versions are under copyright. The wording was checked against the sources like everything
+else, so this does not make it inaccurate; it bears on the claim that the books were translated afresh, on the
+public-domain dedication, and on whether the text may be distributed.
 
 ## Effect on the comparisons
 
-- KJV comparison: 2,076 recorded differences in the 66 books (2,086 before the review). Notes were removed where
+- KJV comparison: 2,098 recorded differences in the 66 books (2,086 before the review). Notes were removed where
   the translation came to agree with the KJV and put back where a reading was restored on the evidence. Twelve
   differences change what a passage says (thirteen before): 2 Samuel 21:19 now reads as the KJV does.
-- BSB comparison: 382 recorded differences (422 before).
+- BSB comparison: 405 recorded differences (422 before), after notes were written for readings that had none.
 - Contested readings: one of the 83 verdicts changed, 2 Samuel 21:19 ("the brother of Goliath"; it kept "Goliath").
   Proverbs 30:1 was moved to the Hebrew as pointed during the review and then put back to its verdict, "I am weary,
   O God".

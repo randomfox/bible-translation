@@ -5,6 +5,12 @@ followed by Markdown. `scripts/pack.py` puts the entries into the pack, and Bibl
 ones a reader hasn't seen when the Claude Translation is updated. Add a new entry at the top, with the next number,
 before running `scripts/release.sh`.
 
+## 13 · 2026-12-04 · Notes completed
+
+- Every reading that differs from the KJV's or the BSB's text now has a note: 24 added for the KJV and 23 for the
+  BSB (2,098 and 405 differences).
+- Two unpaired quotation marks are mended (Amos 4:2–3; 2 Esdras 4:52).
+
 ## 12 · 2026-12-04 · More readings weighed; three checks by machine
 
 - The best-known disputed readings were weighed where the translation had simply followed its source. It now reads

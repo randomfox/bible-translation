@@ -6,10 +6,14 @@ Open items after the review against the source texts (December 2026). The accoun
 
 ## Decisions for the owner
 
-- [ ] **Borrowed wording.** Most of the New Testament and much of the Old Testament (Deuteronomy onward) follow the
-      ESV closely; 1 Esdras, 2 Esdras 1–4, Wisdom, Baruch and 1–4 Maccabees follow the NRSV or RSV. This was judged
-      from memory. First measure it (the ESV and NRSV are not in the repository, so fetching them needs an OK), then
-      decide what to do with the passages that are too close.
+- [ ] **Borrowed wording: decide what to do.** Measured on 2026-12-04 (`results/borrowed-wording.md`): in a
+      sample of a tenth of the Bible, 74% of New Testament verses and 35% of Old Testament verses have the same
+      words in the same order as the ESV, and 93% and 56% are at least 95% alike; 1 Esdras and 1–4 Maccabees
+      stand the same way to the NRSV. Both versions are under copyright, and the text is published here as a
+      fresh translation dedicated to the public domain. To decide: whether the repository, the released packs
+      and the app's bundled text stay public meanwhile; whether to retranslate the affected books from the
+      Hebrew and Greek without that wording; and what the README, the comparison page and the licence should
+      say.
 - [ ] **Contradictions between passages still in the text** (`SOURCE-DISCREPANCY` in the notes). Those a
       manuscript reading could settle have been settled (Numbers 2:14; 2 Samuel 8:4, 21:8, 21:19, 23:18–19; 1
       Kings 5:6; 2 Chronicles 22:2, 36:9; Jeremiah 27:1). The others have no variant that settles them and stand
@@ -23,16 +27,10 @@ Open items after the review against the source texts (December 2026). The accoun
 
 ## Follow-through on changes already made
 
-- [ ] **New differences from the BSB and KJV.** About 190 verses stay on the stated source after the second
-      look. Notes that became moot were removed, but those verses were not compared afresh, so where the BSB
-      follows the Septuagint and the translation no longer does there may be a difference with no note. Compare
-      them again with `scripts/bsb.py diff`.
-- [ ] **Restored readings with no KJV note.** 45 of the 81 readings put back on the evidence have no KJV note; some agree
-      with the KJV and need none (Hebrews 2:9; 2 Kings 12:22), the others should have one: Judges 9:29; 1 Samuel 20:25; 2 Samuel 13:16, 15:20; 1 Kings 6:8; 2 Kings
-      12:22; 1 Chronicles 4:3, 4:13, 9:41, 15:18, 24:23; 2 Chronicles 8:16, 32:22; Ezra 10:6; Job 9:19; Psalms
-      68:29; Isaiah 7:11, 49:17, 51:19; Jeremiah 15:14, 41:9, 46:17; Ezekiel 8:2, 42:4; 1 Timothy 4:10; Hebrews
-      2:9; 1 Maccabees 2:42, 6:38; 2 Maccabees 5:20, 15:22; 3 Maccabees 1:16, 3:14, 5:8; 4 Maccabees 1:7, 1:26,
-      5:4, 7:23, 8:1, 9:2, 9:6, 9:8, 10:15, 12:12, 16:3, 17:16. Check each and write the notes.
+- [ ] **New differences from the BSB.** On 2026-12-04 the verses kept on the stated source were screened by word
+      overlap for places where the BSB sides with the other reading; 61 were read and 23 BSB notes written. The
+      screen cannot see a difference that does not show in the words I had changed, so a full `scripts/bsb.py
+      diff` of those chapters is still worth doing.
 - [ ] **Apocrypha notes against the KJV.** Corrections to Brenton's Greek in 3 and 4 Maccabees, Tobit and
       2 Maccabees were checked only for notes that quote changed wording, not for new differences.
 - [ ] **Book summaries.** The "most important differences" items for removed notes were deleted or reworded. The
@@ -42,8 +40,9 @@ Open items after the review against the source texts (December 2026). The accoun
       only spot-checked after 2 Samuel 21:19 and Proverbs 30:1 changed.
 - [ ] **`results/capitalisation-review.md` and `results/words-of-jesus.md`.** Not re-read after about 920 capitals
       changed in the Apocrypha. Five verses are marked as words of Jesus by the WEB and not here.
-- [ ] **The released pack in the app.** ct-67c025903301 was verified by checksum and by queries, not opened in
-      Bible Reader. Open it on the emulator and on the phone, and confirm the phone took the 0.11.0 update.
+- [ ] **The released pack on the phone.** On the emulator (2026-12-04) Bible Reader 0.11.0 offered pack
+      ct-40f755123ce3, installed it, showed What's new, and displayed the changed verses with their note
+      markers. Not checked on the phone itself.
 - [ ] **1 Esdras 1:39** still says "when he began to reign"; the formula was aligned to "became king" only in Kings
       and Chronicles. Align the Apocrypha too, or leave it.
 - [ ] **"The son of" and "son of".** Aligned only inside the verses touched by the near-parallel check, which left
@@ -72,8 +71,14 @@ Open items after the review against the source texts (December 2026). The accoun
       only a few were checked against them.
 - [ ] **The 209 explained words** (`data/glossary.tsv`): the notes, and the sizes and values they give.
 - [ ] **English slips left by the smoothing pass.** A few turned up ("asked to Abraham"); search for more.
-- [ ] **Quotation marks.** Deuteronomy's are inconsistent (the speech opened at 10:10 never closes). No check of
-      balanced quotation marks has been run over the whole text, and the Isaiah 36–39 edits changed some.
+- [ ] **Quotation marks: the rest.** `scripts/quotes.py` now walks each book, allowing a quotation inside a
+      quotation and a running speech reopened at the start of a verse. It found two real faults, both mended
+      (Amos 4:2–3; 2 Esdras 4:52), and two false alarms (Isaiah 7:9; Baruch 3:8). The check is lenient. Chapters
+      with an odd number of marks still to be read by eye, most of them speeches that run across chapters:
+      Exodus 20, 21, 23, 25, 27, 34, 35; Numbers 28; Joshua 24; Job 4, 6, 9, 13, 38, 40, 41; Isaiah 1; Daniel
+      11; John 13–15; Revelation 1, 3, 22; 2 Esdras 1, 5, 9; 1 Maccabees 8, 10, 14. Deuteronomy's speech opened
+      at 10:10 is still never closed, and nested quotations are not styled alike (Exodus 20:2 and Deuteronomy
+      5:6).
 - [ ] **Books read last and fastest.** 2 Esdras (from the Latin), Sirach (chapters 30–36 are in a different order in
       Brenton), and 4 Maccabees (Brenton's Greek is rough; at 1:20, 13:3, 13:17, 15:20, 15:24 and 18:19 the fuller
       text was kept) would repay a slower second reading.
@@ -105,9 +110,6 @@ its own.
 - [ ] **"Shall" and "will".** 5,680 against 8,378, with no rule on record; the Kings and Isaiah parallels showed the
       same Hebrew rendered both ways.
 - [ ] **Inclusive wording.** "Brothers and sisters" 4 times, "mankind" 54, "human beings" 29; no rule on record.
-- [ ] **Quotation marks.** Eleven books have an odd number of double quotation marks (Exodus, Numbers, Joshua, Job,
-      Isaiah, Daniel, Amos, John, Revelation, 2 Esdras, 1 Maccabees), so at least one is unpaired in each. Nested
-      quotations are not styled alike (Exodus 20:2 opens with a double mark, Deuteronomy 5:6 with a single).
 - [ ] **Spelling.** Three British spellings (Genesis 4:4, 4:5 "favour"; 13:5 "travelling") and two "lest"
       (Isaiah 27:3; Romans 11:25). A quick scan found no "behold", "thee", "LORD" or double spaces.
 - [ ] **Verse numbering against the KJV.** The table that ties each verse to its KJV number (Hebrew numbering in the
