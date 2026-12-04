@@ -8,8 +8,8 @@
 1:8	The sons of Ham: Cush, Egypt, Put, and Canaan.
 1:9	The sons of Cush: Seba, Havilah, Sabta, Raama, and Sabteca. The sons of Raama: Sheba and Dedan.
 1:10	Cush fathered Nimrod. He was the first on earth to be a mighty man.
-1:11	Egypt fathered Ludim, Anamim, Lehabim, Naphtuhim,
-1:12	Pathrusim, Casluhim (from whom the Philistines came), and Caphtorim.
+1:11	Egypt fathered the Ludim, the Anamim, the Lehabim, the Naphtuhim,
+1:12	the Pathrusim, the Casluhim (from whom the Philistines came), and the Caphtorim.
 1:13	Canaan fathered Sidon his firstborn and Heth,
 1:14	and the Jebusites, the Amorites, the Girgashites,
 1:15	the Hivites, the Arkites, the Sinites,
@@ -40,7 +40,7 @@
 1:40	The sons of Shobal: Alvan, Manahath, Ebal, Shepho, and Onam. The sons of Zibeon: Aiah and Anah.
 1:41	The son of Anah: Dishon. The sons of Dishon: Hamran, Eshban, Ithran, and Cheran.
 1:42	The sons of Ezer: Bilhan, Zaavan, and Jaakan. The sons of Dishan: Uz and Aran.
-1:43	These are the kings who reigned in the land of Edom before any king reigned over the people of Israel: Bela the son of Beor, the name of whose city was Dinhabah.
+1:43	These are the kings who reigned in the land of Edom before any king reigned over the Israelites: Bela the son of Beor, the name of whose city was Dinhabah.
 1:44	Bela died, and Jobab the son of Zerah from Bozrah reigned in his place.
 1:45	Jobab died, and Husham of the land of the Temanites reigned in his place.
 1:46	Husham died, and Hadad the son of Bedad, who defeated Midian in the country of Moab, reigned in his place, and the name of his city was Avith.
@@ -48,7 +48,7 @@
 1:48	Samlah died, and Shaul from Rehoboth on the River reigned in his place.
 1:49	Shaul died, and Baal-hanan the son of Achbor reigned in his place.
 1:50	Baal-hanan died, and Hadad reigned in his place, the name of his city being Pai; and his wife's name was Mehetabel the daughter of Matred, the daughter of Mezahab.
-1:51	Hadad died. The chiefs of Edom were: chiefs Timna, Alvah, Jetheth,
-1:52	Oholibamah, Elah, Pinon,
-1:53	Kenaz, Teman, Mibzar,
-1:54	Magdiel, and Iram; these are the chiefs of Edom.
+1:51	Hadad died. The chiefs of Edom were: chief Timna, chief Alvah, chief Jetheth,
+1:52	chief Oholibamah, chief Elah, chief Pinon,
+1:53	chief Kenaz, chief Teman, chief Mibzar,
+1:54	chief Magdiel, and chief Iram; these are the chiefs of Edom.

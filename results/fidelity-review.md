@@ -104,6 +104,33 @@ leftovers found none. Plural pronouns for God ("Let us make man") are lower case
   and Nehemiah 7:39; Psalm 60:8 and 108:8; the "high places" refrain in 2 Kings 12–15 (27 verses in all).
 - Revelation 19–22 and Judith 15–16, each the work of a different hand, were aligned with the rest of their books.
 
+## Near-parallel passages (added 2026-12-04)
+
+The consistency pass above compared only verses whose source text is identical. A second check,
+`scripts/parallels.py`, finds every pair of verses that share at least 75% of their Hebrew or Greek words in order
+(1,362 pairs) and compares their English. In 128 pairs the English differed noticeably more than the source did.
+After alignment 55 remain, and in those the source really differs or the sentence around the verse requires the
+difference. The current list, with the differing source words and both translations, is in
+[near-parallels.md](near-parallels.md).
+
+About 190 verses were aligned:
+
+- **Isaiah 36–39 with 2 Kings 18–20** (49 verses of Isaiah): one wording for the same Hebrew ("rely", "Judean",
+  "Give instructions to your household"), keeping each place where Isaiah's Hebrew differs.
+- **Chronicles with Samuel and Kings** (41 verses): Solomon's prayer and wealth, Rehoboam, Micaiah, the genealogies.
+- **The tabernacle's building with its instructions** (Exodus 36–39 with 25–30, 21 verses): "gold rings", "gold
+  molding", the lampstand, the curtains.
+- **Recurring formulas**: "when he became king" (22 verses in Kings and Chronicles had "began to reign"), "Yahweh
+  said to Moses and Aaron", "the Jordan opposite Jericho", "die for his iniquity".
+
+Two verses were corrected in meaning, both in Isaiah, where the wording had followed the parallel in Kings instead
+of Isaiah's own Hebrew: 36:5 ("I say that your counsel and strength for war are only empty words"; it read "Do you
+think that mere words are strategy and power for war?") and 37:18 ("all the lands and their own land"; it read
+"all the nations and their lands"). At 39:2 "welcomed them gladly" became the plainer "was glad because of them".
+
+Left as found and noted: numbers written as digits in much of 2 Chronicles, "the son of" against "son of" between
+books, and Matthew's fulfilment formula, which follows the sentence it stands in.
+
 ## Inconsistencies recorded and left
 
 - **GEN 16:1.** shifchah/amah is "slave woman" for Hagar (16:1-8; 21:10-13) and at 30:3, but "female servant" for Zilpah and Bilhah (29:24, 29; 30:4-18; 30:43); eved is "slaves" at 12:16 and 20:14 and "servants" at 24:35 and 30:43. Same Hebrew words, same social status.

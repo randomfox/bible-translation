@@ -1,6 +1,6 @@
 26:1	Yahweh said to Moses and to Eleazar son of Aaron the priest,
 26:2	"Take a census of the whole congregation of the Israelites, from twenty years old and upward, by their ancestral houses, everyone in Israel able to go to war."
-26:3	So Moses and Eleazar the priest said to them in the plains of Moab by the Jordan at Jericho,
+26:3	So Moses and Eleazar the priest said to them in the plains of Moab by the Jordan opposite Jericho,
 26:4	"From twenty years old and upward," as Yahweh had commanded Moses. The Israelites who came out of the land of Egypt were:
 26:5	Reuben, the firstborn of Israel. The descendants of Reuben: of Hanoch, the clan of the Hanochites; of Pallu, the clan of the Palluites;
 26:6	of Hezron, the clan of the Hezronites; of Carmi, the clan of the Carmites.
@@ -60,6 +60,6 @@
 26:60	To Aaron were born Nadab and Abihu, Eleazar and Ithamar.
 26:61	But Nadab and Abihu died when they offered unauthorized fire before Yahweh.
 26:62	Those enrolled were twenty-three thousand, every male from a month old and upward; for they were not enrolled among the Israelites, because no inheritance was given to them among the Israelites.
-26:63	These are those enrolled by Moses and Eleazar the priest, who enrolled the Israelites in the plains of Moab by the Jordan at Jericho.
+26:63	These are those enrolled by Moses and Eleazar the priest, who enrolled the Israelites in the plains of Moab by the Jordan opposite Jericho.
 26:64	Among these there was not one of those enrolled by Moses and Aaron the priest, who had enrolled the Israelites in the wilderness of Sinai.
 26:65	For Yahweh had said of them, "They shall surely die in the wilderness." Not one of them was left, except Caleb son of Jephunneh and Joshua son of Nun.

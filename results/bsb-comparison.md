@@ -10,18 +10,18 @@ Each score runs from 0 (nothing shared) to 1 (identical). *Wording* compares the
 
 | | CT ~ BSB | CT ~ KJV | BSB ~ KJV |
 |---|---|---|---|
-| Whole Bible, wording | **0.700** | 0.628 | 0.546 |
-| Old Testament, wording | **0.691** | 0.632 | 0.549 |
+| Whole Bible, wording | **0.700** | 0.627 | 0.546 |
+| Old Testament, wording | **0.691** | 0.631 | 0.549 |
 | New Testament, wording | **0.725** | 0.616 | 0.539 |
 | Whole Bible, content | **0.723** | 0.652 | 0.569 |
-| Old Testament, content | **0.719** | 0.662 | 0.575 |
+| Old Testament, content | **0.720** | 0.662 | 0.575 |
 | New Testament, content | **0.735** | 0.623 | 0.551 |
 
 Share of verses where the CT and the BSB reach each wording score:
 
 | at least | 0.9 | 0.7 | 0.5 | 0.3 |
 |---|---|---|---|---|
-| verses | 8.8% | 52.9% | 90.6% | 99.0% |
+| verses | 8.9% | 53.0% | 90.6% | 99.0% |
 
 ## Which verses each leaves out
 
@@ -34,7 +34,7 @@ Only the BSB leaves out ROM 16:24, 1ES 1:1, 1ES 1:2, 1ES 1:3, 1ES 1:4, 1ES 1:5, 
 
 Every verse of the 66 books was read in both texts, under the same rules and severities as the KJV comparison. A difference is recorded where the two follow a different source text (TEXT, including the passages this translation brackets as doubtful), read the same words differently (INTERP), take a word in another sense (LEXICAL), say something different (MEANING), or differ in a name (NAME). Wording, word order, "Yahweh" against "the LORD" and the BSB's standing terms are not. Each book's summary in `data/compare_bsb/` says what recurs and what was left out. Many of the differences are places where the BSB keeps the KJV's reading against this translation.
 
-387 differences in 54 of the 66 books: INTERP 165, TEXT 105, LEXICAL 73, NAME 23, MEANING 21; 5 at severity 3, 49 at severity 2, 333 at severity 1. Severity as in the KJV comparison: 1, a nuance, where a careful reader gets the gist from either; 2, notable, where the clause means something noticeably different; 3, major, where the meaning is substantially different or the passage is of historic doctrinal weight. Most are in Genesis (42), Exodus (24), Psalms (22), Deuteronomy (19), 2 Samuel (19), Isaiah (16).
+388 differences in 54 of the 66 books: INTERP 165, TEXT 106, LEXICAL 73, NAME 23, MEANING 21; 5 at severity 3, 49 at severity 2, 334 at severity 1. Severity as in the KJV comparison: 1, a nuance, where a careful reader gets the gist from either; 2, notable, where the clause means something noticeably different; 3, major, where the meaning is substantially different or the passage is of historic doctrinal weight. Most are in Genesis (42), Exodus (24), Psalms (22), Deuteronomy (19), 2 Samuel (19), Isaiah (17).
 
 The differences at severity 2 and 3:
 
@@ -150,8 +150,8 @@ Wording scores.
 | Book | Verses | CT ~ BSB | CT ~ KJV | BSB ~ KJV |
 |---|---|---|---|---|
 | Genesis | 1,533 | 0.716 | 0.655 | 0.546 |
-| Exodus | 1,213 | 0.694 | 0.616 | 0.531 |
-| Leviticus | 859 | 0.669 | 0.594 | 0.501 |
+| Exodus | 1,213 | 0.694 | 0.615 | 0.531 |
+| Leviticus | 859 | 0.669 | 0.593 | 0.501 |
 | Numbers | 1,288 | 0.663 | 0.618 | 0.509 |
 | Deuteronomy | 959 | 0.684 | 0.576 | 0.514 |
 | Joshua | 658 | 0.713 | 0.644 | 0.559 |
@@ -160,9 +160,9 @@ Wording scores.
 | 1 Samuel | 810 | 0.688 | 0.657 | 0.559 |
 | 2 Samuel | 695 | 0.708 | 0.669 | 0.570 |
 | 1 Kings | 816 | 0.701 | 0.679 | 0.575 |
-| 2 Kings | 719 | 0.708 | 0.704 | 0.605 |
-| 1 Chronicles | 942 | 0.737 | 0.700 | 0.626 |
-| 2 Chronicles | 822 | 0.691 | 0.698 | 0.603 |
+| 2 Kings | 719 | 0.709 | 0.703 | 0.605 |
+| 1 Chronicles | 942 | 0.737 | 0.699 | 0.626 |
+| 2 Chronicles | 822 | 0.695 | 0.694 | 0.603 |
 | Ezra | 280 | 0.699 | 0.672 | 0.568 |
 | Nehemiah | 405 | 0.729 | 0.684 | 0.585 |
 | Esther | 167 | 0.631 | 0.655 | 0.526 |
@@ -171,10 +171,10 @@ Wording scores.
 | Proverbs | 915 | 0.694 | 0.587 | 0.538 |
 | Ecclesiastes | 222 | 0.651 | 0.627 | 0.519 |
 | Song of Songs | 117 | 0.721 | 0.641 | 0.568 |
-| Isaiah | 1,292 | 0.663 | 0.610 | 0.524 |
+| Isaiah | 1,292 | 0.663 | 0.609 | 0.524 |
 | Jeremiah | 1,364 | 0.684 | 0.631 | 0.565 |
 | Lamentations | 154 | 0.699 | 0.567 | 0.526 |
-| Ezekiel | 1,273 | 0.684 | 0.614 | 0.528 |
+| Ezekiel | 1,273 | 0.684 | 0.613 | 0.528 |
 | Daniel | 357 | 0.674 | 0.675 | 0.544 |
 | Hosea | 197 | 0.691 | 0.607 | 0.551 |
 | Joel | 73 | 0.699 | 0.666 | 0.600 |
@@ -226,6 +226,9 @@ The 20 verses where the CT and the BSB share the least content, leaving out vers
 - **2KI 22:7** (content 0.00)
   - CT: But no accounting shall be asked of them for the silver handed over to them, for they deal honestly."
   - BSB: But they need not account for the money put into their hands, since they work with integrity.”
+- **1CH 1:11** (content 0.00)
+  - CT: Egypt fathered the Ludim, the Anamim, the Lehabim, the Naphtuhim,
+  - BSB: Mizraim was the father of the Ludites, the Anamites, the Lehabites, the Naphtuhites,
 - **JOB 6:17** (content 0.00)
   - CT: When they melt, they disappear; when it is hot, they vanish from their place.
   - BSB: but ceasing in the dry season and vanishing from their channels in the heat.
@@ -277,8 +280,5 @@ The 20 verses where the CT and the BSB share the least content, leaving out vers
 - **PSA 39:2** (content 0.11)
   - CT: I was mute and silent; I held my peace to no avail, and my distress grew worse.
   - BSB: I was speechless and still; I remained silent, even from speaking good, and my sorrow was stirred.
-- **PSA 49:13** (content 0.12)
-  - CT: This is the path of those who have foolish confidence; yet after them people approve of their boasts. Selah
-  - BSB: This is the fate of the self-confident and their followers who endorse their sayings. Selah
 
 The BSB text is from eBible.org's edition, which has no footnotes or brackets.
