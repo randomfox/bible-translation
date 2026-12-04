@@ -1,55 +1,55 @@
-23:1	Then the whole company of them arose and brought Him before Pilate.
-23:2	They began to accuse Him: "We found this man misleading our nation and forbidding us to give tribute to Caesar, and saying that He Himself is Christ, a king."
-23:3	Pilate asked Him, "Are You the King of the Jews?" He answered him, "You say so."
-23:4	Then Pilate said to the chief priests and the crowds, "I find no guilt in this man."
-23:5	But they insisted, "He stirs up the people, teaching throughout all Judea, from Galilee where He began even to this place."
-23:6	When Pilate heard this, he asked whether the man was a Galilean.
-23:7	When he learned that He belonged to Herod's jurisdiction, he sent Him over to Herod, who was himself in Jerusalem at that time.
-23:8	When Herod saw Jesus, he was very glad, for he had long desired to see Him, because he had heard about Him, and he was hoping to see some sign done by Him.
-23:9	So he questioned Him at some length, but He made no answer.
-23:10	The chief priests and the scribes stood by, vehemently accusing Him.
-23:11	Herod with his soldiers treated Him with contempt and mocked Him. Then, arraying Him in splendid clothing, he sent Him back to Pilate.
-23:12	Herod and Pilate became friends with each other that very day, for before this they had been at enmity with each other.
-23:13	Pilate then called together the chief priests and the rulers and the people,
-23:14	and said to them, "You brought me this man as one who was misleading the people. After examining Him before you, I did not find this man guilty of any of your charges against Him.
-23:15	Neither did Herod, for he sent Him back to us. Look, nothing deserving death has been done by Him.
-23:16	I will therefore punish and release Him."
-23:18	But they all cried out together, "Away with this man, and release to us Barabbas"
-23:19	—a man who had been thrown into prison for an insurrection started in the city and for murder.
-23:20	Pilate addressed them once more, desiring to release Jesus,
+23:1	Then the whole assembly rose and brought Him before Pilate.
+23:2	They began to accuse Him: "We found this man misleading our nation, forbidding the payment of taxes to Caesar, and claiming to be Christ, a king."
+23:3	Pilate asked Him, "Are You the King of the Jews?" "You say so," He answered.
+23:4	Pilate told the chief priests and the crowds, "I find nothing in this man to charge Him with."
+23:5	But they pressed harder: "He stirs up the people, teaching throughout all Judea, from Galilee, where He started, all the way to this place."
+23:6	On hearing this, Pilate asked if the man was a Galilean,
+23:7	On learning that He came under Herod's jurisdiction, he sent Him on to Herod, who was himself in Jerusalem at that time.
+23:8	Herod was delighted to see Jesus. For a long time he had wanted to see Him because of what he had heard about Him, and he was hoping to see Him perform some sign.
+23:9	He questioned Him at length, but Jesus gave him no answer.
+23:10	The chief priests and the scribes stood there, vehemently accusing Him.
+23:11	Herod and his soldiers treated Him with contempt and mocked Him. Then they dressed Him in a splendid robe and sent Him back to Pilate.
+23:12	That very day Herod and Pilate became friends with each other; before this they had been enemies.
+23:13	Pilate then summoned the chief priests, the rulers, and the people
+23:14	and said to them, "You brought this man to me as one who was turning the people from their loyalty. I have examined Him in your presence and have found in this man no basis for the charges you bring against Him.
+23:15	Nor has Herod, for he sent Him back to us. Clearly He has done nothing that deserves death.
+23:16	So I will have Him flogged and release Him."
+23:18	But they all shouted together, "Away with this man! Release Barabbas to us!"
+23:19	(Barabbas had been thrown into prison for an uprising in the city and for murder.)
+23:20	Pilate, wanting to release Jesus, addressed them again,
 23:21	but they kept shouting, "Crucify, crucify Him!"
-23:22	A third time he said to them, "Why? What evil has He done? I have found in Him no guilt deserving death. I will therefore punish and release Him."
-23:23	But they were urgent, demanding with loud cries that He should be crucified. Their voices prevailed.
-23:24	So Pilate decided that their demand should be granted.
-23:25	He released the man who had been thrown into prison for insurrection and murder, for whom they asked, but he delivered Jesus over to their will.
-23:26	As they led Him away, they seized one Simon of Cyrene, who was coming in from the country, and laid on him the cross, to carry it behind Jesus.
-23:27	There followed Him a great multitude of the people and of women who were mourning and lamenting for Him.
-23:28	But turning to them Jesus said, "Daughters of Jerusalem, do not weep for Me, but weep for yourselves and for your children.
-23:29	For the days are coming when they will say, 'Blessed are the barren and the wombs that never bore and the breasts that never nursed!'
-23:30	Then they will begin to say to the mountains, 'Fall on us,' and to the hills, 'Cover us.'
-23:31	For if they do these things when the wood is green, what will happen when it is dry?"
-23:32	Two others, who were criminals, were led away to be put to death with Him.
-23:33	When they came to the place that is called The Skull, there they crucified Him, and the criminals, one on His right and one on His left.
-23:34	[[And Jesus said, "Father, forgive them, for they know not what they do."]] And they cast lots to divide His garments.
-23:35	The people stood by, watching, but the rulers scoffed at Him: "He saved others; let Him save Himself, if He is the Christ of God, His Chosen One!"
-23:36	The soldiers also mocked Him, coming up and offering Him sour wine
-23:37	and saying, "If You are the King of the Jews, save Yourself!"
-23:38	There was also an inscription over Him, "This is the King of the Jews."
-23:39	One of the criminals who were hanged railed at Him: "Are You not the Christ? Save Yourself and us!"
-23:40	But the other rebuked him: "Do you not fear God, since you are under the same sentence of condemnation?
-23:41	We indeed justly, for we are receiving the due reward of our deeds; but this man has done nothing wrong."
-23:42	He said, "Jesus, remember me when You come into Your kingdom."
-23:43	He said to him, "Truly, I say to you, today you will be with Me in paradise."
-23:44	It was now about the sixth hour, and there was darkness over the whole land until the ninth hour,
-23:45	while the sun's light failed. The curtain of the temple was torn in two.
-23:46	Then Jesus, calling out with a loud voice, said, "Father, into Your hands I commit My spirit!" Having said this He breathed His last.
-23:47	Now when the centurion saw what had taken place, he praised God and said, "Certainly this man was innocent!"
-23:48	All the crowds that had assembled for this spectacle, when they saw what had taken place, returned home beating their breasts.
-23:49	All His acquaintances and the women who had followed Him from Galilee stood at a distance watching these things.
-23:50	Now there was a man named Joseph, a member of the council, a good and righteous man,
-23:51	who had not consented to their decision and action; he was from Arimathea, a town of the Jews, and he was looking for the kingdom of God.
-23:52	This man went to Pilate and asked for the body of Jesus.
-23:53	Then he took it down and wrapped it in a linen shroud and laid Him in a tomb cut in stone, where no one had ever yet been laid.
-23:54	It was the day of Preparation, and the Sabbath was beginning.
-23:55	The women who had come with Him from Galilee followed and saw the tomb and how His body was laid.
-23:56	Then they returned and prepared spices and ointments. On the Sabbath they rested according to the commandment.
+23:22	A third time he said to them, "Why? What wrong has this man done? I have found in Him no ground for the death penalty. So I will have Him flogged and release Him."
+23:23	But they kept pressing him with loud shouts, demanding that He be crucified, and their shouts prevailed.
+23:24	So Pilate gave sentence that their demand be granted.
+23:25	He released the man they asked for, who had been thrown into prison for uprising and murder, and he handed Jesus over to their will.
+23:26	As they led Him away, they seized a man named Simon of Cyrene, who was coming in from the country, and laid the cross on him to carry behind Jesus.
+23:27	A great multitude of the people followed Him, among them women who were mourning and lamenting for Him.
+23:28	Jesus turned to them and said, "Daughters of Jerusalem, do not weep for Me; weep for yourselves and for your children.
+23:29	For the days are surely coming when they will say, 'How blessed are the barren women, the wombs that never gave birth and the breasts that never fed a child!'
+23:30	At that time people will start saying to the mountains, 'Fall on us,' and to the hills, 'Hide us.'
+23:31	For if this is what they do when the tree is green, what will happen when it is dry?"
+23:32	Two others, both criminals, were also led away to be executed with Him.
+23:33	When they came to the place called The Skull, they crucified Him there, along with the criminals, one on His right and one on His left.
+23:34	[[And Jesus said, "Father, forgive them, for they do not know what they are doing."]] Then they divided His clothes among themselves by casting lots.
+23:35	The people stood watching, and the rulers sneered at Him: "He saved others; let Him save Himself, if He is the Christ of God, the Chosen One!"
+23:36	The soldiers too made fun of Him; they came up, offered Him sour wine,
+23:37	and said, "If You are the King of the Jews, save Yourself!"
+23:38	Above Him there was also an inscription: "This is the King of the Jews."
+23:39	One of the criminals hanging there hurled abuse at Him: "Are You not the Christ? Save Yourself and us!"
+23:40	But the other rebuked him. "Do you not even fear God," he said, "when you are under the same sentence?
+23:41	We are punished justly, for we are getting what our deeds deserve. But this man has done nothing wrong."
+23:42	And he said, "Jesus, remember me when You come in Your kingdom."
+23:43	Jesus answered him, "Truly I tell you, today you will be with Me in Paradise."
+23:44	By now it was about the sixth hour, and darkness covered the whole land until the ninth hour,
+23:45	for the sun's light failed. And the curtain of the sanctuary was torn down the middle.
+23:46	Jesus cried out in a loud voice, "Father, into Your hands I commit My spirit." Having said this, He breathed His last.
+23:47	When the centurion saw what had happened, he glorified God and said, "Certainly this man was innocent."
+23:48	And all the crowds who had gathered for this spectacle, when they saw what had happened, went home beating their breasts.
+23:49	But all those who knew Him, including the women who had followed Him from Galilee, stood at a distance, watching these things.
+23:50	There was a man named Joseph, a council member and a good and upright man,
+23:51	who had not agreed with their plan or their action. He came from Arimathea, a town of the Jews, and he was waiting for the kingdom of God.
+23:52	He approached Pilate and asked for Jesus' body.
+23:53	He took it down, wrapped it in a linen cloth, and laid Him in a tomb cut in the rock, where no one had yet been laid.
+23:54	It was the day of Preparation, and the Sabbath was about to begin.
+23:55	The women who had accompanied Him from Galilee followed along behind; they took note of the tomb and of how His body was placed.
+23:56	Then they went back and prepared spices and perfumed oils. On the Sabbath they rested, as the commandment required.
