@@ -1,30 +1,30 @@
-22:1	"Brothers and fathers, hear the defense that I now make before you."
-22:2	When they heard that he was addressing them in the Hebrew language, they became even more quiet. He said:
-22:3	"I am a Jew, born in Tarsus in Cilicia, but brought up in this city, educated at the feet of Gamaliel according to the strict manner of the law of our fathers, being zealous for God as all of you are this day.
-22:4	I persecuted this Way to the death, binding and delivering to prison both men and women,
-22:5	as the high priest and the whole council of elders can bear me witness. From them I received letters to the brothers, and I journeyed toward Damascus to take those also who were there and bring them in bonds to Jerusalem to be punished.
-22:6	As I was on my way and drew near to Damascus, about noon a great light from heaven suddenly shone around me.
-22:7	I fell to the ground and heard a voice saying to me, 'Saul, Saul, why are you persecuting Me?'
-22:8	I answered, 'Who are You, Lord?' He said to me, 'I am Jesus of Nazareth, Whom you are persecuting.'
-22:9	Now those who were with me saw the light but did not hear the voice of the one Who was speaking to me.
-22:10	I said, 'What shall I do, Lord?' The Lord said to me, 'Rise, and go into Damascus, and there you will be told all that is appointed for you to do.'
-22:11	Since I could not see because of the brightness of that light, I was led by the hand by those who were with me, and came into Damascus.
-22:12	One Ananias, a devout man according to the law, well spoken of by all the Jews who lived there,
-22:13	came to me, and standing by me said to me, 'Brother Saul, receive your sight.' At that very hour I received my sight and saw him.
-22:14	He said, 'The God of our fathers appointed you to know His will, to see the Righteous One and to hear a voice from His mouth;
-22:15	for you will be a witness for Him to everyone of what you have seen and heard.
-22:16	Now why do you wait? Rise and be baptized and wash away your sins, calling on His name.'
-22:17	When I had returned to Jerusalem and was praying in the temple, I fell into a trance
-22:18	and saw Him saying to me, 'Make haste and get out of Jerusalem quickly, because they will not accept your testimony about Me.'
-22:19	I said, 'Lord, they themselves know that in one synagogue after another I imprisoned and beat those who believed in You.
-22:20	When the blood of Stephen Your witness was being shed, I myself was standing by and approving and watching over the garments of those who killed him.'
-22:21	He said to me, 'Go, for I will send you far away to the Gentiles.'"
-22:22	Up to this word they listened to him. Then they raised their voices and said, "Away with such a fellow from the earth! For he should not be allowed to live."
-22:23	As they were shouting and throwing off their cloaks and flinging dust into the air,
-22:24	the tribune ordered him to be brought into the barracks, saying that he should be examined by flogging, to find out why they were shouting against him like this.
-22:25	But when they had stretched him out for the whips, Paul said to the centurion who was standing by, "Is it lawful for you to flog a man who is a Roman citizen and uncondemned?"
-22:26	When the centurion heard this, he went to the tribune and said to him, "What are you about to do? For this man is a Roman citizen."
-22:27	So the tribune came and said to him, "Tell me, are you a Roman citizen?" He said, "Yes."
-22:28	The tribune answered, "I bought this citizenship for a large sum." Paul said, "But I am a citizen by birth."
-22:29	So those who were about to examine him withdrew from him immediately, and the tribune also was afraid, for he realized that Paul was a Roman citizen and that he had bound him.
-22:30	But on the next day, desiring to know the real reason why he was being accused by the Jews, he unbound him and commanded the chief priests and all the council to meet, and he brought Paul down and set him before them.
+22:1	"Brothers and fathers, hear the defense I now make to you."
+22:2	When they heard him addressing them in the Hebrew language, they grew quieter still. He went on:
+22:3	"I am a Jew, born in Tarsus in Cilicia but brought up in this city. At the feet of Gamaliel I was trained in the strictest form of our ancestral Law, and I was zealous for God, just as all of you are today.
+22:4	I persecuted this Way to the death, arresting men and women alike and handing them over to prison,
+22:5	as the high priest and the whole council of elders can bear me witness. From them I received letters to the brothers in Damascus, and I set out to bring the people there back to Jerusalem in chains to be punished.
+22:6	I was on my way and getting near Damascus when, about midday, a great light from heaven suddenly flashed around me.
+22:7	I fell to the ground and heard a voice say to me, 'Saul, Saul, why are you persecuting Me?'
+22:8	'Who are You, Lord?' I answered. He said to me, 'I am Jesus the Nazarene, Whom you are persecuting.'
+22:9	The men with me saw the light but did not hear the voice of the one Who was speaking to me.
+22:10	'What am I to do, Lord?' I asked. And the Lord told me, 'Get up and go on into Damascus. There you will be told everything you have been assigned to do.'
+22:11	The brightness of that light had left me unable to see, so my companions led me by the hand, and that is how I came into Damascus.
+22:12	There a man named Ananias, devout by the standard of the Law and well spoken of by all the Jews who lived there,
+22:13	came and stood beside me and said, 'Brother Saul, see again!' At that very moment my sight came back and I saw him.
+22:14	Then he said, 'The God of our fathers has chosen you to know His will, to see the Righteous One, and to hear words from His own mouth.
+22:15	For you are to be His witness to all people of what you have seen and heard.
+22:16	So why wait any longer? Get up, be baptized, and have your sins washed away, calling on His name.'
+22:17	After I had come back to Jerusalem, while I was praying in the temple, I fell into a trance
+22:18	and saw Him speaking to me. 'Hurry,' He said, 'and get out of Jerusalem quickly, because they will not accept your testimony about Me.'
+22:19	'Lord,' I said, 'they know that I went from synagogue to synagogue imprisoning and beating those who believed in You.
+22:20	And when the blood of Stephen Your witness was being shed, I stood there myself, approving, and looking after the cloaks of the men who were killing him.'
+22:21	But He said to me, 'Go, for I am sending you far away, to the Gentiles.'"
+22:22	They listened to him up to that word. Then they began to shout, "Rid the earth of such a man! He is not fit to live!"
+22:23	They were yelling, throwing off their cloaks, and flinging dust into the air,
+22:24	so the commander ordered Paul to be brought into the barracks and gave instructions for him to be examined under the whip, in order to find out why they were shouting at him like this.
+22:25	But when they had stretched him out for the lash, Paul said to the centurion standing there, "Is it legal for you to flog a Roman citizen, and one who has not been tried?"
+22:26	On hearing this the centurion went to the commander and reported it. "What are you about to do?" he said. "This man is a Roman."
+22:27	The commander came and said to Paul, "Tell me, are you a Roman?" "Yes," he said.
+22:28	The commander replied, "It cost me a great deal of money to get this citizenship." "But I was born to it," said Paul.
+22:29	At once those who were about to examine him drew back, and the commander himself was alarmed when he realized that Paul was a Roman and that he had put him in chains.
+22:30	The next day, wanting to find out exactly what the Jews were accusing him of, the commander released him and ordered the chief priests and the whole council to meet. Then he brought Paul down and stood him before them.

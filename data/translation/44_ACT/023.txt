@@ -1,35 +1,35 @@
-23:1	And looking intently at the council, Paul said, "Brothers, I have lived my life before God in all good conscience up to this day."
-23:2	The high priest Ananias commanded those who stood by him to strike him on the mouth.
-23:3	Then Paul said to him, "God is going to strike you, you whitewashed wall! Are you sitting to judge me according to the law, and yet contrary to the law you order me to be struck?"
-23:4	Those who stood by said, "Would you revile God's high priest?"
-23:5	Paul said, "I did not know, brothers, that he was the high priest, for it is written, 'You shall not speak evil of a ruler of your people.'"
-23:6	Now when Paul perceived that one part were Sadducees and the other Pharisees, he cried out in the council, "Brothers, I am a Pharisee, a son of Pharisees. It is with respect to the hope and the resurrection of the dead that I am on trial."
-23:7	When he had said this, a dissension arose between the Pharisees and the Sadducees, and the assembly was divided.
-23:8	For the Sadducees say that there is no resurrection, nor angel, nor spirit, but the Pharisees acknowledge them all.
-23:9	Then a great clamor arose, and some of the scribes of the Pharisees' party stood up and contended sharply, "We find nothing wrong in this man. What if a spirit or an angel spoke to him?"
-23:10	When the dissension became violent, the tribune, afraid that Paul would be torn to pieces by them, commanded the soldiers to go down and take him away from among them by force and bring him into the barracks.
-23:11	The following night the Lord stood by him and said, "Take courage, for as you have testified to the facts about Me in Jerusalem, so you must testify also in Rome."
-23:12	When it was day, the Jews made a plot and bound themselves by an oath neither to eat nor drink till they had killed Paul.
-23:13	There were more than forty who made this conspiracy.
-23:14	They went to the chief priests and elders and said, "We have strictly bound ourselves by an oath to taste no food till we have killed Paul.
-23:15	Now therefore you, along with the council, give notice to the tribune to bring him down to you, as though you were going to determine his case more exactly. We are ready to kill him before he comes near."
-23:16	Now the son of Paul's sister heard of their ambush, so he went and entered the barracks and told Paul.
-23:17	Paul called one of the centurions and said, "Take this young man to the tribune, for he has something to tell him."
-23:18	So he took him and brought him to the tribune and said, "Paul the prisoner called me and asked me to bring this young man to you, as he has something to say to you."
-23:19	The tribune took him by the hand, and going aside asked him privately, "What is it that you have to tell me?"
-23:20	He said, "The Jews have agreed to ask you to bring Paul down to the council tomorrow, as though they were going to inquire somewhat more closely about him.
-23:21	But do not be persuaded by them, for more than forty of their men are lying in ambush for him, who have bound themselves by an oath neither to eat nor drink till they have killed him. Now they are ready, waiting for your consent."
-23:22	So the tribune dismissed the young man, charging him, "Tell no one that you have informed me of these things."
-23:23	Then he called two of the centurions and said, "Get ready two hundred soldiers, with seventy horsemen and two hundred spearmen to go as far as Caesarea at the third hour of the night.
-23:24	Also provide mounts for Paul to ride and bring him safely to Felix the governor."
-23:25	He wrote a letter to this effect:
-23:26	"Claudius Lysias, to his Excellency the governor Felix, greetings.
-23:27	This man was seized by the Jews and was about to be killed by them when I came upon them with the soldiers and rescued him, having learned that he was a Roman citizen.
-23:28	Desiring to know the charge for which they were accusing him, I brought him down to their council.
-23:29	I found that he was being accused about questions of their law, but charged with nothing deserving death or imprisonment.
-23:30	When it was disclosed to me that there would be a plot against the man, I sent him to you at once, ordering his accusers also to state before you what they have against him."
-23:31	So the soldiers, according to their instructions, took Paul and brought him by night to Antipatris.
-23:32	On the next day they returned to the barracks, letting the horsemen go on with him.
-23:33	When they had come to Caesarea and delivered the letter to the governor, they presented Paul also before him.
-23:34	On reading the letter, he asked what province he was from. When he learned that he was from Cilicia,
-23:35	he said, "I will give you a hearing when your accusers arrive." He commanded him to be guarded in Herod's praetorium.
+23:1	Paul looked straight at the council and said, "Brothers, to this day I have lived my life before God with a completely clear conscience."
+23:2	At that the high priest Ananias ordered the men standing beside Paul to strike him on the mouth.
+23:3	Then Paul said to him, "God is going to strike you, you whitewashed wall! You sit there to judge me by the Law, and yet you break the Law by ordering me to be struck!"
+23:4	The bystanders said, "Would you insult God's high priest?"
+23:5	Paul answered, "Brothers, I did not know he was the high priest. For it is written, 'You shall not speak evil of a ruler of your people.'"
+23:6	Paul was aware that some of them were Sadducees and the rest Pharisees, so he called out in the council, "Brothers, I am a Pharisee and the son of Pharisees. It is for our hope, the resurrection of the dead, that I am on trial."
+23:7	No sooner had he said this than a quarrel broke out between the Pharisees and the Sadducees, and the assembly was split.
+23:8	(The Sadducees say there is no resurrection, and no angel or spirit either, while the Pharisees acknowledge them all.)
+23:9	The shouting grew loud, and some scribes who belonged to the Pharisees' party stood up and argued hotly, "We find nothing wrong with this man. What if a spirit or an angel spoke to him?"
+23:10	The quarrel became so violent that the commander was afraid they would tear Paul to pieces. He ordered the troops to go down, pull him out of their midst, and bring him into the barracks.
+23:11	The following night the Lord stood beside him and said, "Take courage. As you have borne witness about Me in Jerusalem, so you must bear witness in Rome as well."
+23:12	When day came, the Jews formed a conspiracy and put themselves under a curse, swearing neither to eat nor to drink until they had killed Paul.
+23:13	More than forty men were in this plot.
+23:14	They went to the chief priests and the elders and said, "We have put ourselves under a solemn curse to taste no food until we have killed Paul.
+23:15	So now you and the council must ask the commander to bring him down to you, as if you meant to look into his case more closely. We for our part are ready to kill him before he gets here."
+23:16	But the son of Paul's sister heard about the ambush, and he came to the barracks, went in, and told Paul.
+23:17	Paul called one of the centurions and said, "Take this young man to the commander; he has something to report to him."
+23:18	So the centurion took him to the commander and said, "The prisoner Paul called me over and asked me to bring this young man to you, because he has something to tell you."
+23:19	The commander took the young man by the hand, drew him aside, and asked him privately, "What is it you have to report to me?"
+23:20	He said, "The Jews have agreed to ask you to bring Paul down to the council tomorrow, as if they meant to inquire more closely into his case.
+23:21	Do not let them persuade you. More than forty of their men are lying in wait for him; they have put themselves under a curse neither to eat nor to drink until they have killed him. They are ready now, waiting only for your consent."
+23:22	The commander sent the young man away with this order: "Tell no one that you have reported this to me."
+23:23	Then he called two of the centurions and said, "Get two hundred soldiers ready to march to Caesarea, with seventy horsemen and two hundred spearmen, at the third hour of the night.
+23:24	Provide mounts for Paul to ride as well, and take him safely to Felix the governor."
+23:25	He also wrote a letter, which ran as follows:
+23:26	"Claudius Lysias to His Excellency the governor Felix: Greetings.
+23:27	This man was seized by the Jews and they were on the point of killing him, but I arrived with my troops and rescued him, having learned that he is a Roman.
+23:28	Wanting to know what charge they had against him, I took him down to their council.
+23:29	I found that the accusation had to do with disputed points of their own law, and that there was no charge deserving death or imprisonment.
+23:30	When I was informed of a plot against the man, I sent him to you at once, and I have also directed his accusers to state their case against him before you."
+23:31	So the soldiers, as they had been ordered, took Paul and brought him by night as far as Antipatris.
+23:32	The next day they left the horsemen to go on with him and returned to the barracks.
+23:33	When the horsemen reached Caesarea, they delivered the letter to the governor and handed Paul over to him as well.
+23:34	The governor read the letter and asked what province Paul was from. On learning that he was from Cilicia,
+23:35	he said, "I will hear your case when your accusers have arrived too." And he ordered him to be kept under guard in Herod's headquarters.
