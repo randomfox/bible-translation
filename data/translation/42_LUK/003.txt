@@ -1,26 +1,26 @@
-3:1	In the fifteenth year of the reign of Tiberius Caesar, Pontius Pilate being governor of Judea, and Herod being tetrarch of Galilee, and his brother Philip tetrarch of the region of Ituraea and Trachonitis, and Lysanias tetrarch of Abilene,
+3:1	In the fifteenth year of the reign of Tiberius Caesar, when Pontius Pilate was governor of Judea, Herod was tetrarch of Galilee, his brother Philip was tetrarch of the region of Iturea and Trachonitis, and Lysanias was tetrarch of Abilene,
 3:2	during the high priesthood of Annas and Caiaphas, the word of God came to John the son of Zechariah in the wilderness.
-3:3	He went into all the region around the Jordan, proclaiming a baptism of repentance for the forgiveness of sins.
-3:4	As it is written in the book of the words of Isaiah the prophet, "The voice of one crying in the wilderness: 'Prepare the way of the Lord, make His paths straight.
-3:5	Every valley shall be filled, and every mountain and hill shall be made low, and the crooked shall become straight, and the rough places shall become level ways,
-3:6	and all people shall see the salvation of God.'"
-3:7	He said therefore to the crowds that came out to be baptized by him, "You brood of vipers! Who warned you to flee from the wrath to come?
-3:8	Bear fruits in keeping with repentance. Do not begin to say to yourselves, 'We have Abraham as our father.' For I tell you, God is able from these stones to raise up children for Abraham.
-3:9	Even now the axe is laid to the root of the trees. Every tree therefore that does not bear good fruit is cut down and thrown into the fire."
-3:10	The crowds asked him, "What then shall we do?"
-3:11	He answered them, "Whoever has two tunics is to share with him who has none, and whoever has food is to do likewise."
-3:12	Tax collectors also came to be baptized and said to him, "Teacher, what shall we do?"
-3:13	He said to them, "Collect no more than you are authorized to do."
-3:14	Soldiers also asked him, "And we, what shall we do?" He said to them, "Do not extort money from anyone by threats or by false accusation, and be content with your wages."
-3:15	As the people were in expectation, and all were questioning in their hearts concerning John, whether he might be the Christ,
-3:16	John answered them all, "I baptize you with water, but He Who is mightier than I is coming, the strap of Whose sandals I am not worthy to untie. He will baptize you with the Holy Spirit and fire.
-3:17	His winnowing fork is in His hand, to clear His threshing floor and to gather the wheat into His barn, but the chaff He will burn with unquenchable fire."
-3:18	So with many other exhortations he preached good news to the people.
-3:19	But Herod the tetrarch, who had been reproved by him for Herodias, his brother's wife, and for all the evil things that Herod had done,
-3:20	added this to them all, that he locked up John in prison.
-3:21	Now when all the people were baptized, and when Jesus also had been baptized and was praying, the heavens were opened,
-3:22	and the Holy Spirit descended on Him in bodily form, like a dove; and a voice came from heaven, "You are My beloved Son; with You I am well pleased."
-3:23	Jesus, when He began His ministry, was about thirty years of age, being the son (as was supposed) of Joseph, the son of Heli,
+3:3	He went through the whole region around the Jordan, proclaiming a baptism of repentance for the forgiveness of sins,
+3:4	as it is written in the book of the words of the prophet Isaiah: "A voice of one shouting in the wilderness: 'Make the Lord's road ready; make His paths straight.
+3:5	Every valley will be filled in, and every mountain and hill made low; the crooked ways will become straight, and the rough ones smooth roads,
+3:6	and all flesh will see the salvation of God.'"
+3:7	So John said to the crowds who came out to be baptized by him, "You offspring of vipers! Who warned you to run from the wrath that is coming?
+3:8	Then produce fruits that fit repentance, and do not begin to tell yourselves, 'We have Abraham for our father.' I tell you, God is able to raise up children for Abraham out of these stones.
+3:9	Already the axe lies at the root of the trees, so every tree that fails to produce good fruit is cut down and thrown into the fire."
+3:10	The crowds asked him, "What then should we do?"
+3:11	He answered, "Whoever has two tunics must share with the one who has none, and whoever has food must do the same."
+3:12	Tax collectors also came to be baptized. "Teacher," they asked him, "what should we do?"
+3:13	"Collect no more than you have been ordered to," he told them.
+3:14	Soldiers too asked him, "And what about us? What should we do?" He said to them, "Do not extort money from anyone by force or by false accusation, and be content with your pay."
+3:15	The people were full of expectation, and all were wondering in their hearts whether John might be the Christ.
+3:16	John answered them all: "I baptize you with water, but one mightier than I am is coming. I am not fit to untie the strap of His sandals. He will baptize you with the Holy Spirit and fire.
+3:17	His winnowing fork is in His hand to clean out His threshing floor and to gather the wheat into His barn, but the chaff He will burn with fire that cannot be put out."
+3:18	With many other appeals he announced the good news to the people.
+3:19	But Herod the tetrarch, whom John had reproved over Herodias, his brother's wife, and over all the evil things Herod had done,
+3:20	added this to them all: he shut John up in prison.
+3:21	When all the people were being baptized, Jesus was baptized too. As He was praying, heaven was opened
+3:22	and the Holy Spirit came down on Him in bodily form, like a dove. And a voice came from heaven: "You are My Son, the Beloved; in You I delight."
+3:23	Jesus Himself was about thirty years old when He began His work. He was the son, as people supposed, of Joseph, the son of Heli,
 3:24	the son of Matthat, the son of Levi, the son of Melchi, the son of Jannai, the son of Joseph,
 3:25	the son of Mattathias, the son of Amos, the son of Nahum, the son of Esli, the son of Naggai,
 3:26	the son of Maath, the son of Mattathias, the son of Semein, the son of Josech, the son of Joda,
@@ -34,5 +34,5 @@
 3:34	the son of Jacob, the son of Isaac, the son of Abraham, the son of Terah, the son of Nahor,
 3:35	the son of Serug, the son of Reu, the son of Peleg, the son of Eber, the son of Shelah,
 3:36	the son of Cainan, the son of Arphaxad, the son of Shem, the son of Noah, the son of Lamech,
-3:37	the son of Methuselah, the son of Enoch, the son of Jared, the son of Mahalalel, the son of Kenan,
-3:38	the son of Enosh, the son of Seth, the son of Adam, the son of God.
+3:37	the son of Methuselah, the son of Enoch, the son of Jared, the son of Mahalaleel, the son of Cainan,
+3:38	the son of Enos, the son of Seth, the son of Adam, the son of God.
