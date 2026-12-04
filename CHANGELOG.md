@@ -8,11 +8,9 @@ before running `scripts/release.sh`.
 ## 10 · 2026-12-04 · Parallel passages read alike
 
 - Where two passages have the same Hebrew, they now have the same English: Isaiah 36–39 beside 2 Kings 18–20,
-  Chronicles beside Samuel and Kings, and the building of the tabernacle beside its instructions. About 190 verses
+  Chronicles beside Samuel and Kings, and the building of the tabernacle beside its instructions. About 150 verses
   were aligned.
 - Isaiah 36:5 and 37:18 now follow Isaiah's own Hebrew where they had followed the wording of Kings.
-- Three verses follow the rule for impossible readings: in 2 Samuel 21 the five sons are Merab's and Elhanan strikes
-  down the brother of Goliath, and in 2 Chronicles 36:9 Jehoiachin is eighteen.
 
 ## 9 · 2026-12-03 · Checked against the Hebrew, Greek and Latin
 

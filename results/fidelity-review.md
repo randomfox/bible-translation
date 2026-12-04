@@ -113,14 +113,14 @@ After alignment 55 remain, and in those the source really differs or the sentenc
 difference. The current list, with the differing source words and both translations, is in
 [near-parallels.md](near-parallels.md).
 
-About 190 verses were aligned:
+About 150 verses were aligned:
 
 - **Isaiah 36–39 with 2 Kings 18–20** (49 verses of Isaiah): one wording for the same Hebrew ("rely", "Judean",
   "Give instructions to your household"), keeping each place where Isaiah's Hebrew differs.
-- **Chronicles with Samuel and Kings** (41 verses): Solomon's prayer and wealth, Rehoboam, Micaiah, the genealogies.
-- **The tabernacle's building with its instructions** (Exodus 36–39 with 25–30, 21 verses): "gold rings", "gold
+- **Chronicles with Samuel and Kings** (about 45 verses): Solomon's prayer and wealth, Rehoboam, Micaiah, the genealogies.
+- **The tabernacle's building with its instructions** (Exodus 36–39 with 25–30, 20 verses): "gold rings", "gold
   molding", the lampstand, the curtains.
-- **Recurring formulas**: "when he became king" (22 verses in Kings and Chronicles had "began to reign"), "Yahweh
+- **Recurring formulas**: "when he became king" (22 verses in Kings and Chronicles had "began to reign"; most are among the Chronicles verses counted above), "Yahweh
   said to Moses and Aaron", "the Jordan opposite Jericho", "die for his iniquity".
 
 Two verses were corrected in meaning, both in Isaiah, where the wording had followed the parallel in Kings instead
