@@ -1,36 +1,36 @@
-3:1	Now there was a man of the Pharisees named Nicodemus, a ruler of the Jews.
-3:2	This man came to Jesus by night and said to Him, "Rabbi, we know that You are a teacher come from God, for no one can do these signs that You do unless God is with him."
-3:3	Jesus answered him, "Truly, truly, I say to you, unless one is born from above, he cannot see the kingdom of God."
-3:4	Nicodemus said to Him, "How can a man be born when he is old? Can he enter a second time into his mother's womb and be born?"
-3:5	Jesus answered, "Truly, truly, I say to you, unless one is born of water and the Spirit, he cannot enter the kingdom of God.
-3:6	That which is born of the flesh is flesh, and that which is born of the Spirit is spirit.
-3:7	Do not marvel that I said to you, 'You must be born from above.'
-3:8	The wind blows where it wishes, and you hear its sound, but you do not know where it comes from or where it goes. So it is with everyone who is born of the Spirit."
-3:9	Nicodemus said to Him, "How can these things be?"
-3:10	Jesus answered him, "Are you the teacher of Israel and yet you do not understand these things?
-3:11	Truly, truly, I say to you, we speak of what we know, and bear witness to what we have seen, but you do not receive our testimony.
-3:12	If I have told you earthly things and you do not believe, how can you believe if I tell you heavenly things?
-3:13	No one has ascended into heaven except He Who descended from heaven, the Son of Man.
-3:14	As Moses lifted up the serpent in the wilderness, so must the Son of Man be lifted up,
-3:15	that whoever believes may have eternal life in Him.
-3:16	For God so loved the world that He gave His only Son, that whoever believes in Him should not perish but have eternal life.
-3:17	For God did not send His Son into the world to condemn the world, but in order that the world might be saved through Him.
-3:18	Whoever believes in Him is not condemned, but whoever does not believe is condemned already, because he has not believed in the name of the only Son of God.
-3:19	This is the judgment: the light has come into the world, and people loved the darkness rather than the light because their works were evil.
-3:20	For everyone who does wicked things hates the light and does not come to the light, so that his works will not be exposed.
-3:21	But whoever does what is true comes to the light, so that it may be clearly seen that his works have been carried out in God."
-3:22	After this Jesus and His disciples went into the Judean countryside, and He remained there with them and was baptizing.
-3:23	John also was baptizing at Aenon near Salim, because water was plentiful there, and people were coming and being baptized
-3:24	(for John had not yet been put in prison).
-3:25	Now a discussion arose between some of John's disciples and a Jew over purification.
-3:26	They came to John and said to him, "Rabbi, He Who was with you across the Jordan, to Whom you bore witness, look, He is baptizing, and all are going to Him."
-3:27	John answered, "A person cannot receive even one thing unless it is given him from heaven.
-3:28	You yourselves bear me witness that I said, 'I am not the Christ, but I have been sent before Him.'
-3:29	The one who has the bride is the bridegroom. The friend of the bridegroom, who stands and hears him, rejoices greatly at the bridegroom's voice. Therefore this joy of mine is now complete.
-3:30	He must increase, but I must decrease."
-3:31	He Who comes from above is above all. He who is of the earth belongs to the earth and speaks in an earthly way. He Who comes from heaven is above all.
-3:32	He bears witness to what He has seen and heard, yet no one receives His testimony.
-3:33	Whoever receives His testimony sets his seal to this, that God is true.
-3:34	For He Whom God has sent utters the words of God, for He gives the Spirit without measure.
-3:35	The Father loves the Son and has given all things into His hand.
-3:36	Whoever believes in the Son has eternal life; whoever does not obey the Son shall not see life, but the wrath of God remains on him.
+3:1	Among the Pharisees there was a man called Nicodemus, a leader of the Jews.
+3:2	He came to Jesus at night and said, "Rabbi, we know You are a teacher come from God, because nobody can perform the signs You are performing unless God is with him."
+3:3	"Truly, truly, I tell you," Jesus replied, "unless one is born from above, he cannot see the kingdom of God."
+3:4	"How can a man be born once he is old?" Nicodemus asked. "Surely he cannot go back into his mother's womb and be born a second time?"
+3:5	Jesus answered, "Truly, truly, I tell you, no one can enter the kingdom of God without being born of water and Spirit.
+3:6	What is born of the flesh is flesh, and what is born of the Spirit is spirit.
+3:7	You should not be astonished at My saying to you, 'You must all be born from above.'
+3:8	The wind blows where it pleases; you hear the sound of it, but you do not know where it comes from or where it is going. So it is with everyone who is born of the Spirit."
+3:9	"How can these things be?" Nicodemus asked.
+3:10	"You are Israel's teacher," Jesus replied, "and yet you do not understand this?
+3:11	Truly, truly, I tell you: we speak of what we know and bear witness to what we have seen, but you people do not accept our witness.
+3:12	If you do not believe when I tell you of earthly things, how will you believe when I tell you of heavenly things?
+3:13	No one has ascended into heaven but the One Who descended from heaven, the Son of Man.
+3:14	Just as Moses raised up the serpent in the wilderness, so must the Son of Man be raised up,
+3:15	so that everyone who believes may have eternal life in Him.
+3:16	For this is how God loved the world: He gave His only Son, so that everyone who believes in Him would not perish but would have eternal life.
+3:17	For God sent the Son into the world not to judge the world, but for the world to be saved through Him.
+3:18	The one who believes in Him is not judged; the one who does not believe has been judged already, for not having believed in the name of God's only Son.
+3:19	And the judgment is this: the light has come into the world, and people loved darkness rather than the light, for what they did was evil.
+3:20	Everyone who practices evil hates the light and keeps away from it, so that his deeds will not be shown up.
+3:21	But the one who lives by the truth comes to the light, so that it may be clear that his deeds were done in God."
+3:22	After this Jesus went with His disciples into the land of Judea, and there He stayed with them for a time and baptized.
+3:23	John too was baptizing, at Aenon near Salim, because water was plentiful there, and people kept coming and being baptized
+3:24	(John had not yet been put in prison.)
+3:25	A dispute arose between some of John's disciples and a Jew over purification.
+3:26	They came to John and said to him, "Rabbi, the man who was with you across the Jordan, the one to whom you testified—look, He is baptizing, and everyone is going to Him."
+3:27	"No one can receive a single thing," John replied, "unless it is given him from heaven.
+3:28	You yourselves can testify that I said, 'I am not the Christ, but I have been sent ahead of Him.'
+3:29	The one who has the bride is the bridegroom. The friend of the bridegroom, who stands and listens for him, rejoices greatly at the bridegroom's voice. So this joy of mine is now complete.
+3:30	He must grow greater; I must grow less."
+3:31	The One Who comes from above is over all. The one who is from the earth belongs to the earth, and his talk is of the earth. The One Who comes from heaven is over all.
+3:32	What He has seen and heard, to that He bears witness; and no one accepts His witness.
+3:33	Anyone who has accepted His witness has certified that God is truthful.
+3:34	For the One Whom God has sent speaks the words of God, for He gives the Spirit without measure.
+3:35	The Father loves the Son and has given everything into His hand.
+3:36	The one who believes in the Son has eternal life; but whoever does not obey the Son shall not see life—God's wrath stays on him.
