@@ -12,7 +12,8 @@ Open items after the review against the source texts (December 2026). The accoun
       **New Testament: done on 2026-12-04** (260 chapters, 7,942 verses). On the sampled chapters it is 0.72 like
       the ESV, where it was 1.00, and 1% of verses have the ESV's words in the same order, where 74% did; the BSB
       is 0.73 like the ESV on the same verses (`results/borrowed-wording.md`). The summaries, the notes, the
-      red-letter table and the database follow the new text. Committed, not yet pushed or released.
+      red-letter table and the database follow the new text. Pushed and released on 2026-12-04 as
+      `ct-df96d96bc689` (changelog entry 14).
       **Old Testament and Apocrypha: not started**; the owner's word was "New Testament only for now".
       **Second reading of the New Testament: done on 2026-12-04.** Every verse was read against the Greek, in
       two rounds. First the 264 verses that agree least in content with both the BSB and the KJV, and 60 drawn at
