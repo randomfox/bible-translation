@@ -74,6 +74,42 @@ Open items after the review against the source texts (December 2026). The accoun
       Judges 6:21); Psalm 110:1 "my lord"; the man from the sea in 2 Esdras 13; "Who" for God in the mouth of
       Nicanor and the Rabshakeh.
 
+## Never checked (needs a first pass)
+
+The review read every verse against its source by eye. None of the following has been looked at as a question of
+its own.
+
+- [ ] **Numbers, by machine.** Compare every number in each verse with the KJV and WEB (both are in the cache). The
+      read-through checked numbers by eye only.
+- [ ] **Proper names, by machine.** Compare the names in each verse with the KJV and WEB to catch a name dropped,
+      added or swapped.
+- [ ] **Dropped or added clauses, by machine.** Flag verses much shorter or longer than their source or the WEB.
+- [ ] **Key theological words, by source word.** Only cultic Old Testament terms and *doulos* were counted. Not
+      counted: *chesed* ("steadfast love" 197 times, "mercy" 258, "loving kindness" once), *nephesh*, *torah*,
+      *dikaiosyne*, *hilasterion* ("propitiation" 3 times), *sarx*, *hagioi* ("saints" 63, "holy ones" 29), and
+      Sheol (65), Hades (37), Gehenna (12) and "hell" (James 3:6; 2 Esdras 8:53).
+- [ ] **The same person or place under different spellings** across the Old Testament, New Testament and Apocrypha.
+- [ ] **Measures, money and times of day.** Whether each is kept (cubit, talent, third hour) or converted, and
+      whether that is done the same way everywhere.
+- [ ] **Written and read forms (ketiv and qere).** Which one the translation follows at each of the marked places.
+- [ ] **"Shall" and "will".** 5,680 against 8,378, with no rule on record; the Kings and Isaiah parallels showed the
+      same Hebrew rendered both ways.
+- [ ] **Inclusive wording.** "Brothers and sisters" 4 times, "mankind" 54, "human beings" 29; no rule on record.
+- [ ] **Quotation marks.** Eleven books have an odd number of double quotation marks (Exodus, Numbers, Joshua, Job,
+      Isaiah, Daniel, Amos, John, Revelation, 2 Esdras, 1 Maccabees), so at least one is unpaired in each. Nested
+      quotations are not styled alike (Exodus 20:2 opens with a double mark, Deuteronomy 5:6 with a single).
+- [ ] **Spelling.** Three British spellings (Genesis 4:4, 4:5 "favour"; 13:5 "travelling") and two "lest"
+      (Isaiah 27:3; Romans 11:25). A quick scan found no "behold", "thee", "LORD" or double spaces.
+- [ ] **Verse numbering against the KJV.** The table that ties each verse to its KJV number (Hebrew numbering in the
+      Psalms, Joel, Malachi; the shifted chapters of the Apocrypha) drives the app's comparison and links. Not audited.
+- [ ] **Verses the SBL Greek leaves out** (Matthew 17:21 and the like): how each is shown, and whether alike.
+- [ ] **Public statements.** The README, the comparison page ("translated afresh from the original languages") and
+      the public-domain dedication have not been re-read in the light of the borrowed wording.
+- [ ] **A reader other than the translator.** No person who reads Hebrew or Greek, and no independent second
+      model, has read any of it.
+- [ ] **Older app versions with the new packs.** Bible Reader 0.5.1 to 0.10.0 are offered packs that now carry extra
+      tables; only 0.10.0 updating to 0.11.0 was tried.
+
 ## Inconsistent wording recorded and left
 
 These do not change the meaning. Each is an `INCONSISTENT` line in `results/review-notes.tsv` with counts.
