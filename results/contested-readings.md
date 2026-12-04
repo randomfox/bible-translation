@@ -2,7 +2,7 @@
 
 83 places where translators or manuscripts disagree in a way that changes the meaning. Each was decided in three steps: the passage's own context, how the earliest readers and translators took it, and how the same word or phrase is used in other writings of about the same age (other biblical books, inscriptions, cuneiform and Ugaritic texts, the Dead Sea Scrolls, the Apocrypha, Josephus and Philo).
 
-Confidence: high 33, medium 37, low 13. High means the evidence points clearly one way; medium, that it favours one reading but the other stays possible; low, that it does not settle the question.
+Confidence: high 33, medium 38, low 12. High means the evidence points clearly one way; medium, that it favours one reading but the other stays possible; low, that it does not settle the question.
 
 The evidence is cited from the standard editions and translations of these texts; the citations were written from knowledge of them, and only a few were re-checked against the sources in this review.
 
@@ -404,11 +404,11 @@ The evidence is cited from the standard editions and translations of these texts
 
 ### Proverbs 30:1: names (Ithiel, Ucal), or 'I am weary, O God'
 
-**Verdict:** to Ithiel, to Ithiel and Ucal (the Hebrew as pointed) (low confidence). The CT's wording was changed.
+**Verdict:** I am weary, O God ... and worn out (revocalised) (medium confidence).
 
-**Context and translation.** The consonants allow names (MT vowels: 'to Ithiel, to Ithiel and Ucal') or a confession, la'iti 'el ... wa'ekel 'I am weary, O God ... and worn out'. The translation read the confession until the review against the source texts (2026-12-03) brought the verse back to the Hebrew as pointed. Under the rule the user set that day the Masoretic wording stands unless it is impossible, and names here are not. The confession remains a real possibility. Other possible meanings: (1) 'I am weary, O God ... and worn out' — ESV; (2) 'I am weary, O God ... how can I prevail?' — NRSV, NIV; (3) 'There is no God ... and I am helpless' — some commentators; (4) the Vulgate interprets the names: 'the man with whom God is, who was strengthened'.
+**Context and translation.** The consonants allow names (MT vowels: 'to Ithiel, to Ithiel and Ucal') or a confession, la'iti 'el ... wa'ekel 'I am weary, O God ... and worn out'. The confession fits vv. 2-3 and explains the doubled phrase but needs new vowels; major versions divide almost evenly, so the CT keeps it with low confidence. Other possible meanings: (1) personal names 'to Ithiel, to Ithiel and Ucal' — MT vowels, KJV, NASB, NJPS, CSB, NET; (2) 'I am weary, O God ... how can I prevail?' / 'but I can prevail' (we'ukal 'I am able') — NRSV, NIV; (3) 'There is no God ... and I am helpless' — some commentators; (4) Vulgate interprets the names: 'the man with whom God is, who was strengthened'.
 
-**Other writings of the period.** The LXX (2nd century BC) found no names here: 'thus says the man to those who trust in God, and I cease'. The formula 'declares the man' is followed elsewhere by a description of the speaker, not by an addressee (Num 24:3, 15; 2 Sam 23:1). Massa is a north Arabian tribe (Gen 25:14; inscriptions of Tiglath-pileser III), and Agur's question in 30:4 echoes a Babylonian saying ('who is tall enough to go up to heaven?'), so a weary sage's confession fits the kind of text. This evidence favours the confession; the translation keeps the Hebrew as pointed, with low confidence.
+**Other writings of the period.** The LXX (2nd century BC) found no names here: 'thus says the man to those who trust in God, and I cease'. The formula 'declares the man' is followed elsewhere by a description of the speaker, not by an addressee (Num 24:3, 15; 2 Sam 23:1). Massa is a north Arabian tribe (Gen 25:14; inscriptions of Tiglath-pileser III), and Agur's question in 30:4 echoes a Babylonian saying ('who is tall enough to go up to heaven?'), so a weary sage's confession fits the kind of text. Confidence raised from low to medium.
 
 ## Ecclesiastes
 

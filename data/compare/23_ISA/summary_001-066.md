@@ -42,7 +42,7 @@ The KJV Isaiah is a magnificent and largely faithful rendering. Its great passag
 The distinctive divergences come from three sources:
 
 1. **Christological readings drawn from the LXX and NT** at key cruxes: 7:14, 40:3, 52:15, 64:3.
-2. **Ketiv/qere and vocalisation choices**, several now confirmed or corrected by the Dead Sea Isaiah scroll (1QIsa-a): 9:2, 21:8, 45:2, 49:5.
+2. **Ketiv/qere and vocalisation choices**, several now confirmed or corrected by the Dead Sea Isaiah scroll (1QIsa-a): 9:2, 19:18, 21:8, 45:2, 49:5, 49:12.
 3. **Pre-modern lexicography** for rare words, especially animals, plants and objects.
 
 About two dozen verses differ in a way a careful reader would care about. A handful of popular quotations rest on mistranslations: 28:10, 30:7, 59:19.

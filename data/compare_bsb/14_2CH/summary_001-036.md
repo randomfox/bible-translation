@@ -17,6 +17,7 @@
 3. **9:21.** The ships "went to Tarshish" (Chronicles) or were "ships of Tarshish" (Kings).
 4. **36:21.** The land "made up for" its Sabbaths (the verb of Lev 26:34) or, with the KJV, "enjoyed" them.
 5. **33:19.** "The Chronicles of Hozai" or "the Records of the Seers".
+6. **20:25.** One place where this translation adopts a Hebrew variant ("clothing" for "bodies") and the BSB keeps the Masoretic Text.
 
 ## Assessment
 

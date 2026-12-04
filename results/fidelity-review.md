@@ -19,7 +19,7 @@ Everything noticed and left alone is in [review-notes.tsv](review-notes.tsv).
 
 - No doctrine-bearing mistranslation was found. The translation says what its sources say almost everywhere.
 - About 1,520 changes were logged: about 920 capital letters for pronouns that mean God, about 240 alignments of
-  wording, about 165 places brought back to the stated source text, and about 190 other corrections of meaning,
+  wording, about 190 places brought to the stated source text and kept there after a second look, and about 190 other corrections of meaning,
   number, person or punctuation.
 - 26 inconsistencies and 27 contradictions between passages are recorded below. The contradictions are in the
   source texts themselves.
@@ -51,15 +51,42 @@ A selection; the log has them all.
 ## The text the translation follows
 
 The translation had sometimes followed a reading from outside its stated source: the Septuagint, a Dead Sea Scroll or
-a scholar's correction in the Old Testament; the NA28 edition instead of the SBL Greek in the New; the critical
-Septuagint instead of Brenton's in the Apocrypha. Most of these came in with the English versions its wording
-follows. About 165 such places were brought back to the stated source. Examples: 1 Samuel 1:24 ("three bulls", not "a
-three-year-old bull"), Proverbs 30:1 ("to Ithiel, to Ithiel and Ucal"), Isaiah 19:18 ("City of Destruction"),
-Acts 7:46 ("the God of Jacob"), 1 Corinthians 15:49 ("we shall also bear"), Revelation 15:3 ("King of the ages").
+a scholar's correction in the Old Testament; the Nestle-Aland edition instead of the SBL Greek in the New; the
+critical Septuagint instead of Brenton's in the Apocrypha. Most of these came in with the English versions its
+wording follows. This was settled in three steps.
 
-**The rule, set by the user on 2026-12-03:** the Masoretic Hebrew stands, except where its wording is an obvious
-impossibility; there the more consistent reading is used. Eleven verses are read that way (the last three were added
-on 2026-12-04, when the user applied the rule to contradictions the translation had not harmonised before):
+1. **The read-through** moved about 270 such places to the stated source (165 in the Old Testament, 105 in the New,
+   a score in the Apocrypha).
+2. **On 2026-12-03 the user ruled** that the Masoretic Hebrew stands except where its wording is an obvious
+   impossibility, and on 2026-12-04 applied that to three contradictions the translation had never harmonised.
+   Eleven verses are read that way (table below).
+3. **On 2026-12-04 the user left the choice of text to the translator's judgement**: "use your discretion as to which
+   source text is most correct". Every one of the moves in step 1 was then judged again on its evidence. 81 went
+   back to the reading the translation had before; the rest stay with the stated source.
+
+**How each was judged.** A reading from outside the stated source was preferred where the stated text is not a
+sentence or contradicts its context and an ancient witness has the sound reading; where a Dead Sea Scroll and the
+Septuagint agree against the Masoretic text; where Jewish tradition itself records a scribal change; and, in the
+Greek books, where the earliest manuscripts stand against the edition used. The stated source was kept where it makes
+sense as it stands, where the other reading looks like a smoothing or a harmonising, and where the alternative is a
+modern conjecture with no manuscript behind it. Each verse's evidence is given in the corrections log ("Reading
+chosen on the evidence"). The evidence was cited from knowledge of the editions, not checked against an apparatus.
+
+**Old Testament, 58 verses read against the Masoretic text:** Judges 9:29; 1 Samuel 1:24, 2:33, 3:13, 20:19, 20:25, 20:41, 22:14; 2 Samuel 12:14, 13:16, 13:39, 15:20; 1 Kings 6:8; 2 Kings 10:1, 12:22, 25:3; 1 Chronicles 4:3, 4:13, 8:29, 9:41, 15:18, 24:23; 2 Chronicles 6:42, 8:16, 20:2, 20:25, 24:25, 26:5, 32:22; Ezra 10:6, 10:38; Job 9:19; Psalms 24:6, 28:8, 36:2, 49:12, 59:10, 68:29; Proverbs 30:1; Ecclesiastes 2:25; Isaiah 7:11, 19:18, 21:8, 40:6, 45:2, 49:12, 49:17, 51:19, 66:19; Jeremiah 15:14, 23:33, 23:39, 25:38, 41:9, 46:17; Ezekiel 6:14, 8:2, 42:4.
+
+**New Testament, 4 verses read against the SBL edition:** Luke 24:47; Acts 7:46; 1 Timothy 4:10; Hebrews 2:9. At Hebrews 2:9 the translation
+has "by the grace of God" with Papyrus 46 and every major manuscript, where the SBL edition prints "apart from God".
+
+**Apocrypha, 19 verses read with the critical Greek text against Brenton's:** 1 Maccabees 2:42, 6:38; 2 Maccabees 5:20, 15:22; 3 Maccabees 1:16, 3:14, 5:8; 4 Maccabees 1:7, 1:26, 5:4, 7:23, 8:1, 9:2, 9:6, 9:8, 10:15, 12:12, 16:3, 17:16. Tobit stays
+with Brenton's form of the book throughout, because the other readings belong to a different ancient edition of Tobit.
+
+**Kept with the stated source although often read otherwise**, among them: Deuteronomy 30:16; 1 Chronicles 4:17–18,
+11:11, 11:20–21 (with 2 Samuel 23:18–19); 2 Chronicles 3:16, 30:21; Nehemiah 4:17; Job 33:16; Psalm 11:6, 60:6,
+73:10, 107:3; Proverbs 13:15, 21:6, 26:23, 31:1; Ecclesiastes 8:10; Song of Songs 7:10; Isaiah 26:19, 51:6, 54:9;
+Jeremiah 31:3, 46:15; Lamentations 3:22; Ezekiel 3:12, 28:3; Daniel 11:41; Amos 8:14; and, in the New Testament,
+1 Corinthians 15:49, 2 Corinthians 1:12, Hebrews 12:3 and Revelation 15:3.
+
+**The eleven verses the user ruled on:**
 
 | Verse | Hebrew as it stands | Translation reads | Why the Hebrew cannot be right |
 |---|---|---|---|
@@ -74,14 +101,6 @@ on 2026-12-04, when the user applied the rule to contradictions the translation 
 | 2 Samuel 21:8 | the five sons of Michal | the five sons of Merab | Michal had no child (6:23); Adriel's wife was Merab (1 Samuel 18:19). |
 | 2 Samuel 21:19 | Elhanan struck down Goliath | Elhanan struck down the brother of Goliath | David kills Goliath in 1 Samuel 17; 1 Chronicles 20:5 has "the brother of Goliath". |
 | 2 Chronicles 36:9 | Jehoiachin was eight years old | eighteen years old | 2 Kings 24:8 has eighteen; he had wives three months later (2 Kings 24:15). |
-
-**Difficult but not impossible, so left as the Hebrew has them.** These are the nearest cases on the other side of
-the line, listed so they can be reconsidered: 1 Samuel 1:24 (three bulls, then "the bull" in verse 25); 1 Kings 6:8
-(the entrance "for the middle story"); 2 Kings 10:1 (letters sent to Samaria "to the rulers of Jezreel"); 1 Chronicles
-9:41 (Ahaz missing from the list, present in verse 42); 1 Chronicles 11:20–21 and 2 Samuel 23:18–19 (Abishai "chief
-of the three" who "did not attain to the three"); 2 Chronicles 20:2 ("from Aram" for an army at En-gedi);
-2 Chronicles 24:25 ("the sons of Jehoiada", where one son was killed); Nehemiah 4:17 ("each took his weapon even to
-the water").
 
 Where Brenton's printed Greek or the Clementine Latin is itself plainly miscopied, the translation's sensible reading
 was left and the place noted (see "Oddities in the source texts").
@@ -252,15 +271,15 @@ not in the repository. There are 68 notes of this kind in the log, one per book 
 
 ## Effect on the comparisons
 
-- KJV comparison: 2,027 recorded differences in the 66 books (was 2,086). 60 notes described readings in which the
-  translation now agrees with the KJV and were removed, 28 were reworded and 1 was added (2 Chronicles 36:9). The
-  differences that change what a passage says are now 12, not 13: 2 Samuel 21:19 reads as the KJV does.
-- BSB comparison: 387 recorded differences (was 422). 35 removed, 2 reworded.
-- Contested readings: two of the 83 verdicts changed. 2 Samuel 21:19 now reads "the brother of Goliath" (it kept
-  "Goliath"). Proverbs 30:1 now reads "to Ithiel, to Ithiel and Ucal", the Hebrew as pointed (it read "I am weary,
-  O God"); the rule keeps the Masoretic wording there because names are not an impossibility.
-- The book summaries of both comparisons no longer describe the differences that were removed.
+- KJV comparison: 2,056 recorded differences in the 66 books (2,086 before the review). Notes were removed where
+  the translation came to agree with the KJV and put back where a reading was restored on the evidence. Twelve
+  differences change what a passage says (thirteen before): 2 Samuel 21:19 now reads as the KJV does.
+- BSB comparison: 398 recorded differences (422 before).
+- Contested readings: one of the 83 verdicts changed, 2 Samuel 21:19 ("the brother of Goliath"; it kept "Goliath").
+  Proverbs 30:1 was moved to the Hebrew as pointed during the review and then put back to its verdict, "I am weary,
+  O God".
 - Red letters: unchanged in extent (2,047 verses).
+- The book summaries of both comparisons were brought in line item by item; their running prose was not re-read.
 
 ## Limits
 

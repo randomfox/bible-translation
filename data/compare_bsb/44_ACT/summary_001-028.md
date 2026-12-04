@@ -14,6 +14,7 @@
 
 1. **20:28.** The church of God "which He obtained with the blood of His own" (this translation, meaning His own Son) or "with His own blood" (the BSB). The Greek allows both.
 2. **11:20.** Men of Cyprus and Cyrene spoke at Antioch "to the Hellenists" (Greek-speaking Jews) or "to the Greeks".
+3. **7:46.** David asks to find a dwelling place "for the house of Jacob" (the oldest manuscripts) or "for the God of Jacob" (the later ones).
 
 ## Assessment
 

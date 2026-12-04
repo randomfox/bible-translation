@@ -17,7 +17,8 @@
 3. **7:22.** "A fool to the stocks" (Hebrew) or "a deer into a trap" (a correction).
 4. **11:30.** "Whoever captures souls is wise" or, with the KJV, "he who wins souls".
 5. **4:7, 10:17, 16:4.** Further lines where the BSB keeps the KJV's reading: "Wisdom is supreme" (or "the beginning of wisdom is this"), the one who ignores reproof "goes astray" (or "leads others astray"), and everything made "for His purpose" (or "for its purpose").
+6. **30:1 (sev 2).** "I am weary, O God" or a person named Ithiel.
 
 ## Assessment
 
-The BSB and this translation agree almost everywhere on the sense of Proverbs; most differences are wording. The flags are a handful of hard lines: one famous word with two meanings (8:22) and two obscure similes (6:26, 7:22).
+The BSB and this translation agree almost everywhere on the sense of Proverbs; most differences are wording. The flags are a handful of hard lines: one famous word with two meanings (8:22), one place where the same Hebrew letters can be names or words (30:1), and two obscure similes (6:26, 7:22).

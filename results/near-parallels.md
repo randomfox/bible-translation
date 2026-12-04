@@ -296,7 +296,7 @@ Source 80% the same; differing words: על המלך; ההמון / ומדלות �
 
 Source 93% the same; differing words: — / יעואל.
 
-- 1CH 8:29: The father of Gibeon **lived in Gibeon,** and the name of his wife was Maacah.
+- 1CH 8:29: **Jeiel** the father of Gibeon **lived in Gibeon,** and the name of his wife was Maacah.
 - 1CH 9:35: **In Gibeon lived** the father of Gibeon, **Jeiel,** and the name of his wife was Maacah,
 
 ### Within Esther

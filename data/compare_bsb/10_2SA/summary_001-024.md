@@ -12,7 +12,7 @@
 
 ## Most important differences
 
-1. **12:14 (sev 2).** David gave "the enemies of Yahweh" cause to scorn (the Hebrew) or scorned "the word of the LORD" (a Dead Sea Scroll, BSB).
+1. **12:14 (sev 2).** David "utterly scorned Yahweh" (the Hebrew without its scribal softening) or "the word of the LORD" (a Dead Sea Scroll, BSB).
 2. **8:18 (sev 2).** David's sons were "priests" or, as the BSB softens it, "priestly leaders".
 3. **8:13 (with 8:12).** "Arameans" (Hebrew) or "Edomites" (Chronicles, Septuagint, BSB).
 4. **24:13.** Seven years of famine (Hebrew) or three (Chronicles, BSB).

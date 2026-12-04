@@ -21,6 +21,7 @@
 3. **14:14.** "neither doth God respect any person". The Hebrew means "God does not take away life". It is the wise woman's plea for mercy.
 4. **1:18.** "teach the children of Judah the use of the bow". "Bow" is probably the title of David's lament, not an order for archery training.
 5. **3:29.** "one that leaneth on a staff". The word means a spindle, a woman's tool, so the curse wishes effeminacy on Joab's house.
+6. **12:14.** "given great occasion to the enemies of the LORD". "The enemies of" was added by scribes out of reverence. The underlying sense is "you have utterly scorned Yahweh".
 
 ## Assessment
 

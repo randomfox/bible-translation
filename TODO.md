@@ -10,24 +10,30 @@ Open items after the review against the source texts (December 2026). The accoun
       ESV closely; 1 Esdras, 2 Esdras 1–4, Wisdom, Baruch and 1–4 Maccabees follow the NRSV or RSV. This was judged
       from memory. First measure it (the ESV and NRSV are not in the repository, so fetching them needs an OK), then
       decide what to do with the passages that are too close.
-- [ ] **Proverbs 30:1.** The contested-reading verdict was "I am weary, O God". The review moved the verse to the
-      Hebrew as pointed, "to Ithiel, to Ithiel and Ucal", and the verdict was rewritten to match. Confirm or reverse.
-- [ ] **Eight verses left Masoretic though awkward.** 1 Samuel 1:24; 1 Kings 6:8; 2 Kings 10:1; 1 Chronicles 9:41;
-      1 Chronicles 11:20–21 with 2 Samuel 23:18–19; 2 Chronicles 20:2; 2 Chronicles 24:25; Nehemiah 4:17. Say which,
-      if any, count as impossible under the rule.
-- [ ] **Contradictions between passages still in the text** (`SOURCE-DISCREPANCY` in the notes). Nearest to
-      "impossible": Numbers 3:39 (total 22,000, parts add to 22,300) and 2 Kings 15:30 (Jotham's twentieth year; he
-      reigned sixteen). The others: Numbers 2:14; 8:24; Deuteronomy 10:6; Judges 4:11; 2 Samuel 8:4; 24:1;
-      1 Kings 5:6; 7:15; 15:14; 16:8; 22:50; 2 Kings 1:17; 8:25; 25:8; 1 Chronicles 23:3; 2 Chronicles 13:2;
-      Jeremiah 32:12; Acts 22:9; 1 Corinthians 10:8; Isaiah 7:14 with Matthew 1:23; Micah 5:1 with Matthew 2:6.
+- [ ] **Contradictions between passages still in the text** (`SOURCE-DISCREPANCY` in the notes). The choice of
+      text is now the translator's, so judge these the same way. A manuscript reading would resolve Numbers 2:14
+      (Deuel, as at 1:14 and in many manuscripts), 2 Samuel 8:4 (the figures of 1 Chronicles 18:4, with the
+      Septuagint and 4QSam-a), 1 Kings 5:6 (4,000 stalls, as 2 Chronicles 9:25) and 1 Chronicles 11:20–21 with 2
+      Samuel 23:18–19 ("thirty", with the Syriac). The others have no variant that settles them: Numbers 3:39;
+      8:24; Deuteronomy 10:6; Judges 4:11; 2 Samuel 24:1; 1 Kings 7:15; 15:14; 16:8; 22:50; 2 Kings 1:17; 8:25;
+      15:30; 25:8; 1 Chronicles 23:3; 2 Chronicles 13:2; Jeremiah 32:12; Acts 22:9; 1 Corinthians 10:8; Isaiah
+      7:14 with Matthew 1:23; Micah 5:1 with Matthew 2:6.
+- [ ] **Tobit.** The translation follows Brenton's shorter form of the book. The longer form (Sinaiticus), which
+      modern versions translate, is generally thought the older. Changing would mean retranslating the book.
 - [ ] **Number style.** Digits in much of 2 Chronicles and in Numbers 31, words elsewhere. Pick one.
 
 ## Follow-through on changes already made
 
-- [ ] **New differences from the BSB and KJV.** About 165 verses were moved back to the Masoretic Hebrew (and about
-      105 to the SBL Greek). Notes that became moot were removed, but the verses were not compared afresh. Where
-      the BSB follows the Septuagint (for example 1 Samuel 1:24, "a three-year-old bull") there is now a difference
-      with no note. Compare those verses again with `scripts/bsb.py diff` and add notes; only Isaiah 36:5 has one.
+- [ ] **New differences from the BSB and KJV.** About 190 verses stay on the stated source after the second
+      look. Notes that became moot were removed, but those verses were not compared afresh, so where the BSB
+      follows the Septuagint and the translation no longer does there may be a difference with no note. Compare
+      them again with `scripts/bsb.py diff`.
+- [ ] **Restored readings with no KJV note.** 45 of the 81 readings put back on the evidence differ from the
+      KJV's text and never had a note: Judges 9:29; 1 Samuel 20:25; 2 Samuel 13:16, 15:20; 1 Kings 6:8; 2 Kings
+      12:22; 1 Chronicles 4:3, 4:13, 9:41, 15:18, 24:23; 2 Chronicles 8:16, 32:22; Ezra 10:6; Job 9:19; Psalms
+      68:29; Isaiah 7:11, 49:17, 51:19; Jeremiah 15:14, 41:9, 46:17; Ezekiel 8:2, 42:4; 1 Timothy 4:10; Hebrews
+      2:9; 1 Maccabees 2:42, 6:38; 2 Maccabees 5:20, 15:22; 3 Maccabees 1:16, 3:14, 5:8; 4 Maccabees 1:7, 1:26,
+      5:4, 7:23, 8:1, 9:2, 9:6, 9:8, 10:15, 12:12, 16:3, 17:16. Write one for each.
 - [ ] **Apocrypha notes against the KJV.** Corrections to Brenton's Greek in 3 and 4 Maccabees, Tobit and
       2 Maccabees were checked only for notes that quote changed wording, not for new differences.
 - [ ] **Book summaries.** The "most important differences" items for removed notes were deleted or reworded. The
@@ -46,11 +52,13 @@ Open items after the review against the source texts (December 2026). The accoun
 
 ## Checks that deserve a second pass
 
-- [ ] **The 165 moves back to the Hebrew.** Each was decided quickly during the read-through, some from memory of
-      which reading a version follows. Re-check each against the Hebrew: list them with
-      `grep -iE "Septuagint|Qumran|Dead Sea|emendation|versions" results/review-corrections.tsv`.
-- [ ] **The 105 moves to the SBL Greek.** Re-check each against `data/chapters/*/*.src.txt`, including the text-
-      critical marks in the source, and against the KJV notes that describe the same variant.
+- [ ] **The judgements about the text.** 81 readings were put back on the evidence and about 190 kept with the
+      stated source (`grep "Reading chosen" results/review-corrections.tsv` lists the first group with its
+      evidence; the report lists the chief ones kept). The evidence was cited from knowledge of the editions.
+      Check each against a critical apparatus (BHS or BHQ, Nestle-Aland, Rahlfs or Göttingen).
+- [ ] **The New Testament edition.** Four verses were re-judged against the SBL edition (Luke 24:47; Acts 7:46;
+      1 Timothy 4:10; Hebrews 2:9). The other hundred or so places where the SBL and Nestle-Aland editions
+      differ were kept with the SBL text after a scan of the list, not weighed one by one.
 - [ ] **The 55 near-parallel pairs still listed** in `results/near-parallels.md`. The Kings, Chronicles and Isaiah
       pairs were examined one by one; the others (Psalms, Jeremiah, Ezekiel, the Gospels, the Epistles) only briefly.
 - [ ] **Parallels the check cannot see.** `scripts/parallels.py` needs 75% of the source words in common and skips

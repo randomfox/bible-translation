@@ -5,6 +5,15 @@ followed by Markdown. `scripts/pack.py` puts the entries into the pack, and Bibl
 ones a reader hasn't seen when the Claude Translation is updated. Add a new entry at the top, with the next number,
 before running `scripts/release.sh`.
 
+## 11 · 2026-12-04 · Readings chosen on the evidence
+
+- Where the ancient witnesses differ, each reading was judged again on its evidence instead of following one edition
+  throughout. 81 verses went back to the better-attested reading: 58 in the Old Testament (for example
+  1 Samuel 1:24, "a three-year-old bull", with the Septuagint and the Dead Sea Scrolls), 4 in the New (Hebrews 2:9,
+  "by the grace of God") and 19 in the Apocrypha.
+- Proverbs 30:1 reads "I am weary, O God" again.
+- The notes on the KJV and the BSB explain each of these readings (2,056 and 398 differences).
+
 ## 10 · 2026-12-04 · Parallel passages read alike
 
 - Where two passages have the same Hebrew, they now have the same English: Isaiah 36–39 beside 2 Kings 18–20,

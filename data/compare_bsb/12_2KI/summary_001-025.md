@@ -14,7 +14,7 @@
 ## Most important differences
 
 1. **8:16.** "Jehoshaphat being king of Judah": the Hebrew has it (perhaps a co-regency), the BSB leaves it out with the Septuagint.
-2. **14:28.** Jeroboam's recovery of Damascus and Hamath "to Judah in Israel" or "for Israel from Judah".
+2. **10:1, 14:28.** "The rulers of the city" or "of Jezreel"; Jeroboam's recovery of Damascus and Hamath "to Judah in Israel" or "for Israel from Judah".
 3. **16:3.** "Made his son pass through the fire" or "sacrificed his son in the fire".
 
 ## Assessment

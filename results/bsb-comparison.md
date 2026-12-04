@@ -34,7 +34,7 @@ Only the BSB leaves out ROM 16:24, 1ES 1:1, 1ES 1:2, 1ES 1:3, 1ES 1:4, 1ES 1:5, 
 
 Every verse of the 66 books was read in both texts, under the same rules and severities as the KJV comparison. A difference is recorded where the two follow a different source text (TEXT, including the passages this translation brackets as doubtful), read the same words differently (INTERP), take a word in another sense (LEXICAL), say something different (MEANING), or differ in a name (NAME). Wording, word order, "Yahweh" against "the LORD" and the BSB's standing terms are not. Each book's summary in `data/compare_bsb/` says what recurs and what was left out. Many of the differences are places where the BSB keeps the KJV's reading against this translation.
 
-388 differences in 54 of the 66 books: INTERP 165, TEXT 106, LEXICAL 73, NAME 23, MEANING 21; 5 at severity 3, 49 at severity 2, 334 at severity 1. Severity as in the KJV comparison: 1, a nuance, where a careful reader gets the gist from either; 2, notable, where the clause means something noticeably different; 3, major, where the meaning is substantially different or the passage is of historic doctrinal weight. Most are in Genesis (42), Exodus (24), Psalms (22), Deuteronomy (19), 2 Samuel (19), Isaiah (17).
+398 differences in 54 of the 66 books: INTERP 165, TEXT 115, LEXICAL 73, NAME 24, MEANING 21; 5 at severity 3, 50 at severity 2, 343 at severity 1. Severity as in the KJV comparison: 1, a nuance, where a careful reader gets the gist from either; 2, notable, where the clause means something noticeably different; 3, major, where the meaning is substantially different or the passage is of historic doctrinal weight. Most are in Genesis (42), Exodus (24), Psalms (23), Deuteronomy (19), 2 Samuel (19), 1 Samuel (17).
 
 The differences at severity 2 and 3:
 
@@ -64,7 +64,7 @@ The differences at severity 2 and 3:
 | RUT 4:5 | 2 | from Naomi and also from Ruth the Moabitess, you must also acquire the widow | from the hand of Naomi, you also acquire Ruth the Moabite, the widow | The ketiv qaniti "I acquire" and qere qanitah "you acquire", and the consonants umeet, read either "and from Ruth" or "and you acquire Ruth". This translation reads "and Ruth ... you acquire", so the land and the widow come together, which is why the redeemer then refuses (v. 6). The BSB combines both readings: it buys the land from Naomi and from Ruth, and then also acquires "the widow" without naming her. |
 | 1SA 13:1 | 2 | Saul was thirty years old when he became king, and he reigned over Israel forty-two years | Saul was [number missing] years old when he became king, and he reigned two years over Israel | The Masoretic Text reads "Saul was a son of ... year(s) when he began to reign, and two years he reigned over Israel"; the age is missing and two years is far too short (Acts 13:21 gives forty). The BSB supplies thirty (from a few late Septuagint manuscripts) and forty-two. This translation marks the gap and keeps "two years", as the Hebrew has it. |
 | 2SA 8:18 | 2 | priestly leaders | priests | Hebrew kohanim, the ordinary word for priests. Since David's sons were not Levites, the BSB softens it to "priestly leaders"; the parallel 1 Chr 18:17 has "chief officials at the king's side". This translation keeps the plain word. |
-| 2SA 12:14 | 2 | shown utter contempt for the word of the LORD | given the enemies of Yahweh great cause to scorn | The Masoretic Text reads "you have utterly scorned the enemies of Yahweh", usually explained as a scribal softening to avoid saying that David scorned Yahweh. This translation keeps the Masoretic wording, taken as "given the enemies of Yahweh great cause to scorn" (so the KJV). A Dead Sea Scroll (4QSam-a) has "the word of Yahweh", which the BSB follows. |
+| 2SA 12:14 | 2 | shown utter contempt for the word of the LORD | utterly scorned Yahweh | The Masoretic Text reads "scorned the enemies of Yahweh", a scribal softening to avoid saying David scorned God; this translation removes it. A Dead Sea Scroll (4QSam-a) has "the word of Yahweh", which the BSB follows. |
 | 1KI 19:12 | 2 | a still, small voice | the sound of a thin silence | Hebrew qol demamah daqqah, "a sound (or voice) of thin (or fine) silence". The BSB keeps the KJV's "still small voice", which makes it a quiet speaking voice; the Hebrew points rather to a near silence after the wind, earthquake and fire, out of which the voice then speaks (v. 13). |
 | JOB 1:6 | 2 | Satan also came with them | the Satan also came among them | Hebrew hassatan has the article: "the adversary, the accuser", a title for a member of the heavenly court, not yet a proper name. The BSB, with the KJV, writes "Satan"; the same through 1:6–2:7. |
 | JOB 4:17 | 2 | Can a mortal be more righteous than God | Can mortal man be in the right before God? | Hebrew ha'enosh me'eloah yitsdaq: the min can be comparative ("more righteous than God") or "before, in the sight of God". The question is whether any mortal is righteous before God, not whether he surpasses God; the BSB keeps the KJV's comparative. |
@@ -74,6 +74,7 @@ The differences at severity 2 and 3:
 | PSA 110:1 | 2 | The LORD said to my Lord | Yahweh says to my lord | Hebrew ne'um YHWH la'doni, "the declaration of Yahweh to my lord": 'adoni is the ordinary address to a superior (the king). The BSB capitalizes "Lord", reading it, as Jesus does (Mark 12:36), of the Messiah; this translation leaves the Hebrew's form. |
 | PSA 145:13 | 2 | The LORD is faithful in all His words | throughout all generations | Psalm 145 is an alphabet poem, and the Masoretic Text has no line for the letter nun. A Dead Sea Scroll (11QPsa), the Septuagint and one medieval manuscript have it: "The LORD is faithful in all his words and kind in all his deeds". The BSB adds the line; this translation follows the Masoretic Text, which lacks it. |
 | PRO 8:22 | 2 | The LORD created me | Yahweh possessed me | Hebrew qanani can mean "acquired, possessed" or "created, brought forth". The Septuagint and the BSB have "created"; the Vulgate and KJV have "possessed". The verse was argued over in the Arian controversy, since wisdom here was read as Christ. |
+| PRO 30:1 | 2 | declared to Ithiel | I am weary, O God; I am weary, O God | The Masoretic Text has le'iti'el le'iti'el we'ukal, read by the vowels as names: "to Ithiel, to Ithiel and Ucal". Divided differently, the same letters read "I am weary, O God; I am weary, O God, and I am worn out". This translation takes the second reading for both lines; the BSB names Ithiel and then takes the second reading. |
 | ISA 7:14 | 3 | the virgin will be with child | the young woman is pregnant | Hebrew ha'almah is "the young woman" (of marriageable age), and harah can be read "is pregnant" or "will conceive". The Septuagint has parthenos, "virgin", which Matthew 1:23 quotes of Jesus' birth, and the BSB follows it. This translation renders the Hebrew of Isaiah's own setting. |
 | ISA 28:10 | 2 | Order on order, order on order, line on line | tsav la-tsav, tsav la-tsav, qav la-qav | The Hebrew syllables tsav and qav may be baby talk or the drunkards' mockery of the prophet, or the words "command" and "measuring line". This translation transliterates them, as it does again in 28:13; the BSB translates them as words. |
 | ISA 34:14 | 2 | the night creature | Lilith | Hebrew lilit is a night demon of Mesopotamian lore, Lilith. This translation keeps the name; the BSB has "the night creature". |
@@ -101,13 +102,13 @@ How often each term appears in each text.
 
 | Term | CT | BSB | KJV |
 |---|---|---|---|
-| Yahweh | 6,843 | 0 | 0 |
+| Yahweh | 6,844 | 0 | 0 |
 | LORD (small capitals in print) | 0 | 6,487 | 6,570 |
 | Holy Spirit | 94 | 94 | 2 |
 | Holy Ghost | 0 | 0 | 90 |
 | Christ | 533 | 547 | 572 |
 | Messiah | 2 | 4 | 2 |
-| Sheol | 65 | 66 | 0 |
+| Sheol | 66 | 66 | 0 |
 | Hades | 37 | 10 | 0 |
 | hell | 2 | 13 | 64 |
 | steadfast love | 201 | 1 | 0 |
@@ -120,7 +121,7 @@ How often each term appears in each text.
 | behold | 0 | 326 | 1,434 |
 | truly / verily | 149 | 138 | 191 |
 | thee / thou / thy / thine | 0 | 0 | 17,221 |
-| He / Him / His mid-sentence | 6,750 | 5,442 | 104 |
+| He / Him / His mid-sentence | 6,753 | 5,442 | 104 |
 
 ## The 12 major KJV differences
 
@@ -158,21 +159,21 @@ Wording scores.
 | Judges | 618 | 0.678 | 0.642 | 0.546 |
 | Ruth | 85 | 0.680 | 0.642 | 0.529 |
 | 1 Samuel | 810 | 0.688 | 0.657 | 0.559 |
-| 2 Samuel | 695 | 0.708 | 0.669 | 0.570 |
+| 2 Samuel | 695 | 0.708 | 0.668 | 0.570 |
 | 1 Kings | 816 | 0.701 | 0.679 | 0.575 |
 | 2 Kings | 719 | 0.709 | 0.703 | 0.605 |
 | 1 Chronicles | 942 | 0.737 | 0.699 | 0.626 |
-| 2 Chronicles | 822 | 0.695 | 0.694 | 0.603 |
-| Ezra | 280 | 0.699 | 0.672 | 0.568 |
+| 2 Chronicles | 822 | 0.696 | 0.694 | 0.603 |
+| Ezra | 280 | 0.700 | 0.670 | 0.568 |
 | Nehemiah | 405 | 0.729 | 0.684 | 0.585 |
 | Esther | 167 | 0.631 | 0.655 | 0.526 |
 | Job | 1,070 | 0.658 | 0.604 | 0.490 |
-| Psalms | 2,461 | 0.707 | 0.602 | 0.566 |
+| Psalms | 2,461 | 0.707 | 0.601 | 0.566 |
 | Proverbs | 915 | 0.694 | 0.587 | 0.538 |
-| Ecclesiastes | 222 | 0.651 | 0.627 | 0.519 |
+| Ecclesiastes | 222 | 0.652 | 0.627 | 0.519 |
 | Song of Songs | 117 | 0.721 | 0.641 | 0.568 |
-| Isaiah | 1,292 | 0.663 | 0.609 | 0.524 |
-| Jeremiah | 1,364 | 0.684 | 0.631 | 0.565 |
+| Isaiah | 1,292 | 0.664 | 0.608 | 0.524 |
+| Jeremiah | 1,364 | 0.684 | 0.630 | 0.565 |
 | Lamentations | 154 | 0.699 | 0.567 | 0.526 |
 | Ezekiel | 1,273 | 0.684 | 0.613 | 0.528 |
 | Daniel | 357 | 0.674 | 0.675 | 0.544 |
