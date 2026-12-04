@@ -15,7 +15,7 @@ Each score runs from 0 (nothing shared) to 1 (identical). *Wording* compares the
 | New Testament, wording | **0.722** | 0.525 | 0.539 |
 | Whole Bible, content | **0.721** | 0.628 | 0.569 |
 | Old Testament, content | **0.720** | 0.662 | 0.575 |
-| New Testament, content | **0.723** | 0.531 | 0.551 |
+| New Testament, content | **0.723** | 0.532 | 0.551 |
 
 Share of verses where the CT and the BSB reach each wording score:
 
@@ -116,9 +116,9 @@ How often each term appears in each text.
 | saints | 64 | 86 | 107 |
 | holy ones | 28 | 9 | 1 |
 | behold | 0 | 326 | 1,434 |
-| truly / verily | 152 | 138 | 191 |
+| truly / verily | 153 | 138 | 191 |
 | thee / thou / thy / thine | 0 | 0 | 17,221 |
-| He / Him / His mid-sentence | 6,591 | 5,442 | 104 |
+| He / Him / His mid-sentence | 6,590 | 5,442 | 104 |
 
 ## The 12 major KJV differences
 
@@ -191,28 +191,28 @@ Wording scores.
 | Luke | 1,149 | 0.745 | 0.550 | 0.542 |
 | John | 878 | 0.748 | 0.560 | 0.556 |
 | Acts | 1,003 | 0.701 | 0.517 | 0.509 |
-| Romans | 432 | 0.697 | 0.507 | 0.543 |
-| 1 Corinthians | 437 | 0.695 | 0.487 | 0.523 |
-| 2 Corinthians | 257 | 0.655 | 0.431 | 0.484 |
+| Romans | 432 | 0.697 | 0.508 | 0.543 |
+| 1 Corinthians | 437 | 0.696 | 0.487 | 0.523 |
+| 2 Corinthians | 257 | 0.658 | 0.433 | 0.484 |
 | Galatians | 149 | 0.707 | 0.502 | 0.544 |
 | Ephesians | 155 | 0.717 | 0.533 | 0.581 |
 | Philippians | 104 | 0.675 | 0.480 | 0.545 |
 | Colossians | 95 | 0.704 | 0.502 | 0.542 |
-| 1 Thessalonians | 89 | 0.695 | 0.492 | 0.530 |
+| 1 Thessalonians | 89 | 0.697 | 0.494 | 0.530 |
 | 2 Thessalonians | 47 | 0.679 | 0.535 | 0.561 |
-| 1 Timothy | 113 | 0.697 | 0.465 | 0.498 |
-| 2 Timothy | 83 | 0.673 | 0.479 | 0.535 |
+| 1 Timothy | 113 | 0.701 | 0.467 | 0.498 |
+| 2 Timothy | 83 | 0.673 | 0.480 | 0.535 |
 | Titus | 46 | 0.656 | 0.461 | 0.485 |
 | Philemon | 25 | 0.736 | 0.464 | 0.490 |
-| Hebrews | 303 | 0.733 | 0.500 | 0.517 |
+| Hebrews | 303 | 0.734 | 0.500 | 0.517 |
 | James | 108 | 0.707 | 0.485 | 0.496 |
 | 1 Peter | 105 | 0.717 | 0.484 | 0.502 |
 | 2 Peter | 61 | 0.692 | 0.499 | 0.493 |
 | 1 John | 105 | 0.797 | 0.618 | 0.647 |
 | 2 John | 13 | 0.661 | 0.477 | 0.564 |
-| 3 John | 14 | 0.595 | 0.429 | 0.490 |
+| 3 John | 14 | 0.596 | 0.437 | 0.490 |
 | Jude | 25 | 0.710 | 0.497 | 0.487 |
-| Revelation | 404 | 0.733 | 0.559 | 0.589 |
+| Revelation | 404 | 0.734 | 0.559 | 0.589 |
 
 ## Least alike
 

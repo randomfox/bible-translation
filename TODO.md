@@ -14,8 +14,11 @@ Open items after the review against the source texts (December 2026). The accoun
       is 0.73 like the ESV on the same verses (`results/borrowed-wording.md`). The summaries, the notes, the
       red-letter table and the database follow the new text. Committed, not yet pushed or released.
       **Old Testament and Apocrypha: not started**; the owner's word was "New Testament only for now".
-      Still open for the New Testament: no second reading against the Greek (the machine checks only: numbers,
-      names, length, capitals, quotation marks, kept decisions); likeness to the NIV, NASB and other versions of
+      Still open for the New Testament: the second reading against the Greek is partial. On 2026-12-04 the 264
+      verses that agree least in content with both the BSB and the KJV were read against the Greek, and 60 more
+      drawn at random; none reversed the sense, 15 were freer than the Greek and were tightened, and the random
+      60 had no fault of meaning. The other 7,600 verses have had the machine checks only (numbers, names,
+      length, capitals, quotation marks, kept decisions); likeness to the NIV, NASB and other versions of
       which there is no copy cannot be measured here.
 
 - [ ] **Borrowed wording: decide what to do.** Measured on 2026-12-04 (`results/borrowed-wording.md`): in a

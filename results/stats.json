@@ -38,7 +38,7 @@
  "similarity": {
   "mine_kjv": 0.665,
   "mine_web": 0.747,
-  "web_kjv": 0.765
+  "web_kjv": 0.766
  },
  "books": [
   {
@@ -1142,7 +1142,7 @@
    },
    "sim": {
     "mine_kjv": 0.545,
-    "mine_web": 0.611,
+    "mine_web": 0.613,
     "web_kjv": 0.691
    }
   },
@@ -1163,8 +1163,8 @@
     "sev1": 16
    },
    "sim": {
-    "mine_kjv": 0.469,
-    "mine_web": 0.55,
+    "mine_kjv": 0.471,
+    "mine_web": 0.552,
     "web_kjv": 0.665
    }
   },
@@ -1278,9 +1278,9 @@
     "sev1": 6
    },
    "sim": {
-    "mine_kjv": 0.52,
-    "mine_web": 0.607,
-    "web_kjv": 0.696
+    "mine_kjv": 0.521,
+    "mine_web": 0.608,
+    "web_kjv": 0.697
    }
   },
   {
@@ -1325,8 +1325,8 @@
    },
    "sim": {
     "mine_kjv": 0.496,
-    "mine_web": 0.615,
-    "web_kjv": 0.683
+    "mine_web": 0.617,
+    "web_kjv": 0.684
    }
   },
   {
@@ -1346,8 +1346,8 @@
    },
    "sim": {
     "mine_kjv": 0.516,
-    "mine_web": 0.596,
-    "web_kjv": 0.706
+    "mine_web": 0.597,
+    "web_kjv": 0.705
    }
   },
   {
@@ -1413,7 +1413,7 @@
    },
    "sim": {
     "mine_kjv": 0.564,
-    "mine_web": 0.648,
+    "mine_web": 0.649,
     "web_kjv": 0.716
    }
   },
@@ -1542,8 +1542,8 @@
     "sev1": 2
    },
    "sim": {
-    "mine_kjv": 0.47,
-    "mine_web": 0.583,
+    "mine_kjv": 0.476,
+    "mine_web": 0.589,
     "web_kjv": 0.605
    }
   },
