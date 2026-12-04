@@ -1,21 +1,21 @@
-5:1	Therefore, since we have been justified by faith, we have peace with God through our Lord Jesus Christ.
-5:2	Through Him we have also obtained access by faith into this grace in which we stand, and we rejoice in hope of the glory of God.
-5:3	Not only that, but we rejoice in our sufferings, knowing that suffering produces endurance,
-5:4	and endurance produces character, and character produces hope,
-5:5	and hope does not put us to shame, because God's love has been poured into our hearts through the Holy Spirit Who has been given to us.
-5:6	For while we were still weak, at the right time Christ died for the ungodly.
-5:7	For one will scarcely die for a righteous person, though perhaps for a good person one would dare even to die,
-5:8	but God shows His love for us in that while we were still sinners, Christ died for us.
-5:9	Since, therefore, we have now been justified by His blood, much more shall we be saved by Him from the wrath of God.
-5:10	For if while we were enemies we were reconciled to God by the death of His Son, much more, now that we are reconciled, shall we be saved by His life.
-5:11	More than that, we also rejoice in God through our Lord Jesus Christ, through Whom we have now received reconciliation.
-5:12	Therefore, just as sin came into the world through one man, and death through sin, and so death spread to all men because all sinned,
-5:13	for sin indeed was in the world before the law was given, but sin is not counted where there is no law.
-5:14	Yet death reigned from Adam to Moses, even over those whose sinning was not like the transgression of Adam, who was a type of the one Who was to come.
-5:15	But the free gift is not like the trespass. For if many died through one man's trespass, much more have the grace of God and the free gift by the grace of that one man Jesus Christ abounded for many.
-5:16	The free gift is not like the result of that one man's sin. For the judgment following one trespass brought condemnation, but the free gift following many trespasses brought justification.
-5:17	For if, because of one man's trespass, death reigned through that one man, much more will those who receive the abundance of grace and the free gift of righteousness reign in life through the one man Jesus Christ.
-5:18	Therefore, as one trespass led to condemnation for all men, so one act of righteousness leads to justification and life for all men.
-5:19	For as by the one man's disobedience the many were made sinners, so by the one man's obedience the many will be made righteous.
-5:20	Now the law came in to increase the trespass, but where sin increased, grace abounded all the more,
-5:21	so that, as sin reigned in death, grace also might reign through righteousness leading to eternal life through Jesus Christ our Lord.
+5:1	Since, then, we have been justified by faith, we have peace with God through our Lord Jesus Christ.
+5:2	Through Him we have also gained access by faith into this grace in which we now stand, and we boast in our hope of the glory of God.
+5:3	More than that, we even boast in our hardships, because we know that hardship produces endurance,
+5:4	endurance produces tested character, and tested character produces hope.
+5:5	And this hope does not let us down, because God's love has been poured into our hearts through the Holy Spirit Who was given to us.
+5:6	For while we were still helpless, Christ died at the appointed time for the ungodly.
+5:7	Hardly anyone will die for a righteous person, though for a good person someone might perhaps find the courage to die.
+5:8	But God proves His own love for us in this: while we were still sinners, Christ died for us.
+5:9	Since we have now been justified by His blood, how much more will we be saved through Him from the wrath!
+5:10	For if we were reconciled to God through the death of His Son while we were His enemies, how much more, now that we are reconciled, will we be saved by His life!
+5:11	And not only so, but we also boast in God through our Lord Jesus Christ, through Whom we have now received reconciliation.
+5:12	So then, sin came into the world through one man, and death came through sin, and in this way death spread to all people, because all sinned.
+5:13	Sin was indeed in the world before the Law, but sin is not entered in the account where there is no law.
+5:14	Yet death reigned from Adam to Moses, even over those whose sin was not like the transgression of Adam, who is a pattern of the One Who was to come.
+5:15	But the gift is not like the trespass. If the many died through the trespass of the one man, how much more have God's grace and the gift that comes by the grace of the one Man, Jesus Christ, overflowed to the many!
+5:16	Nor is the gift like what came through the one who sinned. The judgment that followed one trespass led to condemnation, but the gift that followed many trespasses leads to acquittal.
+5:17	If through the trespass of the one man death reigned through that one, how much more will those who receive the overflowing grace and the gift of righteousness reign in life through the One, Jesus Christ!
+5:18	So then, as one trespass brought condemnation on all people, so one righteous act brings to all people the justification that gives life.
+5:19	For just as the many were made sinners through the disobedience of the one man, so the many will be made righteous through the obedience of the One.
+5:20	Law came in besides, so that the trespass might multiply. But where sin multiplied, grace overflowed all the more,
+5:21	so that as sin reigned in death, grace too might reign through righteousness, leading to eternal life through Jesus Christ our Lord.
