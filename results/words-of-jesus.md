@@ -2,17 +2,18 @@
 
 Made by `scripts/words_of_jesus.py`. The translation's quotation marks set where each speech starts and ends; the World English Bible's red-letter marking says who is speaking. These are the verses where the result and the WEB or the KJV disagree about whether Jesus speaks in the verse at all.
 
-Verses with words of Jesus: 2,047 (WEB 2,052, KJV 2,020). By book: LUK 583, MAT 642, MAR 283, REV 69, JOH 435, ACT 31, 1CO 2, 1TI 1, 2CO 1.
+Verses with words of Jesus: 2,046 (WEB 2,052, KJV 2,020). By book: LUK 582, MAT 642, MAR 283, REV 69, JOH 435, ACT 31, 1CO 2, 1TI 1, 2CO 1.
 
 ## Marked here, not by the WEB (0)
 
 
-## Marked by the WEB, not here (5)
+## Marked by the WEB, not here (6)
 
+- **LUK 8:52** Everyone was weeping and mourning for her. "Stop weeping," He said; "she has not died but is asleep."
 - **LUK 9:55** But He turned and rebuked them.
-- **LUK 9:56** They went on to another village.
-- **LUK 20:23** But He perceived their craftiness, and said to them,
-- **LUK 24:36** As they were talking about these things, He Himself stood among them.
+- **LUK 9:56** And they went on to another village.
+- **LUK 20:23** But He saw through their trickery and said to them,
+- **LUK 24:36** While they were still talking about this, He Himself stood among them.
 - **JOH 12:34** So the crowd answered Him, "We have heard from the Law that the Christ remains forever. How can You say that the Son of Man must be lifted up? Who is this Son of Man?"
 
 ## Marked by the KJV only (0)
@@ -20,14 +21,14 @@ Verses with words of Jesus: 2,047 (WEB 2,052, KJV 2,020). By book: LUK 583, MAT 
 
 ## Marked here and by the WEB, not by the KJV (31)
 
-- **MAT 26:75** Peter remembered the saying of Jesus, "Before the rooster crows, you will deny Me three times." He went out and wept bitterly.
-- **MAR 10:49** Jesus stopped and said, "Call him." They called the blind man, saying to him, "Take heart. Get up; He is calling you."
-- **LUK 22:61** The Lord turned and looked at Peter. Peter remembered the saying of the Lord, how He had said to him, "Before the rooster crows today, you will deny Me three times."
-- **JOH 4:53** The father knew that was the hour when Jesus had said to him, "Your son will live." He himself believed, and all his household.
-- **JOH 5:11** But he answered them, "The man who healed me, that man said to me, 'Take up your mat, and walk.'"
-- **JOH 5:12** They asked him, "Who is the man who said to you, 'Take it up and walk'?"
-- **JOH 6:41** So the Jews grumbled about Him, because He said, "I am the bread that came down from heaven."
-- **JOH 6:42** They said, "Is not this Jesus, the son of Joseph, Whose father and mother we know? How does He now say, 'I have come down from heaven'?"
+- **MAT 26:75** Peter remembered what Jesus had said: "Before a rooster crows, you will disown Me three times." And he went outside and wept bitterly.
+- **MAR 10:49** Jesus stopped and said, "Call him." So they called the blind man. "Take heart," they said. "Get up; He is calling you."
+- **LUK 22:61** The Lord turned and looked at Peter, and Peter remembered the Lord's word, how He had said to him, "Before a rooster crows today, you will disown Me three times."
+- **JOH 4:53** Then the father realized that it was the very hour at which Jesus had said to him, "Your son lives." And he himself believed, along with his whole household.
+- **JOH 5:11** He answered them, "The man who made me well told me, 'Pick up your mat and walk.'"
+- **JOH 5:12** They asked him, "Who is the man who told you, 'Take it up and walk'?"
+- **JOH 6:41** Then the Jews began to grumble about Him because He said, "I am the bread that came down from heaven."
+- **JOH 6:42** "Is this not Jesus, the son of Joseph," they said, "whose father and mother we know? How can He now say, 'I have come down from heaven'?"
 - **JOH 7:36** What does He mean by saying, 'You will seek Me and you will not find Me,' and, 'Where I am you cannot come'?"
 - **JOH 8:22** So the Jews said, "Will He kill Himself, since He says, 'Where I am going, you cannot come'?"
 - **JOH 8:33** They answered Him, "We are offspring of Abraham and have never been enslaved to anyone. How is it that You say, 'You will become free'?"

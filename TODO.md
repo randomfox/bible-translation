@@ -6,6 +6,17 @@ Open items after the review against the source texts (December 2026). The accoun
 
 ## Decisions for the owner
 
+- [ ] **Retranslation from the source (started 2026-12-04, at the owner's direction).** Each chapter is translated
+      again from the Hebrew, Greek or Latin with the wording chosen on purpose, and measured as it goes
+      (`scripts/retranslate.py`; the list of chapters done is `data/retranslated.txt`). Done so far: Philemon,
+      Matthew, Mark, Luke and John 1–6 (75 chapters, 3,198 verses). Median likeness to the old wording 0.77, and
+      0.73 to the ESV on the sampled chapters, where it was 1.00; the BSB and the WEB stand at 0.70 to 0.85 to the
+      old wording in the same chapters. Still to do for the books already retranslated: the book summaries in
+      `data/compare/*/summary_*.md` still quote the old wording in places; the new text has had the machine checks
+      against the old one (numbers, names, length, capitals, quotation marks, notes) but no second reading against
+      the Greek. Not measurable here: likeness to the NIV, NASB, NRSV and other versions of which there is no
+      copy.
+
 - [ ] **Borrowed wording: decide what to do.** Measured on 2026-12-04 (`results/borrowed-wording.md`): in a
       sample of a tenth of the Bible, 74% of New Testament verses and 35% of Old Testament verses have the same
       words in the same order as the ESV, and 93% and 56% are at least 95% alike; 1 Esdras and 1–4 Maccabees
