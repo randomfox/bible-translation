@@ -1,36 +1,36 @@
-14:1	At that time Herod the tetrarch heard about the fame of Jesus,
-14:2	and he said to his servants, "This is John the Baptist. He has been raised from the dead; that is why these miraculous powers are at work in him."
-14:3	For Herod had seized John and bound him and put him in prison for the sake of Herodias, his brother Philip's wife,
-14:4	because John had been saying to him, "It is not lawful for you to have her."
-14:5	Though he wanted to put him to death, he feared the people, because they held him to be a prophet.
-14:6	But when Herod's birthday came, the daughter of Herodias danced before the company and pleased Herod,
-14:7	so that he promised with an oath to give her whatever she might ask.
-14:8	Prompted by her mother, she said, "Give me the head of John the Baptist here on a platter."
-14:9	The king was sorry, but because of his oaths and his guests he commanded it to be given.
-14:10	He sent and had John beheaded in the prison,
-14:11	and his head was brought on a platter and given to the girl, and she brought it to her mother.
-14:12	His disciples came and took the body and buried it, and they went and told Jesus.
-14:13	Now when Jesus heard this, He withdrew from there in a boat to a desolate place by Himself. But when the crowds heard it, they followed Him on foot from the towns.
-14:14	When He went ashore He saw a great crowd, and He had compassion on them and healed their sick.
-14:15	Now when it was evening, the disciples came to Him and said, "This is a desolate place, and the day is now over; send the crowds away to go into the villages and buy food for themselves."
-14:16	But Jesus said, "They need not go away; you give them something to eat."
-14:17	They said to Him, "We have only five loaves here and two fish."
-14:18	He said, "Bring them here to Me."
-14:19	Then He ordered the crowds to sit down on the grass, and taking the five loaves and the two fish, He looked up to heaven and said a blessing. Then He broke the loaves and gave them to the disciples, and the disciples gave them to the crowds.
-14:20	They all ate and were satisfied. They took up twelve baskets full of the broken pieces left over.
-14:21	Those who ate were about five thousand men, besides women and children.
-14:22	Immediately He made the disciples get into the boat and go before Him to the other side, while He dismissed the crowds.
-14:23	After He had dismissed the crowds, He went up on the mountain by Himself to pray. When evening came, He was there alone,
-14:24	but the boat by this time was a long way from the land, beaten by the waves, for the wind was against them.
-14:25	In the fourth watch of the night He came to them, walking on the sea.
-14:26	But when the disciples saw Him walking on the sea, they were terrified, and said, "It is a ghost!" and they cried out in fear.
-14:27	But immediately Jesus said to them, "Take heart; it is I. Do not be afraid."
-14:28	Peter answered Him, "Lord, if it is You, command me to come to You on the water."
-14:29	He said, "Come." So Peter got out of the boat and walked on the water and came to Jesus.
-14:30	But when he saw the strong wind, he was afraid, and beginning to sink he cried out, "Lord, save me."
-14:31	Jesus immediately reached out His hand and took hold of him, saying to him, "O you of little faith, why did you doubt?"
-14:32	When they got into the boat, the wind ceased.
-14:33	Then those in the boat worshiped Him, saying, "Truly You are the Son of God."
-14:34	When they had crossed over, they came to land at Gennesaret.
-14:35	When the men of that place recognized Him, they sent around to all that region and brought to Him all who were sick
-14:36	and implored Him that they might only touch the fringe of His garment. As many as touched it were made well.
+14:1	About that time Herod the tetrarch heard the reports about Jesus
+14:2	and told his servants, "This man is John the Baptist; he has risen from the dead, and that is why miraculous powers are at work in him."
+14:3	For Herod had arrested John, put him in chains, and shut him away in prison on account of Herodias, the wife of his brother Philip,
+14:4	because John had been telling him, "You have no right to have her."
+14:5	Herod wanted to kill him, but he was afraid of the crowd, since they regarded John as a prophet.
+14:6	But when Herod's birthday was celebrated, the daughter of Herodias danced in front of the company and delighted Herod,
+14:7	so much that he promised with an oath to give her anything she asked for.
+14:8	At her mother's prompting she said, "Give me, here on a dish, the head of John the Baptist."
+14:9	The king was grieved, but because of his oaths and his dinner guests he ordered that it be given,
+14:10	and he sent and had John beheaded in the prison.
+14:11	His head was brought in on a dish and handed to the girl, who took it to her mother.
+14:12	John's disciples came, took away the body, and buried it. Then they went and told Jesus.
+14:13	On hearing this, Jesus withdrew from there by boat to a deserted place to be alone. But the crowds heard of it and followed Him on foot from the towns.
+14:14	When He came ashore He saw a great crowd, and He was moved with compassion for them and healed their sick.
+14:15	As evening came on, the disciples went to Him and said, "This place is deserted, and it is already late. Send the crowds away so that they can go to the villages and buy themselves food."
+14:16	But Jesus told them, "They have no need to go. You give them something to eat."
+14:17	"All we have here is five loaves and two fish," they said.
+14:18	"Bring them here to Me," He said.
+14:19	He told the crowds to sit down on the grass. Then He took the five loaves and the two fish, looked up to heaven, and said a blessing. He broke the loaves and gave them to the disciples, and the disciples gave them to the crowds.
+14:20	They all ate and had their fill, and twelve baskets were filled with the broken pieces left over.
+14:21	Those who ate were about five thousand men, not counting women and children.
+14:22	Right away He made the disciples get into the boat and go ahead of Him to the other side while He sent the crowds home.
+14:23	After sending them away, He went up the mountain alone to pray. Night fell, and He was there by Himself.
+14:24	The boat by this time was a long way from the land, pounded by the waves, because the wind was against it.
+14:25	In the fourth watch of the night He came toward them, walking on the sea.
+14:26	The disciples, seeing Him walk on the sea, were thrown into panic. "It is a ghost!" they said, crying out in fear.
+14:27	But at once Jesus spoke to them: "Take courage! It is I. Do not be afraid."
+14:28	Peter answered Him, "Lord, if it is You, order me to come to You over the water."
+14:29	"Come," He said. So Peter climbed down from the boat, walked on the water, and went toward Jesus.
+14:30	But when he saw the strong wind, he took fright, and as he began to sink he cried out, "Lord, save me!"
+14:31	Immediately Jesus reached out His hand, caught hold of him, and said, "You of little faith, why did you doubt?"
+14:32	When they had climbed into the boat, the wind dropped.
+14:33	Those in the boat bowed down in worship before Him and said, "Truly You are God's Son."
+14:34	Having crossed over, they landed at Gennesaret.
+14:35	The men of that place recognized Him and sent word throughout the surrounding district, and people brought Him everyone who was ill.
+14:36	They begged Him to let them touch just the tassel of His cloak, and all who touched it were completely healed.

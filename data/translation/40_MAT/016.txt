@@ -1,28 +1,28 @@
-16:1	And the Pharisees and Sadducees came, and to test Him they asked Him to show them a sign from heaven.
-16:2	He answered them, "When it is evening, you say, 'It will be fair weather, for the sky is red.'
-16:3	In the morning, 'It will be stormy today, for the sky is red and threatening.' You know how to interpret the appearance of the sky, but you cannot interpret the signs of the times.
-16:4	An evil and adulterous generation seeks for a sign, but no sign will be given to it except the sign of Jonah." So He left them and departed.
-16:5	When the disciples reached the other side, they had forgotten to bring any bread.
-16:6	Jesus said to them, "Watch and beware of the leaven of the Pharisees and Sadducees."
-16:7	They began discussing it among themselves and said, "We brought no bread."
-16:8	But Jesus, aware of this, said, "O you of little faith, why are you discussing among yourselves the fact that you brought no bread?
-16:9	Do you not yet perceive? Do you not remember the five loaves for the five thousand, and how many baskets you gathered?
-16:10	Or the seven loaves for the four thousand, and how many baskets you gathered?
-16:11	How is it that you fail to understand that I did not speak about bread? Beware of the leaven of the Pharisees and Sadducees."
-16:12	Then they understood that He did not tell them to beware of the leaven of bread, but of the teaching of the Pharisees and Sadducees.
-16:13	Now when Jesus came into the district of Caesarea Philippi, He asked His disciples, "Who do people say that the Son of Man is?"
-16:14	They said, "Some say John the Baptist, others say Elijah, and others Jeremiah or one of the prophets."
-16:15	He said to them, "But who do you say that I am?"
-16:16	Simon Peter replied, "You are the Christ, the Son of the living God."
-16:17	Jesus answered him, "Blessed are you, Simon Bar-Jonah! For flesh and blood has not revealed this to you, but My Father Who is in heaven.
-16:18	I tell you, you are Peter, and on this rock I will build My church, and the gates of Hades shall not prevail against it.
-16:19	I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven."
-16:20	Then He strictly charged the disciples to tell no one that He was the Christ.
-16:21	From that time Jesus began to show His disciples that He must go to Jerusalem and suffer many things from the elders and chief priests and scribes, and be killed, and on the third day be raised.
-16:22	Peter took Him aside and began to rebuke Him, saying, "Far be it from You, Lord! This shall never happen to You."
-16:23	But He turned and said to Peter, "Get behind Me, Satan! You are a stumbling block to Me. For you are not setting your mind on the things of God, but on the things of man."
-16:24	Then Jesus told His disciples, "If anyone would come after Me, let him deny himself and take up his cross and follow Me.
-16:25	For whoever would save his life will lose it, but whoever loses his life for My sake will find it.
-16:26	For what will it profit a man if he gains the whole world and forfeits his life? Or what shall a man give in return for his life?
-16:27	For the Son of Man is going to come with His angels in the glory of His Father, and then He will repay each person according to what he has done.
-16:28	Truly, I say to you, there are some standing here who will not taste death until they see the Son of Man coming in His kingdom."
+16:1	The Pharisees and Sadducees approached Jesus to put Him to the test, and they asked Him to show them a sign from heaven.
+16:2	He answered them, "When evening comes you say, 'Fair weather, for the sky is red,'
+16:3	and in the morning, 'Stormy today, for the sky is red and overcast.' You know how to read the face of the sky, yet you cannot read the signs of the times.
+16:4	A wicked and adulterous generation is asking for a sign, and the only sign it will be given is the sign of Jonah." Then He left them and went away.
+16:5	When the disciples reached the other side, they found they had forgotten to take bread.
+16:6	Jesus said to them, "Watch out; be on your guard against the leaven of the Pharisees and Sadducees."
+16:7	They began discussing this among themselves: "It is because we took no bread."
+16:8	Jesus was aware of it and said, "You of little faith, why are you discussing among yourselves the fact that you took no bread?
+16:9	Do you not yet understand? Have you forgotten the five loaves that fed the five thousand, and the number of baskets you gathered?
+16:10	Or the seven loaves that fed the four thousand, and the number of large baskets you gathered?
+16:11	How can you fail to see that I was not talking to you about bread? Be on your guard against the leaven of the Pharisees and Sadducees."
+16:12	Then they understood that He had not told them to guard against the leaven used in bread, but against the teaching of the Pharisees and Sadducees.
+16:13	When Jesus came into the district of Caesarea Philippi, He put a question to His disciples: "Who do people say the Son of Man is?"
+16:14	"Some say John the Baptist," they replied, "some Elijah, and others Jeremiah or one of the prophets."
+16:15	"But you," He said to them, "who do you say I am?"
+16:16	Simon Peter answered, "You are the Christ, the Son of the living God."
+16:17	Jesus replied, "Blessed are you, Simon son of Jonah, because it was not flesh and blood that revealed this to you, but My Father in heaven.
+16:18	I for My part tell you that you are Peter, and it is on this rock that I will build My church; and the gates of Hades shall not prevail against it.
+16:19	I will give you the keys of the kingdom of heaven. Whatever you bind on earth will have been bound in heaven, and whatever you loose on earth will have been loosed in heaven."
+16:20	He then gave the disciples strict orders not to tell anyone that He was the Christ.
+16:21	From that time on Jesus began to make plain to His disciples that He had to go to Jerusalem, suffer a great deal at the hands of the elders, chief priests, and scribes, be killed, and on the third day be raised.
+16:22	Peter took Him aside and began to rebuke Him. "God forbid, Lord!" he said. "This must never happen to You."
+16:23	Jesus turned and told Peter, "Get behind Me, Satan! You are a snare to Me, because your thoughts are not God's thoughts but human ones."
+16:24	Then Jesus said to His disciples, "Whoever wants to come after Me must renounce himself, pick up his cross, and follow Me.
+16:25	For anyone who wants to save his life will lose it, but anyone who loses his life on My account will find it.
+16:26	What good will it do a person to gain the whole world and forfeit his life? Or what can a person give in exchange for his life?
+16:27	For the Son of Man is about to come with His angels in the glory of His Father, and then He will pay back each person according to his conduct.
+16:28	Truly I tell you, some of those standing here will certainly not taste death before they see the Son of Man coming in His kingdom."

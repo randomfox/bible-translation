@@ -1,42 +1,42 @@
-10:1	And He called to Him His twelve disciples and gave them authority over unclean spirits, to cast them out, and to heal every disease and every affliction.
-10:2	The names of the twelve apostles are these: first, Simon, who is called Peter, and Andrew his brother; James the son of Zebedee, and John his brother;
+10:1	Jesus called His twelve disciples to Him and gave them authority over unclean spirits, to drive them out and to heal every disease and every sickness.
+10:2	The names of the twelve apostles are these: first Simon, who is called Peter, and his brother Andrew; James the son of Zebedee, and his brother John;
 10:3	Philip and Bartholomew; Thomas and Matthew the tax collector; James the son of Alphaeus, and Thaddaeus;
-10:4	Simon the Zealot, and Judas Iscariot, who betrayed Him.
-10:5	These twelve Jesus sent out, instructing them, "Go nowhere among the Gentiles and enter no town of the Samaritans,
-10:6	but go rather to the lost sheep of the house of Israel.
-10:7	As you go, proclaim this message: 'The kingdom of heaven has come near.'
-10:8	Heal the sick, raise the dead, cleanse lepers, cast out demons. You received without paying; give without pay.
-10:9	Acquire no gold or silver or copper for your belts,
-10:10	no bag for your journey, or two tunics or sandals or a staff, for the laborer deserves his food.
-10:11	Whatever town or village you enter, find out who is worthy in it and stay there until you depart.
-10:12	As you enter the house, greet it.
-10:13	If the house is worthy, let your peace come upon it, but if it is not worthy, let your peace return to you.
-10:14	If anyone will not receive you or listen to your words, shake off the dust from your feet when you leave that house or town.
-10:15	Truly, I say to you, it will be more bearable on the day of judgment for the land of Sodom and Gomorrah than for that town.
-10:16	I am sending you out as sheep in the midst of wolves, so be wise as serpents and innocent as doves.
-10:17	Beware of men, for they will deliver you over to councils and flog you in their synagogues,
-10:18	and you will be dragged before governors and kings for My sake, to bear witness before them and the Gentiles.
-10:19	When they deliver you over, do not be anxious how you are to speak or what you are to say, for what you are to say will be given to you in that hour.
-10:20	For it is not you who speak, but the Spirit of your Father speaking through you.
-10:21	Brother will deliver brother over to death, and the father his child, and children will rise against parents and have them put to death,
-10:22	and you will be hated by all for My name's sake. But the one who endures to the end will be saved.
-10:23	When they persecute you in one town, flee to the next, for truly, I say to you, you will not have gone through all the towns of Israel before the Son of Man comes.
-10:24	A disciple is not above his teacher, nor a servant above his master.
-10:25	It is enough for the disciple to be like his teacher, and the servant like his master. If they have called the master of the house Beelzebul, how much more will they malign those of His household.
-10:26	So have no fear of them, for nothing is covered that will not be revealed, or hidden that will not be known.
-10:27	What I tell you in the dark, say in the light, and what you hear whispered, proclaim on the housetops.
-10:28	Do not fear those who kill the body but cannot kill the soul. Rather fear Him Who can destroy both soul and body in Gehenna.
-10:29	Are not two sparrows sold for a penny? Not one of them will fall to the ground apart from your Father.
-10:30	But even the hairs of your head are all numbered.
-10:31	Fear not, therefore; you are of more value than many sparrows.
-10:32	So everyone who acknowledges Me before men, I also will acknowledge before My Father Who is in heaven,
-10:33	but whoever denies Me before men, I also will deny before My Father Who is in heaven.
-10:34	Do not think that I have come to bring peace to the earth. I have not come to bring peace, but a sword.
-10:35	For I have come to set a man against his father, and a daughter against her mother, and a daughter-in-law against her mother-in-law.
-10:36	A person's enemies will be those of his own household.
-10:37	Whoever loves father or mother more than Me is not worthy of Me, and whoever loves son or daughter more than Me is not worthy of Me.
-10:38	Whoever does not take his cross and follow Me is not worthy of Me.
-10:39	Whoever finds his life will lose it, and whoever loses his life for My sake will find it.
-10:40	Whoever receives you receives Me, and whoever receives Me receives Him Who sent Me.
-10:41	The one who receives a prophet because he is a prophet will receive a prophet's reward, and the one who receives a righteous person because he is a righteous person will receive a righteous person's reward.
-10:42	Whoever gives one of these little ones even a cup of cold water because he is a disciple, truly, I say to you, he will by no means lose his reward."
+10:4	Simon the Zealot, and Judas Iscariot, the one who betrayed Him.
+10:5	These twelve Jesus sent out with the following instructions: "Do not take the road to the Gentiles, and do not enter any town of the Samaritans.
+10:6	Go instead to the lost sheep of the house of Israel.
+10:7	As you go, proclaim this: 'The kingdom of heaven has come near.'
+10:8	Heal the sick, raise the dead, cleanse those with leprosy, drive out demons. You received without paying; give without charging.
+10:9	Take no gold, silver, or copper in your belts,
+10:10	no bag for the road, no second tunic, no sandals, no staff, for the worker deserves his keep.
+10:11	Whatever town or village you enter, find out who in it is worthy, and stay with that person until you leave.
+10:12	As you go into the house, give it your greeting.
+10:13	If the household is worthy, let your peace rest on it; if it is not, let your peace return to you.
+10:14	If anyone will not welcome you or listen to what you say, shake the dust off your feet as you leave that house or town.
+10:15	Truly I tell you, on the day of judgment it will go easier for the land of Sodom and Gomorrah than for that town.
+10:16	I am sending you out like sheep among wolves, so be as shrewd as snakes and as innocent as doves.
+10:17	Be on your guard against people, for they will hand you over to local councils and flog you in their synagogues.
+10:18	You will even be brought before governors and kings because of Me, as a testimony to them and to the Gentiles.
+10:19	But when they hand you over, do not worry about how to speak or what to say. What you are to say will be given to you in that hour,
+10:20	for it is not you who will be speaking; the Spirit of your Father will be speaking through you.
+10:21	Brother will hand over brother to death, and a father his child; children will turn against their parents and have them put to death.
+10:22	Everyone will hate you because of My name, but the one who holds out to the end will be saved.
+10:23	When they persecute you in one town, flee to another; truly I tell you, you will not finish going through the towns of Israel before the Son of Man comes.
+10:24	A disciple is not above his teacher, nor a slave above his master.
+10:25	It is enough for the disciple to become like his teacher, and the slave like his master. If they have called the head of the house Beelzebul, how much more the members of his household!
+10:26	So do not be afraid of them. Nothing is covered up that will not be uncovered, and nothing hidden that will not become known.
+10:27	What I tell you in the dark, say in the daylight; and what you hear whispered in your ear, proclaim from the rooftops.
+10:28	Do not be afraid of those who kill the body but are unable to kill the soul. Fear instead the One Who is able to destroy both soul and body in Gehenna.
+10:29	Are not two sparrows sold for an assarion? Yet not one of them will fall to the ground apart from your Father.
+10:30	As for you, even the hairs of your head have all been counted.
+10:31	So have no fear: you matter more than many sparrows.
+10:32	Everyone, then, who acknowledges Me before others, I too will acknowledge before My Father in heaven;
+10:33	but whoever denies Me before others, I too will deny before My Father in heaven.
+10:34	Do not suppose that I came to bring peace to the earth. I did not come to bring peace, but a sword.
+10:35	For I came to set a man against his father, a daughter against her mother, and a daughter-in-law against her mother-in-law;
+10:36	a person's enemies will be the members of his own household.
+10:37	Whoever loves father or mother more than Me does not deserve Me; whoever loves son or daughter more than Me does not deserve Me;
+10:38	and whoever does not take his cross and follow behind Me does not deserve Me.
+10:39	The one who finds his life will lose it, and the one who loses his life for My sake will find it.
+10:40	Whoever welcomes you welcomes Me, and whoever welcomes Me welcomes the One Who sent Me.
+10:41	Whoever welcomes a prophet because he is a prophet will receive a prophet's reward, and whoever welcomes a righteous person because he is righteous will receive a righteous person's reward.
+10:42	And whoever gives even a cup of cold water to one of these little ones because he is a disciple, truly I tell you, will certainly not lose his reward."

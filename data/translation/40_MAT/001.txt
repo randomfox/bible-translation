@@ -1,25 +1,25 @@
-1:1	The book of the genealogy of Jesus Christ, the son of David, the son of Abraham.
-1:2	Abraham was the father of Isaac, and Isaac the father of Jacob, and Jacob the father of Judah and his brothers,
-1:3	and Judah the father of Perez and Zerah by Tamar, and Perez the father of Hezron, and Hezron the father of Ram,
-1:4	and Ram the father of Amminadab, and Amminadab the father of Nahshon, and Nahshon the father of Salmon,
-1:5	and Salmon the father of Boaz by Rahab, and Boaz the father of Obed by Ruth, and Obed the father of Jesse,
-1:6	and Jesse the father of David the king. David was the father of Solomon by the wife of Uriah,
-1:7	and Solomon the father of Rehoboam, and Rehoboam the father of Abijah, and Abijah the father of Asaph,
-1:8	and Asaph the father of Jehoshaphat, and Jehoshaphat the father of Joram, and Joram the father of Uzziah,
-1:9	and Uzziah the father of Jotham, and Jotham the father of Ahaz, and Ahaz the father of Hezekiah,
-1:10	and Hezekiah the father of Manasseh, and Manasseh the father of Amos, and Amos the father of Josiah,
-1:11	and Josiah the father of Jechoniah and his brothers, at the time of the deportation to Babylon.
-1:12	After the deportation to Babylon: Jechoniah was the father of Shealtiel, and Shealtiel the father of Zerubbabel,
-1:13	and Zerubbabel the father of Abiud, and Abiud the father of Eliakim, and Eliakim the father of Azor,
-1:14	and Azor the father of Zadok, and Zadok the father of Achim, and Achim the father of Eliud,
-1:15	and Eliud the father of Eleazar, and Eleazar the father of Matthan, and Matthan the father of Jacob,
-1:16	and Jacob the father of Joseph the husband of Mary, of whom Jesus was born, Who is called Christ.
-1:17	So all the generations from Abraham to David were fourteen generations, and from David to the deportation to Babylon fourteen generations, and from the deportation to Babylon to the Christ fourteen generations.
-1:18	Now the birth of Jesus Christ took place in this way. When His mother Mary had been betrothed to Joseph, before they came together she was found to be with child from the Holy Spirit.
-1:19	Her husband Joseph, being a just man and unwilling to put her to shame, resolved to divorce her quietly.
-1:20	But as he considered these things, an angel of the Lord appeared to him in a dream and said, "Joseph, son of David, do not fear to take Mary as your wife, for that which is conceived in her is from the Holy Spirit.
-1:21	She will bear a son, and you shall call His name Jesus, for He will save His people from their sins."
-1:22	All this took place to fulfill what the Lord had spoken by the prophet:
-1:23	"The virgin shall conceive and bear a son, and they shall call His name Immanuel" (which means, God with us).
-1:24	When Joseph woke from sleep, he did as the angel of the Lord commanded him: he took his wife,
-1:25	but did not have relations with her until she had given birth to a son. He named Him Jesus.
+1:1	A record of the descent of Jesus Christ, son of David, son of Abraham.
+1:2	Abraham fathered Isaac, Isaac fathered Jacob, and Jacob fathered Judah and his brothers.
+1:3	Judah fathered Perez and Zerah, whose mother was Tamar; Perez fathered Hezron, and Hezron fathered Ram.
+1:4	Ram fathered Amminadab, Amminadab fathered Nahshon, and Nahshon fathered Salmon.
+1:5	Salmon fathered Boaz, whose mother was Rahab; Boaz fathered Obed, whose mother was Ruth; and Obed fathered Jesse.
+1:6	Jesse fathered David the king. David fathered Solomon, whose mother had been Uriah's wife.
+1:7	Solomon fathered Rehoboam, Rehoboam fathered Abijah, and Abijah fathered Asaph.
+1:8	Asaph fathered Jehoshaphat, Jehoshaphat fathered Joram, and Joram fathered Uzziah.
+1:9	Uzziah fathered Jotham, Jotham fathered Ahaz, and Ahaz fathered Hezekiah.
+1:10	Hezekiah fathered Manasseh, Manasseh fathered Amos, and Amos fathered Josiah.
+1:11	Josiah fathered Jechoniah and his brothers at the time of the deportation to Babylon.
+1:12	After the deportation to Babylon, Jechoniah fathered Shealtiel, and Shealtiel fathered Zerubbabel.
+1:13	Zerubbabel fathered Abiud, Abiud fathered Eliakim, and Eliakim fathered Azor.
+1:14	Azor fathered Zadok, Zadok fathered Achim, and Achim fathered Eliud.
+1:15	Eliud fathered Eleazar, Eleazar fathered Matthan, and Matthan fathered Jacob.
+1:16	Jacob fathered Joseph, the husband of Mary; from her was born Jesus, Who is called the Christ.
+1:17	In all, then, there were fourteen generations from Abraham to David, fourteen from David to the deportation to Babylon, and fourteen from the deportation to Babylon to the Christ.
+1:18	This is how the birth of Jesus Christ came about. Mary His mother was engaged to Joseph, but before they began to live together she was found to be pregnant by the Holy Spirit.
+1:19	Joseph her husband was a righteous man and had no wish to expose her to public shame, so he made up his mind to divorce her privately.
+1:20	While he was turning this over in his mind, an angel of the Lord appeared to him in a dream and said, "Joseph, son of David, do not be afraid to take Mary home as your wife, for the child conceived in her is from the Holy Spirit.
+1:21	She will give birth to a son, and you are to name Him Jesus, because it is He who will save His people from their sins."
+1:22	All of this happened so that what the Lord had said through the prophet would be fulfilled:
+1:23	"See, the virgin will be with child and will bear a son, and they will name Him Immanuel," which means "God with us."
+1:24	When Joseph woke from his sleep, he did as the angel of the Lord had told him and took his wife home,
+1:25	but he had no relations with her until she had given birth to a son. And he named Him Jesus.

@@ -1,17 +1,17 @@
-3:1	In those days John the Baptist came preaching in the wilderness of Judea,
-3:2	saying, "Repent, for the kingdom of heaven has come near."
-3:3	For this is he who was spoken of by the prophet Isaiah when he said, "The voice of one crying in the wilderness: 'Prepare the way of the Lord; make His paths straight.'"
-3:4	Now John wore a garment of camel's hair and a leather belt around his waist, and his food was locusts and wild honey.
-3:5	Then Jerusalem and all Judea and all the region around the Jordan were going out to him,
-3:6	and they were baptized by him in the river Jordan, confessing their sins.
-3:7	But when he saw many of the Pharisees and Sadducees coming to his baptism, he said to them, "You brood of vipers! Who warned you to flee from the coming wrath?
-3:8	Bear fruit in keeping with repentance.
-3:9	Do not presume to say to yourselves, 'We have Abraham as our father,' for I tell you, God is able from these stones to raise up children for Abraham.
-3:10	Even now the axe is laid to the root of the trees. Every tree therefore that does not bear good fruit is cut down and thrown into the fire.
-3:11	I baptize you with water for repentance, but He Who is coming after me is mightier than I, Whose sandals I am not worthy to carry. He will baptize you with the Holy Spirit and fire.
-3:12	His winnowing fork is in His hand, and He will clear His threshing floor and gather His wheat into the barn, but the chaff He will burn with unquenchable fire."
-3:13	Then Jesus came from Galilee to the Jordan to John, to be baptized by him.
-3:14	John tried to prevent Him and said, "I need to be baptized by You, and do You come to me?"
-3:15	But Jesus answered him, "Let it be so now, for thus it is fitting for us to fulfill all righteousness." Then he consented.
-3:16	As soon as Jesus was baptized, He went up from the water, and at that moment the heavens were opened, and He saw the Spirit of God descending like a dove and coming to rest on Him;
-3:17	and a voice from heaven said, "This is My beloved Son, with Whom I am well pleased."
+3:1	In those days John the Baptist appeared in the wilderness of Judea, proclaiming,
+3:2	"Repent, for the kingdom of heaven has come near."
+3:3	He is the one the prophet Isaiah spoke of when he said, "A voice of one shouting in the wilderness: 'Make the Lord's road ready; make His paths straight.'"
+3:4	John himself wore clothing of camel's hair with a leather belt around his waist, and he lived on locusts and wild honey.
+3:5	People were going out to him from Jerusalem, from all Judea, and from the whole region along the Jordan,
+3:6	and as they confessed their sins he baptized them in the Jordan River.
+3:7	But when he saw many of the Pharisees and Sadducees coming to his baptism, he said to them, "You offspring of vipers! Who warned you to run from the wrath that is coming?
+3:8	Then produce fruit that fits repentance,
+3:9	and do not suppose you can tell yourselves, 'We have Abraham for our father.' I tell you, God is able to raise up children for Abraham out of these stones.
+3:10	Already the axe lies at the root of the trees, so every tree that fails to produce good fruit is cut down and thrown into the fire.
+3:11	I baptize you with water for repentance, but the one who comes after me is mightier than I am, and I am not fit to carry His sandals. He will baptize you with the Holy Spirit and fire.
+3:12	His winnowing fork is in His hand; He will clean out His threshing floor and gather His wheat into the barn, but the chaff He will burn with fire that cannot be put out."
+3:13	Then Jesus arrived at the Jordan from Galilee, coming to John to be baptized by him.
+3:14	John tried to stop Him. "It is I who need to be baptized by You," he said, "and yet You come to me?"
+3:15	Jesus answered him, "Allow it for now, for in this way it is right for us to fulfill all righteousness." Then John allowed Him.
+3:16	As soon as Jesus was baptized He came up out of the water, and at that moment the heavens were opened, and He saw the Spirit of God coming down like a dove and settling on Him.
+3:17	And a voice from the heavens said, "This is My Son, the Beloved; in Him I delight."

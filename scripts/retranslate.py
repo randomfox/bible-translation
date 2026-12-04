@@ -85,7 +85,7 @@ def rows(kind, bdir, ch):
 
 
 def norm(s):
-    return re.sub(r"[^a-z0-9 ]", "", s.lower().replace("’", "'").replace("-", " "))
+    return " ".join(re.sub(r"[^a-z0-9 ]", "", s.lower().replace("’", "'").replace("-", " ").replace("—", " ")).split())
 
 
 def stale(mine, text):
