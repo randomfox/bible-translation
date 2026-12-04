@@ -1,0 +1,101 @@
+# Still to do on the Claude Translation
+
+Open items after the review against the source texts (December 2026). The account of what was done is in
+[results/fidelity-review.md](results/fidelity-review.md); the logs are `results/review-corrections.tsv` and
+`results/review-notes.tsv`. Tick an item off here when it is finished.
+
+## Decisions for the owner
+
+- [ ] **Borrowed wording.** Most of the New Testament and much of the Old Testament (Deuteronomy onward) follow the
+      ESV closely; 1 Esdras, 2 Esdras 1–4, Wisdom, Baruch and 1–4 Maccabees follow the NRSV or RSV. This was judged
+      from memory. First measure it (the ESV and NRSV are not in the repository, so fetching them needs an OK), then
+      decide what to do with the passages that are too close.
+- [ ] **Proverbs 30:1.** The contested-reading verdict was "I am weary, O God". The review moved the verse to the
+      Hebrew as pointed, "to Ithiel, to Ithiel and Ucal", and the verdict was rewritten to match. Confirm or reverse.
+- [ ] **Eight verses left Masoretic though awkward.** 1 Samuel 1:24; 1 Kings 6:8; 2 Kings 10:1; 1 Chronicles 9:41;
+      1 Chronicles 11:20–21 with 2 Samuel 23:18–19; 2 Chronicles 20:2; 2 Chronicles 24:25; Nehemiah 4:17. Say which,
+      if any, count as impossible under the rule.
+- [ ] **Contradictions between passages still in the text** (`SOURCE-DISCREPANCY` in the notes). Nearest to
+      "impossible": Numbers 3:39 (total 22,000, parts add to 22,300) and 2 Kings 15:30 (Jotham's twentieth year; he
+      reigned sixteen). The others: Numbers 2:14; 8:24; Deuteronomy 10:6; Judges 4:11; 2 Samuel 8:4; 24:1;
+      1 Kings 5:6; 7:15; 15:14; 16:8; 22:50; 2 Kings 1:17; 8:25; 25:8; 1 Chronicles 23:3; 2 Chronicles 13:2;
+      Jeremiah 32:12; Acts 22:9; 1 Corinthians 10:8; Isaiah 7:14 with Matthew 1:23; Micah 5:1 with Matthew 2:6.
+- [ ] **Number style.** Digits in much of 2 Chronicles and in Numbers 31, words elsewhere. Pick one.
+
+## Follow-through on changes already made
+
+- [ ] **New differences from the BSB and KJV.** About 165 verses were moved back to the Masoretic Hebrew (and about
+      105 to the SBL Greek). Notes that became moot were removed, but the verses were not compared afresh. Where
+      the BSB follows the Septuagint (for example 1 Samuel 1:24, "a three-year-old bull") there is now a difference
+      with no note. Compare those verses again with `scripts/bsb.py diff` and add notes; only Isaiah 36:5 has one.
+- [ ] **Apocrypha notes against the KJV.** Corrections to Brenton's Greek in 3 and 4 Maccabees, Tobit and
+      2 Maccabees were checked only for notes that quote changed wording, not for new differences.
+- [ ] **Book summaries.** The "most important differences" items for removed notes were deleted or reworded. The
+      rest of each summary's prose was not re-read; some sentences may still describe readings the text no longer has.
+- [ ] **`results/kjv-comparison.html`.** Its tables and totals are regenerated from `results/stats.json`. Its
+      hand-written sections (Contested readings, the list of twelve major differences, the closing assessment) were
+      only spot-checked after 2 Samuel 21:19 and Proverbs 30:1 changed.
+- [ ] **`results/capitalisation-review.md` and `results/words-of-jesus.md`.** Not re-read after about 920 capitals
+      changed in the Apocrypha. Five verses are marked as words of Jesus by the WEB and not here.
+- [ ] **The released pack in the app.** ct-67c025903301 was verified by checksum and by queries, not opened in
+      Bible Reader. Open it on the emulator and on the phone, and confirm the phone took the 0.11.0 update.
+- [ ] **1 Esdras 1:39** still says "when he began to reign"; the formula was aligned to "became king" only in Kings
+      and Chronicles. Align the Apocrypha too, or leave it.
+- [ ] **"The son of" and "son of".** Aligned only inside the verses touched by the near-parallel check, which left
+      Isaiah 36–39 with "son of" beside "the son of" in the rest of Isaiah.
+
+## Checks that deserve a second pass
+
+- [ ] **The 165 moves back to the Hebrew.** Each was decided quickly during the read-through, some from memory of
+      which reading a version follows. Re-check each against the Hebrew: list them with
+      `grep -iE "Septuagint|Qumran|Dead Sea|emendation|versions" results/review-corrections.tsv`.
+- [ ] **The 105 moves to the SBL Greek.** Re-check each against `data/chapters/*/*.src.txt`, including the text-
+      critical marks in the source, and against the KJV notes that describe the same variant.
+- [ ] **The 55 near-parallel pairs still listed** in `results/near-parallels.md`. The Kings, Chronicles and Isaiah
+      pairs were examined one by one; the others (Psalms, Jeremiah, Ezekiel, the Gospels, the Epistles) only briefly.
+- [ ] **Parallels the check cannot see.** `scripts/parallels.py` needs 75% of the source words in common and skips
+      the Apocrypha. Not covered: looser parallels (much of the Synoptic Gospels, Psalm 14 and 53 where they
+      diverge, Jude and 2 Peter), 1 Esdras beside Ezra, Nehemiah and 2 Chronicles (Greek beside Hebrew), and
+      1 Maccabees beside 2 Maccabees.
+- [ ] **Old Testament quotations in the New.** Never compared systematically. Psalm 110:1, Isaiah 7:14 and Micah 5:1
+      were looked at; a few hundred others were not.
+- [ ] **The comparison notes themselves.** About 2,300 KJV notes and 388 BSB notes were not re-read; only those tied
+      to changed verses were corrected.
+- [ ] **Evidence behind the 83 contested readings.** The citations were written from knowledge of the sources;
+      only a few were checked against them.
+- [ ] **The 209 explained words** (`data/glossary.tsv`): the notes, and the sizes and values they give.
+- [ ] **English slips left by the smoothing pass.** A few turned up ("asked to Abraham"); search for more.
+- [ ] **Quotation marks.** Deuteronomy's are inconsistent (the speech opened at 10:10 never closes). No check of
+      balanced quotation marks has been run over the whole text, and the Isaiah 36–39 edits changed some.
+- [ ] **Books read last and fastest.** 2 Esdras (from the Latin), Sirach (chapters 30–36 are in a different order in
+      Brenton), and 4 Maccabees (Brenton's Greek is rough; at 1:20, 13:3, 13:17, 15:20, 15:24 and 18:19 the fuller
+      text was kept) would repay a slower second reading.
+- [ ] **Capitals where the referent is debatable.** The angel of Yahweh (lower case in Numbers 22, capital at
+      Judges 6:21); Psalm 110:1 "my lord"; the man from the sea in 2 Esdras 13; "Who" for God in the mouth of
+      Nicanor and the Rabshakeh.
+
+## Inconsistent wording recorded and left
+
+These do not change the meaning. Each is an `INCONSISTENT` line in `results/review-notes.tsv` with counts.
+
+- [ ] *shofar*: "trumpet", "ram's horn" and "shofar" by book.
+- [ ] *ger*: "foreigner", "sojourner", "alien", "stranger".
+- [ ] *matstsevah*: "pillar", "standing stone", "sacred stone".
+- [ ] *bene yisrael*: "Israelites" and "people of Israel", about equally.
+- [ ] "fathers" and "ancestors", "brothers" and "kindred" (the second of each in the books that follow the NRSV).
+- [ ] *gibborim*: "warriors" in 2 Samuel 23, "mighty men" in 1 Chronicles 11.
+- [ ] *pathe* in 4 Maccabees: "passions" in chapter 1, "emotions" after.
+- [ ] *mishkan*: "tabernacle" and "dwelling".
+- [ ] "went in to" kept in six places where the rule says "slept with".
+- [ ] El Shaddai written two ways; name meanings glossed in three verses of Genesis only.
+- [ ] Names in 1 Esdras mix Hebrew and Greek forms.
+- [ ] Matthew's fulfilment formula worded three ways.
+- [ ] "O" in address kept in Isaiah 37, absent from the same prayer in 2 Kings 19.
+
+## Tools
+
+- `python3 -I scripts/parallels.py` rewrites `results/near-parallels.md`.
+- `python3 -I scripts/review.py apply` takes `fix`, `sub`, `cap` and `note` lines on standard input and logs them.
+- After any change to the text: `scripts/export.py`, `scripts/words_of_jesus.py`, `scripts/export.py` again,
+  `scripts/check.py`, `scripts/report.py`, `scripts/compare_bsb.py`; then regenerate the tables in
+  `results/kjv-comparison.html` from `results/stats.json` and add a `CHANGELOG.md` entry before a release.
