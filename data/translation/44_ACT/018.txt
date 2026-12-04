@@ -1,28 +1,28 @@
-18:1	After this Paul left Athens and went to Corinth.
-18:2	He found a Jew named Aquila, a native of Pontus, recently come from Italy with his wife Priscilla, because Claudius had commanded all the Jews to leave Rome. He went to see them,
-18:3	and because he was of the same trade he stayed with them and worked, for they were tentmakers by trade.
-18:4	He reasoned in the synagogue every Sabbath, and tried to persuade Jews and Greeks.
-18:5	When Silas and Timothy arrived from Macedonia, Paul was occupied with the word, testifying to the Jews that the Christ was Jesus.
-18:6	When they opposed and reviled him, he shook out his garments and said to them, "Your blood be on your own heads! I am innocent. From now on I will go to the Gentiles."
-18:7	He left there and went to the house of a man named Titius Justus, a worshiper of God. His house was next door to the synagogue.
-18:8	Crispus, the ruler of the synagogue, believed in the Lord, together with his entire household. Many of the Corinthians hearing Paul believed and were baptized.
-18:9	The Lord said to Paul one night in a vision, "Do not be afraid, but go on speaking and do not be silent,
-18:10	for I am with you, and no one will attack you to harm you, for I have many in this city who are My people."
-18:11	He stayed a year and six months, teaching the word of God among them.
-18:12	But when Gallio was proconsul of Achaia, the Jews made a united attack on Paul and brought him before the tribunal,
-18:13	saying, "This man is persuading people to worship God contrary to the law."
-18:14	But when Paul was about to open his mouth, Gallio said to the Jews, "If it were a matter of wrongdoing or vicious crime, O Jews, I would have reason to accept your complaint.
-18:15	But since it is a matter of questions about words and names and your own law, see to it yourselves. I refuse to be a judge of these things."
-18:16	He drove them from the tribunal.
-18:17	They all seized Sosthenes, the ruler of the synagogue, and beat him in front of the tribunal. But Gallio paid no attention to any of this.
-18:18	After this, Paul stayed many days longer and then took leave of the brothers and set sail for Syria, and with him Priscilla and Aquila. At Cenchreae he had cut his hair, for he was under a vow.
-18:19	They came to Ephesus, and he left them there, but he himself went into the synagogue and reasoned with the Jews.
-18:20	When they asked him to stay for a longer period, he declined.
-18:21	But on taking leave of them he said, "I will return to you if God wills," and he set sail from Ephesus.
-18:22	When he had landed at Caesarea, he went up and greeted the church, and then went down to Antioch.
-18:23	After spending some time there, he departed and went from one place to the next through the region of Galatia and Phrygia, strengthening all the disciples.
-18:24	Now a Jew named Apollos, a native of Alexandria, came to Ephesus. He was an eloquent man, competent in the Scriptures.
-18:25	He had been instructed in the way of the Lord. Being fervent in spirit, he spoke and taught accurately the things concerning Jesus, though he knew only the baptism of John.
-18:26	He began to speak boldly in the synagogue, but when Priscilla and Aquila heard him, they took him aside and explained to him the way of God more accurately.
-18:27	When he wished to cross to Achaia, the brothers encouraged him and wrote to the disciples to welcome him. When he arrived, he greatly helped those who through grace had believed,
-18:28	for he powerfully refuted the Jews in public, showing by the Scriptures that the Christ was Jesus.
+18:1	Afterward he left Athens and came to Corinth.
+18:2	There he came across a Jew named Aquila, a native of Pontus, who had recently arrived from Italy with his wife Priscilla, because Claudius had ordered all the Jews to leave Rome. Paul went to see them,
+18:3	and since he practiced the same trade, he stayed and worked with them, for they were tentmakers by trade.
+18:4	Every Sabbath he reasoned in the synagogue, trying to win over both Jews and Greeks.
+18:5	Once Silas and Timothy had come down from Macedonia, Paul gave himself wholly to the word, bearing witness to the Jews that the Christ is Jesus.
+18:6	When they opposed him and reviled him, he shook out his clothes and said to them, "Your blood is on your own heads; I am clear of it. From now on I will go to the Gentiles."
+18:7	He left the synagogue and went to the house of a man named Titius Justus, a worshiper of God, who lived next door to it.
+18:8	Crispus, the leader of the synagogue, believed in the Lord, and so did his whole household. Many of the Corinthians who heard Paul also believed and were baptized.
+18:9	One night the Lord said to Paul in a vision, "Do not be afraid. Keep on speaking and do not fall silent,
+18:10	for I am with you, and no one will attack you or do you harm, because I have many people in this city."
+18:11	So Paul settled there for a year and six months, teaching the word of God among them.
+18:12	While Gallio was proconsul of Achaia, the Jews rose up together against Paul and brought him to the judgment seat.
+18:13	"This man," they said, "is inducing people to worship God in ways contrary to the law."
+18:14	Paul was just about to speak when Gallio said to the Jews, "If this were a matter of some crime or serious wrongdoing, you Jews, I would naturally hear you out.
+18:15	But as it is a quarrel about words and names and your own law, see to it yourselves. I have no wish to be a judge of such things."
+18:16	And he had them driven from the judgment seat.
+18:17	Then they all took hold of Sosthenes, the leader of the synagogue, and beat him in front of the judgment seat, but Gallio paid no attention to any of it.
+18:18	Paul stayed on for a good many days. Then he said goodbye to the brothers and sailed for Syria, and Priscilla and Aquila went with him. At Cenchreae he had his hair cut off, because he was under a vow.
+18:19	When they reached Ephesus, he left the two of them there, but he himself went into the synagogue and reasoned with the Jews.
+18:20	They asked him to stay longer, but he would not agree.
+18:21	As he took his leave he said, "I will return to you if God wills." Then he put to sea from Ephesus.
+18:22	After landing at Caesarea he went up and greeted the church, and then went down to Antioch.
+18:23	He spent some time there and then set out again, traveling through the Galatian country and Phrygia, place after place, and strengthening all the disciples.
+18:24	Meanwhile a Jew named Apollos, a native of Alexandria, arrived in Ephesus. He was a learned man with a powerful command of the Scriptures.
+18:25	He had been instructed in the way of the Lord, and with a spirit on fire he spoke and taught accurately about Jesus, though he knew only John's baptism.
+18:26	He began to speak out boldly in the synagogue. When Priscilla and Aquila heard him, they took him aside and explained the way of God to him more accurately.
+18:27	When he wanted to cross over to Achaia, the brothers encouraged him and wrote to the disciples there to welcome him. After he arrived he was a great help to those who had become believers through grace,
+18:28	for he forcefully refuted the Jews in public, proving from the Scriptures that the Christ is Jesus.
