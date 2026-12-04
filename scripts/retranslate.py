@@ -182,6 +182,8 @@ def gate(bdir, ch, quiet=False, only=None):
         if k and f"{k[1]}:{k[2]}" in es:
             x = sim(t, es[f"{k[1]}:{k[2]}"]); pe.append(x)
             if x >= HIGH and n >= MINW: like[en] = x
+        if only is None:   # in a whole-chapter run list only the closest, the summary line counts the rest
+            like = {a_: b_ for a_, b_ in like.items() if b_ >= (0.93 if a_ in ("old", "ESV", "NRSV") else 0.99) and n >= 9}
         if like and (only is None or ref in only): msgs.append(f"HIGH {ref} " + " ".join(f"{a_} {b_:.2f}" for a_, b_ in like.items()) + f" | {t}")
         na, nb = [x for x in X.numbers(t) if x >= 3], [x for x in X.numbers(o) if x >= 3]
         if na != nb: msgs.append(f"NUM {ref} new {na} old {nb}")
