@@ -1,46 +1,46 @@
-15:1	And as soon as it was morning, the chief priests held a consultation with the elders and scribes and the whole council. They bound Jesus and led Him away and delivered Him over to Pilate.
-15:2	Pilate asked Him, "Are You the King of the Jews?" He answered him, "You have said so."
-15:3	The chief priests accused Him of many things.
-15:4	Pilate again asked Him, "Have You no answer to make? See how many charges they bring against You."
-15:5	But Jesus made no further answer, so that Pilate was amazed.
-15:6	Now at the feast he used to release for them one prisoner for whom they asked.
-15:7	Among the rebels in prison, who had committed murder in the insurrection, there was a man called Barabbas.
-15:8	The crowd came up and began to ask Pilate to do as he usually did for them.
-15:9	Pilate answered them, "Do you want me to release for you the King of the Jews?"
-15:10	For he perceived that it was out of envy that the chief priests had delivered Him up.
-15:11	But the chief priests stirred up the crowd to have him release for them Barabbas instead.
-15:12	Pilate again said to them, "Then what do you want me to do with the man you call the King of the Jews?"
-15:13	They cried out again, "Crucify Him."
-15:14	Pilate said to them, "Why? What evil has He done?" But they shouted all the more, "Crucify Him."
-15:15	So Pilate, wishing to satisfy the crowd, released for them Barabbas, and having scourged Jesus, he delivered Him to be crucified.
-15:16	The soldiers led Him away inside the palace (that is, the governor's headquarters), and they called together the whole battalion.
-15:17	They clothed Him in a purple cloak, and twisting together a crown of thorns, they put it on Him.
-15:18	They began to salute Him, "Hail, King of the Jews!"
-15:19	They were striking His head with a reed and spitting on Him and kneeling down in homage to Him.
-15:20	When they had mocked Him, they stripped Him of the purple cloak and put His own clothes on Him. They led Him out to crucify Him.
-15:21	They compelled a passerby, Simon of Cyrene, who was coming in from the country, the father of Alexander and Rufus, to carry His cross.
-15:22	They brought Him to the place called Golgotha (which means Place of a Skull).
-15:23	They offered Him wine mixed with myrrh, but He did not take it.
-15:24	They crucified Him and divided His garments among them, casting lots for them, to decide what each should take.
+15:1	As soon as it was morning, the chief priests held a consultation with the elders and scribes, that is, the whole council. They bound Jesus, led Him away, and handed Him over to Pilate.
+15:2	Pilate questioned Him: "Are You the King of the Jews?" "You say so," He answered.
+15:3	The chief priests brought many charges against Him.
+15:4	So Pilate questioned Him again: "Have You no answer at all? See how many charges they are bringing against You."
+15:5	But Jesus made no further answer, so that Pilate was astonished.
+15:6	At each festival he used to release to them one prisoner, whichever one they asked for.
+15:7	A man called Barabbas was then in prison with the rebels who had committed murder during the uprising.
+15:8	The crowd came up and began asking Pilate to do for them what he usually did.
+15:9	Pilate answered them, "Do you want me to release to you the King of the Jews?"
+15:10	For he realized that it was out of envy that the chief priests had handed Him over.
+15:11	But the chief priests stirred up the crowd to have him release Barabbas to them instead.
+15:12	Pilate spoke to them again: "Then what do you want me to do with the man you call the King of the Jews?"
+15:13	They shouted back, "Crucify Him!"
+15:14	"Why? What wrong has He done?" Pilate asked them. But they shouted all the more, "Crucify Him!"
+15:15	So Pilate, wishing to satisfy the crowd, released Barabbas to them, and after having Jesus flogged he handed Him over to be crucified.
+15:16	The soldiers led Him away into the courtyard, that is, the governor's headquarters, and called the whole cohort together.
+15:17	They dressed Him in a purple robe, twisted thorns into a crown, and set it on Him.
+15:18	Then they began to salute Him: "Hail, King of the Jews!"
+15:19	They kept striking His head with a reed and spitting on Him, and they went down on their knees and bowed before Him.
+15:20	When they had finished mocking Him, they took off the purple robe and put His own clothes back on Him. Then they led Him out to crucify Him.
+15:21	A passer-by, Simon of Cyrene, the father of Alexander and Rufus, was coming in from the country, and they forced him to carry Jesus' cross.
+15:22	They brought Him to the place Golgotha, which is translated Place of a Skull.
+15:23	They tried to give Him wine drugged with myrrh, but He would not take it.
+15:24	Then they crucified Him and divided His clothes among themselves, casting lots for them to decide what each should take.
 15:25	It was the third hour when they crucified Him.
-15:26	The inscription of the charge against Him read, "The King of the Jews."
-15:27	With Him they crucified two robbers, one on His right and one on His left.
-15:29	Those who passed by derided Him, wagging their heads and saying, "Aha! You Who would destroy the temple and rebuild it in three days,
-15:30	save Yourself, and come down from the cross!"
-15:31	So also the chief priests with the scribes mocked Him to one another: "He saved others; He cannot save Himself.
-15:32	Let the Christ, the King of Israel, come down now from the cross that we may see and believe." Those who were crucified with Him also reviled Him.
-15:33	When the sixth hour had come, there was darkness over the whole land until the ninth hour.
-15:34	At the ninth hour Jesus cried with a loud voice, "Eloi, Eloi, lema sabachthani?" which means, "My God, My God, why have You forsaken Me?"
-15:35	Some of the bystanders heard it and said, "Listen, He is calling Elijah."
-15:36	Someone ran and filled a sponge with sour wine, put it on a reed and gave it to Him to drink, saying, "Wait, let us see whether Elijah will come to take Him down."
-15:37	Jesus uttered a loud cry and breathed His last.
-15:38	The curtain of the temple was torn in two, from top to bottom.
-15:39	When the centurion, who stood facing Him, saw that in this way He breathed His last, he said, "Truly this man was the Son of God!"
-15:40	There were also women looking on from a distance, among whom were Mary Magdalene, and Mary the mother of James the younger and of Joses, and Salome.
-15:41	When He was in Galilee, they followed Him and ministered to Him, and there were also many other women who came up with Him to Jerusalem.
-15:42	When evening had come, since it was the day of Preparation, that is, the day before the Sabbath,
-15:43	Joseph of Arimathea, a respected member of the council, who was also himself looking for the kingdom of God, took courage and went to Pilate and asked for the body of Jesus.
-15:44	Pilate was surprised to hear that He should have already died. Summoning the centurion, he asked him whether He was already dead.
-15:45	When he learned from the centurion that He was dead, he granted the corpse to Joseph.
-15:46	Joseph bought a linen shroud, and taking Him down, wrapped Him in the linen shroud and laid Him in a tomb that had been cut out of the rock. He rolled a stone against the entrance of the tomb.
-15:47	Mary Magdalene and Mary the mother of Joses saw where He was laid.
+15:26	The written notice of the charge against Him read, "The King of the Jews."
+15:27	With Him they crucified two bandits, one on His right and one on His left.
+15:29	The passers-by hurled abuse at Him, shaking their heads and saying, "Aha! You who pull down the sanctuary and build it in three days,
+15:30	save Yourself and come down from the cross!"
+15:31	In the same way the chief priests, along with the scribes, mocked Him among themselves. "He saved others," they said, "but He cannot save Himself!
+15:32	Let the Christ, the King of Israel, come down from the cross now, so that we may see and believe." Those who were crucified with Him also taunted Him.
+15:33	When the sixth hour came, darkness fell over the whole land until the ninth hour.
+15:34	At the ninth hour Jesus cried out in a loud voice, "Eloi, Eloi, lema sabachthani?" which means, "My God, My God, why have You forsaken Me?"
+15:35	On hearing this, some of those standing by said, "Listen! He is calling Elijah."
+15:36	Someone ran, soaked a sponge in sour wine, put it on a reed, and offered it to Him to drink. "Wait!" he said. "Let us see whether Elijah comes to take Him down."
+15:37	But Jesus gave a loud cry and breathed His last.
+15:38	And the curtain of the sanctuary was torn in two from top to bottom.
+15:39	The centurion who was standing opposite Him saw that in this way He breathed His last, and he said, "This man truly was the Son of God!"
+15:40	Some women were also there, watching from a distance. Among them were Mary Magdalene, Mary the mother of James the younger and of Joses, and Salome.
+15:41	When He was in Galilee they had followed Him and looked after His needs. Many other women who had come up with Him to Jerusalem were there too.
+15:42	It was already evening, and since it was the day of Preparation, that is, the day before the Sabbath,
+15:43	Joseph of Arimathea came, a respected member of the council who was himself waiting for the kingdom of God. He boldly went in to Pilate and asked for the body of Jesus.
+15:44	Pilate was surprised that He should already be dead. He summoned the centurion and asked him whether Jesus had been dead for some time,
+15:45	and on learning from the centurion that it was so, he granted the body to Joseph.
+15:46	Joseph bought a linen cloth, took Him down, wrapped Him in the cloth, and laid Him in a tomb that had been cut out of the rock. Then he rolled a stone across the entrance of the tomb.
+15:47	Mary Magdalene and Mary the mother of Joses watched where He was laid.
