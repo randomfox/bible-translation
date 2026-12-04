@@ -2,7 +2,7 @@
 
 83 places where translators or manuscripts disagree in a way that changes the meaning. Each was decided in three steps: the passage's own context, how the earliest readers and translators took it, and how the same word or phrase is used in other writings of about the same age (other biblical books, inscriptions, cuneiform and Ugaritic texts, the Dead Sea Scrolls, the Apocrypha, Josephus and Philo).
 
-Confidence: high 34, medium 37, low 12. High means the evidence points clearly one way; medium, that it favours one reading but the other stays possible; low, that it does not settle the question.
+Confidence: high 33, medium 37, low 13. High means the evidence points clearly one way; medium, that it favours one reading but the other stays possible; low, that it does not settle the question.
 
 The evidence is cited from the standard editions and translations of these texts; the citations were written from knowledge of them, and only a few were re-checked against the sources in this review.
 
@@ -296,11 +296,11 @@ The evidence is cited from the standard editions and translations of these texts
 
 ### 2 Samuel 21:19: Elhanan killed Goliath, or the brother of Goliath
 
-**Verdict:** Goliath (as the Hebrew says) (high confidence).
+**Verdict:** the brother of Goliath (with 1 Chronicles 20:5; the Hebrew of Samuel says Goliath) (medium confidence). The CT's wording was changed.
 
-**Context and translation.** MT and LXX both read 'Goliath'. The text is visibly disturbed ('oregim, 'weavers', seems copied from the line's end), and 1 Chr 20:5 may preserve an original 'Lahmi the brother of Goliath'; but no witness to Samuel reads that, so the translation keeps the source and leaves the tension with 1 Sam 17 (ESV, NASB, NRSV, NJPS, CSB do the same). Other possible meanings: (1) '[the brother of] Goliath', supplied from 1 Chr 20:5 — KJV, NIV, NET; many think Chronicles reflects the better text; (2) Elhanan as another name for David — Targum and some rabbinic and later commentators; (3) a second Philistine named Goliath, or 'Goliath' as a title — some conservative commentators.
+**Context and translation.** MT and LXX of Samuel both read 'Goliath', but David kills Goliath in 1 Sam 17, and the parallel 1 Chr 20:5 has 'Lahmi the brother of Goliath'. The translation kept 'Goliath' until 2026-12-04. The user then applied the rule set on 2026-12-03, that where the Masoretic wording is an obvious impossibility the more consistent reading is used, and the translation now reads 'the brother of Goliath', as the KJV, NIV and NET do. Other possible meanings: (1) 'Goliath', the Hebrew of Samuel as it stands — ESV, NASB, NRSV, NJPS, CSB; (2) Elhanan as another name for David — Targum and some rabbinic and later commentators; (3) a second Philistine named Goliath, or 'Goliath' as a title — some conservative commentators.
 
-**Other writings of the period.** The earliest reader is the Chronicler (c. 400 BC), whose 1 Chr 20:5 has 'Lahmi the brother of Goliath'. The Hebrew letters of 'the Bethlehemite' (bet hallahmi 'et) and 'Lahmi the brother of' ('et lahmi 'ahi) are nearly the same, so one text was miscopied from the other. The LXX of Samuel agrees with the Hebrew of Samuel, and Josephus (Ant. 7.302) leaves Goliath's name out. Which is original cannot be shown, so the translation follows its source; the confidence is in that choice, not in the history.
+**Other writings of the period.** The earliest reader is the Chronicler (c. 400 BC), whose 1 Chr 20:5 has 'Lahmi the brother of Goliath'. The Hebrew letters of 'the Bethlehemite' (bet hallahmi 'et) and 'Lahmi the brother of' ('et lahmi 'ahi) are nearly the same, so one text was miscopied from the other. The LXX of Samuel agrees with the Hebrew of Samuel, and Josephus (Ant. 7.302) leaves Goliath's name out. Which is original cannot be shown; the translation follows the reading that agrees with 1 Samuel 17 and 1 Chronicles 20:5.
 
 ## 1 Kings
 
@@ -404,11 +404,11 @@ The evidence is cited from the standard editions and translations of these texts
 
 ### Proverbs 30:1: names (Ithiel, Ucal), or 'I am weary, O God'
 
-**Verdict:** I am weary, O God ... and worn out (revocalised) (medium confidence).
+**Verdict:** to Ithiel, to Ithiel and Ucal (the Hebrew as pointed) (low confidence). The CT's wording was changed.
 
-**Context and translation.** The consonants allow names (MT vowels: 'to Ithiel, to Ithiel and Ucal') or a confession, la'iti 'el ... wa'ekel 'I am weary, O God ... and worn out'. The confession fits vv. 2-3 and explains the doubled phrase but needs new vowels; major versions divide almost evenly, so the CT keeps it with low confidence. Other possible meanings: (1) personal names 'to Ithiel, to Ithiel and Ucal' — MT vowels, KJV, NASB, NJPS, CSB, NET; (2) 'I am weary, O God ... how can I prevail?' / 'but I can prevail' (we'ukal 'I am able') — NRSV, NIV; (3) 'There is no God ... and I am helpless' — some commentators; (4) Vulgate interprets the names: 'the man with whom God is, who was strengthened'.
+**Context and translation.** The consonants allow names (MT vowels: 'to Ithiel, to Ithiel and Ucal') or a confession, la'iti 'el ... wa'ekel 'I am weary, O God ... and worn out'. The translation read the confession until the review against the source texts (2026-12-03) brought the verse back to the Hebrew as pointed. Under the rule the user set that day the Masoretic wording stands unless it is impossible, and names here are not. The confession remains a real possibility. Other possible meanings: (1) 'I am weary, O God ... and worn out' — ESV; (2) 'I am weary, O God ... how can I prevail?' — NRSV, NIV; (3) 'There is no God ... and I am helpless' — some commentators; (4) the Vulgate interprets the names: 'the man with whom God is, who was strengthened'.
 
-**Other writings of the period.** The LXX (2nd century BC) found no names here: 'thus says the man to those who trust in God, and I cease'. The formula 'declares the man' is followed elsewhere by a description of the speaker, not by an addressee (Num 24:3, 15; 2 Sam 23:1). Massa is a north Arabian tribe (Gen 25:14; inscriptions of Tiglath-pileser III), and Agur's question in 30:4 echoes a Babylonian saying ('who is tall enough to go up to heaven?'), so a weary sage's confession fits the kind of text. Confidence raised from low to medium.
+**Other writings of the period.** The LXX (2nd century BC) found no names here: 'thus says the man to those who trust in God, and I cease'. The formula 'declares the man' is followed elsewhere by a description of the speaker, not by an addressee (Num 24:3, 15; 2 Sam 23:1). Massa is a north Arabian tribe (Gen 25:14; inscriptions of Tiglath-pileser III), and Agur's question in 30:4 echoes a Babylonian saying ('who is tall enough to go up to heaven?'), so a weary sage's confession fits the kind of text. This evidence favours the confession; the translation keeps the Hebrew as pointed, with low confidence.
 
 ## Ecclesiastes
 

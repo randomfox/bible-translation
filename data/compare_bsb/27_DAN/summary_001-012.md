@@ -15,7 +15,7 @@
 1. **9:25–26 (sev 3 and 2).** "An anointed one, a prince" after seven weeks (Hebrew accents) or "the Messiah, the Prince" after seven and sixty-two weeks.
 2. **9:27.** "On the wing of abominations ... one who makes desolate" or "on the wing of the temple ... the abomination that causes desolation".
 3. **7:13 (sev 2).** "One like a son of man" or "One like the Son of Man".
-4. **7:18, 8:25, 11:41.** "The holy ones of the Most High" or "the saints"; destroying many "without warning" or "in a time of peace"; "tens of thousands shall fall" or "many countries". In each the BSB keeps the KJV's reading.
+4. **7:18, 8:25.** "The holy ones of the Most High" or "the saints"; destroying many "without warning" or "in a time of peace". In each the BSB keeps the KJV's reading.
 
 ## Assessment
 

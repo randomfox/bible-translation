@@ -139,7 +139,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--rule)
   <div class="tile"><b>31,155</b><span>verses translated from Hebrew, Aramaic and Greek</span></div>
   <div class="tile"><b>2,027</b><span>differences flagged</span></div>
   <div class="tile"><b>6.4%</b><span>of verses carry at least one flag</span></div>
-  <div class="tile"><b>13</b><span>major differences (severity 3)</span></div>
+  <div class="tile"><b>12</b><span>major differences (severity 3)</span></div>
 </section>
 
 <section class="prose stack">
@@ -161,14 +161,14 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--rule)
     <div class="panel">
       <h3>Flags by severity</h3>
       <div class="sevs" id="sevBars"></div>
-      <p class="note">83% of flags are nuance. One in six changes the sense noticeably. Thirteen alter what a passage says.</p>
+      <p class="note">83% of flags are nuance. One in six changes the sense noticeably. Twelve alter what a passage says.</p>
     </div>
   </div>
 </section>
 
 <section class="stack">
-  <h2>The thirteen major differences</h2>
-  <p class="prose">These are the places where a KJV reader meets a meaningfully different text or claim. Five come from the Greek text behind the KJV. The other eight are places where the Hebrew can be read more than one way, and several are still debated: each shows how confident this translation is in its reading and, where the evidence is balanced, says that the KJV's reading is equally valid. A November 2026 review of the contested passages changed two former major differences, Job 13:15 and Psalm 22:16, which now read as the KJV does.</p>
+  <h2>The twelve major differences</h2>
+  <p class="prose">These are the places where a KJV reader meets a meaningfully different text or claim. Five come from the Greek text behind the KJV. The other seven are places where the Hebrew can be read more than one way, and several are still debated: each shows how confident this translation is in its reading and, where the evidence is balanced, says that the KJV's reading is equally valid. A November 2026 review of the contested passages changed two former major differences, Job 13:15 and Psalm 22:16, which now read as the KJV does. In December 2026 a third, 2 Samuel 21:19, came to read "the brother of Goliath" as the KJV does, because the Hebrew of Samuel contradicts 1 Samuel 17.</p>
   <div class="major" id="major"></div>
 </section>
 
@@ -210,7 +210,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--rule)
         <li><b>Guesses at rare words.</b> The KJV renders the wild ox as a "unicorn" (Numbers, Deuteronomy, Job, Psalms, Isaiah). It also has "badgers' skins", "mules" for hot springs, and "dragons" for jackals.</li>
         <li><b>Cult vocabulary.</b> The goddess Asherah's cult poles become "groves" throughout Kings and Chronicles. Shrine personnel become "sodomites". Goat-demons become "devils".</li>
         <li><b>Messianic readings of ambiguous verses.</b> Examples are Gen 49:10, Ps 22:16, Isa 7:14 and Dan 9:25, plus Job's three famous lines of faith.</li>
-        <li><b>Harmonising.</b> At 2 Sam 21:19 the KJV adds "the brother of" so that Elhanan does not kill Goliath. In 2 Sam 8:18 and 20:26 David's sons are called "chief rulers" where the Hebrew says priests.</li>
+        <li><b>Softening.</b> In 2 Sam 8:18 and 20:26 David's sons are called "chief rulers" where the Hebrew says priests.</li>
         <li><b>English that has shifted.</b> Older senses of "replenish", "tempt", "prevent", "let", "meat offering" and "Thou shalt not kill" now mislead.</li>
       </ul>
     </div>
@@ -248,7 +248,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--rule)
       <tbody id="books"></tbody>
     </table>
   </div>
-  <p class="note prose">Malachi has the highest rate (29 per 100 verses) and Jonah the lowest (2). Short books swing widely, so the rates are most meaningful for the longer books. Revelation has the highest share of textual flags: 76%, because Erasmus had only one incomplete manuscript of it.</p>
+  <p class="note prose">Malachi has the highest rate (29 per 100 verses) and Jonah the lowest (2). Short books swing widely, so the rates are most meaningful for the longer books. Revelation has the highest share of textual flags: 77%, because Erasmus had only one incomplete manuscript of it.</p>
 </section>
 
 <section class="panel">
@@ -277,17 +277,16 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--rule)
 </div>
 
 <script>
-const BOOKS = [["Genesis","OT",1533,127,25,1,2],["Exodus","OT",1213,99,27,0,1],["Leviticus","OT",859,79,17,0,2],["Numbers","OT",1289,77,15,0,0],["Deuteronomy","OT",959,101,20,1,3],["Joshua","OT",658,41,3,0,3],["Judges","OT",618,71,12,0,1],["Ruth","OT",85,7,1,0,2],["1 Samuel","OT",811,62,5,0,7],["2 Samuel","OT",695,67,13,1,7],["1 Kings","OT",817,63,11,0,1],["2 Kings","OT",719,64,15,0,5],["1 Chronicles","OT",943,36,2,0,7],["2 Chronicles","OT",822,49,6,0,14],["Ezra","OT",280,14,1,0,1],["Nehemiah","OT",405,13,0,0,3],["Esther","OT",167,7,2,0,0],["Job","OT",1070,68,17,2,4],["Psalms","OT",2527,113,23,0,11],["Proverbs","OT",915,50,11,0,3],["Ecclesiastes","OT",222,15,5,0,3],["Song of Songs","OT",117,11,0,0,1],["Isaiah","OT",1291,71,14,2,8],["Jeremiah","OT",1364,42,4,0,8],["Lamentations","OT",154,6,0,0,2],["Ezekiel","OT",1273,44,5,0,3],["Daniel","OT",357,19,8,1,0],["Hosea","OT",197,17,1,0,0],["Joel","OT",73,3,0,0,0],["Amos","OT",146,7,1,0,0],["Obadiah","OT",21,2,0,0,0],["Jonah","OT",48,1,0,0,0],["Micah","OT",105,5,1,0,0],["Nahum","OT",47,3,0,0,0],["Habakkuk","OT",56,4,1,0,0],["Zephaniah","OT",53,2,0,0,0],["Haggai","OT",38,1,1,0,0],["Zechariah","OT",211,21,1,0,1],["Malachi","OT",55,16,2,0,0],["Matthew","NT",1068,64,10,0,44],["Mark","NT",673,39,12,1,32],["Luke","NT",1149,73,10,0,56],["John","NT",878,47,4,1,30],["Acts","NT",1002,54,10,0,30],["Romans","NT",433,34,1,0,18],["1 Corinthians","NT",437,29,1,0,13],["2 Corinthians","NT",256,16,0,0,6],["Galatians","NT",149,14,0,0,8],["Ephesians","NT",155,15,0,0,11],["Philippians","NT",104,9,2,0,2],["Colossians","NT",95,11,0,0,8],["1 Thessalonians","NT",89,6,0,0,3],["2 Thessalonians","NT",47,6,0,0,4],["1 Timothy","NT",113,14,1,0,7],["2 Timothy","NT",83,6,0,0,3],["Titus","NT",46,4,0,0,2],["Philemon","NT",25,2,0,0,2],["Hebrews","NT",303,28,2,0,14],["James","NT",108,11,0,0,5],["1 Peter","NT",105,10,0,0,6],["2 Peter","NT",61,7,1,0,3],["1 John","NT",105,12,0,1,9],["2 John","NT",13,3,0,0,3],["3 John","NT",15,2,0,0,1],["Jude","NT",25,6,1,0,4],["Revelation","NT",405,66,8,2,50]];
+const BOOKS = [["Genesis","OT",1533,127,25,1,2],["Exodus","OT",1213,98,27,0,1],["Leviticus","OT",859,78,17,0,2],["Numbers","OT",1289,77,15,0,0],["Deuteronomy","OT",959,101,20,1,3],["Joshua","OT",658,41,3,0,3],["Judges","OT",618,71,12,0,1],["Ruth","OT",85,7,1,0,2],["1 Samuel","OT",811,56,4,0,2],["2 Samuel","OT",695,64,12,0,6],["1 Kings","OT",817,63,11,0,1],["2 Kings","OT",719,63,15,0,4],["1 Chronicles","OT",943,32,2,0,4],["2 Chronicles","OT",822,44,7,0,9],["Ezra","OT",280,13,1,0,0],["Nehemiah","OT",405,13,0,0,2],["Esther","OT",167,7,2,0,0],["Job","OT",1070,65,17,2,2],["Psalms","OT",2527,104,23,0,4],["Proverbs","OT",915,45,10,0,1],["Ecclesiastes","OT",222,14,5,0,1],["Song of Songs","OT",117,11,0,0,0],["Isaiah","OT",1291,67,13,2,4],["Jeremiah","OT",1364,37,4,0,3],["Lamentations","OT",154,5,0,0,1],["Ezekiel","OT",1273,42,5,0,1],["Daniel","OT",357,18,8,1,0],["Hosea","OT",197,17,1,0,0],["Joel","OT",73,3,0,0,0],["Amos","OT",146,6,1,0,0],["Obadiah","OT",21,2,0,0,0],["Jonah","OT",48,1,0,0,0],["Micah","OT",105,5,1,0,0],["Nahum","OT",47,3,0,0,0],["Habakkuk","OT",56,4,1,0,0],["Zephaniah","OT",53,2,0,0,0],["Haggai","OT",38,1,1,0,0],["Zechariah","OT",211,21,1,0,1],["Malachi","OT",55,16,2,0,0],["Matthew","NT",1068,64,10,0,44],["Mark","NT",673,39,12,1,32],["Luke","NT",1149,72,10,0,55],["John","NT",878,47,4,1,30],["Acts","NT",1002,53,10,0,29],["Romans","NT",433,34,1,0,18],["1 Corinthians","NT",437,28,1,0,12],["2 Corinthians","NT",256,16,0,0,6],["Galatians","NT",149,14,0,0,8],["Ephesians","NT",155,15,0,0,11],["Philippians","NT",104,9,2,0,2],["Colossians","NT",95,11,0,0,8],["1 Thessalonians","NT",89,6,0,0,3],["2 Thessalonians","NT",47,6,0,0,4],["1 Timothy","NT",113,14,1,0,7],["2 Timothy","NT",83,6,0,0,3],["Titus","NT",46,4,0,0,2],["Philemon","NT",25,2,0,0,2],["Hebrews","NT",303,28,2,0,14],["James","NT",108,11,0,0,5],["1 Peter","NT",105,9,0,0,6],["2 Peter","NT",61,7,1,0,3],["1 John","NT",105,12,0,1,9],["2 John","NT",13,3,0,0,3],["3 John","NT",15,2,0,0,1],["Jude","NT",25,6,1,0,4],["Revelation","NT",405,65,8,2,50]];
 const CATS = {
-  OT: {LEXICAL:498, INTERP:511, ARCHAIC:18, NAME:100, MEANING:268, TEXT:103},
-  NT: {TEXT:374, INTERP:99, ARCHAIC:2, NAME:7, LEXICAL:82, MEANING:24}
+  OT: {LEXICAL:497, INTERP:504, ARCHAIC:18, NAME:97, MEANING:268, TEXT:60},
+  NT: {TEXT:371, INTERP:98, NAME:7, LEXICAL:81, MEANING:24, ARCHAIC:2}
 };
 const CAT_ORDER = [["TEXT","Manuscript","--cat-text"],["INTERP","Interpretation","--cat-interp"],["LEXICAL","Word sense","--cat-lex"],["MEANING","Meaning","--cat-mean"],["ARCHAIC","Archaic English","--cat-arch"],["NAME","Names","--cat-name"]];
-const SEV = [["Severity 1","nuance",1740,"--sev1"],["Severity 2","notable",333,"--sev2"],["Severity 3","major",13,"--sev3"]];
+const SEV = [["Severity 1","nuance",1685,"--sev1"],["Severity 2","notable",330,"--sev2"],["Severity 3","major",12,"--sev3"]];
 const MAJOR = [
   ["Genesis 49:10","Interpretation · medium confidence","until Shiloh come; and unto him shall the gathering of the people be","until the One to Whom it belongs comes, and the obedience of the peoples is His","\"Shiloh\" may be a place, a name, or shello, \"he to whom it belongs\". The KJV turns a debated phrase into a messianic name."],
   ["Deuteronomy 6:4","Interpretation · medium confidence, KJV equally valid","The LORD our God is one LORD","Yahweh our God, Yahweh is one","The Shema can state God's unity or Israel's exclusive loyalty (\"Yahweh alone\"). Both readings are ancient. This translation now keeps the unity reading of the LXX and Mark 12:29 and leaves the parsing open."],
-  ["2 Samuel 21:19","Manuscript (harmonised) · high confidence","slew the brother of Goliath the Gittite","struck down Goliath the Gittite","The Hebrew says Elhanan killed Goliath. The KJV adds \"the brother of\" in italics, taking it from 1 Chr 20:5, so that the verse agrees with 1 Samuel 17."],
   ["Job 19:26","Interpretation · medium confidence","though after my skin worms destroy this body, yet in my flesh shall I see God","after my skin has been thus destroyed, yet from my flesh I shall see God","\"Worms\" and \"body\" are KJV additions. The Hebrew allows bodily resurrection but does not state it."],
   ["Job 42:6","Interpretation · low confidence, KJV equally valid","Wherefore I abhor myself, and repent in dust and ashes","therefore I reject my words and repent, here in dust and ashes","The first verb has no object (the KJV supplies \"myself\"), and the second can mean \"repent\" or \"be comforted\". Job's last words are the book's central puzzle."],
   ["Isaiah 7:14","Interpretation · medium confidence","a virgin shall conceive","the young woman is pregnant","Almah means a young woman of marriageable age; the specific word for virgin is betulah. The KJV follows the Greek parthenos, the reading that Matthew 1:23 quotes and that the ESV, NIV, NASB and CSB keep."],

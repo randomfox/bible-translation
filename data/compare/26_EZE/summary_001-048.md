@@ -38,15 +38,11 @@
    - KJV: "until he come whose right it is".
    - Mine: "the one to whom judgment belongs".
    - *Mishpat* means judgment. The KJV wording adds a messianic echo of Gen 49:10.
-6. **14:14, 28:3**
-   - KJV: "Daniel".
-   - Mine: "Danel".
-   - The consonants *dn'l* point to the legendary sage known from Ugarit, not Ezekiel's younger contemporary.
-7. **39:11**
+6. **39:11**
    - KJV: "stop the [noses] of the passengers".
    - Mine: "block the travelers".
    - The KJV's italic supply invents a stench.
-8. **29:10, 30:6**
+7. **29:10, 30:6**
    - KJV: "from the tower of Syene".
    - Mine: "from Migdol to Syene".
    - This is a north-to-south merism naming two towns. The KJV read *migdol* as the common noun "tower".

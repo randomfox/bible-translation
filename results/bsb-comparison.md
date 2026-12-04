@@ -34,7 +34,7 @@ Only the BSB leaves out ROM 16:24, 1ES 1:1, 1ES 1:2, 1ES 1:3, 1ES 1:4, 1ES 1:5, 
 
 Every verse of the 66 books was read in both texts, under the same rules and severities as the KJV comparison. A difference is recorded where the two follow a different source text (TEXT, including the passages this translation brackets as doubtful), read the same words differently (INTERP), take a word in another sense (LEXICAL), say something different (MEANING), or differ in a name (NAME). Wording, word order, "Yahweh" against "the LORD" and the BSB's standing terms are not. Each book's summary in `data/compare_bsb/` says what recurs and what was left out. Many of the differences are places where the BSB keeps the KJV's reading against this translation.
 
-392 differences in 54 of the 66 books: INTERP 165, TEXT 109, LEXICAL 73, NAME 24, MEANING 21; 6 at severity 3, 49 at severity 2, 337 at severity 1. Severity as in the KJV comparison: 1, a nuance, where a careful reader gets the gist from either; 2, notable, where the clause means something noticeably different; 3, major, where the meaning is substantially different or the passage is of historic doctrinal weight. Most are in Genesis (42), Exodus (24), Psalms (23), 2 Samuel (21), Deuteronomy (19), Isaiah (16).
+387 differences in 54 of the 66 books: INTERP 165, TEXT 105, LEXICAL 73, NAME 23, MEANING 21; 5 at severity 3, 49 at severity 2, 333 at severity 1. Severity as in the KJV comparison: 1, a nuance, where a careful reader gets the gist from either; 2, notable, where the clause means something noticeably different; 3, major, where the meaning is substantially different or the passage is of historic doctrinal weight. Most are in Genesis (42), Exodus (24), Psalms (22), Deuteronomy (19), 2 Samuel (19), Isaiah (16).
 
 The differences at severity 2 and 3:
 
@@ -65,7 +65,6 @@ The differences at severity 2 and 3:
 | 1SA 13:1 | 2 | Saul was thirty years old when he became king, and he reigned over Israel forty-two years | Saul was [number missing] years old when he became king, and he reigned two years over Israel | The Masoretic Text reads "Saul was a son of ... year(s) when he began to reign, and two years he reigned over Israel"; the age is missing and two years is far too short (Acts 13:21 gives forty). The BSB supplies thirty (from a few late Septuagint manuscripts) and forty-two. This translation marks the gap and keeps "two years", as the Hebrew has it. |
 | 2SA 8:18 | 2 | priestly leaders | priests | Hebrew kohanim, the ordinary word for priests. Since David's sons were not Levites, the BSB softens it to "priestly leaders"; the parallel 1 Chr 18:17 has "chief officials at the king's side". This translation keeps the plain word. |
 | 2SA 12:14 | 2 | shown utter contempt for the word of the LORD | given the enemies of Yahweh great cause to scorn | The Masoretic Text reads "you have utterly scorned the enemies of Yahweh", usually explained as a scribal softening to avoid saying that David scorned Yahweh. This translation keeps the Masoretic wording, taken as "given the enemies of Yahweh great cause to scorn" (so the KJV). A Dead Sea Scroll (4QSam-a) has "the word of Yahweh", which the BSB follows. |
-| 2SA 21:19 | 3 | killed the brother of Goliath the Gittite | struck down Goliath the Gittite | The Masoretic Text says Elhanan son of Jaare-oregim killed Goliath, though 1 Sam 17 gives the victory to David. The parallel 1 Chr 20:5 has "Elhanan son of Jair killed Lahmi the brother of Goliath", and the BSB brings Samuel into line with it ("son of Jair ... the brother of Goliath"). This translation keeps the Hebrew of Samuel; the note gives the explanations (a second Goliath, or Elhanan as another name for David, or a copying error). |
 | 1KI 19:12 | 2 | a still, small voice | the sound of a thin silence | Hebrew qol demamah daqqah, "a sound (or voice) of thin (or fine) silence". The BSB keeps the KJV's "still small voice", which makes it a quiet speaking voice; the Hebrew points rather to a near silence after the wind, earthquake and fire, out of which the voice then speaks (v. 13). |
 | JOB 1:6 | 2 | Satan also came with them | the Satan also came among them | Hebrew hassatan has the article: "the adversary, the accuser", a title for a member of the heavenly court, not yet a proper name. The BSB, with the KJV, writes "Satan"; the same through 1:6–2:7. |
 | JOB 4:17 | 2 | Can a mortal be more righteous than God | Can mortal man be in the right before God? | Hebrew ha'enosh me'eloah yitsdaq: the min can be comparative ("more righteous than God") or "before, in the sight of God". The question is whether any mortal is righteous before God, not whether he surpasses God; the BSB keeps the KJV's comparative. |
@@ -123,15 +122,14 @@ How often each term appears in each text.
 | thee / thou / thy / thine | 0 | 0 | 17,221 |
 | He / Him / His mid-sentence | 6,750 | 5,442 | 104 |
 
-## The 13 major KJV differences
+## The 12 major KJV differences
 
-The comparison with the KJV marked 13 differences as changing what a passage says. This is where the BSB stands on each, judged by reading the three texts.
+The comparison with the KJV marked 12 differences as changing what a passage says. This is where the BSB stands on each, judged by reading the three texts.
 
 | Passage | KJV | CT | BSB | BSB sides with |
 |---|---|---|---|---|
 | GEN 49:10 | until Shiloh come; and unto him shall the gathering of the people be | until the One to Whom it belongs comes, and the obedience of the peoples is His | The scepter will not depart from Judah, nor the staff from between his feet, until Shiloh comes and the allegiance of the nations is his. | KJV |
 | DEU 6:4 | The LORD our God [is] one LORD | Yahweh our God, Yahweh is one | Hear, O Israel: The LORD our God, the LORD is One. | CT |
-| 2SA 21:19 | slew [the brother of] Goliath the Gittite | struck down Goliath the Gittite | Once again there was a battle with the Philistines at Gob, and Elhanan son of Jair the Bethlehemite killed the brother of Goliath the Gittite, the shaft of whose spear was like a weaver’s beam. | KJV |
 | JOB 19:26 | And [though] after my (Job's) skin [worms] destroy this [body], yet in my flesh shall I see God | And after my (Job's) skin has been thus destroyed, yet from my flesh I shall see God | Even after my skin has been destroyed, yet in my flesh I will see God. | CT |
 | JOB 42:6 | Wherefore I (Job) abhor [myself], and repent in dust and ashes | I (Job) reject my words and repent | Therefore I retract my words, and I repent in dust and ashes.” | CT |
 | ISA 7:14 | a virgin shall conceive | the young woman is pregnant | Therefore the Lord Himself will give you a sign: Behold, the virgin will be with child and will give birth to a son, and will call Him Immanuel. | KJV |
@@ -143,7 +141,7 @@ The comparison with the KJV marked 13 differences as changing what a passage say
 | REV 22:14 | Blessed are they that do his commandments | Blessed are those who wash their robes | Blessed are those who wash their robes, so that they may have the right to the tree of life and may enter the city by its gates. | CT |
 | REV 22:19 | God shall take away his part out of the book of life | God will take away his share in the tree of life | And if anyone takes away from the words of this book of prophecy, God will take away his share in the tree of life and the holy city, which are described in this book. | CT |
 
-The BSB sides with the CT on 7 and with the KJV on 6.
+The BSB sides with the CT on 7 and with the KJV on 5.
 
 ## By book
 

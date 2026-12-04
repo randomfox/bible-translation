@@ -11,8 +11,7 @@
 
 ## Most important differences
 
-1. **1:12.** Paul behaved "with simplicity" (most manuscripts, this translation) or "in holiness" (some of the oldest, the BSB). The Greek words differ by two letters.
-2. **3:18.** Believers "beholding" the Lord's glory as in a mirror (this translation) or "reflecting" it (the BSB). The Greek verb can mean either.
+1. **3:18.** Believers "beholding" the Lord's glory as in a mirror (this translation) or "reflecting" it (the BSB). The Greek verb can mean either.
 
 ## Assessment
 

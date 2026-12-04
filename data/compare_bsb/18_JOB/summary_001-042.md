@@ -18,9 +18,8 @@
 2. **1:6 (sev 2).** "The Satan", the accuser of the heavenly court, or "Satan" as a proper name.
 3. **4:17 (sev 2).** "Can mortal man be in the right before God?" or "more righteous than God". "My eyes shall see, and not another" or "not as a stranger", in Job's confession of his Redeemer.
 4. **7:20.** "A burden to myself" (Hebrew, a scribal correction) or "a burden to you".
-5. **6:14.** Who forsakes the fear of the Almighty: the friend who withholds kindness, or the despairing man who still deserves it.
-6. **38:36.** "The ibis ... the rooster" or "the heart ... the mind".
-7. **31:33.** "As others do" or "like Adam".
+5. **38:36.** "The ibis ... the rooster" or "the heart ... the mind".
+6. **31:33.** "As others do" or "like Adam".
 
 ## Assessment
 

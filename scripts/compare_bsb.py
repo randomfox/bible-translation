@@ -21,8 +21,8 @@ BSB = ROOT / "cache/sources/engbsb/engbsb_vpl.txt"
 BSB_URL = "https://ebible.org/Scriptures/engbsb_vpl.zip"
 OUT = ROOT / "results"
 
-# Who the BSB sides with on each of the 13 severity-3 KJV differences. Judged by reading the three texts; see the table.
-MAJOR = {("GEN", 49, 10): "KJV", ("DEU", 6, 4): "CT", ("2SA", 21, 19): "KJV", ("JOB", 19, 26): "CT",
+# Who the BSB sides with on each of the severity-3 KJV differences. Judged by reading the three texts; see the table.
+MAJOR = {("GEN", 49, 10): "KJV", ("DEU", 6, 4): "CT", ("JOB", 19, 26): "CT",
          ("JOB", 42, 6): "CT", ("ISA", 7, 14): "KJV", ("ISA", 14, 12): "CT", ("DAN", 9, 25): "KJV",
          ("MAR", 16, 9): "KJV", ("JOH", 7, 53): "KJV", ("1JO", 5, 7): "CT", ("REV", 22, 14): "CT",
          ("REV", 22, 19): "CT"}
@@ -164,8 +164,8 @@ def main():
     for name, pat, fl in TERMS:
         n = [sum(len(re.findall(pat, t, fl)) for t in text[x].values()) for x in ("ct", "bsb", "kjv")]
         md.append(f"| {name} | {n[0]:,} | {n[1]:,} | {n[2]:,} |")
-    md += ["", "## The 13 major KJV differences", "",
-           "The comparison with the KJV marked 13 differences as changing what a passage says. This is where the BSB "
+    md += ["", f"## The {len(MAJOR)} major KJV differences", "",
+           f"The comparison with the KJV marked {len(MAJOR)} differences as changing what a passage says. This is where the BSB "
            "stands on each, judged by reading the three texts.", "",
            "| Passage | KJV | CT | BSB | BSB sides with |", "|---|---|---|---|---|"]
     side = collections.Counter()

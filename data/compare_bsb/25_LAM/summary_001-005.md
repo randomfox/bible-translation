@@ -12,7 +12,6 @@
 
 ## Most important differences
 
-1. **3:22.** "The steadfast love of Yahweh never ceases" or "because of the loving devotion of the LORD we are not consumed".
 
 ## Assessment
 

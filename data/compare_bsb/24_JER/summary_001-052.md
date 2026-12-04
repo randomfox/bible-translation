@@ -12,14 +12,12 @@
 
 ## Most important differences
 
-1. **46:15.** "Why has Apis fled? Why does your bull not stand?" (Septuagint) or "why have your warriors been laid low" (Hebrew).
-2. **23:33, 23:39.** The wordplay on *massa'*, "burden": "You are the burden" and "I will lift you up" (the Septuagint's division of the letters, followed here) or "What burden?" and "I will forget you" (the Masoretic Text, BSB).
-3. **31:3.** Yahweh appeared "to him" (Septuagint), "to me" (Hebrew) or, in the BSB, "to us".
-4. **48:9.** "Give wings to Moab" or "put salt on Moab".
-5. **20:3.** Pashhur's new name translated, "Terror on Every Side", or transliterated, "Magor-missabib".
-6. **13:4.** Jeremiah hides the loincloth at "the Euphrates" or at "Perath".
-7. **48:41.** "The cities" or the town of Kerioth.
+1. **31:3.** Yahweh appeared "to him" (Septuagint), "to me" (Hebrew) or, in the BSB, "to us".
+2. **48:9.** "Give wings to Moab" or "put salt on Moab".
+3. **20:3.** Pashhur's new name translated, "Terror on Every Side", or transliterated, "Magor-missabib".
+4. **13:4.** Jeremiah hides the loincloth at "the Euphrates" or at "Perath".
+5. **48:41.** "The cities" or the town of Kerioth.
 
 ## Assessment
 
-In the longest book of the prophets, the BSB and this translation agree on the sense almost throughout; the many differences in the reading diff are wording. The flags are places where this translation follows the Septuagint against the Hebrew (11:15, 23:33, 23:39, 31:3, 46:15), rare words (48:9, 48:12), words that one version reads as a name and the other as a common noun, and lines where the BSB keeps the KJV's reading (1:13, 15:11, 42:20, 43:12).
+In the longest book of the prophets, the BSB and this translation agree on the sense almost throughout; the many differences in the reading diff are wording. The flags are places where this translation follows the Septuagint against the Hebrew (11:15), rare words (48:9, 48:12), words that one version reads as a name and the other as a common noun, and lines where the BSB keeps the KJV's reading (1:13, 15:11, 42:20, 43:12).

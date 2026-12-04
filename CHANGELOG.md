@@ -10,10 +10,11 @@ before running `scripts/release.sh`.
 - Every verse was read again beside its source text. About 350 verses were corrected where the wording had drifted
   from the source, and pronouns for God are now capitalised throughout the Apocrypha.
 - The Old Testament follows the Masoretic Hebrew. It leaves it only where the Hebrew cannot be right, as at
-  2 Chronicles 22:2, where Ahaziah is twenty-two, not forty-two.
+  2 Chronicles 22:2, where Ahaziah is twenty-two, not forty-two. Eleven verses are read this way; in 2 Samuel 21
+  the five sons are Merab's, and Elhanan strikes down the brother of Goliath.
 - The same words now read the same from book to book: "forever", "Sabbath", the names of the feasts, and verses that
   are identical in Kings, Chronicles, Isaiah and the Psalms.
-- The notes comparing the translation with the KJV and the BSB follow the corrected text (2,027 and 392 differences).
+- The notes comparing the translation with the KJV and the BSB follow the corrected text (2,027 and 387 differences).
 - The full account is in results/fidelity-review.md.
 
 ## 8 · 2026-12-02 · Unfamiliar words explained

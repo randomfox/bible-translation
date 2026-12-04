@@ -30,9 +30,8 @@ By severity: 38 at sev 1, 4 at sev 2, 0 at sev 3.
 3. **10:5: "upright as the palm tree"** should be "like scarecrows in a cucumber field". The ridicule of idols is reversed.
 4. **46:25: "the multitude of No"** is Amon of Thebes, the Egyptian god.
 5. **17:9: "desperately wicked"** should be "desperately sick" (*'anush*, incurable).
-6. **23:33, 23:39:** the versions read "You are the burden" and "I will lift you up". These readings preserve the *massa'* pun that the MT and the KJV lose.
-7. **49:1, 3: "their king"** is Milcom, Ammon's god. **51:1: "them that rise up against me"** is Leb-kamai, a code-name for Chaldea.
-8. **39:3:** the KJV turns Babylonian titles into personal names. The list includes a Rab-saris whose name, Nabu-sharrussu-ukin, appears on a Babylonian tablet.
+6. **49:1, 3: "their king"** is Milcom, Ammon's god. **51:1: "them that rise up against me"** is Leb-kamai, a code-name for Chaldea.
+7. **39:3:** the KJV turns Babylonian titles into personal names. The list includes a Rab-saris whose name, Nabu-sharrussu-ukin, appears on a Babylonian tablet.
 
 ## Assessment
 
@@ -40,7 +39,7 @@ Jeremiah's prose (chs. 26–45, 52) is rendered by the KJV with great accuracy. 
 
 - rare words for plants, animals and objects: tomer, qerets, mitsar, chammanim;
 - cipher names and divine names that it translated as ordinary words: Milcom, Amon, Leb-kamai;
-- a few Masoretic readings that context or the versions correct: 27:1, 33:2, 46:15.
+- a few Masoretic readings that context or the versions correct: 27:1.
 
 Theologically central passages, such as the call (1), the temple sermon (7), the letter to the exiles (29) and the new covenant (31:31–34), match the Hebrew closely.
 

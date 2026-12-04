@@ -11,8 +11,7 @@
 
 ## Most important differences
 
-1. **8:14.** "Ashimah of Samaria" (a goddess) or "the guilt of Samaria".
-2. **6:12.** "Does one plow there with oxen?" or "does one plow the sea with oxen?"
+1. **6:12.** "Does one plow there with oxen?" or "does one plow the sea with oxen?"
 
 ## Assessment
 

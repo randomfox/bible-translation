@@ -15,7 +15,7 @@
 2. **18:3 (sev 2).** The nations "have fallen from" the wine of Babylon's passion (the oldest manuscripts) or "have drunk" it (the majority, BSB); the Greek words differ by one letter.
 3. **21:3.** In the new Jerusalem "they will be His peoples" (this translation, with two of the oldest manuscripts, so that all the nations become God's people) or "His people" (the BSB).
 
-4. **7:14, 19:15, 21:7.** "The ones coming out of the great tribulation" or "who have come out"; He will "shepherd" the nations with a rod of iron or "rule" them; the one who conquers "will inherit these things" or "all things". In each the BSB keeps the KJV's reading.
+4. **7:14, 21:7.** "The ones coming out of the great tribulation" or "who have come out"; the one who conquers "will inherit these things" or "all things". In each the BSB keeps the KJV's reading.
 
 ## Assessment
 

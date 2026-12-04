@@ -28,8 +28,7 @@ By severity: 10 at sev 1, 5 at sev 2, 0 at sev 3.
 3. **3:11: "he hath set the world in their heart"** should be "eternity". *'Olam* meant "world" only in later Hebrew.
 4. **2:8: "musical instruments, and that of all sorts"** renders *shiddah weshiddot*, most likely "concubines".
 5. **10:11: "a babbler is no better"** should be "no advantage to the charmer". *Ba'al hallashon* is the snake-charmer.
-6. **8:10: "forgotten"** versus "praised": the wicked were honoured in the city. The difference rests on a one-letter variant.
-7. **5:5 (KJV 5:6): "the angel"** is probably the temple messenger or priest.
+6. **5:5 (KJV 5:6): "the angel"** is probably the temple messenger or priest.
 
 ## Assessment
 

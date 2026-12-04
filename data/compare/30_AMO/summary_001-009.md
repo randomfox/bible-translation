@@ -41,14 +41,10 @@
    - KJV: "a thing of nought … horns".
    - Mine: "Lo-debar … Karnaim".
    - These are puns on real towns that the KJV translates away.
-5. **8:14**
-   - KJV: "the sin of Samaria".
-   - Mine: "Ashimah of Samaria".
-   - Ashimah is a goddess whose name puns on "guilt".
-6. **3:12**
+5. **3:12**
    - KJV: "in Damascus in a couch".
    - Mine: "part of a bed".
-7. **9:6**
+6. **9:6**
    - KJV: "his troop in the earth".
    - Mine: "his vault upon the earth".
 

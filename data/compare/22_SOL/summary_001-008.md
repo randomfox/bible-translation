@@ -27,7 +27,7 @@ All 11 flags are sev 1.
 4. **1:9: "a company of horses"** should be "my mare among Pharaoh's chariots".
 5. **4:1, 4:3, 6:7: "within thy locks"** should be "behind your veil".
 6. **8:6: "most vehement flame"** may be "the flame of Yah", which would be the only possible divine name in the book.
-7. **7:10 (KJV 7:9): "lips of those that are asleep"** comes from the MT, against the versions' "lips and teeth".
+7. **7:10 (KJV 7:9): "causing the lips of those that are asleep to speak"**: the Hebrew verb is better "gliding over" the lips of sleepers. The versions read "lips and teeth".
 
 ## Assessment
 

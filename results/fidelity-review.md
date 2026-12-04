@@ -58,7 +58,8 @@ three-year-old bull"), Proverbs 30:1 ("to Ithiel, to Ithiel and Ucal"), Isaiah 1
 Acts 7:46 ("the God of Jacob"), 1 Corinthians 15:49 ("we shall also bear"), Revelation 15:3 ("King of the ages").
 
 **The rule, set by the user on 2026-12-03:** the Masoretic Hebrew stands, except where its wording is an obvious
-impossibility; there the more consistent reading is used. Eight verses are read that way:
+impossibility; there the more consistent reading is used. Eleven verses are read that way (the last three were added
+on 2026-12-04, when the user applied the rule to contradictions the translation had not harmonised before):
 
 | Verse | Hebrew as it stands | Translation reads | Why the Hebrew cannot be right |
 |---|---|---|---|
@@ -70,6 +71,9 @@ impossibility; there the more consistent reading is used. Eight verses are read 
 | 1 Chronicles 18:16 | Abimelech son of Abiathar | Ahimelech son of Abiathar | He is Ahimelech at 24:3, 6, 31 and 2 Samuel 8:17. |
 | Jeremiah 27:1 | the reign of Jehoiakim | the reign of Zedekiah | Verses 3 and 12 and 28:1 place the word under Zedekiah. |
 | Jeremiah 52:20 | bulls that were under the stands | bulls that were under the Sea, and the stands | The bulls stood under the Sea (1 Kings 7:25, 44). |
+| 2 Samuel 21:8 | the five sons of Michal | the five sons of Merab | Michal had no child (6:23); Adriel's wife was Merab (1 Samuel 18:19). |
+| 2 Samuel 21:19 | Elhanan struck down Goliath | Elhanan struck down the brother of Goliath | David kills Goliath in 1 Samuel 17; 1 Chronicles 20:5 has "the brother of Goliath". |
+| 2 Chronicles 36:9 | Jehoiachin was eight years old | eighteen years old | 2 Kings 24:8 has eighteen; he had wives three months later (2 Kings 24:15). |
 
 **Difficult but not impossible, so left as the Hebrew has them.** These are the nearest cases on the other side of
 the line, listed so they can be reconsidered: 1 Samuel 1:24 (three bulls, then "the bull" in verse 25); 1 Kings 6:8
@@ -131,7 +135,7 @@ leftovers found none. Plural pronouns for God ("Let us make man") are lower case
 
 ## Contradictions between passages
 
-These are in the source texts. The translation gives each passage as its source has it, apart from the eight verses
+These are in the source texts. The translation gives each passage as its source has it, apart from the eleven verses
 above.
 
 - **NUM 3:39.** The Levite clans are 7,500 (3:22), 8,600 (3:28) and 6,200 (3:34), which makes 22,300, but the total in 3:39 is 22,000. The translation gives the Hebrew figures as they stand.
@@ -139,8 +143,8 @@ above.
 - **NUM 8:24.** Levites begin service at twenty-five here, at thirty in 4:3, 4:23 and 4:30, and at twenty in 1 Chronicles 23:24-27. The translation gives each figure as the Hebrew has it.
 - **DEU 10:6.** Aaron dies and is buried at Moserah here; in Numbers 20:22-28 and 33:38 he dies on Mount Hor, and Numbers 33:31 puts Moseroth before Bene-jaakan, the reverse of this verse. The translation follows the Hebrew in each place.
 - **JDG 4:11.** Moses' father-in-law is Reuel at Exodus 2:18, Jethro at Exodus 3:1 and 18:1 (Jether at 4:18), and Hobab here; Numbers 10:29 has "Hobab son of Reuel the Midianite, Moses' father-in-law", which can be read either way. The translation follows the Hebrew in each place.
-- **2SA 21:8.** "The five sons of Michal ... whom she bore to Adriel": 1 Samuel 18:19 gives Adriel's wife as Merab, and 2 Samuel 6:23 says Michal had no child. The Hebrew reads Michal here and is kept.
-- **2SA 21:19.** Elhanan strikes down Goliath the Gittite here; David does in 1 Samuel 17, and 1 Chronicles 20:5 has Elhanan strike down Lahmi the brother of Goliath.
+- **2SA 21:8.** The Hebrew reads "the five sons of Michal ... whom she bore to Adriel", but 1 Samuel 18:19 gives Adriel's wife as Merab and 2 Samuel 6:23 says Michal had no child. The translation reads Merab, with two Hebrew manuscripts, some Septuagint manuscripts and the Syriac, because the Hebrew wording cannot be right by the book's own account.
+- **2SA 21:19.** The Hebrew of Samuel has Elhanan strike down Goliath the Gittite; David does in 1 Samuel 17, and 1 Chronicles 20:5 has Elhanan strike down Lahmi the brother of Goliath. The translation reads "the brother of Goliath" here, at the user's direction (2026-12-04); the earlier contested-reading verdict had kept "Goliath".
 - **2SA 24:1.** The census: Yahweh incites David here, Satan in 1 Chronicles 21:1; the totals are 800,000 and 500,000 here (24:9) against 1,100,000 and 470,000 (1 Chronicles 21:5); seven years of famine here (24:13) against three (1 Chronicles 21:12); fifty shekels of silver here (24:24) against six hundred shekels of gold (1 Chronicles 21:25).
 - **2SA 8:4.** 1,700 horsemen here against 1,000 chariots and 7,000 horsemen in 1 Chronicles 18:4; 700 chariots and 40,000 horsemen at 10:18 against 7,000 chariots and 40,000 foot soldiers in 1 Chronicles 19:18.
 - **1KI 5:6.** 40,000 stalls of horses here (KJV 4:26) against 4,000 in 2 Chronicles 9:25; 3,300 chief officers at 5:30 (KJV 5:16) against 3,600 in 2 Chronicles 2:17 (KJV 2:18).
@@ -151,7 +155,7 @@ above.
 - **2KI 1:17.** Jehoram of Israel becomes king in the second year of Jehoram son of Jehoshaphat here, but in the eighteenth year of Jehoshaphat at 3:1; and 8:16 puts Jehoram of Judah's accession in the fifth year of Joram of Israel.
 - **2KI 8:25.** Ahaziah of Judah becomes king in the twelfth year of Joram here and in the eleventh at 9:29. His age is twenty-two at 8:26; the Hebrew of 2 Chronicles 22:2 says forty-two, which is impossible (his father died at forty), so the translation reads twenty-two there as well.
 - **2KI 15:30.** Hoshea takes the throne "in the twentieth year of Jotham", but Jotham reigns only sixteen years (15:33), and 17:1 dates Hoshea's accession to the twelfth year of Ahaz.
-- **2KI 24:8.** Jehoiachin is eighteen here and eight in 2 Chronicles 36:9; he is taken in Nebuchadnezzar's eighth year (24:12), the seventh in Jeremiah 52:28.
+- **2KI 24:8.** Jehoiachin is eighteen here; the Hebrew of 2 Chronicles 36:9 says eight, though he had wives when he was deported three months later (24:15), so the translation reads eighteen there as well. He is taken in Nebuchadnezzar's eighth year (24:12), the seventh in Jeremiah 52:28.
 - **2KI 25:8.** Details that differ in Jeremiah 52: the seventh day here, the tenth there (52:12); capitals three cubits high (25:17), five there (52:22) and in 1 Kings 7:16; five men of the king's council (25:19), seven there (52:25); the twenty-seventh day (25:27), the twenty-fifth there (52:31).
 - **1CH 23:3.** The Levites are counted from thirty years old here but from twenty at 23:24 and 23:27 (see also Numbers 8:24).
 - **2CH 13:2.** Abijah's mother is Micaiah daughter of Uriel of Gibeah here, but Maacah daughter of Absalom at 11:20 and (as Abishalom) at 1 Kings 15:2; 1 Kings 15:10 then names the same Maacah as Asa's mother.
@@ -221,9 +225,14 @@ not in the repository. There are 68 notes of this kind in the log, one per book 
 
 ## Effect on the comparisons
 
-- KJV comparison: 2,027 recorded differences in the 66 books (was 2,086). 59 notes described readings in which the
-  translation now agrees with the KJV and were removed; 27 were reworded.
-- BSB comparison: 392 recorded differences (was 422). 30 removed, 2 reworded.
+- KJV comparison: 2,027 recorded differences in the 66 books (was 2,086). 60 notes described readings in which the
+  translation now agrees with the KJV and were removed, 28 were reworded and 1 was added (2 Chronicles 36:9). The
+  differences that change what a passage says are now 12, not 13: 2 Samuel 21:19 reads as the KJV does.
+- BSB comparison: 387 recorded differences (was 422). 35 removed, 2 reworded.
+- Contested readings: two of the 83 verdicts changed. 2 Samuel 21:19 now reads "the brother of Goliath" (it kept
+  "Goliath"). Proverbs 30:1 now reads "to Ithiel, to Ithiel and Ucal", the Hebrew as pointed (it read "I am weary,
+  O God"); the rule keeps the Masoretic wording there because names are not an impossibility.
+- The book summaries of both comparisons no longer describe the differences that were removed.
 - Red letters: unchanged in extent (2,047 verses).
 
 ## Limits

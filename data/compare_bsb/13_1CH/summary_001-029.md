@@ -10,9 +10,8 @@
 
 ## Most important differences
 
-1. **11:20.** Abishai "chief of the thirty" (the Syriac, followed here) or "of the Three" (the Hebrew, BSB).
-2. **12:19.** The Spirit "clothed" Amasai or "came upon" him.
-3. **13:6.** God "enthroned above the cherubim" or, with the KJV, "between" them.
+1. **12:19.** The Spirit "clothed" Amasai or "came upon" him.
+2. **13:6.** God "enthroned above the cherubim" or, with the KJV, "between" them.
 
 ## Assessment
 

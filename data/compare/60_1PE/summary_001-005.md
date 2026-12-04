@@ -14,7 +14,6 @@
   - an added sentence in 4:14;
   - "into salvation" omitted at 2:2;
   - "Jesus. Amen" added at 5:14.
-- **Imperial context.** In 2:13 and 2:17 the KJV renders *basileus* as "the king". In a letter to Roman provinces this means the emperor.
 
 ## Most important differences
 

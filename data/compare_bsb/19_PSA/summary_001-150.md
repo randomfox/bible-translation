@@ -24,4 +24,4 @@
 
 ## Assessment
 
-Across 150 psalms the BSB and this translation say the same thing in almost every line; most of the differences are word choice ("pursue" or "follow", "steadfast love" or "mercy"). Where they part, the BSB usually takes the Septuagint or the reading quoted in the New Testament (8:6, 16:10, 19:5, 23:6, 105:28, 145:13), while this translation keeps the Masoretic Text. A few flags are rare words where each takes a different scholarly reading (29:9, 46:10, 58:2, 68:5), and some are lines where the BSB keeps the KJV's reading (10:3, 17:14, 27:13, 44:3, 73:10, 89:23, 144:14).
+Across 150 psalms the BSB and this translation say the same thing in almost every line; most of the differences are word choice ("pursue" or "follow", "steadfast love" or "mercy"). Where they part, the BSB usually takes the Septuagint or the reading quoted in the New Testament (8:6, 16:10, 19:5, 23:6, 105:28, 145:13), while this translation keeps the Masoretic Text. A few flags are rare words where each takes a different scholarly reading (29:9, 46:10, 58:2, 68:5), and some are lines where the BSB keeps the KJV's reading (10:3, 17:14, 27:13, 44:3, 89:23, 144:14).

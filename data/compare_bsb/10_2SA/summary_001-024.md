@@ -8,17 +8,15 @@
 
 - **Wording.** The BSB writes "LORD of Hosts", "delivered into your hand", "mighty men" for the warriors, "descendants of Rapha" for the giants (21:16–22), "palace" for the king's house, and "maidservant" for the woman of Tekoa's "servant". Not flagged.
 - **Verse numbering.** This translation keeps the Hebrew numbers, which run one ahead of the English in chapter 19 (19:1 is English 18:33).
-- **Parallels in Chronicles.** Many of the BSB's differences bring Samuel into line with 1 Chronicles 11–21 (8:4, 8:13, 10:18, 21:19, 23:8, 24:13), or with the Septuagint where the Hebrew is damaged (13:34, 15:7, 17:3). This translation keeps the Hebrew of Samuel and notes the parallel. Each is flagged.
+- **Parallels in Chronicles.** Many of the BSB's differences bring Samuel into line with 1 Chronicles 11–21 (8:4, 8:13, 10:18, 23:8, 24:13), or with the Septuagint where the Hebrew is damaged (13:34, 15:7, 17:3). This translation keeps the Hebrew of Samuel and notes the parallel. Each is flagged.
 
 ## Most important differences
 
-1. **21:19 (sev 3).** Who killed Goliath: in the Hebrew, Elhanan; in the BSB, following 1 Chr 20:5, Elhanan killed "the brother of Goliath".
-2. **12:14 (sev 2).** David "utterly scorned Yahweh" (the Hebrew without its scribal softening) or "the word of the LORD" (a Dead Sea Scroll, BSB).
-3. **8:18 (sev 2).** David's sons were "priests" or, as the BSB softens it, "priestly leaders".
-4. **8:13 (with 8:12).** "Arameans" (Hebrew) or "Edomites" (Chronicles, Septuagint, BSB).
-5. **24:13.** Seven years of famine (Hebrew) or three (Chronicles, BSB).
-6. **15:7.** "Forty years" (Hebrew) or "four years".
-7. **21:8.** Michal (Hebrew) or Merab, who actually married Adriel.
+1. **12:14 (sev 2).** David gave "the enemies of Yahweh" cause to scorn (the Hebrew) or scorned "the word of the LORD" (a Dead Sea Scroll, BSB).
+2. **8:18 (sev 2).** David's sons were "priests" or, as the BSB softens it, "priestly leaders".
+3. **8:13 (with 8:12).** "Arameans" (Hebrew) or "Edomites" (Chronicles, Septuagint, BSB).
+4. **24:13.** Seven years of famine (Hebrew) or three (Chronicles, BSB).
+5. **15:7.** "Forty years" (Hebrew) or "four years".
 
 ## Assessment
 

@@ -11,17 +11,16 @@
 - **Softening.** Several KJV renderings smooth over things the Hebrew states plainly, apparently for theological or moral reasons:
   - David's sons "were priests". The KJV has "chief rulers" (8:18).
   - Ira was "a priest to David". The KJV has "chief ruler" (20:26).
-  - Michal "bore" five sons. The KJV has "brought up", because 6:23 says she was childless (21:8).
+  - At 21:8 the Hebrew has Michal bear five sons to Adriel, though 6:23 says she was childless. The KJV keeps Michal and writes "brought up"; this translation reads Merab, Adriel's wife (1 Sam 18:19).
   - The Ammonites were "set to labor with saws". The KJV has "put them under saws", making it torture (12:31).
 
 ## Most important differences
 
-1. **21:19 (sev 3).** The Hebrew says Elhanan killed Goliath. The KJV inserts "the brother of" in italics, taking it from 1 Chr 20:5, to harmonise with 1 Samuel 17. This is the clearest case in the Old Testament of the KJV altering the sense of the Hebrew to remove a contradiction.
+1. **21:8 (sev 2).** The five sons borne to Adriel. The Hebrew names Michal, who had no child (6:23). This translation reads Merab, with two Hebrew manuscripts, the Septuagint and the Syriac; the KJV keeps Michal and softens "bore" to "brought up". (At 21:19 both versions now read "the brother of Goliath", with 1 Chr 20:5; the Hebrew of Samuel says Elhanan killed Goliath.)
 2. **8:18, 20:26.** "chief rulers" where the Hebrew word is *kohanim*, priests.
-3. **12:14.** "given great occasion to the enemies of the LORD". "The enemies of" was added by scribes out of reverence. The underlying sense is "you have utterly scorned Yahweh".
-4. **14:14.** "neither doth God respect any person". The Hebrew means "God does not take away life". It is the wise woman's plea for mercy.
-5. **1:18.** "teach the children of Judah the use of the bow". "Bow" is probably the title of David's lament, not an order for archery training.
-6. **3:29.** "one that leaneth on a staff". The word means a spindle, a woman's tool, so the curse wishes effeminacy on Joab's house.
+3. **14:14.** "neither doth God respect any person". The Hebrew means "God does not take away life". It is the wise woman's plea for mercy.
+4. **1:18.** "teach the children of Judah the use of the bow". "Bow" is probably the title of David's lament, not an order for archery training.
+5. **3:29.** "one that leaneth on a staff". The word means a spindle, a woman's tool, so the curse wishes effeminacy on Joab's house.
 
 ## Assessment
 

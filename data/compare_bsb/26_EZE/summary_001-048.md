@@ -14,10 +14,8 @@
 
 1. **42:16–20.** The temple area is 500 "reeds" on each side (Hebrew) or 500 "cubits" (Greek), a sixfold difference in size.
 2. **45:1, 45:5.** The holy district is 10,000 or 20,000 cubits wide, and the Levites receive "twenty chambers" or "towns" to live in.
-3. **3:12.** "Blessed be the glory of Yahweh from his place" (Hebrew) or "as the glory of Yahweh rose from its place" (a one-letter correction).
-4. **22:25.** "A conspiracy of her prophets" (Hebrew) or "of the princes" (Greek).
-5. **28:3.** "Wiser than Danel" (the ancient sage) or "than Daniel".
-6. **1:26, 28:13.** The gems of the vision and of the king of Tyre's covering: "lapis lazuli", "carnelian", "moonstone", or the KJV's "sapphire", "ruby" and "diamond", which the BSB keeps.
+3. **22:25.** "A conspiracy of her prophets" (Hebrew) or "of the princes" (Greek).
+4. **1:26, 28:13.** The gems of the vision and of the king of Tyre's covering: "lapis lazuli", "carnelian", "moonstone", or the KJV's "sapphire", "ruby" and "diamond", which the BSB keeps.
 
 ## Assessment
 

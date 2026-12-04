@@ -22,4 +22,4 @@
 
 ## Assessment
 
-The BSB and this translation tell the same story in 1 Samuel. They differ chiefly over the text: where the Hebrew has an impossible number, a gap or a scribal softening, the BSB usually takes the Septuagint's reading and this translation keeps the Hebrew with a note. At 20:19 and 20:41 it is the other way round. A further group of differences comes from the BSB keeping the KJV's reading of a word.
+The BSB and this translation tell the same story in 1 Samuel. They differ chiefly over the text: where the Hebrew has an impossible number, a gap or a scribal softening, the BSB usually takes the Septuagint's reading and this translation keeps the Hebrew with a note. A further group of differences comes from the BSB keeping the KJV's reading of a word.

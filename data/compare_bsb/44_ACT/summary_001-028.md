@@ -13,9 +13,7 @@
 ## Most important differences
 
 1. **20:28.** The church of God "which He obtained with the blood of His own" (this translation, meaning His own Son) or "with His own blood" (the BSB). The Greek allows both.
-2. **7:46.** David asks to find a dwelling place "for the house of Jacob" (the oldest manuscripts) or "for the God of Jacob" (the later ones).
-3. **11:20.** Men of Cyprus and Cyrene spoke at Antioch "to the Hellenists" (Greek-speaking Jews) or "to the Greeks".
-4. **12:25.** Barnabas and Saul "returned to Jerusalem" (the best-attested, puzzling reading) or fulfilled "their mission to Jerusalem" and returned (the BSB's smoothing).
+2. **11:20.** Men of Cyprus and Cyrene spoke at Antioch "to the Hellenists" (Greek-speaking Jews) or "to the Greeks".
 
 ## Assessment
 
