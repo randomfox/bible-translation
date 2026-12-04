@@ -1,32 +1,32 @@
-1:1	Paul, a servant of Christ Jesus, called to be an apostle, set apart for the gospel of God,
-1:2	which He promised beforehand through His prophets in the holy Scriptures,
-1:3	concerning His Son, Who was descended from David according to the flesh
-1:4	and was declared to be the Son of God in power according to the Spirit of holiness by His resurrection from the dead, Jesus Christ our Lord,
-1:5	through Whom we have received grace and apostleship to bring about the obedience of faith for the sake of His name among all the nations,
-1:6	including you who are called to belong to Jesus Christ,
-1:7	to all those in Rome who are loved by God and called to be saints: Grace to you and peace from God our Father and the Lord Jesus Christ.
-1:8	First, I thank my God through Jesus Christ for all of you, because your faith is proclaimed in all the world.
-1:9	For God is my witness, Whom I serve with my spirit in the gospel of His Son, that without ceasing I mention you
-1:10	always in my prayers, asking that somehow by God's will I may now at last succeed in coming to you.
-1:11	For I long to see you, that I may impart to you some spiritual gift to strengthen you,
-1:12	that is, that we may be mutually encouraged by each other's faith, both yours and mine.
-1:13	I do not want you to be unaware, brothers, that I have often intended to come to you (but thus far have been prevented), in order that I may reap some harvest among you as well as among the rest of the Gentiles.
-1:14	I am under obligation both to Greeks and to barbarians, both to the wise and to the foolish.
-1:15	So I am eager to preach the gospel to you also who are in Rome.
-1:16	For I am not ashamed of the gospel, for it is the power of God for salvation to everyone who believes, to the Jew first and also to the Greek.
-1:17	For in it the righteousness of God is revealed from faith for faith, as it is written, "The righteous shall live by faith."
-1:18	For the wrath of God is revealed from heaven against all ungodliness and unrighteousness of men, who by their unrighteousness suppress the truth.
-1:19	For what can be known about God is plain to them, because God has shown it to them.
-1:20	For His invisible attributes, namely, His eternal power and divine nature, have been clearly perceived, ever since the creation of the world, in the things that have been made. So they are without excuse.
-1:21	For although they knew God, they did not honor Him as God or give thanks to Him, but they became futile in their thinking, and their foolish hearts were darkened.
-1:22	Claiming to be wise, they became fools,
-1:23	and exchanged the glory of the immortal God for images resembling mortal man and birds and animals and creeping things.
-1:24	Therefore God gave them up in the lusts of their hearts to impurity, to the dishonoring of their bodies among themselves,
-1:25	because they exchanged the truth about God for a lie and worshiped and served the creature rather than the Creator, Who is blessed forever! Amen.
-1:26	For this reason God gave them up to dishonorable passions. For their women exchanged natural relations for those that are contrary to nature;
-1:27	and the men likewise gave up natural relations with women and were consumed with passion for one another, men committing shameless acts with men and receiving in themselves the due penalty for their error.
-1:28	Since they did not see fit to acknowledge God, God gave them up to a debased mind to do what ought not to be done.
-1:29	They were filled with all manner of unrighteousness, evil, covetousness, malice. They are full of envy, murder, strife, deceit, maliciousness. They are gossips,
-1:30	slanderers, haters of God, insolent, haughty, boastful, inventors of evil, disobedient to parents,
-1:31	foolish, faithless, heartless, ruthless.
-1:32	Though they know God's righteous decree that those who practice such things deserve to die, they not only do them but give approval to those who practice them.
+1:1	Paul, a slave of Christ Jesus, called as an apostle and set apart for the gospel of God,
+1:2	the gospel He promised long ago through His prophets in the holy Scriptures,
+1:3	concerning His Son: as to the flesh, He was born of the seed of David;
+1:4	as to the Spirit of holiness, He was marked out as Son of God in power by His resurrection from the dead: Jesus Christ our Lord.
+1:5	Through Him we received grace and apostleship, to bring about the obedience of faith among all the nations for the sake of His name.
+1:6	You too are among them, called to belong to Jesus Christ.
+1:7	To all God's beloved in Rome, called to be saints: Grace to you and peace from God our Father and the Lord Jesus Christ.
+1:8	To begin with, I thank my God through Jesus Christ for every one of you, because your faith is being reported all over the world.
+1:9	God, Whom I serve with my spirit in the gospel of His Son, is my witness that I mention you without ceasing.
+1:10	In my prayers I ask continually that now at last, by God's will, the way may somehow be opened for me to come to you.
+1:11	For I long to see you, so that I may pass on to you some spiritual gift to make you strong,
+1:12	or rather, so that when I am among you we may be encouraged together by one another's faith, yours and mine.
+1:13	I want you to know, brothers, that I have often intended to come to you, though I have been prevented until now, so that I might gather some fruit among you too, as I have among the other Gentiles.
+1:14	I am in debt to Greeks and to barbarians, to the wise and to the foolish alike.
+1:15	Hence my eagerness to preach the gospel to you in Rome as well.
+1:16	I am not ashamed of the gospel: it is God's power for salvation to everyone who believes, to the Jew first and also to the Greek.
+1:17	For in it God's righteousness is revealed, from faith to faith, as it is written: "The righteous will live by faith."
+1:18	God's wrath is being revealed from heaven against all the ungodliness and unrighteousness of people who by their unrighteousness suppress the truth.
+1:19	For what can be known of God is plain among them; God Himself has made it plain to them.
+1:20	Ever since the world was created, His invisible qualities, His eternal power and divine nature, have been clearly seen, being understood through the things He has made. So they have no excuse.
+1:21	Though they knew God, they neither glorified Him as God nor gave Him thanks. Instead their reasoning turned empty, and their senseless hearts were darkened.
+1:22	Professing to be wise, they became fools,
+1:23	and they traded the glory of the imperishable God for images in the likeness of perishable man, of birds, of four-footed animals, and of reptiles.
+1:24	So God handed them over, in the cravings of their hearts, to impurity, so that they dishonored their bodies with one another.
+1:25	They traded the truth of God for the lie, and they revered and served the creature instead of the Creator, Who is blessed forever. Amen.
+1:26	That is why God handed them over to degrading passions. Their women traded natural relations for what is against nature,
+1:27	and in the same way the men gave up natural relations with women and burned with desire for one another. Men did shameful things with men and received in their own persons the fitting wage of their error.
+1:28	And as they did not see fit to keep God in mind, God handed them over to an unfit mind, to do what should not be done.
+1:29	They are filled with every kind of unrighteousness, evil, greed, and malice; they are full of envy, murder, quarreling, deceit, and spite. They are whisperers,
+1:30	slanderers, God-haters, insolent, arrogant, boastful, contrivers of evil, disobedient to parents,
+1:31	senseless, faithless, loveless, merciless.
+1:32	They know God's just decree that those who do such things deserve death, yet they not only do them but applaud others who practice them.
