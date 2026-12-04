@@ -8,7 +8,97 @@ Measured on 2026-12-04, with the owner's permission to fetch sample chapters of 
 - **Old Testament:** 35% of sampled verses have the same words in the same order as the ESV, 56% are at least 95% alike and 89% at least 80% alike.
 - **For scale:** the translation's median likeness to the BSB on the same verses is 0.72, and the ESV's own likeness to the BSB is 0.71. Two independent modern translations of the same verse are about that alike. The translation's likeness to the ESV is 0.99.
 - **Apocrypha:** 1 Esdras and 1–4 Maccabees stand to the NRSV as the New Testament stands to the ESV. Wisdom and Baruch are close in part. Tobit, Judith, Sirach and 2 Esdras 3 and 10 are not close.
+- **Why:** the model that drafted the text reproduced the ESV from memory; the Hebrew and Greek do not force this wording (see "Why the wording matches").
 - **What this means:** across most of the Bible the text is the ESV's wording with the changes this project has made to it (Yahweh for "the LORD", capital pronouns, smoother phrasing, the corrections of the review), and in five Apocrypha books the NRSV's. It is not an independent translation in those parts. Both versions are under copyright.
+
+## Why the wording matches
+
+Checked on 2026-12-04, on the same sample. The question was whether the wording is the ESV's because the Hebrew and
+Greek leave little room, or because the model that drafted the text was reproducing an English version it knows.
+Five tests, and they agree: the wording comes from the model's memory of the ESV, not from the source text.
+
+1. **How alike do independent translations get?** On the 3,088 sampled verses that all six versions have, every
+   pair was measured the same way.
+
+   | Pair | Median likeness | At least 95% alike | Same words in the same order |
+   |---|---|---|---|
+   | **This translation and the ESV** | **0.99** | **68%** | **48%** |
+   | ESV and WEB | 0.76 | 6% | 3% |
+   | ESV and BSB | 0.71 | 4% | 3% |
+   | ESV and KJV | 0.65 | 2% | 1% |
+   | ESV and Young's Literal | 0.54 | 1% | 0% |
+   | This translation and the WEB | 0.76 | 7% | 4% |
+   | This translation and the BSB | 0.72 | 5% | 3% |
+   | KJV and WEB | 0.72 | | |
+   | WEB and BSB | 0.65 | | |
+   | KJV and Young's Literal | 0.63 | | |
+   | KJV and BSB | 0.55 | | |
+   | BSB and Young's Literal | 0.46 | | |
+
+   Careful translations of the same verse, formal ones included, agree word for word in about one verse in thirty.
+   This translation agrees with the ESV in one verse in two. Even two revisions of the same parent do not get that
+   close: against the NRSV, which like the ESV revises the RSV, the control chapters above are 0.87 alike, with a
+   fifth of verses at least 95% alike. If the source text forced this wording, the BSB, the WEB and Young's would
+   be forced to it as well, and they are not.
+
+2. **Whose turns of phrase are in the text?** For each version, the four-word phrases found in that version alone
+   (in none of the other four, in the same verse) were counted, and then how many of them stand in this
+   translation.
+
+   | Phrases found only in | How many | Of those, in this translation |
+   |---|---|---|
+   | ESV | 27,756 | 21,081 (76%) |
+   | WEB | 26,233 | 1,205 (5%) |
+   | BSB | 37,698 | 1,451 (4%) |
+   | Young's Literal | 51,416 | 274 (1%) |
+   | KJV | 37,513 | 103 (0%) |
+
+   These are the places where a translator has a choice, since four other versions chose otherwise. Three quarters
+   of the ESV's own choices are here; about one in twenty of anyone else's.
+
+3. **Where the wording went against the source.** The review corrected verses whose wording did not match the
+   Hebrew or Greek file the chapter was translated from (a different manuscript reading, an added or dropped
+   phrase). 27 of those corrections fall in the sampled chapters. In 22 of them (81%) the wording that was there
+   before the correction is the ESV's wording of that verse; the corrected wording is the ESV's in 4. A model
+   reading the source cannot arrive at a reading the source does not have. It can only bring it from elsewhere.
+
+4. **The first draft.** Each sampled chapter's earliest committed text was measured, before any smoothing, review
+   or correction.
+
+   | | Median likeness | Same words in the same order | At least 95% alike |
+   |---|---|---|---|
+   | New Testament, first draft | 1.00 | 94% | 97% |
+   | New Testament, today | 1.00 | 74% | 93% |
+   | Old Testament, first draft | 0.98 | 44% | 61% |
+   | Old Testament, today | 0.96 | 35% | 56% |
+
+   The likeness was greatest at the start and every later pass has reduced it. The New Testament as first drafted
+   was the ESV, with "Yahweh" and capital pronouns, in nineteen verses out of twenty.
+
+5. **Doing it again, live.** Fourteen verses (Acts 14:8–15 and 2 Chronicles 27:1–6) were translated afresh from the
+   Greek and Hebrew, without looking at any English version, twice: once writing down the first formal rendering
+   that came, as the project's instructions ask, and once choosing the words on purpose.
+
+   | | Median likeness to the ESV | Same words in the same order | To the BSB | To the KJV |
+   |---|---|---|---|---|
+   | First rendering that came | 1.00 | 11 of 14 | 0.71 | 0.66 |
+   | Words chosen on purpose | 0.57 | 0 of 14 | 0.61 | 0.49 |
+   | This translation today | 0.98 | 5 of 14 | 0.71 | 0.65 |
+
+   Asked for a formal translation of a Bible verse, the model's most likely next words are the ESV's, which it
+   has seen many times. A different rendering is just as available from the same Greek and Hebrew, and is what
+   comes out when the wording is chosen and not recalled. Limits of this test: fourteen verses, a model that had
+   been reading this text all day, and not necessarily the same model that made the first draft.
+
+**What the source text does account for.** The meaning. The review checked every verse against its source, and the
+sense is the source's. Where the Hebrew is a list of names or a plain narrative clause, there is little room and
+any formal translation looks alike (the 1 Chronicles sample is 0.80 like the BSB too). That explains a likeness of 0.7 to
+0.8. It does not explain 0.99.
+
+**Why the Old Testament is less alike than the New.** Not tested. The likely reasons are the ones visible in the
+history: the Old Testament was drafted with more departures from the start (44% identical against 94%), "Yahweh"
+changes the word order around the divine name more often, and its chapters have had more smoothing and more
+corrections.
 
 ## Method
 

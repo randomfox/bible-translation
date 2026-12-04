@@ -9,8 +9,9 @@ Open items after the review against the source texts (December 2026). The accoun
 - [ ] **Borrowed wording: decide what to do.** Measured on 2026-12-04 (`results/borrowed-wording.md`): in a
       sample of a tenth of the Bible, 74% of New Testament verses and 35% of Old Testament verses have the same
       words in the same order as the ESV, and 93% and 56% are at least 95% alike; 1 Esdras and 1–4 Maccabees
-      stand the same way to the NRSV. Both versions are under copyright, and the text is published here as a
-      fresh translation dedicated to the public domain. To decide: whether the repository, the released packs
+      stand the same way to the NRSV. The cause was tested the same day: the model recalled the ESV; the source
+      text does not force the wording (same file, "Why the wording matches"). Both versions are under
+      copyright, and the text is published here as a fresh translation dedicated to the public domain. To decide: whether the repository, the released packs
       and the app's bundled text stay public meanwhile; whether to retranslate the affected books from the
       Hebrew and Greek without that wording; and what the README, the comparison page and the licence should
       say.

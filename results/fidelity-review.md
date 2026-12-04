@@ -320,6 +320,12 @@ translation, and both versions are under copyright. The wording was checked agai
 else, so this does not make it inaccurate; it bears on the claim that the books were translated afresh, on the
 public-domain dedication, and on whether the text may be distributed.
 
+**Why it matches.** Tested on 2026-12-04 (five tests, in [borrowed-wording.md](borrowed-wording.md)). The source text
+does not force the wording: the BSB, the WEB, the KJV and Young's agree with the ESV word for word in 0% to 3% of
+the same verses, this translation in 48%. It holds 76% of the four-word phrases that only the ESV has and about 5%
+of those only the BSB or the WEB has. The first New Testament draft was the ESV word for word in 94% of sampled
+verses. The model that drafted the text was recalling the ESV, not arriving at it.
+
 ## Effect on the comparisons
 
 - KJV comparison: 2,098 recorded differences in the 66 books (2,086 before the review). Notes were removed where
