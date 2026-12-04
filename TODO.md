@@ -87,6 +87,17 @@ Open items after the review against the source texts (December 2026). The accoun
 The review read every verse against its source by eye. None of the following has been looked at as a question of
 its own.
 
+- [ ] **Well-known disputed readings where the translation has always followed its stated source.** The second look
+      at the text covered only the places the review had changed. Never weighed: Genesis 4:8 (no "Let us go out
+      to the field"); Deuteronomy 32:8 ("sons of Israel", where a Dead Sea Scroll and the Septuagint have "sons of
+      God") and 32:43; 1 Samuel 10:27–11:1, 13:1 ("[number missing]") and 14:41; 2 Samuel 15:7 ("forty years") and
+      24:13 ("seven years"); Psalm 145:13 (the missing line of the acrostic); Isaiah 53:11; Mark 1:1 (no "the Son of
+      God") and 1:41 ("moved with anger"); John 1:18; Romans 5:1; Jude 5 ("Jesus"). At 1 Corinthians 13:3 the
+      translation has "to be burned" where the SBL edition has "that I may boast". A list of such places from a
+      handbook of textual criticism would be the way to do this properly.
+- [ ] **The Apocrypha against the critical Greek text as a whole.** Only the verses the review had changed were
+      compared; everywhere else the translation still follows Brenton, whatever his text is worth there.
+- [ ] **2 Esdras against a critical Latin text.** It follows the Clementine Vulgate's appendix.
 - [ ] **Numbers, by machine.** Compare every number in each verse with the KJV and WEB (both are in the cache). The
       read-through checked numbers by eye only.
 - [ ] **Proper names, by machine.** Compare the names in each verse with the KJV and WEB to catch a name dropped,
