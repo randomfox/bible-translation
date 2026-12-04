@@ -5,6 +5,18 @@ followed by Markdown. `scripts/pack.py` puts the entries into the pack, and Bibl
 ones a reader hasn't seen when the Claude Translation is updated. Add a new entry at the top, with the next number,
 before running `scripts/release.sh`.
 
+## 14 · 2026-12-04 · New Testament translated afresh from the Greek
+
+- The whole New Testament (260 chapters, 7,942 verses) was translated again from the Greek, verse by verse. The
+  earlier wording was often very close to existing English versions; the new wording is the translation's own
+  (the measurements are in `results/borrowed-wording.md`).
+- The meaning is meant to be the same. Every reading chosen earlier, every correction and every note was kept, and
+  numbers, names and capital pronouns were checked by machine against the earlier text.
+- Every verse was then read a second time against the Greek, and 82 verses were corrected. None had reversed the
+  sense.
+- The notes on the KJV and the BSB follow the new wording (2,098 and 404 differences).
+- The Old Testament and the Apocrypha are unchanged.
+
 ## 13 · 2026-12-04 · Notes completed
 
 - Every reading that differs from the KJV's or the BSB's text now has a note: 24 added for the KJV and 23 for the
