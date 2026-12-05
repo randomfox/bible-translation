@@ -1,9 +1,9 @@
-13:1	When Joshua was old and advanced in years, Yahweh said to him, "You are old and advanced in years, and very much of the land still remains to be possessed.
+13:1	Joshua had grown old, well on in years, when Yahweh said to him, "You are old and well on in years, yet a great deal of the land remains to be taken.
 13:2	This is the land that remains: all the regions of the Philistines and all the land of the Geshurites,
-13:3	from the Shihor east of Egypt northward to the border of Ekron, which is counted as Canaanite; the five rulers of the Philistines, those of Gaza, Ashdod, Ashkelon, Gath, and Ekron; and the Avvim
-13:4	in the south; all the land of the Canaanites, and Mearah, which belongs to the Sidonians, as far as Aphek, to the border of the Amorites;
-13:5	the land of the Gebalites; and all Lebanon toward the sunrise, from Baal-gad below Mount Hermon to Lebo-hamath.
-13:6	All the inhabitants of the hill country from Lebanon to Misrephoth-maim, all the Sidonians, I Myself will drive out before the Israelites. Only allot the land to Israel as an inheritance, as I have commanded you.
+13:3	from the Shihor, which lies east of Egypt, north to the territory of Ekron (it is reckoned as Canaanite), with the five Philistine rulers at Gaza, Ashdod, Ashkelon, Gath, and Ekron, and the Avvim
+13:4	to the south; the whole land of the Canaanites, from Mearah of the Sidonians to Aphek and the Amorite border;
+13:5	the land of the Gebalites; and all of Lebanon to the east, from Baal-gad at the foot of Mount Hermon to Lebo-hamath.
+13:6	As for all the inhabitants of the hill country from Lebanon to Misrephoth-maim, all the Sidonians, I Myself will drive them out ahead of the Israelites. You have only to allot the land to Israel as an inheritance, as I commanded you.
 13:7	Now divide this land as an inheritance among the nine tribes and the half-tribe of Manasseh."
 13:8	With the other half of Manasseh the Reubenites and the Gadites received their inheritance, which Moses gave them beyond the Jordan to the east, as Moses the servant of Yahweh had assigned it to them:
 13:9	from Aroer on the rim of the Wadi Arnon and the town in the middle of the wadi, the whole plateau from Medeba to Dibon,
@@ -22,7 +22,7 @@
 13:22	Among those the Israelites put to the sword was Balaam son of Beor, the diviner.
 13:23	The border of the Reubenites was the Jordan and its bank. This was the inheritance of the Reubenites by their clans, with their towns and villages.
 13:24	Moses also gave an allotment to the tribe of Gad, to the Gadites by their clans.
-13:25	Their territory was Jazer, all the towns of Gilead, and half the land of the Ammonites as far as Aroer, which is east of Rabbah;
+13:25	Their territory comprised Jazer, all the towns of Gilead, and half the Ammonite country as far as Aroer, east of Rabbah;
 13:26	from Heshbon to Ramath-mizpeh and Betonim, and from Mahanaim to the territory of Debir;
 13:27	and in the valley, Beth-haram, Beth-nimrah, Succoth, and Zaphon, the rest of the kingdom of Sihon king of Heshbon, with the Jordan as the boundary, up to the end of the Sea of Chinnereth on the east side of the Jordan.
 13:28	This was the inheritance of the Gadites by their clans, with their towns and villages.
@@ -30,4 +30,4 @@
 13:30	Their territory ran from Mahanaim through all Bashan, the whole kingdom of Og king of Bashan, including all of Havvoth-jair in Bashan, sixty towns.
 13:31	Half of Gilead, with Ashtaroth and Edrei, the royal cities of Og in Bashan, went to the descendants of Machir son of Manasseh, to half of the Machirites by their clans.
 13:32	These are the inheritances Moses assigned on the plains of Moab, beyond the Jordan east of Jericho.
-13:33	But to the tribe of Levi Moses gave no inheritance; Yahweh, the God of Israel, is their inheritance, as He promised them.
+13:33	To the tribe of Levi, however, Moses gave no inheritance: Yahweh, the God of Israel, is their inheritance, as He told them.
