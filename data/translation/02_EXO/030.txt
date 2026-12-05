@@ -1,38 +1,38 @@
-30:1	"You shall make an altar for burning incense; you shall make it of acacia wood.
-30:2	It shall be a cubit long and a cubit wide; it shall be square, and two cubits high. Its horns shall be of one piece with it.
-30:3	You shall overlay it with pure gold, its top and its sides all around and its horns, and you shall make a gold molding around it.
-30:4	You shall make two gold rings for it under its molding; on its two sides you shall make them, on its two opposite sides, and they shall be holders for poles with which to carry it.
-30:5	You shall make the poles of acacia wood and overlay them with gold.
-30:6	You shall put it in front of the veil that is by the ark of the testimony, in front of the atonement cover that is over the testimony, where I will meet with you.
-30:7	Aaron shall burn fragrant incense on it. Every morning when he tends the lamps he shall burn it,
-30:8	and when Aaron sets up the lamps at twilight he shall burn it, a regular incense offering before Yahweh throughout your generations.
-30:9	You shall not offer unauthorized incense on it, or a burnt offering or a grain offering, and you shall not pour a drink offering on it.
-30:10	Aaron shall make atonement on its horns once a year. With the blood of the sin offering of atonement he shall make atonement for it once a year throughout your generations. It is most holy to Yahweh."
-30:11	Yahweh said to Moses,
-30:12	"When you take a census of the people of Israel to register them, each shall give a ransom for his life to Yahweh when you register them, so that there may be no plague among them when you register them.
-30:13	This is what each one who passes over to those registered shall give: half a shekel according to the shekel of the sanctuary (the shekel is twenty gerahs), half a shekel as a contribution to Yahweh.
-30:14	Everyone who passes over to those registered, from twenty years old and upward, shall give Yahweh's contribution.
-30:15	The rich shall not give more, and the poor shall not give less, than half a shekel, when you give Yahweh's contribution to make atonement for your lives.
-30:16	You shall take the atonement money from the people of Israel and give it for the service of the tent of meeting; it shall be a reminder for the people of Israel before Yahweh, to make atonement for your lives."
+30:1	"Make an altar of acacia wood for burning incense.
+30:2	It is to be square, a cubit long and a cubit wide, and two cubits high, with its horns of one piece with it.
+30:3	Overlay its top, all its sides, and its horns with pure gold, and make a gold molding around it.
+30:4	Make two gold rings for it below the molding on two opposite sides, to hold the poles used to carry it.
+30:5	Make the poles of acacia wood and overlay them with gold.
+30:6	Place the altar in front of the veil that hangs before the ark of the testimony, before the atonement cover that is over the testimony, where I will meet with you.
+30:7	Aaron is to burn fragrant incense on it every morning when he tends the lamps,
+30:8	and again when he sets up the lamps at twilight, so that incense burns regularly before Yahweh throughout your generations.
+30:9	You must not offer on this altar any unauthorized incense, or a burnt offering or grain offering, nor are you to pour a drink offering on it.
+30:10	Once a year Aaron is to make atonement on its horns. Once a year throughout your generations he is to make atonement for it with the blood of the sin offering of atonement. It is most holy to Yahweh."
+30:11	Then Yahweh said to Moses,
+30:12	"When you take a census of the Israelites to number them, each one must pay Yahweh a ransom for his life as he is counted, so that no plague comes on them when they are numbered.
+30:13	Everyone who crosses over to those already counted is to give half a shekel, by the sanctuary shekel, which weighs twenty gerahs. This half shekel is a contribution to Yahweh.
+30:14	Everyone twenty years old or more who crosses over to those counted is to give this contribution to Yahweh.
+30:15	The rich are not to give more than half a shekel, nor the poor less, when you give the contribution to Yahweh to make atonement for your lives.
+30:16	Take the atonement money from the Israelites and use it for the service of the tent of meeting. It will be a memorial for the Israelites before Yahweh, to make atonement for your lives."
 30:17	Yahweh said to Moses,
-30:18	"You shall make a basin of bronze, with its stand of bronze, for washing. You shall put it between the tent of meeting and the altar, and put water in it,
-30:19	and Aaron and his sons shall wash their hands and their feet from it.
-30:20	When they go into the tent of meeting, they shall wash with water, so that they may not die; or when they come near the altar to minister, to burn a food offering to Yahweh,
-30:21	they shall wash their hands and their feet, so that they may not die. It shall be a statute forever for them, for him and for his offspring throughout their generations."
-30:22	Yahweh said to Moses,
-30:23	"Take for yourself the finest spices: of liquid myrrh five hundred shekels, and of fragrant cinnamon half as much, two hundred and fifty, and of aromatic cane two hundred and fifty,
-30:24	and of cassia five hundred, according to the shekel of the sanctuary, and a hin of olive oil.
-30:25	You shall make of these a holy anointing oil, a blended perfume, the work of a perfumer; it shall be a holy anointing oil.
-30:26	With it you shall anoint the tent of meeting and the ark of the testimony,
-30:27	and the table and all its utensils, and the lampstand and its utensils, and the altar of incense,
-30:28	and the altar of burnt offering with all its utensils, and the basin and its stand.
-30:29	You shall consecrate them, so that they may be most holy. Whatever touches them shall become holy.
-30:30	You shall anoint Aaron and his sons, and consecrate them, so that they may serve Me as priests.
-30:31	You shall say to the people of Israel, 'This shall be My holy anointing oil throughout your generations.
-30:32	It shall not be poured on the body of an ordinary person, and you shall make no other like it in composition. It is holy, and it shall be holy to you.
-30:33	Whoever compounds any like it, or whoever puts any of it on an outsider, shall be cut off from his people.'"
-30:34	Yahweh said to Moses, "Take for yourself sweet spices: stacte, onycha, and galbanum, sweet spices with pure frankincense, of each an equal part,
-30:35	and make an incense blended as by the perfumer, seasoned with salt, pure and holy.
-30:36	You shall beat some of it very fine, and put part of it before the testimony in the tent of meeting where I will meet with you. It shall be most holy to you.
-30:37	The incense that you shall make, you shall not make for yourselves according to its composition. It shall be holy to you for Yahweh.
-30:38	Whoever makes any like it to enjoy its fragrance shall be cut off from his people."
+30:18	"Make a bronze basin for washing, with a bronze stand. Place it between the tent of meeting and the altar, and put water in it,
+30:19	with which Aaron and his sons are to wash their hands and feet.
+30:20	Whenever they enter the tent of meeting, they must wash with water so that they do not die. And whenever they approach the altar to minister by burning a food offering to Yahweh,
+30:21	they must wash their hands and feet so that they do not die. This is to be a permanent statute for Aaron and his descendants throughout their generations."
+30:22	Then Yahweh said to Moses,
+30:23	"Take the finest spices: five hundred shekels of liquid myrrh, half as much, that is, two hundred and fifty shekels, of fragrant cinnamon, two hundred and fifty shekels of fragrant cane,
+30:24	five hundred shekels of cassia, all by the sanctuary shekel, and a hin of olive oil.
+30:25	Make these into a holy anointing oil, a fragrant blend, the work of a perfumer. It will be a holy anointing oil.
+30:26	Use it to anoint the tent of meeting, the ark of the testimony,
+30:27	the table and all its utensils, the lampstand and its utensils, the altar of incense,
+30:28	the altar of burnt offering and all its utensils, and the basin with its stand.
+30:29	Consecrate them so that they will be most holy; whatever touches them will become holy.
+30:30	Anoint Aaron and his sons as well, and consecrate them to serve Me as priests.
+30:31	And tell the Israelites, 'This is to be My holy anointing oil throughout your generations.
+30:32	It must not be poured on anyone's body, and you must not make anything like it with the same formula. It is holy, and it is to be holy to you.
+30:33	Whoever blends anything like it or puts any of it on an outsider must be cut off from his people.'"
+30:34	Yahweh also said to Moses, "Take fragrant spices, gum resin, onycha, and galbanum, and pure frankincense with them, in equal amounts,
+30:35	and make them into incense, a blend prepared by a perfumer, seasoned with salt, pure and holy.
+30:36	Grind some of it into fine powder and put some of it in front of the testimony in the tent of meeting, where I will meet with you. It is to be most holy to you.
+30:37	You must not make any incense with this formula for yourselves; you are to regard it as holy to Yahweh.
+30:38	Whoever makes anything like it to enjoy its fragrance must be cut off from his people."
