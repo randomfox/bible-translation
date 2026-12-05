@@ -1,59 +1,59 @@
 13:1	Yahweh said to Moses and Aaron,
-13:2	"When a person has on the skin of his body a swelling or a scab or a bright spot, and it turns into a case of skin disease on the skin of his body, he shall be brought to Aaron the priest or to one of his sons the priests.
-13:3	The priest shall examine the diseased area on the skin of his body. If the hair in the diseased area has turned white and the disease appears to be deeper than the skin of his body, it is a case of skin disease. When the priest has examined him, he shall pronounce him unclean.
-13:4	But if the spot is white on the skin of his body and appears no deeper than the skin, and the hair in it has not turned white, the priest shall shut up the diseased person for seven days.
-13:5	The priest shall examine him on the seventh day, and if he sees that the disease is checked and has not spread in the skin, the priest shall shut him up for another seven days.
-13:6	The priest shall examine him again on the seventh day, and if the diseased area has faded and has not spread in the skin, the priest shall pronounce him clean; it is only a scab. He shall wash his clothes and be clean.
-13:7	But if the scab spreads in the skin after he has shown himself to the priest for his cleansing, he shall appear again before the priest.
-13:8	The priest shall examine him, and if the scab has spread in the skin, the priest shall pronounce him unclean; it is a skin disease.
-13:9	When a person has a case of skin disease, he shall be brought to the priest,
-13:10	and the priest shall examine him. If there is a white swelling in the skin that has turned the hair white, and there is raw flesh in the swelling,
-13:11	it is a chronic skin disease in the skin of his body, and the priest shall pronounce him unclean. He shall not shut him up, for he is unclean.
-13:12	But if the disease breaks out all over the skin, so that it covers all the skin of the diseased person from head to foot, as far as the priest can see,
-13:13	then the priest shall examine him, and if the disease has covered all his body, he shall pronounce him clean of the disease; it has all turned white, and he is clean.
-13:14	But whenever raw flesh appears on him, he shall be unclean.
-13:15	The priest shall examine the raw flesh and pronounce him unclean. Raw flesh is unclean, for it is a skin disease.
-13:16	But if the raw flesh recovers and turns white again, then he shall come to the priest,
-13:17	and the priest shall examine him, and if the disease has turned white, the priest shall pronounce the diseased person clean; he is clean.
-13:18	If there is in the skin of one's body a boil and it heals,
-13:19	and in the place of the boil there comes a white swelling or a reddish-white spot, then it shall be shown to the priest.
-13:20	The priest shall examine it, and if it appears deeper than the skin and its hair has turned white, the priest shall pronounce him unclean. It is a case of skin disease that has broken out in the boil.
-13:21	But if the priest examines it and there is no white hair in it and it is not deeper than the skin, but has faded, the priest shall shut him up seven days.
-13:22	If it spreads in the skin, the priest shall pronounce him unclean; it is a disease.
-13:23	But if the spot remains in one place and does not spread, it is the scar of the boil, and the priest shall pronounce him clean.
-13:24	Or if the body has a burn on its skin and the raw flesh of the burn becomes a spot, reddish-white or white,
-13:25	the priest shall examine it, and if the hair in the spot has turned white and it appears deeper than the skin, then it is a skin disease that has broken out in the burn, and the priest shall pronounce him unclean; it is a case of skin disease.
-13:26	But if the priest examines it and there is no white hair in the spot and it is no deeper than the skin, but has faded, the priest shall shut him up seven days,
-13:27	and the priest shall examine him the seventh day. If it is spreading in the skin, the priest shall pronounce him unclean; it is a case of skin disease.
-13:28	But if the spot remains in one place and does not spread in the skin, but has faded, it is a swelling from the burn, and the priest shall pronounce him clean, for it is the scar of the burn.
-13:29	When a man or woman has a disease on the head or the beard,
-13:30	the priest shall examine the disease. If it appears deeper than the skin, and the hair in it is yellow and thin, then the priest shall pronounce him unclean. It is a scaly patch, a skin disease of the head or the beard.
-13:31	If the priest examines the scaly patch and it appears no deeper than the skin and there is no black hair in it, then the priest shall shut up the person with the scaly patch for seven days,
-13:32	and on the seventh day the priest shall examine the disease. If the patch has not spread, and there is no yellow hair in it, and it appears no deeper than the skin,
-13:33	then he shall shave himself, but the patch he shall not shave; and the priest shall shut up the person with the patch for another seven days.
-13:34	On the seventh day the priest shall examine the patch, and if the patch has not spread in the skin and it appears no deeper than the skin, the priest shall pronounce him clean. He shall wash his clothes and be clean.
-13:35	But if the patch spreads in the skin after his cleansing,
-13:36	then the priest shall examine him, and if the patch has spread in the skin, the priest need not look for the yellow hair; he is unclean.
-13:37	But if he sees that the patch is checked and black hair has grown in it, the patch is healed and he is clean, and the priest shall pronounce him clean.
-13:38	When a man or a woman has spots on the skin of the body, white spots,
-13:39	the priest shall look, and if the spots on the skin of the body are of a dull white, it is a harmless rash that has broken out in the skin; he is clean.
-13:40	If a man's hair falls out from his head, he is bald; he is clean.
-13:41	If a man's hair falls out from his forehead, he has a bald forehead; he is clean.
-13:42	But if on the bald head or the bald forehead there is a reddish-white diseased area, it is a skin disease breaking out on his bald head or his bald forehead.
-13:43	Then the priest shall examine him, and if the diseased swelling is reddish-white on his bald head or on his bald forehead, like the appearance of skin disease on the skin of the body,
-13:44	he is a diseased man; he is unclean. The priest must pronounce him unclean; his disease is on his head.
-13:45	The person with the disease shall wear torn clothes and let the hair of his head hang loose, and he shall cover his upper lip and cry out, 'Unclean, unclean.'
-13:46	He shall remain unclean as long as he has the disease. He is unclean. He shall live alone; his dwelling shall be outside the camp.
-13:47	When there is a case of disease in a garment, whether a woolen or a linen garment,
-13:48	in warp or weft of linen or wool, or in a skin or in anything made of skin,
-13:49	if the disease is greenish or reddish in the garment or in the skin or in the warp or the weft or in any article made of skin, it is a case of disease, and it shall be shown to the priest.
-13:50	The priest shall examine the disease and shut up that which has the disease for seven days.
-13:51	Then he shall examine the disease on the seventh day. If the disease has spread in the garment, in the warp or the weft, or in the skin, whatever the use of the skin, the disease is a malignant one; it is unclean.
-13:52	He shall burn the garment, or the warp or the weft, whether wool or linen, or any article made of skin that is diseased, for it is a malignant disease. It shall be burned in the fire.
-13:53	If the priest examines it and the disease has not spread in the garment, in the warp or the weft or in any article made of skin,
-13:54	then the priest shall command that they wash the thing in which is the disease, and he shall shut it up for another seven days.
-13:55	The priest shall examine the diseased thing after it has been washed. If the appearance of the diseased area has not changed, though the disease has not spread, it is unclean. You shall burn it in the fire, whether the rot is on the back or on the front.
-13:56	But if the priest examines, and if the diseased area has faded after it has been washed, he shall tear it out of the garment or the skin or the warp or the weft.
-13:57	Then if it appears again in the garment, in the warp or the weft, or in any article made of skin, it is spreading. You shall burn with fire whatever has the disease.
-13:58	But the garment, or the warp or the weft, or any article made of skin from which the disease departs when you have washed it, shall then be washed a second time, and be clean."
-13:59	This is the law for a case of disease in a garment of wool or linen, either in the warp or the weft, or in any article made of skin, to determine whether it is clean or unclean.
+13:2	"When someone has a swelling, a scab, or a bright spot on his skin that may become a case of skin disease, he is to be brought to Aaron the priest or to one of his sons, the priests.
+13:3	The priest is to examine the affected area of the skin. If the hair in it has turned white and the infection appears to go deeper than the skin, it is a case of skin disease. After examining him, the priest is to pronounce him unclean.
+13:4	But if the spot on his skin is white and does not appear to go deeper than the skin, and the hair in it has not turned white, the priest is to isolate the affected person for seven days.
+13:5	On the seventh day the priest is to examine him. If he sees that the infection is unchanged and has not spread in the skin, the priest is to isolate him for another seven days.
+13:6	On the seventh day the priest is to examine him again. If the infection has faded and has not spread in the skin, the priest is to pronounce him clean; it is only a scab. He is to wash his clothes, and he will be clean.
+13:7	But if the scab spreads in the skin after he has shown himself to the priest for his cleansing, he must show himself to the priest again.
+13:8	The priest is to examine him, and if the scab has spread in the skin, the priest is to pronounce him unclean; it is a skin disease.
+13:9	When anyone has a case of skin disease, he is to be brought to the priest.
+13:10	The priest is to examine him. If there is a white swelling in the skin that has turned the hair white, and there is raw flesh in the swelling,
+13:11	it is a chronic skin disease, and the priest is to pronounce him unclean. He need not isolate him, for he is unclean.
+13:12	But if the disease breaks out all over the skin and covers all the skin of the affected person from head to foot, as far as the priest can see,
+13:13	the priest is to examine him, and if the disease has covered his whole body, he is to pronounce the affected person clean. Since it has all turned white, he is clean.
+13:14	But whenever raw flesh appears on him, he will be unclean.
+13:15	When the priest sees the raw flesh, he is to pronounce him unclean. The raw flesh is unclean; it is a skin disease.
+13:16	But if the raw flesh changes and turns white, he is to go to the priest.
+13:17	The priest is to examine him, and if the infection has turned white, the priest is to pronounce the affected person clean; he is clean.
+13:18	When someone has a boil on his skin and it heals,
+13:19	and in the place of the boil there is a white swelling or a reddish-white spot, he is to show himself to the priest.
+13:20	The priest is to examine it. If it appears to be deeper than the skin and the hair in it has turned white, the priest is to pronounce him unclean; it is a case of skin disease that has broken out in the boil.
+13:21	But if the priest examines it and there is no white hair in it, and it is not deeper than the skin and has faded, the priest is to isolate him for seven days.
+13:22	If it spreads in the skin, the priest is to pronounce him unclean; it is an infection.
+13:23	But if the spot stays in one place and does not spread, it is the scar of the boil, and the priest is to pronounce him clean.
+13:24	When someone has a burn on his skin and the raw flesh of the burn becomes a spot, reddish-white or white,
+13:25	the priest is to examine it. If the hair in the spot has turned white and it appears to be deeper than the skin, it is a skin disease that has broken out in the burn. The priest is to pronounce him unclean; it is a case of skin disease.
+13:26	But if the priest examines it and there is no white hair in the spot, and it is not deeper than the skin and has faded, the priest is to isolate him for seven days.
+13:27	On the seventh day the priest is to examine him. If it has spread in the skin, the priest is to pronounce him unclean; it is a case of skin disease.
+13:28	But if the spot stays in one place and has not spread in the skin but has faded, it is the swelling from the burn. The priest is to pronounce him clean, for it is the scar of the burn.
+13:29	When a man or a woman has an infection on the head or the chin,
+13:30	the priest is to examine the infection. If it appears to be deeper than the skin and the hair in it is yellow and thin, the priest is to pronounce the person unclean. It is a scaly patch, a skin disease of the head or chin.
+13:31	But if the priest examines the scaly infection and it does not appear to be deeper than the skin, yet there is no black hair in it, the priest is to isolate the person with the scaly infection for seven days.
+13:32	On the seventh day the priest is to examine the infection. If the scaly patch has not spread, there is no yellow hair in it, and it does not appear to be deeper than the skin,
+13:33	the person is to shave himself, but not the scaly patch, and the priest is to isolate him for another seven days.
+13:34	On the seventh day the priest is to examine the scaly patch. If it has not spread in the skin and does not appear to be deeper than the skin, the priest is to pronounce him clean. He is to wash his clothes, and he will be clean.
+13:35	But if the scaly patch spreads in the skin after his cleansing,
+13:36	the priest is to examine him, and if the scaly patch has spread in the skin, the priest need not look for yellow hair; the person is unclean.
+13:37	But if in his judgment the scaly patch is unchanged and black hair has grown in it, the scaly patch is healed. The person is clean, and the priest is to pronounce him clean.
+13:38	When a man or a woman has white spots on the skin,
+13:39	the priest is to examine them. If the spots on the skin are a dull white, it is a harmless rash that has broken out on the skin; the person is clean.
+13:40	When a man loses the hair of his head, he is bald, but he is clean.
+13:41	If he loses the hair from the front of his head, he has a bald forehead, but he is clean.
+13:42	But if there is a reddish-white infection on the bald head or forehead, it is a skin disease breaking out on his bald head or forehead.
+13:43	The priest is to examine him. If the swelling of the infection on his bald head or forehead is reddish-white, like the appearance of a skin disease on the body,
+13:44	the man is diseased and unclean. The priest must pronounce him unclean because of the infection on his head.
+13:45	The person with such a skin disease is to wear torn clothes and let his hair hang loose; he is to cover his upper lip and cry out, 'Unclean, unclean!'
+13:46	He will remain unclean as long as he has the infection. Being unclean, he must live alone; his dwelling is to be outside the camp.
+13:47	When a garment has a case of disease in it, whether a woolen or a linen garment,
+13:48	in the warp or the woof of the linen or wool, or in leather or anything made of leather,
+13:49	and the mark in the garment or the leather, the warp or the woof, or any leather article, is greenish or reddish, it is a case of disease and must be shown to the priest.
+13:50	The priest is to examine the mark and isolate the affected article for seven days.
+13:51	On the seventh day he is to examine the mark. If it has spread in the garment, the warp or the woof, or the leather, whatever the leather is used for, the mark is a malignant disease; the article is unclean.
+13:52	He is to burn the garment, or the warp or woof of wool or linen, or any leather article that has the mark in it, for it is a malignant disease; it must be burned.
+13:53	But if the priest examines it and the mark has not spread in the garment, the warp or the woof, or the leather article,
+13:54	the priest is to order the affected article to be washed and isolate it for another seven days.
+13:55	After it has been washed, the priest is to examine it again. If the mark has not changed its appearance, even though it has not spread, it is unclean. You must burn it, whether the rot is on the back or on the front.
+13:56	But if the priest examines it and the mark has faded after being washed, he is to tear it out of the garment or the leather, the warp or the woof.
+13:57	If it appears again in the garment, the warp or the woof, or the leather article, it is breaking out; you must burn whatever has the mark.
+13:58	But the garment, the warp or the woof, or any leather article from which the mark disappears when you wash it is to be washed a second time, and it will be clean.
+13:59	This is the law for a case of disease in a woolen or linen garment, in the warp or the woof, or in any leather article, for pronouncing it clean or unclean."
