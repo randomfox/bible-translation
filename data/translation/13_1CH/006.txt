@@ -3,64 +3,64 @@
 6:3	The sons of Kohath: Amram, Izhar, Hebron, and Uzziel.
 6:4	The sons of Merari: Mahli and Mushi. These are the clans of the Levites according to their fathers.
 6:5	Of Gershom: Libni his son, Jahath his son, Zimmah his son,
-6:6	Joah his son, Iddo his son, Zerah his son, Jeatherai his son.
+6:6	Joah his son, Iddo his son, Zerah his son, and Jeatherai his son.
 6:7	The sons of Kohath: Amminadab his son, Korah his son, Assir his son,
 6:8	Elkanah his son, Ebiasaph his son, Assir his son,
 6:9	Tahath his son, Uriel his son, Uzziah his son, and Shaul his son.
-6:10	The sons of Elkanah: Amasai and Ahimoth,
-6:11	Elkanah his son, Zophai his son, Nahath his son,
-6:12	Eliab his son, Jeroham his son, Elkanah his son.
+6:10	The sons of Elkanah: Amasai and Ahimoth.
+6:11	As for Elkanah, the sons of Elkanah: Zophai his son, Nahath his son,
+6:12	Eliab his son, Jeroham his son, and Elkanah his son.
 6:13	The sons of Samuel: Joel his firstborn, the second Abijah.
 6:14	The sons of Merari: Mahli, Libni his son, Shimei his son, Uzzah his son,
 6:15	Shimea his son, Haggiah his son, and Asaiah his son.
-6:16	These are the men whom David put in charge of the service of song in the house of Yahweh after the ark rested there.
-6:17	They ministered with song before the tabernacle of the tent of meeting until Solomon had built the house of Yahweh in Jerusalem, and they performed their service according to their order.
-6:18	These are the men who served and their sons. Of the sons of the Kohathites: Heman the singer the son of Joel, son of Samuel,
-6:19	son of Elkanah, son of Jeroham, son of Eliel, son of Toah,
-6:20	son of Zuph, son of Elkanah, son of Mahath, son of Amasai,
-6:21	son of Elkanah, son of Joel, son of Azariah, son of Zephaniah,
-6:22	son of Tahath, son of Assir, son of Ebiasaph, son of Korah,
-6:23	son of Izhar, son of Kohath, son of Levi, son of Israel;
-6:24	and his brother Asaph, who stood on his right hand, namely, Asaph the son of Berechiah, son of Shimea,
-6:25	son of Michael, son of Baaseiah, son of Malchijah,
-6:26	son of Ethni, son of Zerah, son of Adaiah,
-6:27	son of Ethan, son of Zimmah, son of Shimei,
-6:28	son of Jahath, son of Gershom, son of Levi.
-6:29	On the left hand were their brothers, the sons of Merari: Ethan the son of Kishi, son of Abdi, son of Malluch,
-6:30	son of Hashabiah, son of Amaziah, son of Hilkiah,
-6:31	son of Amzi, son of Bani, son of Shemer,
-6:32	son of Mahli, son of Mushi, son of Merari, son of Levi.
-6:33	Their brothers the Levites were appointed for all the service of the tabernacle of the house of God.
-6:34	But Aaron and his sons made offerings on the altar of burnt offering and on the altar of incense for all the work of the Most Holy Place, and to make atonement for Israel, according to all that Moses the servant of God had commanded.
+6:16	These are the men David put in charge of the singing in the house of Yahweh after the ark came to rest there.
+6:17	They ministered with song before the tabernacle, the tent of meeting, until Solomon built the house of Yahweh in Jerusalem, and they carried out their service according to the order laid down for them.
+6:18	These are the men who served, with their sons. From the Kohathites: Heman the singer, son of Joel, the son of Samuel,
+6:19	the son of Elkanah, the son of Jeroham, the son of Eliel, the son of Toah,
+6:20	the son of Zuph, the son of Elkanah, the son of Mahath, the son of Amasai,
+6:21	the son of Elkanah, the son of Joel, the son of Azariah, the son of Zephaniah,
+6:22	the son of Tahath, the son of Assir, the son of Ebiasaph, the son of Korah,
+6:23	the son of Izhar, the son of Kohath, the son of Levi, the son of Israel.
+6:24	His brother Asaph stood at his right hand: Asaph son of Berechiah, the son of Shimea,
+6:25	the son of Michael, the son of Baaseiah, the son of Malchijah,
+6:26	the son of Ethni, the son of Zerah, the son of Adaiah,
+6:27	the son of Ethan, the son of Zimmah, the son of Shimei,
+6:28	the son of Jahath, the son of Gershom, the son of Levi.
+6:29	On the left were their brothers the sons of Merari: Ethan son of Kishi, the son of Abdi, the son of Malluch,
+6:30	the son of Hashabiah, the son of Amaziah, the son of Hilkiah,
+6:31	the son of Amzi, the son of Bani, the son of Shemer,
+6:32	the son of Mahli, the son of Mushi, the son of Merari, the son of Levi.
+6:33	Their brothers the Levites were assigned to all the service of the tabernacle of the house of God.
+6:34	But Aaron and his sons made offerings on the altar of burnt offering and on the altar of incense, doing all the work of the Most Holy Place and making atonement for Israel, according to all that Moses the servant of God had commanded.
 6:35	These are the sons of Aaron: Eleazar his son, Phinehas his son, Abishua his son,
 6:36	Bukki his son, Uzzi his son, Zerahiah his son,
 6:37	Meraioth his son, Amariah his son, Ahitub his son,
-6:38	Zadok his son, Ahimaaz his son.
-6:39	These are their dwelling places according to their settlements within their borders: to the sons of Aaron of the clans of Kohathites, for theirs was the first lot,
-6:40	to them they gave Hebron in the land of Judah and its surrounding pasturelands,
-6:41	but the fields of the city and its villages they gave to Caleb the son of Jephunneh.
-6:42	To the sons of Aaron they gave the cities of refuge: Hebron, Libnah with its pasturelands, Jattir, Eshtemoa with its pasturelands,
-6:43	Hilen with its pasturelands, Debir with its pasturelands,
-6:44	Ashan with its pasturelands, and Beth-shemesh with its pasturelands;
-6:45	and from the tribe of Benjamin, Geba with its pasturelands, Alemeth with its pasturelands, and Anathoth with its pasturelands. All their cities throughout their clans were thirteen.
-6:46	To the rest of the Kohathites were given by lot out of the clan of the tribe, out of the half-tribe, the half of Manasseh, ten cities.
-6:47	To the Gershomites according to their clans were allotted thirteen cities out of the tribes of Issachar, Asher, Naphtali, and Manasseh in Bashan.
-6:48	The Merarites by their clans received by lot twelve cities from the tribe of Reuben, the tribe of Gad, and the tribe of Zebulun.
-6:49	So the people of Israel gave the Levites the cities with their pasturelands.
-6:50	They gave by lot out of the tribes of Judah, Simeon, and Benjamin these cities that are mentioned by name.
-6:51	Some of the clans of the sons of Kohath had cities of their territory out of the tribe of Ephraim.
-6:52	They were given the cities of refuge: Shechem with its pasturelands in the hill country of Ephraim, Gezer with its pasturelands,
-6:53	Jokmeam with its pasturelands, Beth-horon with its pasturelands,
-6:54	Aijalon with its pasturelands, Gath-rimmon with its pasturelands,
-6:55	and out of the half-tribe of Manasseh, Aner with its pasturelands, and Bileam with its pasturelands, for the rest of the clans of the Kohathites.
-6:56	To the Gershomites were given out of the clan of the half-tribe of Manasseh: Golan in Bashan with its pasturelands and Ashtaroth with its pasturelands;
-6:57	and out of the tribe of Issachar: Kedesh with its pasturelands, Daberath with its pasturelands,
-6:58	Ramoth with its pasturelands, and Anem with its pasturelands;
-6:59	out of the tribe of Asher: Mashal with its pasturelands, Abdon with its pasturelands,
-6:60	Hukok with its pasturelands, and Rehob with its pasturelands;
-6:61	and out of the tribe of Naphtali: Kedesh in Galilee with its pasturelands, Hammon with its pasturelands, and Kiriathaim with its pasturelands.
-6:62	To the rest of the Merarites were allotted out of the tribe of Zebulun: Rimmono with its pasturelands, Tabor with its pasturelands,
-6:63	and beyond the Jordan opposite Jericho, on the east side of the Jordan, out of the tribe of Reuben: Bezer in the wilderness with its pasturelands, Jahzah with its pasturelands,
-6:64	Kedemoth with its pasturelands, and Mephaath with its pasturelands;
-6:65	and out of the tribe of Gad: Ramoth in Gilead with its pasturelands, Mahanaim with its pasturelands,
-6:66	Heshbon with its pasturelands, and Jazer with its pasturelands.
+6:38	Zadok his son, and Ahimaaz his son.
+6:39	These are their dwelling places, by their settlements within their territory. To the sons of Aaron of the Kohathite clan, for the lot fell to them,
+6:40	they gave Hebron in the land of Judah with the pastureland around it.
+6:41	But the fields of the town and its villages they gave to Caleb son of Jephunneh.
+6:42	To the sons of Aaron they gave the cities of refuge: Hebron, Libnah with its pastureland, Jattir, Eshtemoa with its pastureland,
+6:43	Hilez with its pastureland, Debir with its pastureland,
+6:44	Ashan with its pastureland, and Beth-shemesh with its pastureland.
+6:45	From the tribe of Benjamin: Geba with its pastureland, Alemeth with its pastureland, and Anathoth with its pastureland. All their towns, by their clans, were thirteen.
+6:46	The rest of the Kohathites received by lot ten towns from the clans of the tribe, from the half-tribe of Manasseh.
+6:47	The Gershomites by their clans received thirteen towns from the tribes of Issachar, Asher, and Naphtali and from the tribe of Manasseh in Bashan.
+6:48	The Merarites by their clans received by lot twelve towns from the tribes of Reuben, Gad, and Zebulun.
+6:49	So the Israelites gave the Levites these towns with their pastureland.
+6:50	They assigned by lot from the tribes of Judah, Simeon, and Benjamin the towns named here.
+6:51	Some of the Kohathite clans had towns of their territory from the tribe of Ephraim.
+6:52	They were given the cities of refuge: Shechem with its pastureland in the hill country of Ephraim, Gezer with its pastureland,
+6:53	Jokmeam with its pastureland, Beth-horon with its pastureland,
+6:54	Aijalon with its pastureland, and Gath-rimmon with its pastureland;
+6:55	and from the half-tribe of Manasseh, Aner with its pastureland and Bileam with its pastureland, for the rest of the Kohathite clans.
+6:56	To the Gershomites were given, from the clan of the half-tribe of Manasseh, Golan in Bashan with its pastureland and Ashtaroth with its pastureland;
+6:57	from the tribe of Issachar, Kedesh with its pastureland, Daberath with its pastureland,
+6:58	Ramoth with its pastureland, and Anem with its pastureland;
+6:59	from the tribe of Asher, Mashal with its pastureland, Abdon with its pastureland,
+6:60	Hukok with its pastureland, and Rehob with its pastureland;
+6:61	and from the tribe of Naphtali, Kedesh in Galilee with its pastureland, Hammon with its pastureland, and Kiriathaim with its pastureland.
+6:62	To the rest of the Merarites were given, from the tribe of Zebulun, Rimmono with its pastureland and Tabor with its pastureland;
+6:63	across the Jordan opposite Jericho, on the east side of the Jordan, from the tribe of Reuben, Bezer in the wilderness with its pastureland, Jahzah with its pastureland,
+6:64	Kedemoth with its pastureland, and Mephaath with its pastureland;
+6:65	and from the tribe of Gad, Ramoth in Gilead with its pastureland, Mahanaim with its pastureland,
+6:66	Heshbon with its pastureland, and Jazer with its pastureland.
