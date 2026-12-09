@@ -4,7 +4,7 @@ Measured on 2026-12-04, with the owner's permission to fetch sample chapters of 
 
 ## Result
 
-*The New Testament has since been retranslated; see "After the New Testament was retranslated" below. These figures describe the text before that.*
+*The New Testament and the Old Testament have since been retranslated; see "After the New Testament was retranslated" and "After the Old Testament was retranslated" below. These figures describe the text before that. For the Apocrypha they still hold.*
 
 - **New Testament:** in the sample, 74% of verses have the same words in the same order as the ESV, and 93% are at least 95% alike. The median verse is identical.
 - **Old Testament:** 35% of sampled verses have the same words in the same order as the ESV, 56% are at least 95% alike and 89% at least 80% alike.
@@ -18,7 +18,7 @@ Measured on 2026-12-04, with the owner's permission to fetch sample chapters of 
 On 2026-12-04, at the owner's direction, every New Testament chapter (260 chapters, 7,942 verses) was translated
 again from the Greek, with the wording chosen on purpose and measured chapter by chapter (`scripts/retranslate.py`).
 The figures in the rest of this file describe the text as it stood before that; for the New Testament they are now
-history. The Old Testament and the Apocrypha have not been retranslated, and their figures stand.
+history. The Old Testament was retranslated afterwards (next section). The Apocrypha have not been, and their figures stand.
 
 On the same sampled chapters (1,044 verses):
 
@@ -73,6 +73,90 @@ On the same sampled chapters (1,044 verses):
 | 3 John | 1 | 14 | 1.00 | 0.55 | 0% | 0% | 7% | 0.58 | 0.70 |
 | Jude | 1 | 25 | 1.00 | 0.73 | 0% | 4% | 36% | 0.72 | 0.70 |
 | Revelation | 5, 11 | 33 | 0.98 | 0.80 | 3% | 6% | 52% | 0.77 | 0.81 |
+
+## After the Old Testament was retranslated
+
+Between 2026-12-04 and 2026-12-08, at the owner's direction, every Old Testament chapter (929 chapters, 23,213
+verses) was translated again from the Hebrew and Aramaic in the same way, chapter by chapter, with the same
+checks. The Apocrypha have not been retranslated.
+
+On the same sampled chapters (2,044 verses):
+
+| | Median likeness to the ESV | Same words in the same order | At least 95% alike | At least 80% alike |
+|---|---|---|---|---|
+| Old Testament before | 0.96 | 35% | 56% | 89% |
+| **Old Testament now** | **0.77** | **5%** | **7%** | **42%** |
+| For scale: the BSB against the ESV | 0.71 | 3% | 4% | 25% |
+| The Old Testament now against the BSB | 0.77 | 4% | 7% | 43% |
+| The Old Testament before against the BSB | 0.72 | 3% | 5% | 28% |
+
+- The Old Testament no longer follows the ESV. It is still somewhat nearer to it than the BSB is: 0.77 against
+  0.71, and 42% of verses at least 80% alike against 25%. The New Testament came out level with the BSB (0.72
+  against 0.73); the Old Testament did not come out as far.
+- It is exactly as near to the BSB as to the ESV (0.77 each), where the earlier text was 0.96 like the ESV and
+  0.72 like the BSB. The new text stands between the two versions, nearer to each than they are to each other.
+  That is what a plain, literal rendering of the same Hebrew would do; it is not the pattern of one version
+  recalled. The BSB is in the public domain.
+- Where it is closest, the Hebrew leaves little room: lists of names and numbers (Joshua 12, 1 Chronicles 7,
+  Ezra 2, Nehemiah 7), the short lines of Lamentations 3, and short proverbs.
+- Across all 23,213 verses, the median likeness of the new wording to the old is 0.82; 10% of verses are at least
+  95% like the old wording and 6% are identical. That share falls with length: 55% of verses of eight words or
+  fewer, 15% of those of nine to fifteen words, 8% of those of sixteen to twenty-five, 4% of longer ones. The
+  books that stayed nearest are 1 Chronicles (24%), Ezra (20%), Lamentations and Nehemiah (19%), and Proverbs
+  and the Song of Songs (18%).
+- What was kept: every textual decision, correction and note from the review; the readings the comparisons
+  describe; numbers, names, brackets and capital pronouns, each checked by machine against the old text.
+- Afterwards the 541 earlier corrections to single Old Testament verses were checked against the new text. The
+  95 whose added words were no longer all there were read one by one, and 29 verses that had lost a correction
+  were put right (among them Jeremiah 52:20, "under the Sea, and the stands"; "slept with" for the Hebrew
+  idioms; Tiglath-pileser; "cypress"; "a band between your eyes"). As it stands, in 381 the corrected wording is
+  there word for word, in 83 more every word the correction added is there, and the other 77 are wordings
+  aligned between parallel passages, which the new text keeps in step by other words. The near-parallel check
+  now lists 41 pairs where it listed 55, each with a real difference in the Hebrew or Greek.
+- What it has not had: a second reading of every verse against the Hebrew, such as the New Testament had, and a
+  reading by a person or an independent model.
+
+| Book | Chapters sampled | Verses | Median likeness before | Median likeness now | Same words in the same order | Nearly so (95% or more) | Close (80% or more) | Median likeness to the BSB | The BSB's likeness to the ESV |
+|---|---|---|---|---|---|---|---|---|---|
+| Genesis | 12, 25, 37 | 90 | 0.88 | 0.73 | 4% | 4% | 27% | 0.77 | 0.73 |
+| Exodus | 10, 20, 30 | 93 | 0.89 | 0.75 | 5% | 8% | 35% | 0.82 | 0.72 |
+| Leviticus | 6, 14 | 87 | 0.93 | 0.70 | 0% | 0% | 21% | 0.81 | 0.66 |
+| Numbers | 9, 18, 27 | 78 | 0.83 | 0.67 | 0% | 0% | 18% | 0.74 | 0.61 |
+| Deuteronomy | 8, 17, 25 | 59 | 0.86 | 0.72 | 0% | 0% | 15% | 0.75 | 0.64 |
+| Joshua | 6, 12 | 51 | 0.89 | 0.83 | 27% | 27% | 57% | 0.86 | 0.73 |
+| Judges | 5, 11 | 71 | 0.83 | 0.74 | 0% | 0% | 30% | 0.76 | 0.69 |
+| Ruth | 2 | 23 | 0.97 | 0.82 | 0% | 0% | 61% | 0.77 | 0.70 |
+| 1 Samuel | 7, 16, 23 | 69 | 0.95 | 0.75 | 0% | 0% | 41% | 0.79 | 0.74 |
+| 2 Samuel | 6, 12 | 54 | 0.95 | 0.76 | 0% | 0% | 31% | 0.80 | 0.70 |
+| 1 Kings | 5, 11 | 61 | 0.93 | 0.77 | 0% | 2% | 41% | 0.72 | 0.69 |
+| 2 Kings | 6, 13 | 58 | 0.91 | 0.75 | 0% | 5% | 38% | 0.77 | 0.70 |
+| 1 Chronicles | 7, 15 | 69 | 1.00 | 0.85 | 12% | 20% | 61% | 0.82 | 0.79 |
+| 2 Chronicles | 9, 18, 27 | 74 | 0.96 | 0.78 | 1% | 4% | 42% | 0.82 | 0.74 |
+| Ezra | 2, 5 | 87 | 1.00 | 0.76 | 16% | 17% | 43% | 0.62 | 0.75 |
+| Nehemiah | 3, 7 | 104 | 1.00 | 0.80 | 11% | 15% | 53% | 0.73 | 0.75 |
+| Esther | 2, 5 | 37 | 1.00 | 0.83 | 0% | 8% | 62% | 0.74 | 0.69 |
+| Job | 10, 21, 31 | 96 | 1.00 | 0.73 | 0% | 0% | 34% | 0.73 | 0.67 |
+| Psalms | 37, 75, 112 | 60 | 0.97 | 0.80 | 2% | 5% | 52% | 0.71 | 0.71 |
+| Proverbs | 7, 16, 23 | 95 | 1.00 | 0.82 | 11% | 14% | 54% | 0.81 | 0.73 |
+| Ecclesiastes | 3, 6 | 34 | 1.00 | 0.83 | 12% | 12% | 59% | 0.79 | 0.74 |
+| Song of Songs | 4 | 16 | 1.00 | 0.81 | 6% | 12% | 56% | 0.83 | 0.72 |
+| Isaiah | 16, 33, 49 | 64 | 0.96 | 0.78 | 3% | 11% | 41% | 0.73 | 0.69 |
+| Jeremiah | 13, 26, 39 | 69 | 0.97 | 0.82 | 1% | 4% | 58% | 0.78 | 0.70 |
+| Lamentations | 3 | 66 | 0.94 | 0.80 | 15% | 18% | 52% | 0.80 | 0.72 |
+| Ezekiel | 12, 24, 36 | 93 | 0.95 | 0.78 | 2% | 6% | 40% | 0.82 | 0.72 |
+| Daniel | 3, 6 | 58 | 1.00 | 0.80 | 7% | 10% | 53% | 0.77 | 0.68 |
+| Hosea | 3, 7 | 21 | 1.00 | 0.81 | 10% | 10% | 57% | 0.76 | 0.64 |
+| Joel | 2 | 32 | 0.97 | 0.82 | 6% | 9% | 59% | 0.79 | 0.67 |
+| Amos | 5 | 27 | 0.97 | 0.76 | 7% | 15% | 44% | 0.82 | 0.67 |
+| Obadiah | 1 | 21 | 0.98 | 0.79 | 0% | 0% | 48% | 0.78 | 0.68 |
+| Jonah | 2 | 10 | 0.95 | 0.78 | 0% | 10% | 50% | 0.71 | 0.69 |
+| Micah | 4 | 13 | 0.94 | 0.76 | 0% | 8% | 38% | 0.83 | 0.68 |
+| Nahum | 2 | 13 | 0.98 | 0.77 | 0% | 0% | 31% | 0.64 | 0.48 |
+| Habakkuk | 2 | 20 | 0.96 | 0.75 | 0% | 0% | 35% | 0.73 | 0.61 |
+| Zephaniah | 2 | 15 | 0.93 | 0.77 | 0% | 0% | 33% | 0.83 | 0.61 |
+| Haggai | 1 | 15 | 0.96 | 0.81 | 0% | 0% | 53% | 0.90 | 0.79 |
+| Zechariah | 3, 7 | 24 | 0.97 | 0.83 | 0% | 4% | 58% | 0.82 | 0.76 |
+| Malachi | 2 | 17 | 0.88 | 0.58 | 0% | 0% | 0% | 0.57 | 0.71 |
 
 ## Why the wording matches
 

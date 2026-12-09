@@ -14,7 +14,16 @@ Open items after the review against the source texts (December 2026). The accoun
       is 0.73 like the ESV on the same verses (`results/borrowed-wording.md`). The summaries, the notes, the
       red-letter table and the database follow the new text. Pushed and released on 2026-12-04 as
       `ct-df96d96bc689` (changelog entry 14).
-      **Old Testament and Apocrypha: not started**; the owner's word was "New Testament only for now".
+      **Old Testament: done on 2026-12-08** (929 chapters, 23,213 verses), at the owner's word "now do the old
+      testament". On the sampled chapters it is 0.77 like the ESV, where it was 0.96, and 5% of verses have the
+      ESV's words in the same order, where 35% did; the BSB is 0.71 like the ESV on the same verses, and the new
+      text is 0.77 like the BSB (`results/borrowed-wording.md`). The notes, the database and the reports follow
+      the new text; 29 verses where the new wording had lost an earlier correction were put right. **Not pushed
+      and not released; no changelog entry yet.**
+      **Still to do for the Old Testament:** a second reading of every verse against the Hebrew, as the New
+      Testament had. Not done; the first pass was checked by machine (numbers, names, brackets, capitals, kept
+      readings, quotation marks) and against the earlier corrections, not re-read.
+      **Apocrypha: not started.**
       **Second reading of the New Testament: done on 2026-12-04.** Every verse was read against the Greek, in
       two rounds. First the 264 verses that agree least in content with both the BSB and the KJV, and 60 drawn at
       random: none reversed the sense, 15 were freer than the Greek and were tightened. Then the whole of the
@@ -27,7 +36,8 @@ Open items after the review against the source texts (December 2026). The accoun
       1 Corinthians 13:3; John 20:31). Still not possible here: a reading by a person or an independent model,
       and measuring likeness to the NIV, NASB and other versions of which there is no copy.
 
-- [ ] **Borrowed wording: decide what to do.** Measured on 2026-12-04 (`results/borrowed-wording.md`): in a
+- [ ] **Borrowed wording: decide what to do.** (The New Testament and the Old Testament have since been
+      retranslated; what follows now applies to the five Apocrypha books and to the public statements.) Measured on 2026-12-04 (`results/borrowed-wording.md`): in a
       sample of a tenth of the Bible, 74% of New Testament verses and 35% of Old Testament verses have the same
       words in the same order as the ESV, and 93% and 56% are at least 95% alike; 1 Esdras and 1–4 Maccabees
       stand the same way to the NRSV. The cause was tested the same day: the model recalled the ESV; the source
@@ -45,7 +55,9 @@ Open items after the review against the source texts (December 2026). The accoun
       unless the owner wants them harmonised.
 - [ ] **Tobit.** The translation follows Brenton's shorter form of the book. The longer form (Sinaiticus), which
       modern versions translate, is generally thought the older. Changing would mean retranslating the book.
-- [ ] **Number style.** Digits in much of 2 Chronicles and in Numbers 31, words elsewhere. Pick one.
+- [ ] **Number style.** Words everywhere in the Old Testament since the retranslation, except the measures in
+      Ezekiel 40–48 (19 verses) and Daniel 8:14, where the comparison notes quote digits. Change those and
+      their notes, or leave them.
 
 ## Follow-through on changes already made
 
@@ -79,8 +91,33 @@ Open items after the review against the source texts (December 2026). The accoun
 - [ ] **The New Testament edition.** Four verses were re-judged against the SBL edition (Luke 24:47; Acts 7:46;
       1 Timothy 4:10; Hebrews 2:9). The other hundred or so places where the SBL and Nestle-Aland editions
       differ were kept with the SBL text after a scan of the list, not weighed one by one.
-- [ ] **The 55 near-parallel pairs still listed** in `results/near-parallels.md`. The Kings, Chronicles and Isaiah
-      pairs were examined one by one; the others (Psalms, Jeremiah, Ezekiel, the Gospels, the Epistles) only briefly.
+- [ ] **The 41 near-parallel pairs still listed** in `results/near-parallels.md` (rerun on 2026-12-08 after the
+      Old Testament was retranslated; all 41 were read and each has a real difference in the source).
+- [ ] **Old Testament retranslation: places to look at again** (2026-12-08).
+      *Readings.* The Masoretic wording was kept at Ezekiel 2:8, 11:15, 42:10 and 43:3 ("when I came to destroy
+      the city"); Hosea 2:8 ("your way"), 6:5, 11:2 and 11:5; Zephaniah 3:8 ("to the prey"); Zechariah 5:6
+      ("their appearance"), 6:11 ("a crown"), 6:13 and 14:5 ("with You"); Jeremiah 52:25 ("seven men", against
+      "five" in 2 Kings 25:19); Deuteronomy 32:36; 2 Chronicles 16:3; Nehemiah 6:2; Job 23:2 and 26:9; Isaiah
+      28:16 and 37:27; Jeremiah 51:5; Psalm 83:9. Weigh each as the disputed readings were weighed.
+      *Parallels.* 1 Chronicles 11:22 with 2 Samuel 23:20; "Rephaim" in 1 Chronicles 20:4–8 against "giants" in
+      2 Samuel 21; Psalm 2:2 with Acts 4:26; "O Yahweh" in Psalm 18 against 2 Samuel 22; 2 Kings 18:24 with
+      Isaiah 36:9; the tune names at Psalm 56:1 and 60:1.
+      *Names.* Name forms in Chronicles follow the Hebrew spelling there (Tiglath-pileser was put back);
+      "Tahpanhes" at Ezekiel 30:18; "the lowland" where the earlier text had "Shephelah"; the Launderer's Field
+      and the Washer's Field.
+      *Style.* "lest" left at Deuteronomy 32:27 and Joshua 6:18; first-person oracles left without quotation
+      marks (Isaiah 3:16–17, 26:1 on, Joel 2:25–4:21 and others); "who/whose" for God capitalised in some
+      places and not in others; capital pronouns for the royal figure at Daniel 7:13–14, Micah 5:1–4 and
+      Zechariah 9:9–10.
+      *Notes.* The wording quoted in comparison notes was updated at 2 Samuel 8 and 10; 1 Kings 4, 5 and 10;
+      1 Chronicles 29; 2 Chronicles 3; Ezra 2; Nehemiah 7; Job 33 and 40; Psalms 18 and 59; Proverbs 25;
+      Ezekiel 30. Re-read those notes. The `SOURCE` notes for Old Testament verses (38) were not re-read
+      against the new wording.
+- [ ] **Stale quotations in New Testament book summaries** (found 2026-12-08, left from the New Testament
+      retranslation): Mark ("friends"), 2 Corinthians ("all things"), Philemon ("receive him"), James
+      ("Fervent"), 2 Peter ("burned up", three times), 1 Corinthians ("worldly"), Hebrews ("universe"),
+      Revelation ("servants"; 22:19 "book"), Romans 1:1 ("servant"), 1 John 5:4 ("overcome"). Run
+      `python3 -I cache/retranslate/sumstale.py both` and `sumstale2.py`.
 - [ ] **Parallels the check cannot see.** `scripts/parallels.py` needs 75% of the source words in common and skips
       the Apocrypha. Not covered: looser parallels (much of the Synoptic Gospels, Psalm 14 and 53 where they
       diverge, Jude and 2 Peter), 1 Esdras beside Ezra, Nehemiah and 2 Chronicles (Greek beside Hebrew), and
@@ -122,18 +159,19 @@ its own.
       compared; everywhere else the translation still follows Brenton, whatever his text is worth there.
 - [ ] **2 Esdras against a critical Latin text.** It follows the Clementine Vulgate's appendix.
 - [ ] **Key theological words, by source word.** Only cultic Old Testament terms and *doulos* were counted. Not
-      counted: *chesed* ("steadfast love" 197 times, "mercy" 258, "loving kindness" once), *nephesh*, *torah*,
+      counted in full: *chesed* (since the Old Testament was retranslated: "faithful love" in 183 verses,
+      "loyal/loyalty" 17, "kindness" 15, "steadfast love" 3, "mercy" 1), *nephesh*, *torah*,
       *dikaiosyne*, *hilasterion* ("propitiation" 3 times), *sarx*, *hagioi* ("saints" 63, "holy ones" 29), and
       Sheol (65), Hades (37), Gehenna (12) and "hell" (James 3:6; 2 Esdras 8:53).
 - [ ] **The same person or place under different spellings** across the Old Testament, New Testament and Apocrypha.
 - [ ] **Measures, money and times of day.** Whether each is kept (cubit, talent, third hour) or converted, and
       whether that is done the same way everywhere.
 - [ ] **Written and read forms (ketiv and qere).** Which one the translation follows at each of the marked places.
-- [ ] **"Shall" and "will".** 5,680 against 8,378, with no rule on record; the Kings and Isaiah parallels showed the
-      same Hebrew rendered both ways.
+- [ ] **"Shall" and "will".** In the Old Testament now 209 against 7,713 ("will", "must" and "is to" are the
+      rule since the retranslation). The Apocrypha were not recounted.
 - [ ] **Inclusive wording.** "Brothers and sisters" 4 times, "mankind" 54, "human beings" 29; no rule on record.
-- [ ] **Spelling.** Three British spellings (Genesis 4:4, 4:5 "favour"; 13:5 "travelling") and two "lest"
-      (Isaiah 27:3; Romans 11:25). A quick scan found no "behold", "thee", "LORD" or double spaces.
+- [ ] **Spelling.** The British spellings in Genesis are gone since the retranslation. "lest" stands at
+      Deuteronomy 32:27 and Joshua 6:18, where a comparison note quotes it. The Apocrypha were not scanned again.
 - [ ] **Verse numbering against the KJV.** The table that ties each verse to its KJV number (Hebrew numbering in the
       Psalms, Joel, Malachi; the shifted chapters of the Apocrypha) drives the app's comparison and links. Not audited.
 - [ ] **Verses the SBL Greek leaves out** (Matthew 17:21 and the like): how each is shown, and whether alike.
@@ -148,15 +186,18 @@ its own.
 
 These do not change the meaning. Each is an `INCONSISTENT` line in `results/review-notes.tsv` with counts.
 
-- [ ] *shofar*: "trumpet", "ram's horn" and "shofar" by book.
-- [ ] *ger*: "foreigner", "sojourner", "alien", "stranger".
-- [ ] *matstsevah*: "pillar", "standing stone", "sacred stone".
-- [ ] *bene yisrael*: "Israelites" and "people of Israel", about equally.
-- [ ] "fathers" and "ancestors", "brothers" and "kindred" (the second of each in the books that follow the NRSV).
+- [x] *shofar*: "ram's horn" throughout since the Old Testament was retranslated ("trumpet" is the metal trumpet).
+- [ ] *ger*: "foreigner" in 58 verses, "sojourner" 14, "alien" 3, "stranger" 1.
+- [ ] *matstsevah*: "standing stone", "pillar", "sacred stone".
+- [x] *bene yisrael*: "Israelites" in 396 verses since the retranslation; "sons of Israel" 9, "people of Israel" 2.
+- [ ] "fathers" and "ancestors", "brothers" and "kindred": the Old Testament now has "fathers" throughout; the
+      second of each remains in the Apocrypha books that follow the NRSV.
+- [ ] *chesed we'emet* worded in more than one way; *teraphim* "household gods" but "teraphim" at Ezekiel 21:26;
+      "Brook of Egypt" and "Wadi of Egypt"; *peninim* "corals" but "pearls" at Job 28:18.
 - [ ] *gibborim*: "warriors" in 2 Samuel 23, "mighty men" in 1 Chronicles 11.
 - [ ] *pathe* in 4 Maccabees: "passions" in chapter 1, "emotions" after.
 - [ ] *mishkan*: "tabernacle" and "dwelling".
-- [ ] "went in to" kept in six places where the rule says "slept with".
+- [ ] "went in to" kept at Genesis 6:4, Judges 15:1 and 2 Samuel 12:24; "go to her" at Deuteronomy 21:13 and 25:5.
 - [ ] El Shaddai written two ways; name meanings glossed in three verses of Genesis only.
 - [ ] Names in 1 Esdras mix Hebrew and Greek forms.
 - [ ] Matthew's fulfilment formula worded three ways.

@@ -110,7 +110,7 @@ How often each term appears in each text.
 | hell | 1 | 13 | 64 |
 | steadfast love | 3 | 1 | 0 |
 | loving devotion | 0 | 188 | 0 |
-| lovingkindness / mercy | 200 | 139 | 399 |
+| lovingkindness / mercy | 199 | 139 | 399 |
 | slave(s) | 344 | 111 | 6 |
 | servant(s) | 943 | 946 | 1,088 |
 | saints | 64 | 86 | 107 |
@@ -154,13 +154,13 @@ Wording scores.
 | Deuteronomy | 959 | 0.751 | 0.501 | 0.514 |
 | Joshua | 658 | 0.756 | 0.565 | 0.559 |
 | Judges | 618 | 0.725 | 0.560 | 0.546 |
-| Ruth | 85 | 0.736 | 0.546 | 0.529 |
+| Ruth | 85 | 0.736 | 0.545 | 0.529 |
 | 1 Samuel | 810 | 0.729 | 0.567 | 0.559 |
 | 2 Samuel | 695 | 0.756 | 0.590 | 0.570 |
 | 1 Kings | 816 | 0.743 | 0.612 | 0.575 |
 | 2 Kings | 719 | 0.754 | 0.638 | 0.605 |
-| 1 Chronicles | 942 | 0.797 | 0.671 | 0.626 |
-| 2 Chronicles | 822 | 0.754 | 0.643 | 0.603 |
+| 1 Chronicles | 942 | 0.798 | 0.671 | 0.626 |
+| 2 Chronicles | 822 | 0.755 | 0.642 | 0.603 |
 | Ezra | 280 | 0.718 | 0.691 | 0.568 |
 | Nehemiah | 405 | 0.771 | 0.666 | 0.585 |
 | Esther | 167 | 0.734 | 0.605 | 0.526 |
