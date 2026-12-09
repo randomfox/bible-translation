@@ -10,18 +10,18 @@ Each score runs from 0 (nothing shared) to 1 (identical). *Wording* compares the
 
 | | CT ~ BSB | CT ~ KJV | BSB ~ KJV |
 |---|---|---|---|
-| Whole Bible, wording | **0.699** | 0.604 | 0.546 |
-| Old Testament, wording | **0.691** | 0.631 | 0.549 |
+| Whole Bible, wording | **0.741** | 0.558 | 0.546 |
+| Old Testament, wording | **0.747** | 0.569 | 0.549 |
 | New Testament, wording | **0.722** | 0.525 | 0.539 |
-| Whole Bible, content | **0.721** | 0.628 | 0.569 |
-| Old Testament, content | **0.720** | 0.662 | 0.575 |
+| Whole Bible, content | **0.755** | 0.590 | 0.569 |
+| Old Testament, content | **0.766** | 0.610 | 0.575 |
 | New Testament, content | **0.723** | 0.532 | 0.551 |
 
 Share of verses where the CT and the BSB reach each wording score:
 
 | at least | 0.9 | 0.7 | 0.5 | 0.3 |
 |---|---|---|---|---|
-| verses | 8.3% | 53.0% | 90.7% | 99.1% |
+| verses | 12.5% | 65.1% | 94.2% | 99.5% |
 
 ## Which verses each leaves out
 
@@ -99,7 +99,7 @@ How often each term appears in each text.
 
 | Term | CT | BSB | KJV |
 |---|---|---|---|
-| Yahweh | 6,846 | 0 | 0 |
+| Yahweh | 6,836 | 0 | 0 |
 | LORD (small capitals in print) | 0 | 6,487 | 6,570 |
 | Holy Spirit | 94 | 94 | 2 |
 | Holy Ghost | 0 | 0 | 90 |
@@ -108,17 +108,17 @@ How often each term appears in each text.
 | Sheol | 66 | 66 | 0 |
 | Hades | 37 | 10 | 0 |
 | hell | 1 | 13 | 64 |
-| steadfast love | 201 | 1 | 0 |
+| steadfast love | 3 | 1 | 0 |
 | loving devotion | 0 | 188 | 0 |
-| lovingkindness / mercy | 249 | 139 | 399 |
-| slave(s) | 332 | 111 | 6 |
-| servant(s) | 974 | 946 | 1,088 |
+| lovingkindness / mercy | 200 | 139 | 399 |
+| slave(s) | 344 | 111 | 6 |
+| servant(s) | 943 | 946 | 1,088 |
 | saints | 64 | 86 | 107 |
 | holy ones | 28 | 9 | 1 |
 | behold | 0 | 326 | 1,434 |
-| truly / verily | 153 | 138 | 191 |
+| truly / verily | 157 | 138 | 191 |
 | thee / thou / thy / thine | 0 | 0 | 17,221 |
-| He / Him / His mid-sentence | 6,589 | 5,442 | 104 |
+| He / Him / His mid-sentence | 6,488 | 5,442 | 104 |
 
 ## The 12 major KJV differences
 
@@ -147,45 +147,45 @@ Wording scores.
 
 | Book | Verses | CT ~ BSB | CT ~ KJV | BSB ~ KJV |
 |---|---|---|---|---|
-| Genesis | 1,533 | 0.716 | 0.655 | 0.546 |
-| Exodus | 1,213 | 0.694 | 0.615 | 0.531 |
-| Leviticus | 859 | 0.669 | 0.593 | 0.501 |
-| Numbers | 1,288 | 0.663 | 0.618 | 0.509 |
-| Deuteronomy | 959 | 0.684 | 0.575 | 0.514 |
-| Joshua | 658 | 0.713 | 0.644 | 0.559 |
-| Judges | 618 | 0.678 | 0.641 | 0.546 |
-| Ruth | 85 | 0.680 | 0.642 | 0.529 |
-| 1 Samuel | 810 | 0.688 | 0.656 | 0.559 |
-| 2 Samuel | 695 | 0.708 | 0.668 | 0.570 |
-| 1 Kings | 816 | 0.701 | 0.679 | 0.575 |
-| 2 Kings | 719 | 0.709 | 0.703 | 0.605 |
-| 1 Chronicles | 942 | 0.737 | 0.699 | 0.626 |
-| 2 Chronicles | 822 | 0.696 | 0.694 | 0.603 |
-| Ezra | 280 | 0.700 | 0.670 | 0.568 |
-| Nehemiah | 405 | 0.729 | 0.684 | 0.585 |
-| Esther | 167 | 0.631 | 0.655 | 0.526 |
-| Job | 1,070 | 0.658 | 0.604 | 0.490 |
-| Psalms | 2,461 | 0.707 | 0.601 | 0.566 |
-| Proverbs | 915 | 0.694 | 0.587 | 0.538 |
-| Ecclesiastes | 222 | 0.652 | 0.627 | 0.519 |
-| Song of Songs | 117 | 0.721 | 0.641 | 0.568 |
-| Isaiah | 1,292 | 0.664 | 0.608 | 0.524 |
-| Jeremiah | 1,364 | 0.684 | 0.630 | 0.565 |
-| Lamentations | 154 | 0.699 | 0.567 | 0.526 |
-| Ezekiel | 1,273 | 0.684 | 0.613 | 0.528 |
-| Daniel | 357 | 0.674 | 0.675 | 0.544 |
-| Hosea | 197 | 0.691 | 0.607 | 0.551 |
-| Joel | 73 | 0.699 | 0.666 | 0.600 |
-| Amos | 146 | 0.676 | 0.652 | 0.547 |
-| Obadiah | 21 | 0.665 | 0.576 | 0.523 |
-| Jonah | 48 | 0.632 | 0.672 | 0.551 |
-| Micah | 105 | 0.682 | 0.627 | 0.542 |
-| Nahum | 47 | 0.625 | 0.491 | 0.464 |
-| Habakkuk | 56 | 0.641 | 0.538 | 0.486 |
-| Zephaniah | 53 | 0.655 | 0.566 | 0.574 |
-| Haggai | 38 | 0.737 | 0.647 | 0.641 |
-| Zechariah | 211 | 0.707 | 0.590 | 0.568 |
-| Malachi | 55 | 0.732 | 0.530 | 0.572 |
+| Genesis | 1,533 | 0.738 | 0.551 | 0.546 |
+| Exodus | 1,213 | 0.770 | 0.527 | 0.531 |
+| Leviticus | 859 | 0.754 | 0.492 | 0.501 |
+| Numbers | 1,288 | 0.737 | 0.524 | 0.509 |
+| Deuteronomy | 959 | 0.751 | 0.501 | 0.514 |
+| Joshua | 658 | 0.756 | 0.565 | 0.559 |
+| Judges | 618 | 0.725 | 0.560 | 0.546 |
+| Ruth | 85 | 0.736 | 0.546 | 0.529 |
+| 1 Samuel | 810 | 0.729 | 0.567 | 0.559 |
+| 2 Samuel | 695 | 0.756 | 0.590 | 0.570 |
+| 1 Kings | 816 | 0.743 | 0.612 | 0.575 |
+| 2 Kings | 719 | 0.754 | 0.638 | 0.605 |
+| 1 Chronicles | 942 | 0.797 | 0.671 | 0.626 |
+| 2 Chronicles | 822 | 0.754 | 0.643 | 0.603 |
+| Ezra | 280 | 0.718 | 0.691 | 0.568 |
+| Nehemiah | 405 | 0.771 | 0.666 | 0.585 |
+| Esther | 167 | 0.734 | 0.605 | 0.526 |
+| Job | 1,070 | 0.715 | 0.536 | 0.490 |
+| Psalms | 2,461 | 0.736 | 0.568 | 0.566 |
+| Proverbs | 915 | 0.729 | 0.544 | 0.538 |
+| Ecclesiastes | 222 | 0.708 | 0.586 | 0.519 |
+| Song of Songs | 117 | 0.777 | 0.607 | 0.568 |
+| Isaiah | 1,292 | 0.734 | 0.559 | 0.524 |
+| Jeremiah | 1,364 | 0.760 | 0.589 | 0.565 |
+| Lamentations | 154 | 0.744 | 0.578 | 0.526 |
+| Ezekiel | 1,273 | 0.779 | 0.559 | 0.528 |
+| Daniel | 357 | 0.776 | 0.594 | 0.544 |
+| Hosea | 197 | 0.762 | 0.571 | 0.551 |
+| Joel | 73 | 0.787 | 0.626 | 0.600 |
+| Amos | 146 | 0.764 | 0.557 | 0.547 |
+| Obadiah | 21 | 0.742 | 0.542 | 0.523 |
+| Jonah | 48 | 0.722 | 0.578 | 0.551 |
+| Micah | 105 | 0.768 | 0.571 | 0.542 |
+| Nahum | 47 | 0.703 | 0.476 | 0.464 |
+| Habakkuk | 56 | 0.741 | 0.527 | 0.486 |
+| Zephaniah | 53 | 0.750 | 0.570 | 0.574 |
+| Haggai | 38 | 0.771 | 0.579 | 0.641 |
+| Zechariah | 211 | 0.734 | 0.537 | 0.568 |
+| Malachi | 55 | 0.531 | 0.411 | 0.572 |
 | Matthew | 1,068 | 0.745 | 0.538 | 0.569 |
 | Mark | 673 | 0.725 | 0.531 | 0.520 |
 | Luke | 1,149 | 0.745 | 0.550 | 0.542 |
@@ -218,32 +218,14 @@ Wording scores.
 
 The 20 verses where the CT and the BSB share the least content, leaving out verses with figures (one may write 8,580 where the other spells it out) and verses under ten words. Most are the same sense in different words, or a different reading of a hard Hebrew verse.
 
-- **GEN 10:13** (content 0.00)
-  - CT: Egypt fathered the Ludim, the Anamim, the Lehabim, the Naphtuhim,
-  - BSB: Mizraim was the father of the Ludites, the Anamites, the Lehabites, the Naphtuhites,
-- **2KI 22:7** (content 0.00)
-  - CT: But no accounting shall be asked of them for the silver handed over to them, for they deal honestly."
-  - BSB: But they need not account for the money put into their hands, since they work with integrity.”
-- **1CH 1:11** (content 0.00)
-  - CT: Egypt fathered the Ludim, the Anamim, the Lehabim, the Naphtuhim,
-  - BSB: Mizraim was the father of the Ludites, the Anamites, the Lehabites, the Naphtuhites,
-- **JOB 6:17** (content 0.00)
-  - CT: When they melt, they disappear; when it is hot, they vanish from their place.
-  - BSB: but ceasing in the dry season and vanishing from their channels in the heat.
-- **JOB 30:5** (content 0.00)
-  - CT: They are driven out from human company; they shout after them as after a thief.
-  - BSB: They were banished from among men, shouted down like thieves,
-- **PSA 18:36** (content 0.00)
-  - CT: You gave a wide place for my steps under me, and my feet did not slip.
-  - BSB: You broaden the path beneath me so that my ankles do not give way.
-- **PRO 7:21** (content 0.00)
-  - CT: With much seductive speech she persuades him; with her smooth talk she compels him.
-  - BSB: With her great persuasion she entices him; with her flattering lips she lures him.
+- **PRO 7:13** (content 0.00)
+  - CT: She took hold of him and kissed him, and with a brazen face she said to him,
+  - BSB: She seizes him and kisses him; she brazenly says to him:
 - **ISA 19:10** (content 0.00)
-  - CT: Those who are the pillars of the land will be crushed, and all who work for pay will be grieved.
+  - CT: Her pillars will be crushed, and all who work for pay will be grieved.
   - BSB: The workers in cloth will be dejected, and all the hired workers will be sick at heart.
 - **EZE 41:21** (content 0.00)
-  - CT: The doorposts of the nave were squared, and in front of the Holy Place was something resembling
+  - CT: The doorposts of the nave were square, and in front of the Holy Place was something that looked like
   - BSB: The outer sanctuary had a rectangular doorframe, and the doorframe of the sanctuary was similar.
 - **1CO 10:23** (content 0.00)
   - CT: "All things are lawful," but not all things are helpful. "All things are lawful," but not all things build up.
@@ -254,29 +236,47 @@ The 20 verses where the CT and the BSB share the least content, leaving out vers
 - **2CO 6:12** (content 0.00)
   - CT: There is no lack of room for you in us; the lack of room is in your own feelings.
   - BSB: It is not our affection, but yours, that is restrained.
-- **JOB 36:18** (content 0.09)
-  - CT: Beware that wrath does not entice you into scoffing, and let not the greatness of the ransom turn you aside.
-  - BSB: Be careful that no one lures you with riches; do not let a large bribe lead you astray.
-- **NUM 7:9** (content 0.10)
-  - CT: But to the sons of Kohath he gave none, because they were in charge of the service of the holy things, which had to be carried on the shoulder.
-  - BSB: But he did not give any to the Kohathites, since they were to carry on their shoulders the holy objects for which they were responsible.
-- **JER 18:16** (content 0.10)
-  - CT: making their land a horror, a thing to be hissed at forever. Everyone who passes by it is horrified and shakes his head.
-  - BSB: They have made their land a desolation, a perpetual object of scorn; all who pass by will be appalled and shake their heads.
-- **JDG 15:7** (content 0.11)
-  - CT: Samson said to them, "If this is how you act, I swear I will take revenge on you, and after that I will stop."
-  - BSB: And Samson told them, “Because you have done this, I will not rest until I have taken vengeance upon you.”
-- **JOB 8:12** (content 0.11)
-  - CT: While yet in flower and not cut down, they wither before any other plant.
-  - BSB: While the shoots are still uncut, they dry up quicker than grass.
-- **PRO 17:7** (content 0.11)
-  - CT: Fine speech is not becoming to a fool; still less is false speech to a noble.
-  - BSB: Eloquent words are unfit for a fool; how much worse are lying lips to a ruler!
 - **1CO 6:12** (content 0.11)
   - CT: "All things are lawful for me," but not all things are helpful. "All things are lawful for me," but I will not let anything make itself my master.
   - BSB: “Everything is permissible for me,” but not everything is beneficial. “Everything is permissible for me,” but I will not be mastered by anything.
-- **PSA 39:2** (content 0.11)
-  - CT: I was mute and silent; I held my peace to no avail, and my distress grew worse.
-  - BSB: I was speechless and still; I remained silent, even from speaking good, and my sorrow was stirred.
+- **ACT 2:45** (content 0.11)
+  - CT: They would sell their property and belongings and share the proceeds among all, according to each one's need.
+  - BSB: Selling their possessions and goods, they shared with anyone who was in need.
+- **1CO 16:16** (content 0.11)
+  - CT: I ask you to put yourselves under people like these, and under everyone who works and toils with them.
+  - BSB: to submit to such as these, and to every fellow worker and laborer.
+- **REV 2:27** (content 0.11)
+  - CT: and he will shepherd them with an iron rod, as when clay pots are broken in pieces,
+  - BSB: He will rule them with an iron scepter and shatter them like pottery —just as I have received authority from My Father.
+- **EPH 3:18** (content 0.12)
+  - CT: may be able to grasp, with all the saints, how wide and long and high and deep it is,
+  - BSB: will have power, together with all the saints, to comprehend the length and width and height and depth
+- **JOH 16:12** (content 0.12)
+  - CT: I have many more things to say to you, but they are more than you can bear at present.
+  - BSB: I still have much to tell you, but you cannot yet bear to hear it.
+- **JOB 21:6** (content 0.13)
+  - CT: When I think of it I am terrified, and trembling seizes my flesh.
+  - BSB: When I remember, terror takes hold, and my body trembles in horror.
+- **PSA 10:6** (content 0.13)
+  - CT: He says in his heart, "I will not be shaken; through all generations I will never be in trouble."
+  - BSB: He says to himself, “I will not be moved; from age to age I am free of distress.”
+- **NUM 10:7** (content 0.14)
+  - CT: To gather the assembly you are to blow the trumpets, but without sounding the blast.
+  - BSB: To convene the assembly, you are to sound long blasts, not short ones.
+- **PSA 58:5** (content 0.14)
+  - CT: that does not hear the voice of charmers, however skilled the enchanter.
+  - BSB: refusing to hear the tune of the charmer who skillfully weaves his spell.
+- **JOB 9:11** (content 0.14)
+  - CT: If He passes by me, I do not see Him; if He moves on, I do not perceive Him.
+  - BSB: Were He to pass by me, I would not see Him; were He to move, I would not recognize Him.
+- **JOB 12:16** (content 0.14)
+  - CT: Strength and success belong to Him; both the one who strays and the one who misleads are His.
+  - BSB: True wisdom and power belong to Him. The deceived and the deceiver are His.
+- **PSA 64:2** (content 0.14)
+  - CT: Hide me from the secret council of evildoers, from the tumult of those who do wrong,
+  - BSB: Hide me from the scheming of the wicked, from the mob of workers of iniquity,
+- **PRO 14:7** (content 0.14)
+  - CT: Leave the presence of a fool, for you will not find knowledge on his lips.
+  - BSB: Stay away from a foolish man; you will gain no knowledge from his speech.
 
 The BSB text is from eBible.org's edition, which has no footnotes or brackets.
