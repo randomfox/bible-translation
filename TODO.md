@@ -18,15 +18,15 @@ Open items after the review against the source texts (December 2026). The accoun
       testament". On the sampled chapters it is 0.77 like the ESV, where it was 0.96, and 5% of verses have the
       ESV's words in the same order, where 35% did; the BSB is 0.71 like the ESV on the same verses, and the new
       text is 0.77 like the BSB (`results/borrowed-wording.md`). The notes, the database and the reports follow
-      the new text; 29 verses where the new wording had lost an earlier correction were put right. **Not pushed
-      and not released; no changelog entry yet.**
+      the new text; 29 verses where the new wording had lost an earlier correction were put right. Released
+      on 2026-12-08 after the second reading (changelog entry 15).
       **Second reading of the Old Testament: done on 2026-12-08**, at the owner's word "do the second
       reading". Every verse was read against the Hebrew or Aramaic and 110 verses were corrected: 54 in wording
       (21 sentence breaks at verse joins; 14 places where the new text had followed another reading without a
       note, put back to the Masoretic wording; 16 words supplied, dropped or softened; 3 house wordings) and 56
       capitals for pronouns that refer to God. None had reversed the sense. Two notes at Genesis 19:11 that no
       longer described a difference were removed, and three source notes were added or corrected (2 Samuel
-      18:3, 2 Chronicles 20:1, Isaiah 16:4). The likeness figures did not move. **Not pushed and not released.**
+      18:3, 2 Chronicles 20:1, Isaiah 16:4). The likeness figures did not move. Pushed and released on 2026-12-08 (changelog entry 15).
       **Apocrypha: not started.**
       **Second reading of the New Testament: done on 2026-12-04.** Every verse was read against the Greek, in
       two rounds. First the 264 verses that agree least in content with both the BSB and the KJV, and 60 drawn at

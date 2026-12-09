@@ -5,6 +5,18 @@ followed by Markdown. `scripts/pack.py` puts the entries into the pack, and Bibl
 ones a reader hasn't seen when the Claude Translation is updated. Add a new entry at the top, with the next number,
 before running `scripts/release.sh`.
 
+## 15 · 2026-12-08 · Old Testament translated afresh from the Hebrew
+
+- The whole Old Testament (929 chapters, 23,213 verses) was translated again from the Hebrew and Aramaic, verse by
+  verse, as the New Testament was. The earlier wording was often very close to existing English versions; the new
+  wording is the translation's own (the measurements are in `results/borrowed-wording.md`).
+- The meaning is meant to be the same. Every reading chosen earlier, every correction and every note was kept, and
+  numbers, names and capital pronouns were checked by machine against the earlier text.
+- Every verse was then read a second time against the Hebrew, and 110 verses were corrected: 54 in wording and 56
+  capitals for pronouns that refer to God. None had reversed the sense.
+- The notes on the KJV and the BSB follow the new wording (2,097 and 403 differences).
+- The New Testament and the Apocrypha are unchanged.
+
 ## 14 · 2026-12-04 · New Testament translated afresh from the Greek
 
 - The whole New Testament (260 chapters, 7,942 verses) was translated again from the Greek, verse by verse. The
