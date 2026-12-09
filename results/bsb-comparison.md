@@ -34,7 +34,7 @@ Only the BSB leaves out ROM 16:24, 1ES 1:1, 1ES 1:2, 1ES 1:3, 1ES 1:4, 1ES 1:5, 
 
 Every verse of the 66 books was read in both texts, under the same rules and severities as the KJV comparison. A difference is recorded where the two follow a different source text (TEXT, including the passages this translation brackets as doubtful), read the same words differently (INTERP), take a word in another sense (LEXICAL), say something different (MEANING), or differ in a name (NAME). Wording, word order, "Yahweh" against "the LORD" and the BSB's standing terms are not. Each book's summary in `data/compare_bsb/` says what recurs and what was left out. Many of the differences are places where the BSB keeps the KJV's reading against this translation.
 
-404 differences in 55 of the 66 books: INTERP 165, TEXT 122, LEXICAL 73, NAME 23, MEANING 21; 5 at severity 3, 47 at severity 2, 352 at severity 1. Severity as in the KJV comparison: 1, a nuance, where a careful reader gets the gist from either; 2, notable, where the clause means something noticeably different; 3, major, where the meaning is substantially different or the passage is of historic doctrinal weight. Most are in Genesis (40), Psalms (26), Exodus (24), Deuteronomy (18), 1 Samuel (16), 2 Samuel (16).
+403 differences in 55 of the 66 books: INTERP 165, TEXT 122, LEXICAL 72, NAME 23, MEANING 21; 5 at severity 3, 47 at severity 2, 351 at severity 1. Severity as in the KJV comparison: 1, a nuance, where a careful reader gets the gist from either; 2, notable, where the clause means something noticeably different; 3, major, where the meaning is substantially different or the passage is of historic doctrinal weight. Most are in Genesis (39), Psalms (26), Exodus (24), Deuteronomy (18), 1 Samuel (16), 2 Samuel (16).
 
 The differences at severity 2 and 3:
 
@@ -118,7 +118,7 @@ How often each term appears in each text.
 | behold | 0 | 326 | 1,434 |
 | truly / verily | 157 | 138 | 191 |
 | thee / thou / thy / thine | 0 | 0 | 17,221 |
-| He / Him / His mid-sentence | 6,488 | 5,442 | 104 |
+| He / Him / His mid-sentence | 6,493 | 5,442 | 104 |
 
 ## The 12 major KJV differences
 
@@ -149,12 +149,12 @@ Wording scores.
 |---|---|---|---|---|
 | Genesis | 1,533 | 0.738 | 0.551 | 0.546 |
 | Exodus | 1,213 | 0.770 | 0.527 | 0.531 |
-| Leviticus | 859 | 0.754 | 0.492 | 0.501 |
+| Leviticus | 859 | 0.754 | 0.493 | 0.501 |
 | Numbers | 1,288 | 0.737 | 0.524 | 0.509 |
-| Deuteronomy | 959 | 0.751 | 0.501 | 0.514 |
-| Joshua | 658 | 0.756 | 0.565 | 0.559 |
+| Deuteronomy | 959 | 0.750 | 0.501 | 0.514 |
+| Joshua | 658 | 0.756 | 0.564 | 0.559 |
 | Judges | 618 | 0.725 | 0.560 | 0.546 |
-| Ruth | 85 | 0.736 | 0.545 | 0.529 |
+| Ruth | 85 | 0.736 | 0.546 | 0.529 |
 | 1 Samuel | 810 | 0.729 | 0.567 | 0.559 |
 | 2 Samuel | 695 | 0.756 | 0.590 | 0.570 |
 | 1 Kings | 816 | 0.743 | 0.612 | 0.575 |
@@ -173,7 +173,7 @@ Wording scores.
 | Jeremiah | 1,364 | 0.760 | 0.589 | 0.565 |
 | Lamentations | 154 | 0.744 | 0.578 | 0.526 |
 | Ezekiel | 1,273 | 0.779 | 0.559 | 0.528 |
-| Daniel | 357 | 0.776 | 0.594 | 0.544 |
+| Daniel | 357 | 0.775 | 0.594 | 0.544 |
 | Hosea | 197 | 0.762 | 0.571 | 0.551 |
 | Joel | 73 | 0.787 | 0.626 | 0.600 |
 | Amos | 146 | 0.764 | 0.557 | 0.547 |
@@ -183,7 +183,7 @@ Wording scores.
 | Nahum | 47 | 0.703 | 0.476 | 0.464 |
 | Habakkuk | 56 | 0.741 | 0.527 | 0.486 |
 | Zephaniah | 53 | 0.750 | 0.570 | 0.574 |
-| Haggai | 38 | 0.771 | 0.579 | 0.641 |
+| Haggai | 38 | 0.772 | 0.579 | 0.641 |
 | Zechariah | 211 | 0.734 | 0.537 | 0.568 |
 | Malachi | 55 | 0.531 | 0.411 | 0.572 |
 | Matthew | 1,068 | 0.745 | 0.538 | 0.569 |

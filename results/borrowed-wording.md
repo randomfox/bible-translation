@@ -113,8 +113,13 @@ On the same sampled chapters (2,044 verses):
   there word for word, in 83 more every word the correction added is there, and the other 77 are wordings
   aligned between parallel passages, which the new text keeps in step by other words. The near-parallel check
   now lists 41 pairs where it listed 55, each with a real difference in the Hebrew or Greek.
-- What it has not had: a second reading of every verse against the Hebrew, such as the New Testament had, and a
-  reading by a person or an independent model.
+- A second reading: every verse was then read against the Hebrew by the same model (2026-12-08), and 110
+  verses were corrected. 54 were corrections of wording: 21 sentence breaks at the joins between verses, 14
+  places where the new text had followed another reading without a note (put back to the Masoretic wording, as
+  at 2 Samuel 7:23, 1 Kings 6:15–16, Isaiah 65:1, Jeremiah 2:20 and Ezekiel 1:13), 16 words supplied, dropped
+  or softened (as at Genesis 17:2 and Ezekiel 20:25–26), and 3 house wordings. The other 56 were capitals for
+  pronouns that refer to God. None had reversed the sense. The figures above did not move.
+- What it has not had: a reading against the Hebrew by a person or an independent model.
 
 | Book | Chapters sampled | Verses | Median likeness before | Median likeness now | Same words in the same order | Nearly so (95% or more) | Close (80% or more) | Median likeness to the BSB | The BSB's likeness to the ESV |
 |---|---|---|---|---|---|---|---|---|---|
