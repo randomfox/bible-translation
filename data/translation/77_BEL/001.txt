@@ -1,42 +1,42 @@
-1:1	When King Astyages was gathered to his fathers, Cyrus the Persian received his kingdom.
-1:2	Daniel was a companion of the king and was honored above all his friends.
-1:3	Now the Babylonians had an idol called Bel, and every day they spent on it twelve artabas of fine flour, forty sheep and six measures of wine.
-1:4	The king revered it and went every day to worship it, but Daniel worshiped his own God. So the king said to him, "Why do you not worship Bel?"
-1:5	He answered, "Because I do not revere idols made with hands, but the living God, Who created heaven and earth and has dominion over all living things."
-1:6	The king said to him, "Do you not think that Bel is a living god? Do you not see how much he eats and drinks every day?"
-1:7	Daniel laughed and said, "Do not be deceived, O king, for this is clay inside and bronze outside, and it has never eaten anything."
-1:8	Then the king was angry, and he called his priests and said to them, "If you do not tell me who is eating up these provisions, you shall die.
-1:9	But if you show that Bel is eating them, Daniel shall die, because he has blasphemed against Bel." Daniel said to the king, "Let it be as you have said."
-1:10	There were seventy priests of Bel, besides their wives and children. The king went with Daniel into the temple of Bel.
-1:11	The priests of Bel said, "See, we are going outside. You, O king, set out the food, mix the wine and set it out, then shut the door and seal it with your signet.
-1:12	When you come in the morning, if you do not find that Bel has eaten everything, we shall die; otherwise Daniel shall, who is telling lies against us."
-1:13	They were unconcerned, for they had made a hidden entrance under the table, and through it they used to go in regularly and consume the food.
-1:14	After they had gone out, the king set out the food for Bel. Then Daniel ordered his servants to bring ashes, and they scattered them over the whole temple in the presence of the king alone. Then they went out, shut the door, sealed it with the king's signet and departed.
-1:15	During the night the priests came as usual, with their wives and children, and they ate and drank everything.
-1:16	Early in the morning the king rose, and Daniel with him.
-1:17	He said, "Are the seals unbroken, Daniel?" He answered, "They are unbroken, O king."
-1:18	As soon as the doors were opened, the king looked at the table and shouted with a loud voice, "You are great, O Bel, and there is no deceit in you, none at all!"
-1:19	But Daniel laughed and held back the king from going in, and said, "Look at the floor, and see whose footprints these are."
-1:20	The king said, "I see the footprints of men and women and children." Then the king was enraged, and he arrested the priests and their wives
-1:21	and children, and they showed him the secret doors through which they used to come in and consume what was on the table.
-1:22	So the king put them to death, and handed Bel over to Daniel, who destroyed it and its temple.
-1:23	There was also a great dragon, which the Babylonians revered.
-1:24	The king said to Daniel, "You cannot say that this one is bronze. See, it is alive; it eats and drinks. You cannot deny that this is a living god. So worship it."
-1:25	Daniel said, "I will worship the Lord my God, for He is the living God.
-1:26	But give me permission, O king, and I will kill the dragon without sword or club." The king said, "I give you permission."
-1:27	Then Daniel took pitch, fat and hair, boiled them together and made cakes, which he fed to the dragon. The dragon ate them and burst open. Then Daniel said, "See what you have been worshiping!"
-1:28	When the Babylonians heard it, they were very indignant and conspired against the king and said, "The king has become a Jew; he has pulled down Bel, killed the dragon and slaughtered the priests."
-1:29	Going to the king, they said, "Hand Daniel over to us, or else we will kill you and your household."
-1:30	The king saw that they were pressing him hard, and under compulsion he handed Daniel over to them.
-1:31	They threw him into the lions' den, and he was there six days.
-1:32	There were seven lions in the den, and every day they had been given two human bodies and two sheep; but now they were given nothing, so that they would devour Daniel.
-1:33	Now the prophet Habakkuk was in Judea. He had made a stew and crumbled bread into a bowl, and was going into the field to take it to the reapers.
-1:34	But the angel of the Lord said to Habakkuk, "Take the meal you have to Babylon, to Daniel, in the lions' den."
-1:35	Habakkuk said, "Lord, I have never seen Babylon, and I do not know the den."
-1:36	Then the angel of the Lord took him by the crown of his head and carried him by his hair, and with the rushing speed of his spirit set him down in Babylon, right over the den.
-1:37	Then Habakkuk shouted, "Daniel, Daniel! Take the meal that God has sent you."
-1:38	Daniel said, "You have remembered me, O God, and have not forsaken those who love You."
-1:39	So Daniel got up and ate. The angel of God at once returned Habakkuk to his own place.
-1:40	On the seventh day the king came to mourn for Daniel. When he came to the den and looked in, there sat Daniel!
-1:41	The king shouted with a loud voice, "You are great, O Lord, God of Daniel, and there is no other besides You."
-1:42	Then he pulled Daniel out, and threw into the den those who had tried to destroy him, and they were devoured immediately before his eyes.
+1:1	King Astyages was laid with his fathers, and his kingdom passed to Cyrus the Persian.
+1:2	Daniel lived at the king's side and was held in higher honor than any of his friends.
+1:3	The Babylonians had an idol named Bel, on which they spent every day twelve artabas of fine flour, forty sheep, and six measures of wine.
+1:4	The king worshiped it and went daily to bow before it, whereas Daniel bowed before his own God. "Why do you not bow before Bel?" the king asked him.
+1:5	He replied, "Because I do not worship idols that hands have made; I worship the living God, the Creator of heaven and earth, Who is sovereign over all flesh."
+1:6	The king said, "You do not think Bel is a living god? Can you not see how much he eats and drinks each day?"
+1:7	Daniel laughed. "Do not be fooled, O king," he said. "This is clay on the inside and bronze on the outside, and it has never eaten a thing."
+1:8	Furious, the king called for his priests and told them, "Unless you tell me who it is that eats up this provision, you will die;
+1:9	but if you can show that Bel eats it, Daniel will die for blaspheming Bel." And Daniel said to the king, "Be it as you say."
+1:10	Bel's priests numbered seventy, not counting wives and children. The king went with Daniel to the house of Bel,
+1:11	and the priests of Bel said, "We will now go outside. Do you yourself, O king, lay out the food and set the mixed wine in place, then close the door and seal it with your own ring.
+1:12	If you come early tomorrow and do not find everything eaten by Bel, we will die—or else Daniel will, for lying about us."
+1:13	They made light of the matter, for beneath the table they had built a concealed entrance, by which they always got in and made away with the offerings.
+1:14	As soon as they had left, the king laid the food before Bel. Daniel then gave an order to his servants, who brought ashes and sprinkled them all through the shrine, with only the king looking on. They went out, closed the door, sealed it with the king's ring, and left.
+1:15	During the night the priests arrived as they always did, with their wives and children, and ate and drank it all up.
+1:16	Early next morning the king was there, and Daniel with him.
+1:17	"Daniel, are the seals intact?" he asked. "Intact, O king," he answered.
+1:18	The moment the doors opened, the king glanced at the table and cried aloud, "Great are you, Bel! There is no trickery in you, none whatever!"
+1:19	Daniel laughed and kept the king from stepping inside. "Look at the floor," he said, "and work out whose tracks these are."
+1:20	"I see the tracks of men and women and children," said the king. In a rage he then had the priests seized, with their wives
+1:21	and their children, and they showed him the hidden doors by which they would enter and eat what was on the table.
+1:22	The king had them executed and gave Bel up to Daniel, who demolished the idol and its temple.
+1:23	There was also a great dragon that the Babylonians worshiped.
+1:24	The king said to Daniel, "Will you tell me this one is bronze as well? Look, it lives, it eats and drinks. You cannot claim that this is no living god; so bow before it."
+1:25	Daniel answered, "It is the Lord my God I will bow before, because He is a living God.
+1:26	But grant me leave, O king, and I will slay the dragon with neither sword nor stick." "You have my leave," said the king.
+1:27	So Daniel got pitch, fat, and hair, boiled them up together, shaped the mixture into lumps, and put them into the dragon's mouth; the dragon swallowed them and burst apart. "There," said Daniel, "see the things you worship!"
+1:28	The Babylonians, when they heard, were enraged and turned against the king. "The king has turned Jew!" they said. "He has torn Bel down, slain the dragon, and butchered the priests."
+1:29	They went to the king and said, "Give Daniel up to us; if not, we will kill you and your family."
+1:30	Seeing how hard they pressed him, the king was forced to give Daniel up to them.
+1:31	They cast him into the lions' pit, where he stayed six days.
+1:32	Seven lions were in the pit, fed each day with two human bodies and two sheep; this time they got nothing, so that they would eat Daniel.
+1:33	Meanwhile in Judea the prophet Habakkuk had cooked a stew and crumbled bread into a bowl, and was heading for the fields to carry it to the harvesters,
+1:34	when the Lord's angel told Habakkuk, "Carry the dinner you have there to Babylon, to Daniel, in the lions' pit."
+1:35	"Lord," said Habakkuk, "Babylon I have never seen, and the pit I do not know."
+1:36	The Lord's angel then gripped him by the top of his head, lifted him by his hair, and with the rush of his breath put him down in Babylon above the pit.
+1:37	Habakkuk called out, "Daniel! Daniel! Here is the dinner God has sent you; take it."
+1:38	And Daniel said, "So You have remembered me, God; You have not abandoned those who love You."
+1:39	Daniel rose and ate, while God's angel instantly set Habakkuk back in his own place.
+1:40	On the seventh day the king came to grieve for Daniel; he reached the pit, looked down, and there was Daniel, sitting.
+1:41	Crying aloud, he said, "Great are You, Lord, God of Daniel! There is no other but You."
+1:42	He had him drawn up, and those who had sought his ruin he cast into the pit, where they were eaten up at once in front of him.
