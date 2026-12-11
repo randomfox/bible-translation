@@ -166,7 +166,7 @@ On the same sampled chapters (2,044 verses):
 ## After the Apocrypha were retranslated
 
 Between 2026-12-09 and 2026-12-10, at the owner's direction ("now do the apocrypha"), every chapter of the
-Apocrypha (17 books, 204 chapters, 6,396 verses) was translated again in the same way, chapter by chapter, with
+Apocrypha (17 books, 198 chapters, 6,396 verses) was translated again in the same way, chapter by chapter, with
 the same checks: from Brenton's Greek, and 2 Esdras from the Clementine Latin. Readings already chosen and
 recorded in the notes were kept. This has had one pass only; no second reading against the sources has been done.
 
