@@ -38,7 +38,8 @@ label.tog { display: inline-flex; gap: 4px; align-items: center; cursor: pointer
 .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
 main { padding: 8px 18px 60px; }
 h2 { font-family: var(--serif); font-weight: 600; font-size: 22px; margin: 14px 0 8px; }
-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+table { width: 100%; min-width: 820px; border-collapse: collapse; table-layout: fixed; }
+main { overflow-x: auto; }
 th {
   text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: .06em;
   color: var(--muted); padding: 6px 10px; border-bottom: 2px solid var(--line);
@@ -82,6 +83,21 @@ mark { background: var(--mark); color: inherit; border-radius: 2px; padding: 0 1
   max-height: 22vh; overflow-y: auto; background: var(--panel); }
 #ctx .notes:empty { display: none; }
 #ctx .notes b { color: var(--c-other); }
+/* notes */
+.chip { display: inline-block; margin-top: 4px; padding: 1px 6px; border-radius: 4px; font-size: 11px; font-weight: 600;
+  background: var(--sel); border: 1px solid var(--accent); color: var(--accent); white-space: nowrap; }
+tr.noted td.ref { box-shadow: inset 3px 0 0 var(--accent); }
+#ed { border-top: 1px solid var(--line); padding: 10px 16px; background: var(--panel); display: grid;
+  grid-template-columns: auto 1fr auto; gap: 8px 14px; align-items: start; font-size: 13px; }
+#ed .lbl { color: var(--muted); font-weight: 600; padding-top: 5px; }
+#ed .choices { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+#ed .choices button.on { background: var(--sel); border-color: var(--accent); font-weight: 600; }
+#ed textarea { grid-column: 2 / 3; width: 100%; min-height: 58px; resize: vertical; font: 14px/1.4 var(--sans);
+  color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; }
+#ed .acts { display: flex; flex-direction: column; gap: 6px; }
+#ed .status { grid-column: 2 / 4; color: var(--muted); font-size: 12px; min-height: 1em; }
+#ed button.save { background: var(--accent); color: var(--bg); border-color: var(--accent); font-weight: 600; }
+.nlist .note-text { font-family: var(--sans); font-size: 14px; white-space: pre-wrap; }
 @media (max-width: 900px) {
   #ctx .cols { grid-template-columns: 1fr; overflow-y: auto; }
   #ctx .col { padding-bottom: 20px; overflow: visible; border-right: none; border-bottom: 1px solid var(--line); }
@@ -98,6 +114,8 @@ mark { background: var(--mark); color: inherit; border-radius: 2px; padding: 0 1
     <button id="next" title="Next chapter (→)">›</button>
     <button id="diffview" title="Verses where Claude and Gemini differ most">Most different</button>
     <button id="marks" class="on" title="Highlight words that differ from the Claude translation">Highlight differences</button>
+    <button id="notesview" title="All your notes">Notes</button>
+    <button id="export" title="Write results/choices-for-claude.md and show it">Export for Claude</button>
     <span id="toggles"></span>
   </div>
 </header>
@@ -113,6 +131,20 @@ mark { background: var(--mark); color: inherit; border-radius: 2px; padding: 0 1
   </div>
   <div class="cols" id="ccols"></div>
   <div class="notes" id="cnotes"></div>
+  <div id="ed">
+    <span class="lbl">Follow</span>
+    <div class="choices" id="edchoice">
+      <button data-c="claude">Claude (keep)</button><button data-c="other">Gemini</button>
+      <button data-c="kjv">KJV</button><button data-c="bsb">BSB</button><button data-c="custom">Other — see note</button>
+      <span style="margin-left:10px;color:var(--muted)">for verses <b id="edfrom"></b> through</span>
+      <select id="edto"></select>
+    </div>
+    <span></span>
+    <span class="lbl">Note</span>
+    <textarea id="ednote" placeholder="How the final translation should read, or why (Ctrl+Enter saves)"></textarea>
+    <div class="acts"><button class="save" id="edsave">Save</button><button id="eddel">Delete</button></div>
+    <div class="status" id="edstatus"></div>
+  </div>
 </div></div>
 
 <script>
@@ -193,19 +225,20 @@ function head(withBook) {
 /* ---- views ---- */
 async function showChapter(dir, ch) {
   state.view = "chapter";
-  $("diffview").classList.remove("on");
+  $("diffview").classList.remove("on"); $("notesview").classList.remove("on");
   $("chap").value = dir + "/" + ch;
   const data = await getChapter(dir, ch);
   state.chapter = data;
-  const rows = data.rows.map((r, i) =>
-    `<tr class="v" data-dir="${dir}" data-ch="${ch}" data-ref="${r.ref}"><td class="ref"><a>${r.ref}</a><br>${simBadge(r.sim)}</td>` +
-    COLS.map((c) => cell(r, c.key)).join("") + `</tr>`).join("");
+  const rows = data.rows.map((r, i) => {
+    const n = noteFor(data, r.ref);
+    return `<tr class="v${n ? " noted" : ""}" data-dir="${dir}" data-ch="${ch}" data-ref="${r.ref}"><td class="ref"><a>${r.ref}</a><br>${simBadge(r.sim)}${n ? chip(n) : ""}</td>` +
+    COLS.map((c) => cell(r, c.key)).join("") + `</tr>`; }).join("");
   $("main").innerHTML = `<h2>${esc(data.name)} ${ch}</h2><table>${head(false)}<tbody>${rows}</tbody></table>`;
   if (location.hash.split("/").length < 3) history.replaceState(null, "", `#${dir}/${ch}`);
 }
 async function showDifferent() {
   state.view = "different";
-  $("diffview").classList.add("on");
+  $("diffview").classList.add("on"); $("notesview").classList.remove("on");
   $("main").innerHTML = `<div class="empty">Loading…</div>`;
   const data = await api("/api/different?limit=150");
   const rows = data.rows.map((r) =>
@@ -216,9 +249,36 @@ async function showDifferent() {
     <table>${head(true)}<tbody>${rows}</tbody></table>`;
   history.replaceState(null, "", "#different");
 }
+const CHOICE = { claude: "Claude", other: "Gemini", kjv: "KJV", bsb: "BSB", custom: "Other", "": "Note" };
+const vnum = (ref) => +ref.split(":")[1];
+function noteFor(data, ref) {
+  const v = vnum(ref);
+  return (data.choices || []).find((n) => n.verse <= v && v <= n.end_verse);
+}
+function chip(n) {
+  const span = n.end_verse > n.verse ? ` ${n.verse}–${n.end_verse}` : "";
+  return `<br><span class="chip" title="${esc(n.note || "")}">✎ ${CHOICE[n.choice]}${span}</span>`;
+}
+async function showNotes() {
+  state.view = "notes";
+  $("diffview").classList.remove("on"); $("notesview").classList.add("on");
+  const data = await api("/api/choices");
+  $("notesview").textContent = `Notes (${data.rows.length})`;
+  const rows = data.rows.map((n) =>
+    `<tr class="v" data-dir="${n.book}" data-ch="${n.chapter}" data-ref="${n.chapter}:${n.verse}"><td class="ref"><span class="book">${esc(n.name)}</span><a>${n.chapter}:${n.verse}${n.end_verse > n.verse ? "–" + n.end_verse : ""}</a><br><span class="chip">✎ ${CHOICE[n.choice]}</span></td>` +
+    `<td class="note-text">${esc(n.note || "")}</td>` +
+    COLS.map((c) => `<td class="col-${c.key}">${c.key === "claude" ? esc(n.texts.claude) : markDiff(n.texts[c.key], n.texts.claude)}</td>`).join("") + `</tr>`).join("");
+  $("main").innerHTML = `<h2>Your notes</h2>
+    <p style="color:var(--muted);font-size:13px;margin:0 0 8px">Saved in <code>data/choices.tsv</code>. “Export for Claude” writes them with each passage to <code>results/choices-for-claude.md</code>.</p>` +
+    (data.rows.length ? `<table class="nlist"><thead><tr><th style="width:110px"></th><th>Note</th>` +
+      COLS.map((c) => `<th class="col-${c.key}"><span class="dot" style="background:var(--c-${c.key})"></span>${c.name}</th>`).join("") +
+      `</tr></thead><tbody>${rows}</tbody></table>` : `<div class="empty">No notes yet. Click a verse to add one.</div>`);
+  history.replaceState(null, "", "#notes");
+}
 function render() {
   document.body.className = [...state.hidden].map((k) => "hide-" + k).join(" ");
   if (state.view === "different") showDifferent();
+  else if (state.view === "notes") showNotes();
   else if (state.chapter) showChapter(state.chapter.dir, state.chapter.chapter);
 }
 
@@ -249,6 +309,44 @@ function focusVerse(ref) {
   $("cnotes").innerHTML = row && row.notes.length
     ? row.notes.map((n) => `<div><b>Gemini note:</b> ${esc(n)}</div>`).join("") : "";
   history.replaceState(null, "", `#${dir}/${ch}/${ref.split(":")[1]}`);
+  loadEditor();
+}
+function loadEditor() {
+  const { data, ref } = state.ctx;
+  const n = noteFor(data, ref);
+  const from = n ? n.verse : vnum(ref);
+  state.ed = { from, choice: n ? n.choice : "", saved: n };
+  $("edfrom").textContent = from;
+  $("edto").innerHTML = data.rows.map((r) => vnum(r.ref)).filter((v, i, a) => v >= from && a.indexOf(v) === i)
+    .map((v) => `<option value="${v}">${v}</option>`).join("");
+  $("edto").value = n ? n.end_verse : from;
+  $("ednote").value = n ? n.note : "";
+  setChoice(state.ed.choice);
+  $("eddel").disabled = !n;
+  $("edstatus").textContent = n ? `Saved ${n.updated.replace("T", " ")}` + (n.verse !== vnum(ref) ? ` · this note starts at verse ${n.verse}` : "") : "No note on this verse yet.";
+}
+function setChoice(c) {
+  if (!state.ed) return;
+  state.ed.choice = c;
+  document.querySelectorAll("#edchoice button").forEach((b) => b.classList.toggle("on", b.dataset.c === c));
+}
+async function saveNote(del) {
+  if (!state.ctx) return;
+  const { dir, ch, data } = state.ctx;
+  const body = del ? { book: dir, chapter: ch, verse: state.ed.from, choice: "", note: "" }
+    : { book: dir, chapter: ch, verse: state.ed.from, end_verse: +$("edto").value, choice: state.ed.choice, note: $("ednote").value };
+  if (!del && !body.choice && !body.note.trim()) { $("edstatus").textContent = "Pick a translation or write a note first."; return; }
+  const r = await fetch("/api/choice", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  const res = await r.json();
+  if (!r.ok) { $("edstatus").textContent = "Not saved: " + res.error; return; }
+  data.choices = res.choices;
+  loadEditor();
+  $("edstatus").textContent = del ? "Deleted." : "Saved.";
+  updateNoteCount();
+}
+async function updateNoteCount() {
+  const idx = await api("/api/index");
+  $("notesview").textContent = `Notes (${idx.choices})`;
 }
 function stepVerse(d) {
   const rows = state.ctx.data.rows;
@@ -257,9 +355,11 @@ function stepVerse(d) {
 }
 function closeContext() {
   $("ctx").classList.remove("open");
+  state.ed = null;
+  render();
   const { dir, ch } = state.ctx;
   state.ctx = null;
-  history.replaceState(null, "", state.view === "different" ? "#different" : `#${dir}/${ch}`);
+  history.replaceState(null, "", state.view === "chapter" ? `#${dir}/${ch}` : "#" + state.view);
 }
 
 /* ---- wiring ---- */
@@ -279,6 +379,15 @@ $("ccols").addEventListener("click", (e) => {
 });
 $("ctx").addEventListener("click", (e) => { if (e.target.id === "ctx") closeContext(); });
 $("cclose").onclick = closeContext;
+$("edchoice").addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (b) setChoice(state.ed.choice === b.dataset.c ? "" : b.dataset.c);
+});
+$("edsave").onclick = () => saveNote(false);
+$("eddel").onclick = () => saveNote(true);
+$("ednote").addEventListener("keydown", (e) => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); saveNote(false); } });
+$("notesview").onclick = () => state.view === "notes" ? stepChapter(0) : showNotes();
+$("export").onclick = () => window.open("/api/export", "_blank");
 $("cprev").onclick = () => stepVerse(-1);
 $("cnext").onclick = () => stepVerse(1);
 $("prev").onclick = () => stepChapter(-1);
@@ -290,7 +399,7 @@ $("marks").onclick = () => {
   $("marks").classList.toggle("on", state.marks); render();
 };
 document.addEventListener("keydown", (e) => {
-  if (e.target.tagName === "SELECT") return;
+  if (["SELECT", "TEXTAREA", "INPUT"].includes(e.target.tagName)) return;
   if (state.ctx) {
     if (e.key === "Escape") closeContext();
     else if (e.key === "ArrowDown") { e.preventDefault(); stepVerse(1); }
@@ -314,12 +423,14 @@ new ResizeObserver(() => document.documentElement.style.setProperty("--hdr", $("
   $("marks").classList.toggle("on", state.marks);
   const idx = await api("/api/index");
   state.index = idx;
+  $("notesview").textContent = `Notes (${idx.choices})`;
   if (!idx.chapters.length) { $("main").innerHTML = `<div class="empty">The other translation has no chapters yet.</div>`; return; }
   $("chap").innerHTML = idx.chapters.map((c) =>
     `<option value="${c.dir}/${c.chapter}">${esc(c.name)} ${c.chapter}${c.sim != null ? ` — ${Math.round(c.sim * 100)}%` : ""}</option>`).join("");
   $("stats").textContent = `Gemini: ${idx.chapters.length} chapters, ${idx.verses} verses · mean similarity to Claude ${Math.round(idx.sim * 100)}%`;
   const h = location.hash.slice(1).split("/");
   if (h[0] === "different") return showDifferent();
+  if (h[0] === "notes") return showNotes();
   const first = idx.chapters[0];
   const dir = h[0] && idx.chapters.some((c) => c.dir === h[0]) ? h[0] : first.dir;
   const ch = h[1] ? +h[1] : first.chapter;

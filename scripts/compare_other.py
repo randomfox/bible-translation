@@ -3,7 +3,10 @@
 
 Serves a page on localhost that shows one column per translation, verse by verse,
 for the chapters the other translation has done so far. Click a verse to read it
-in context in every translation. The files are read on each request, so chapters
+in context in every translation, and to write a note on it (or on a run of
+verses): which translation to follow and how to change the Claude text. Notes are
+saved to data/choices.tsv; "Export for Claude" writes them, with the four texts of
+each passage, to results/choices-for-claude.md to hand back to Claude. The files are read on each request, so chapters
 the other translation finishes while the server runs appear on reload.
 
     python3 scripts/compare_other.py            # http://localhost:8765
@@ -12,7 +15,9 @@ the other translation finishes while the server runs appear on reload.
 import argparse
 import json
 import re
+import threading
 import webbrowser
+from datetime import datetime
 from difflib import SequenceMatcher
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -28,6 +33,11 @@ if APOCRYPHA.exists():
 BY_DIR = {b["dir"]: b for b in BOOKS}
 OTHER = ROOT / "other-translation"
 PAGE = Path(__file__).with_suffix(".html")
+CHOICES = ROOT / "data/choices.tsv"
+EXPORT = ROOT / "results/choices-for-claude.md"
+CHOICE_COLS = ["book", "chapter", "verse", "end_verse", "choice", "note", "updated"]
+CHOICE_NAMES = {"claude": "Claude", "other": "Gemini", "kjv": "KJV", "bsb": "BSB", "custom": "Other (see note)", "": "No choice"}
+LOCK = threading.Lock()
 
 SOURCES = {
     "claude": lambda d, c: ROOT / "data/translation" / d / f"{c:03d}.txt",
@@ -93,6 +103,114 @@ def other_notes():
     return notes
 
 
+def _esc(t):
+    return t.replace("\\", "\\\\").replace("\t", "\\t").replace("\n", "\\n")
+
+
+def _unesc(t):
+    return re.sub(r"\\(.)", lambda m: {"t": "\t", "n": "\n"}.get(m[1], m[1]), t)
+
+
+def load_choices():
+    """[{book, chapter, verse, end_verse, choice, note, updated}] in canonical order."""
+    out = []
+    if CHOICES.exists():
+        lines = CHOICES.read_text(encoding="utf-8").splitlines()
+        for line in lines[1:]:
+            f = line.split("\t")
+            if len(f) < len(CHOICE_COLS):
+                continue
+            r = dict(zip(CHOICE_COLS, f))
+            r.update(chapter=int(r["chapter"]), verse=int(r["verse"]), end_verse=int(r["end_verse"]),
+                     note=_unesc(r["note"]))
+            out.append(r)
+    order = {b["dir"]: i for i, b in enumerate(BOOKS)}
+    out.sort(key=lambda r: (order.get(r["book"], 999), r["chapter"], r["verse"]))
+    return out
+
+
+def save_choices(rows):
+    lines = ["\t".join(CHOICE_COLS)]
+    for r in rows:
+        lines.append("\t".join([r["book"], str(r["chapter"]), str(r["verse"]), str(r["end_verse"]),
+                                r["choice"], _esc(r["note"]), r["updated"]]))
+    tmp = CHOICES.with_suffix(".tmp")
+    tmp.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    tmp.replace(CHOICES)
+
+
+def put_choice(q):
+    """Add, replace or (when choice and note are both empty) remove the note starting at a verse."""
+    d, c, v = q["book"], int(q["chapter"]), int(q["verse"])
+    if d not in BY_DIR:
+        raise KeyError(d)
+    end = max(v, int(q.get("end_verse") or v))
+    choice = q.get("choice") or ""
+    if choice not in CHOICE_NAMES:
+        raise ValueError(f"unknown choice {choice}")
+    note = (q.get("note") or "").strip()
+    with LOCK:
+        rows = [r for r in load_choices() if not (r["book"] == d and r["chapter"] == c and r["verse"] == v)]
+        if choice or note:
+            rows.append({"book": d, "chapter": c, "verse": v, "end_verse": end, "choice": choice,
+                         "note": note, "updated": datetime.now().isoformat(timespec="seconds")})
+        save_choices(rows)
+    return chapter_choices(d, c)
+
+
+def chapter_choices(d, c):
+    return [r for r in load_choices() if r["book"] == d and r["chapter"] == c]
+
+
+def passage(r):
+    texts = {k: read_chapter(f(r["book"], r["chapter"])) for k, f in SOURCES.items()}
+    out = {}
+    for k, t in texts.items():
+        vs = [(ref, x) for ref, x in t.items()
+              if ref_key(ref)[0] == r["chapter"] and r["verse"] <= ref_key(ref)[1] <= r["end_verse"]]
+        out[k] = vs
+    return out
+
+
+def label(r):
+    v = f"{r['verse']}" if r["end_verse"] == r["verse"] else f"{r['verse']}–{r['end_verse']}"
+    return f"{BY_DIR[r['book']]['name']} {r['chapter']}:{v}"
+
+
+def export_markdown():
+    rows = load_choices()
+    out = [
+        "# Translation choices for Claude",
+        "",
+        f"Made by `scripts/compare_other.py` on {datetime.now():%Y-%m-%d %H:%M} from `data/choices.tsv` "
+        f"({len(rows)} passage{'' if len(rows) == 1 else 's'}).",
+        "",
+        "For each passage below, revise the Claude translation in `data/translation/<book>/<chapter>.txt`. "
+        "**Choice** names the translation whose rendering to follow (Claude = keep the current text); "
+        "**Note** says what to change or why, and overrides the choice where they differ. Follow the "
+        "rules in INSTRUCTIONS.md: the wording must still be a faithful rendering of the Hebrew or Greek, so "
+        "say so if a requested change would not be, rather than making it. Gemini is the other translation "
+        "in `other-translation/`.",
+        "",
+    ]
+    for r in rows:
+        out += [f"## {label(r)}", "", f"- **Choice:** {CHOICE_NAMES.get(r['choice'], r['choice'])}"]
+        if r["note"]:
+            note = r["note"].replace("\n", "\n  ")
+            out.append(f"- **Note:** {note}")
+        out.append(f"- **File:** `data/translation/{r['book']}/{r['chapter']:03d}.txt`")
+        out.append("")
+        for k, f in SOURCES.items():
+            name = {"claude": "Claude (current)", "other": "Gemini", "kjv": "KJV", "bsb": "BSB"}[k]
+            text = " ".join(f"[{ref.split(':')[1]}] {t}" for ref, t in passage(r)[k]) or "(not available)"
+            out.append(f"> **{name}:** {text}")
+            out.append(">")
+        out[-1] = ""
+    md = "\n".join(out).rstrip() + "\n"
+    EXPORT.write_text(md, encoding="utf-8")
+    return md
+
+
 def chapter(d, c):
     texts = {k: read_chapter(f(d, c)) for k, f in SOURCES.items()}
     refs = sorted(set().union(*texts.values()), key=ref_key)
@@ -104,7 +222,7 @@ def chapter(d, c):
         row["notes"] = notes.get((d, ref), [])
         rows.append(row)
     b = BY_DIR[d]
-    return {"dir": d, "name": b["name"], "chapter": c, "rows": rows}
+    return {"dir": d, "name": b["name"], "chapter": c, "rows": rows, "choices": chapter_choices(d, c)}
 
 
 def index():
@@ -118,7 +236,7 @@ def index():
         sims += s
         out.append({"dir": d, "name": BY_DIR[d]["name"], "chapter": c,
                     "verses": len(other), "sim": round(sum(s) / len(s), 3) if s else None})
-    return {"chapters": out, "verses": sum(x["verses"] for x in out),
+    return {"chapters": out, "choices": len(load_choices()), "verses": sum(x["verses"] for x in out),
             "sim": round(sum(sims) / len(sims), 3) if sims else None}
 
 
@@ -164,8 +282,29 @@ class Handler(BaseHTTPRequestHandler):
                 if d not in BY_DIR:
                     raise KeyError(d)
                 self.send(json.dumps(chapter(d, c)))
+            elif u.path == "/api/choices":
+                rows = load_choices()
+                for r in rows:
+                    r["name"] = BY_DIR[r["book"]]["name"]
+                    r["label"] = label(r)
+                    r["texts"] = {k: " ".join(f"[{ref.split(':')[1]}] {t}" for ref, t in v)
+                                  for k, v in passage(r).items()}
+                self.send(json.dumps({"rows": rows}))
+            elif u.path == "/api/export":
+                self.send(export_markdown(), "text/markdown")
             elif u.path == "/api/different":
                 self.send(json.dumps(most_different(int(q.get("limit", 100)))))
+            else:
+                self.send('{"error":"not found"}', code=404)
+        except (KeyError, ValueError) as e:
+            self.send(json.dumps({"error": str(e)}), code=400)
+
+    def do_POST(self):
+        u = urlparse(self.path)
+        try:
+            body = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))) or b"{}")
+            if u.path == "/api/choice":
+                self.send(json.dumps({"choices": put_choice(body)}))
             else:
                 self.send('{"error":"not found"}', code=404)
         except (KeyError, ValueError) as e:
