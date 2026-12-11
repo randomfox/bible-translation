@@ -1,26 +1,34 @@
-41:1 [=KJV 41:9]	Look, any hope of subduing him is false; is not one laid low even at the sight of him?
-41:2 [=KJV 41:10]	No one is so fierce as to dare to rouse him. Who then is able to stand before Me?
-41:3 [=KJV 41:11]	Who has given to Me first, that I should repay him? Whatever is under the whole heavens is Mine.
-41:4 [=KJV 41:12]	I will not keep silent about his limbs, his mighty strength, and the grace of his form.
-41:5 [=KJV 41:13]	Who can strip off his outer garment? Who can come near him with a double bridle?
-41:6 [=KJV 41:14]	Who can open the doors of his face? His teeth all around are terrifying.
-41:7 [=KJV 41:15]	His pride is his rows of shields, shut up tight as with a seal.
-41:8 [=KJV 41:16]	One is so close to the next that no air can come between them.
-41:9 [=KJV 41:17]	They are joined one to another; they cling together and cannot be separated.
-41:10 [=KJV 41:18]	His sneezes flash forth light, and his eyes are like the eyelids of the dawn.
-41:11 [=KJV 41:19]	Flaming torches go out from his mouth; sparks of fire shoot out.
-41:12 [=KJV 41:20]	Smoke pours from his nostrils as from a boiling pot over burning rushes.
-41:13 [=KJV 41:21]	His breath sets coals ablaze, and a flame comes out of his mouth.
-41:14 [=KJV 41:22]	Strength resides in his neck, and dismay leaps before him.
-41:15 [=KJV 41:23]	The folds of his flesh are joined together, firmly set on him and immovable.
-41:16 [=KJV 41:24]	His heart is as hard as stone, as hard as a lower millstone.
-41:17 [=KJV 41:25]	When he rises up, the mighty are afraid; they are beside themselves at his thrashing.
-41:18 [=KJV 41:26]	The sword that reaches him has no effect, nor does the spear, the dart, or the javelin.
-41:19 [=KJV 41:27]	He regards iron as straw, and bronze as rotten wood.
-41:20 [=KJV 41:28]	The arrow does not make him flee; sling stones are like chaff to him.
-41:21 [=KJV 41:29]	Clubs are counted as chaff; he laughs at the rattle of the javelin.
-41:22 [=KJV 41:30]	His underside is like jagged potsherds; he leaves a trail in the mud like a threshing sledge.
-41:23 [=KJV 41:31]	He makes the depths boil like a cauldron; he makes the sea like a pot of ointment.
-41:24 [=KJV 41:32]	He leaves a shining wake behind him; one would think the deep had white hair.
-41:25 [=KJV 41:33]	Nothing on earth is his equal, a creature made without fear.
-41:26 [=KJV 41:34]	He looks down on everything that is lofty; he is king over all the proud beasts."
+41:1	Can you draw out Leviathan with a fishhook, or press down his tongue with a cord?
+41:2	Can you put a rope of rushes through his nose or pierce his jaw with a hook?
+41:3	Will he keep pleading with you? Will he speak to you with gentle words?
+41:4	Will he make a covenant with you, so that you can take him as your servant forever?
+41:5	Will you play with him as with a bird, or put him on a leash for your young girls?
+41:6	Will traders bargain over him? Will they divide him up among the merchants?
+41:7	Can you fill his hide with harpoons, or his head with fishing spears?
+41:8	Lay your hand on him; remember the battle, and you will not do it again!
+41:9	Look, any hope of subduing him is false; is not one laid low even at the sight of him?
+41:10	No one is so fierce as to dare to rouse him. Who then is able to stand before Me?
+41:11	Who has given to Me first, that I should repay him? Whatever is under the whole heavens is Mine.
+41:12	I will not keep silent about his limbs, his mighty strength, and the grace of his form.
+41:13	Who can strip off his outer garment? Who can come near him with a double bridle?
+41:14	Who can open the doors of his face? His teeth all around are terrifying.
+41:15	His pride is his rows of shields, shut up tight as with a seal.
+41:16	One is so close to the next that no air can come between them.
+41:17	They are joined one to another; they cling together and cannot be separated.
+41:18	His sneezes flash forth light, and his eyes are like the eyelids of the dawn.
+41:19	Flaming torches go out from his mouth; sparks of fire shoot out.
+41:20	Smoke pours from his nostrils as from a boiling pot over burning rushes.
+41:21	His breath sets coals ablaze, and a flame comes out of his mouth.
+41:22	Strength resides in his neck, and dismay leaps before him.
+41:23	The folds of his flesh are joined together, firmly set on him and immovable.
+41:24	His heart is as hard as stone, as hard as a lower millstone.
+41:25	When he rises up, the mighty are afraid; they are beside themselves at his thrashing.
+41:26	The sword that reaches him has no effect, nor does the spear, the dart, or the javelin.
+41:27	He regards iron as straw, and bronze as rotten wood.
+41:28	The arrow does not make him flee; sling stones are like chaff to him.
+41:29	Clubs are counted as chaff; he laughs at the rattle of the javelin.
+41:30	His underside is like jagged potsherds; he leaves a trail in the mud like a threshing sledge.
+41:31	He makes the depths boil like a cauldron; he makes the sea like a pot of ointment.
+41:32	He leaves a shining wake behind him; one would think the deep had white hair.
+41:33	Nothing on earth is his equal, a creature made without fear.
+41:34	He looks down on everything that is lofty; he is king over all the proud beasts."

@@ -1,31 +1,26 @@
-34:1 [=KJV 31:1]	Lying awake over wealth wastes away the flesh, and the worry it brings drives away sleep.
-34:2 [=KJV 31:2]	Anxious wakefulness keeps away slumber, and a severe illness banishes sleep.
-34:3 [=KJV 31:3]	The rich man toils to amass money, and when he rests, he fills himself with his luxuries;
-34:4 [=KJV 31:4]	the poor man toils as his livelihood dwindles, and when he rests, he is in want.
-34:5 [=KJV 31:5]	Whoever loves gold will not be justified, and whoever pursues corruption will have his fill of it.
-34:6 [=KJV 31:6]	Many have been brought to ruin because of gold, and their destruction met them face to face.
-34:7 [=KJV 31:7]	It is a stumbling block to those who are devoted to it, and every fool will be caught by it.
-34:8 [=KJV 31:8]	Blessed is the rich man who is found blameless and who does not go after gold.
-34:9 [=KJV 31:9]	Who is he, that we may call him blessed? For he has done wonders among his people.
-34:10 [=KJV 31:10]	Who has been tested by it and found perfect? Let it be his boast. Who could have transgressed and did not transgress, or do evil and did not do it?
-34:11 [=KJV 31:11]	His prosperity will be established, and the assembly will tell of his acts of charity.
-34:12 [=KJV 31:12]	Are you seated at a great table? Do not open your throat wide at it, and do not say, "What a lot there is on it!"
-34:13 [=KJV 31:13]	Remember that a greedy eye is a bad thing. What has been created more greedy than the eye? That is why it weeps at every turn.
-34:14 [=KJV 31:14]	Do not reach out your hand for whatever your host looks at, and do not jostle him in the dish.
-34:15 [=KJV 31:15]	Judge your neighbor's feelings by your own, and be thoughtful in every matter.
-34:16 [=KJV 31:16]	Eat like a civilized person what is set before you, and do not chew noisily, or you will be despised.
-34:17 [=KJV 31:17]	Be the first to stop, for good manners' sake, and do not be insatiable, or you will give offense.
-34:18 [=KJV 31:18]	If you are seated among many, do not reach out your hand before they do.
-34:19 [=KJV 31:19]	How sufficient a little is for a well-bred person! He does not wheeze on his bed.
-34:20 [=KJV 31:20]	Healthy sleep comes from a moderate stomach; he rises early and feels like himself. But sleeplessness, nausea, and colic are the lot of the glutton.
-34:21 [=KJV 31:21]	If you have been forced to overeat, get up in the middle of the meal and you will have relief.
-34:22 [=KJV 31:22]	Listen to me, my child, and do not despise me, and in the end you will find my words true. In all your work be diligent, and no sickness will come upon you.
-34:23 [=KJV 31:23]	Lips will bless the one who is generous with food, and the testimony to his excellence is trustworthy.
-34:24 [=KJV 31:24]	The city will grumble at one who is stingy with food, and the testimony to his stinginess is accurate.
-34:25 [=KJV 31:25]	Do not try to prove your manhood with wine, for wine has destroyed many.
-34:26 [=KJV 31:26]	As the furnace tests the temper of steel in the quenching, so wine tests hearts when the proud quarrel.
-34:27 [=KJV 31:27]	Wine is like life to a person if you drink it in moderation. What is life to one who goes without wine? It was created to make people glad.
-34:28 [=KJV 31:28]	Wine drunk at the right time and in moderation is joy of heart and gladness of soul;
-34:29 [=KJV 31:29]	wine drunk to excess is bitterness of soul, with provocation and conflict.
-34:30 [=KJV 31:30]	Drunkenness inflames a fool's anger to his own downfall; it saps his strength and adds wounds.
-34:31 [=KJV 31:31]	At a banquet with wine, do not rebuke your neighbor, and do not belittle him in his merriment; speak no word of reproach to him, and do not distress him by making demands.
+34:1	Empty and false hopes belong to a senseless man, and dreams give wings to fools.
+34:2	Like one who grasps at a shadow and chases the wind is the one who pays attention to dreams.
+34:3	What is seen in dreams is one thing matched against another, the likeness of a face set opposite a face.
+34:4	From what is unclean, what can be made clean? And from what is false, what can be true?
+34:5	Divinations, omens, and dreams are empty, and the heart has fancies like a woman in labor.
+34:6	Unless they are sent from the Most High as a visitation, do not set your heart on them.
+34:7	Dreams have led many astray, and those who put their hope in them have failed.
+34:8	The law will be fulfilled without falsehood, and wisdom is made complete in a faithful mouth.
+34:9	An educated man knows many things, and one with much experience will speak with understanding.
+34:10	Whoever has not been tested knows little, but one who has traveled will increase in skill.
+34:11	I have seen many things in my travels, and I understand more than I can say.
+34:12	I have often been in danger of death, but I was saved because of these things.
+34:13	The spirit of those who fear the Lord will live, for their hope is in the One who saves them.
+34:14	Whoever fears the Lord will not be afraid or lose heart, for He is his hope.
+34:15	Blessed is the soul of the one who fears the Lord. On whom does he rely, and who is his support?
+34:16	The eyes of the Lord are on those who love Him, a mighty shield and strong support, a shelter from the scorching wind and a shade from the noonday sun, a guard against stumbling and a help against falling; He lifts up the soul and gives light to the eyes.
+34:17	He grants healing, life, and blessing.
+34:18	Whoever sacrifices from what was wrongfully gained makes an offering that is a mockery, and the mockeries of the lawless do not win favor.
+34:19	The Most High takes no pleasure in the offerings of the ungodly, nor does He forgive sins for a multitude of sacrifices.
+34:20	Like one who kills a son before his father's eyes is the one who offers a sacrifice from the property of the poor.
+34:21	The bread of the needy is the life of the poor; whoever deprives them of it is a man of blood.
+34:22	Whoever takes away his neighbor's living murders him, and whoever withholds a hired worker's wages sheds blood.
+34:23	When one builds and another tears down, what do they gain but toil?
+34:24	When one prays and another curses, whose voice will the Master listen to?
+34:25	If one washes after touching a corpse and then touches it again, what has he gained by his washing?
+34:26	So it is with a person who fasts for his sins and goes again and does the same things. Who will listen to his prayer? And what has he gained by humbling himself?

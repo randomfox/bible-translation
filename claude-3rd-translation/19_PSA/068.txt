@@ -1,36 +1,35 @@
-68:1	For the director. Of David. A psalm. A song.
-68:2 [=KJV 68:1]	Let God arise, let His enemies be scattered, and let those who hate Him flee before Him.
-68:3 [=KJV 68:2]	As smoke is driven away, drive them away; as wax melts before fire, let the wicked perish before God.
-68:4 [=KJV 68:3]	But let the righteous be glad; let them exult before God and rejoice with gladness.
-68:5 [=KJV 68:4]	Sing to God, sing praise to His name; lift up a song to Him who rides through the deserts—His name is the LORD—and exult before Him.
-68:6 [=KJV 68:5]	A father to the fatherless and a defender of widows is God in His holy dwelling.
-68:7 [=KJV 68:6]	God settles the lonely in a home; He leads prisoners out into prosperity, but the rebellious live in a sun-scorched land.
-68:8 [=KJV 68:7]	O God, when You went out before Your people, when You marched through the wasteland, Selah,
-68:9 [=KJV 68:8]	the earth shook, and the heavens poured down rain before God, the One of Sinai, before God, the God of Israel.
-68:10 [=KJV 68:9]	You sent a generous rain, O God; when Your inheritance was weary, You restored it.
-68:11 [=KJV 68:10]	Your flock settled in it; in Your goodness, O God, You provided for the poor.
-68:12 [=KJV 68:11]	The Lord gives the word; the women who bring the good news are a great host:
-68:13 [=KJV 68:12]	"Kings of armies flee, they flee!" And the woman who stays at home divides the spoil.
-68:14 [=KJV 68:13]	Even while you lie among the sheepfolds, there are the wings of a dove covered with silver, its feathers with shimmering gold.
-68:15 [=KJV 68:14]	When the Almighty scattered kings there, it snowed on Zalmon.
-68:16 [=KJV 68:15]	A mighty mountain is the mountain of Bashan; a mountain of many peaks is the mountain of Bashan.
-68:17 [=KJV 68:16]	Why do you look on with envy, you mountains of many peaks, at the mountain God has chosen for His dwelling? Truly the LORD will dwell there forever.
-68:18 [=KJV 68:17]	The chariots of God are twice ten thousand, thousands upon thousands; the Lord is among them, as at Sinai, in holiness.
-68:19 [=KJV 68:18]	You went up on high; You led captives away; You received gifts among men, even among the rebellious, so that the LORD God might dwell there.
-68:20 [=KJV 68:19]	Blessed be the Lord, who bears our burden day after day, the God who is our salvation. Selah.
-68:21 [=KJV 68:20]	Our God is a God who saves, and to the LORD my Lord belong the ways of escape from death.
-68:22 [=KJV 68:21]	Surely God will crush the heads of His enemies, the hairy scalp of the one who goes on in his guilt.
-68:23 [=KJV 68:22]	The Lord said, "I will bring them back from Bashan; I will bring them back from the depths of the sea,
-68:24 [=KJV 68:23]	so that your foot may wade in blood, and the tongues of your dogs may have their share of the enemies."
-68:25 [=KJV 68:24]	Your processions have been seen, O God, the processions of my God, my King, into the sanctuary.
-68:26 [=KJV 68:25]	The singers go first, the musicians after them, and among them young women playing tambourines.
-68:27 [=KJV 68:26]	Bless God in the great assemblies, bless the LORD, you who come from the fountain of Israel.
-68:28 [=KJV 68:27]	There is Benjamin, the youngest, leading them, the princes of Judah in their throng, the princes of Zebulun, the princes of Naphtali.
-68:29 [=KJV 68:28]	Your God has decreed your strength; show Your strength, O God, You who have acted on our behalf.
-68:30 [=KJV 68:29]	Because of Your temple above Jerusalem, kings will bring You gifts.
-68:31 [=KJV 68:30]	Rebuke the beast among the reeds, the herd of bulls with the calves of the peoples, until they bow down with pieces of silver; scatter the peoples who delight in war.
-68:32 [=KJV 68:31]	Envoys will come from Egypt; Cush will hasten to stretch out its hands to God.
-68:33 [=KJV 68:32]	Kingdoms of the earth, sing to God; sing praise to the Lord, Selah,
-68:34 [=KJV 68:33]	to Him who rides in the heavens, the ancient heavens; listen, He sends out His voice, a mighty voice.
-68:35 [=KJV 68:34]	Acknowledge the power of God, whose majesty is over Israel and whose power is in the skies.
-68:36 [=KJV 68:35]	You are awesome, O God, from Your sanctuary; the God of Israel gives power and strength to His people. Blessed be God!
+68:1	For the director. Of David. A psalm. A song. Let God arise, let His enemies be scattered, and let those who hate Him flee before Him.
+68:2	As smoke is driven away, drive them away; as wax melts before fire, let the wicked perish before God.
+68:3	But let the righteous be glad; let them exult before God and rejoice with gladness.
+68:4	Sing to God, sing praise to His name; lift up a song to Him who rides through the deserts—His name is the LORD—and exult before Him.
+68:5	A father to the fatherless and a defender of widows is God in His holy dwelling.
+68:6	God settles the lonely in a home; He leads prisoners out into prosperity, but the rebellious live in a sun-scorched land.
+68:7	O God, when You went out before Your people, when You marched through the wasteland, Selah,
+68:8	the earth shook, and the heavens poured down rain before God, the One of Sinai, before God, the God of Israel.
+68:9	You sent a generous rain, O God; when Your inheritance was weary, You restored it.
+68:10	Your flock settled in it; in Your goodness, O God, You provided for the poor.
+68:11	The Lord gives the word; the women who bring the good news are a great host:
+68:12	"Kings of armies flee, they flee!" And the woman who stays at home divides the spoil.
+68:13	Even while you lie among the sheepfolds, there are the wings of a dove covered with silver, its feathers with shimmering gold.
+68:14	When the Almighty scattered kings there, it snowed on Zalmon.
+68:15	A mighty mountain is the mountain of Bashan; a mountain of many peaks is the mountain of Bashan.
+68:16	Why do you look on with envy, you mountains of many peaks, at the mountain God has chosen for His dwelling? Truly the LORD will dwell there forever.
+68:17	The chariots of God are twice ten thousand, thousands upon thousands; the Lord is among them, as at Sinai, in holiness.
+68:18	You went up on high; You led captives away; You received gifts among men, even among the rebellious, so that the LORD God might dwell there.
+68:19	Blessed be the Lord, who bears our burden day after day, the God who is our salvation. Selah.
+68:20	Our God is a God who saves, and to the LORD my Lord belong the ways of escape from death.
+68:21	Surely God will crush the heads of His enemies, the hairy scalp of the one who goes on in his guilt.
+68:22	The Lord said, "I will bring them back from Bashan; I will bring them back from the depths of the sea,
+68:23	so that your foot may wade in blood, and the tongues of your dogs may have their share of the enemies."
+68:24	Your processions have been seen, O God, the processions of my God, my King, into the sanctuary.
+68:25	The singers go first, the musicians after them, and among them young women playing tambourines.
+68:26	Bless God in the great assemblies, bless the LORD, you who come from the fountain of Israel.
+68:27	There is Benjamin, the youngest, leading them, the princes of Judah in their throng, the princes of Zebulun, the princes of Naphtali.
+68:28	Your God has decreed your strength; show Your strength, O God, You who have acted on our behalf.
+68:29	Because of Your temple above Jerusalem, kings will bring You gifts.
+68:30	Rebuke the beast among the reeds, the herd of bulls with the calves of the peoples, until they bow down with pieces of silver; scatter the peoples who delight in war.
+68:31	Envoys will come from Egypt; Cush will hasten to stretch out its hands to God.
+68:32	Kingdoms of the earth, sing to God; sing praise to the Lord, Selah,
+68:33	to Him who rides in the heavens, the ancient heavens; listen, He sends out His voice, a mighty voice.
+68:34	Acknowledge the power of God, whose majesty is over Israel and whose power is in the skies.
+68:35	You are awesome, O God, from Your sanctuary; the God of Israel gives power and strength to His people. Blessed be God!

@@ -1,31 +1,26 @@
-36:1 [=KJV 33:1]	No evil will befall the one who fears the Lord, but in trial He will rescue him again and again.
-36:2 [=KJV 33:2]	A wise man will not hate the law, but one who is a hypocrite about it is like a ship in a storm.
-36:3 [=KJV 33:3]	A man of understanding will trust in the law, and for him the law is as reliable as an inquiry made by the righteous.
-36:4 [=KJV 33:4]	Prepare what you will say, and then you will be heard; bring your learning together, and then answer.
-36:5 [=KJV 33:5]	The heart of a fool is like a cartwheel, and his thinking like a turning axle.
-36:6 [=KJV 33:6]	A stallion at stud is like a mocking friend; it neighs under every rider.
-36:7 [=KJV 33:7]	Why is one day better than another, when all the daylight in the year comes from the sun?
-36:8 [=KJV 33:8]	By the Lord's knowledge they were set apart, and He made the seasons and feasts different;
-36:9 [=KJV 33:9]	some of them He exalted and hallowed, and some He made ordinary days.
-36:10 [=KJV 33:10]	All people come from the ground, and Adam was created out of earth.
-36:11 [=KJV 33:11]	In the fullness of His knowledge the Lord set them apart and made their ways different.
-36:12 [=KJV 33:12]	Some of them He blessed and exalted, some He hallowed and brought near to Himself; some He cursed and humbled and overthrew from their place.
-36:13 [=KJV 33:13]	As clay is in the potter's hand, to shape as he pleases, so people are in the hand of the One who made them, to repay them as He judges.
-36:14 [=KJV 33:14]	Good is set against evil, and life against death; so the sinner is set against the godly.
-36:15 [=KJV 33:15]	Look in this way at all the works of the Most High: they come in pairs, one opposite the other.
-36:16 [=KJV 33:16]	I was the last to keep watch, and I received an inheritance as those did from the beginning.
-36:17 [=KJV 36:12]	Have mercy, O Lord, on the people called by Your name, on Israel, whom You have treated as a firstborn.
-36:18 [=KJV 36:13]	Have compassion on the city of Your sanctuary, Jerusalem, the city of Your rest.
-36:19 [=KJV 36:14]	Fill Zion with the praise of Your sayings, and Your people with Your glory.
-36:20 [=KJV 36:15]	Bear witness to those You created in the beginning, and fulfill the prophecies spoken in Your name;
-36:21 [=KJV 36:16]	reward those who wait for You, and let Your prophets be proved trustworthy.
-36:22 [=KJV 36:17]	Hear, O Lord, the prayer of Your servants, according to Aaron's blessing on Your people, and all who are on the earth will know that You are the Lord, the God of the ages.
-36:23 [=KJV 36:18]	The stomach will take any food, yet one food is better than another.
-36:24 [=KJV 36:19]	As the palate tastes game, so an understanding heart detects lying words.
-36:25 [=KJV 36:20]	A perverse heart will cause grief, but a man of experience will pay it back.
-36:26 [=KJV 36:21]	A woman will accept any man as husband, but one daughter is better than another.
-36:27 [=KJV 36:22]	A woman's beauty brightens her husband's face, and a man desires nothing more.
-36:28 [=KJV 36:23]	If kindness and gentleness are on her tongue, her husband is not like other men.
-36:29 [=KJV 36:24]	Whoever gets a wife makes the best start to his possessions: a helper suited to him and a pillar to lean on.
-36:30 [=KJV 36:25]	Where there is no fence, property will be plundered, and where there is no wife, a man will wander about and groan.
-36:31 [=KJV 36:26]	For who will trust a nimble robber who darts from city to city? So it is with a man who has no nest and lodges wherever night overtakes him.
+36:1	Have mercy on us, Master, God of all, and look upon us,
+36:2	and cast the fear of You upon all the nations.
+36:3	Lift up Your hand against foreign nations, and let them see Your mighty power.
+36:4	As in their sight You have shown Yourself holy among us, so in our sight show Yourself great among them,
+36:5	and let them know You, just as we have known, that there is no God but You, O Lord.
+36:6	Give new signs and work fresh wonders;
+36:7	glorify Your hand and Your right arm. Rouse Your fury and pour out Your wrath; remove the adversary and destroy the enemy.
+36:8	Hasten the time and remember Your oath, and let people tell of Your mighty deeds.
+36:9	Let whoever survives be consumed in the fury of fire, and may those who harm Your people meet destruction.
+36:10	Crush the heads of the hostile rulers who say, "There is no one but us."
+36:11	Gather all the tribes of Jacob.
+36:12	Have mercy, O Lord, on the people called by Your name, on Israel, whom You have treated as a firstborn.
+36:13	Have compassion on the city of Your sanctuary, Jerusalem, the city of Your rest.
+36:14	Fill Zion with the praise of Your sayings, and Your people with Your glory.
+36:15	Bear witness to those You created in the beginning, and fulfill the prophecies spoken in Your name;
+36:16	reward those who wait for You, and let Your prophets be proved trustworthy.
+36:17	Hear, O Lord, the prayer of Your servants, according to Aaron's blessing on Your people, and all who are on the earth will know that You are the Lord, the God of the ages.
+36:18	The stomach will take any food, yet one food is better than another.
+36:19	As the palate tastes game, so an understanding heart detects lying words.
+36:20	A perverse heart will cause grief, but a man of experience will pay it back.
+36:21	A woman will accept any man as husband, but one daughter is better than another.
+36:22	A woman's beauty brightens her husband's face, and a man desires nothing more.
+36:23	If kindness and gentleness are on her tongue, her husband is not like other men.
+36:24	Whoever gets a wife makes the best start to his possessions: a helper suited to him and a pillar to lean on.
+36:25	Where there is no fence, property will be plundered, and where there is no wife, a man will wander about and groan.
+36:26	For who will trust a nimble robber who darts from city to city? So it is with a man who has no nest and lodges wherever night overtakes him.

@@ -1,29 +1,28 @@
-102:1	A prayer of one who is afflicted, when he grows faint and pours out his complaint before the LORD.
-102:2 [=KJV 102:1]	O LORD, hear my prayer; let my cry for help come to You.
-102:3 [=KJV 102:2]	Do not hide Your face from me in the day of my distress; turn Your ear to me; in the day I call, answer me quickly.
-102:4 [=KJV 102:3]	For my days vanish like smoke, and my bones burn like glowing embers.
-102:5 [=KJV 102:4]	My heart is struck down and withered like grass, for I forget to eat my bread.
-102:6 [=KJV 102:5]	Because of my loud groaning my bones cling to my flesh.
-102:7 [=KJV 102:6]	I am like a desert owl, like a little owl among the ruins.
-102:8 [=KJV 102:7]	I lie awake; I have become like a lonely bird on a rooftop.
-102:9 [=KJV 102:8]	All day long my enemies taunt me; those who mock me use my name as a curse.
-102:10 [=KJV 102:9]	For I eat ashes like bread and mix my drink with tears,
-102:11 [=KJV 102:10]	because of Your indignation and Your wrath, for You have lifted me up and thrown me away.
-102:12 [=KJV 102:11]	My days are like a lengthening shadow, and I wither like grass.
-102:13 [=KJV 102:12]	But You, O LORD, are enthroned forever, and Your renown endures through all generations.
-102:14 [=KJV 102:13]	You will arise and have compassion on Zion, for it is time to show her favor; the appointed time has come.
-102:15 [=KJV 102:14]	For Your servants take pleasure in her stones and pity her dust.
-102:16 [=KJV 102:15]	The nations will fear the name of the LORD, and all the kings of the earth Your glory.
-102:17 [=KJV 102:16]	For the LORD will build up Zion; He will appear in His glory.
-102:18 [=KJV 102:17]	He will turn to the prayer of the destitute and will not despise their prayer.
-102:19 [=KJV 102:18]	Let this be written for a generation to come, so that a people yet to be created may praise the LORD:
-102:20 [=KJV 102:19]	that He looked down from His holy height; from heaven the LORD gazed on the earth,
-102:21 [=KJV 102:20]	to hear the groaning of the prisoner, to set free those condemned to death,
-102:22 [=KJV 102:21]	so that the name of the LORD may be declared in Zion and His praise in Jerusalem,
-102:23 [=KJV 102:22]	when peoples and kingdoms gather together to serve the LORD.
-102:24 [=KJV 102:23]	He has broken my strength along the way; He has cut short my days.
-102:25 [=KJV 102:24]	I said, "O my God, do not take me away in the middle of my days—You whose years go on through all generations.
-102:26 [=KJV 102:25]	Long ago You laid the foundations of the earth, and the heavens are the work of Your hands.
-102:27 [=KJV 102:26]	They will perish, but You will remain; they will all wear out like a garment. Like clothing You will change them, and they will pass away.
-102:28 [=KJV 102:27]	But You are the same, and Your years will never end.
-102:29 [=KJV 102:28]	The children of Your servants will dwell secure, and their descendants will be established before You."
+102:1	A prayer of one who is afflicted, when he grows faint and pours out his complaint before the LORD. O LORD, hear my prayer; let my cry for help come to You.
+102:2	Do not hide Your face from me in the day of my distress; turn Your ear to me; in the day I call, answer me quickly.
+102:3	For my days vanish like smoke, and my bones burn like glowing embers.
+102:4	My heart is struck down and withered like grass, for I forget to eat my bread.
+102:5	Because of my loud groaning my bones cling to my flesh.
+102:6	I am like a desert owl, like a little owl among the ruins.
+102:7	I lie awake; I have become like a lonely bird on a rooftop.
+102:8	All day long my enemies taunt me; those who mock me use my name as a curse.
+102:9	For I eat ashes like bread and mix my drink with tears,
+102:10	because of Your indignation and Your wrath, for You have lifted me up and thrown me away.
+102:11	My days are like a lengthening shadow, and I wither like grass.
+102:12	But You, O LORD, are enthroned forever, and Your renown endures through all generations.
+102:13	You will arise and have compassion on Zion, for it is time to show her favor; the appointed time has come.
+102:14	For Your servants take pleasure in her stones and pity her dust.
+102:15	The nations will fear the name of the LORD, and all the kings of the earth Your glory.
+102:16	For the LORD will build up Zion; He will appear in His glory.
+102:17	He will turn to the prayer of the destitute and will not despise their prayer.
+102:18	Let this be written for a generation to come, so that a people yet to be created may praise the LORD:
+102:19	that He looked down from His holy height; from heaven the LORD gazed on the earth,
+102:20	to hear the groaning of the prisoner, to set free those condemned to death,
+102:21	so that the name of the LORD may be declared in Zion and His praise in Jerusalem,
+102:22	when peoples and kingdoms gather together to serve the LORD.
+102:23	He has broken my strength along the way; He has cut short my days.
+102:24	I said, "O my God, do not take me away in the middle of my days—You whose years go on through all generations.
+102:25	Long ago You laid the foundations of the earth, and the heavens are the work of Your hands.
+102:26	They will perish, but You will remain; they will all wear out like a garment. Like clothing You will change them, and they will pass away.
+102:27	But You are the same, and Your years will never end.
+102:28	The children of Your servants will dwell secure, and their descendants will be established before You."

@@ -1,9 +1,8 @@
-12:1	For the choir director: on the Sheminith. A psalm of David.
-12:2 [=KJV 12:1]	Save, LORD, for the godly are no more; the faithful have vanished from among the children of man.
-12:3 [=KJV 12:2]	Everyone speaks falsehood to his neighbor; they speak with flattering lips and a double heart.
-12:4 [=KJV 12:3]	May the LORD cut off all flattering lips, the tongue that speaks boastful things,
-12:5 [=KJV 12:4]	those who say, "With our tongues we will prevail; our lips are our own. Who is master over us?"
-12:6 [=KJV 12:5]	"Because the afflicted are plundered and the needy groan, now I will rise up," says the LORD. "I will set him in the safety he longs for."
-12:7 [=KJV 12:6]	The words of the LORD are pure words, silver refined in a furnace on the ground, purified seven times.
-12:8 [=KJV 12:7]	You, LORD, will keep them; You will guard each one from this generation forever.
-12:9 [=KJV 12:8]	The wicked strut about on every side when vileness is exalted among the children of man.
+12:1	For the choir director: on the Sheminith. A psalm of David. Save, LORD, for the godly are no more; the faithful have vanished from among the children of man.
+12:2	Everyone speaks falsehood to his neighbor; they speak with flattering lips and a double heart.
+12:3	May the LORD cut off all flattering lips, the tongue that speaks boastful things,
+12:4	those who say, "With our tongues we will prevail; our lips are our own. Who is master over us?"
+12:5	"Because the afflicted are plundered and the needy groan, now I will rise up," says the LORD. "I will set him in the safety he longs for."
+12:6	The words of the LORD are pure words, silver refined in a furnace on the ground, purified seven times.
+12:7	You, LORD, will keep them; You will guard each one from this generation forever.
+12:8	The wicked strut about on every side when vileness is exalted among the children of man.

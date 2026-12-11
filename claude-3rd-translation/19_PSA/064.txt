@@ -1,11 +1,10 @@
-64:1	For the director. A psalm of David.
-64:2 [=KJV 64:1]	Hear my voice, O God, as I make my complaint; preserve my life from dread of the enemy.
-64:3 [=KJV 64:2]	Hide me from the secret plotting of evildoers, from the throng of those who do wrong,
-64:4 [=KJV 64:3]	who sharpen their tongues like swords and aim bitter words like arrows,
-64:5 [=KJV 64:4]	to shoot from hiding at the blameless; suddenly they shoot at him, and they do not fear.
-64:6 [=KJV 64:5]	They encourage one another in an evil plan; they talk about laying snares in secret. They say, "Who will see them?"
-64:7 [=KJV 64:6]	They search out injustices: "We have perfected a well-searched scheme!" For the inner self and heart of a man are deep.
-64:8 [=KJV 64:7]	But God will shoot them with an arrow; suddenly they will be wounded.
-64:9 [=KJV 64:8]	Their own tongues will make them stumble; all who see them will shake their heads.
-64:10 [=KJV 64:9]	Then all people will fear; they will proclaim what God has done and ponder His work.
-64:11 [=KJV 64:10]	The righteous will rejoice in the LORD and take refuge in Him, and all the upright in heart will glory.
+64:1	For the director. A psalm of David. Hear my voice, O God, as I make my complaint; preserve my life from dread of the enemy.
+64:2	Hide me from the secret plotting of evildoers, from the throng of those who do wrong,
+64:3	who sharpen their tongues like swords and aim bitter words like arrows,
+64:4	to shoot from hiding at the blameless; suddenly they shoot at him, and they do not fear.
+64:5	They encourage one another in an evil plan; they talk about laying snares in secret. They say, "Who will see them?"
+64:6	They search out injustices: "We have perfected a well-searched scheme!" For the inner self and heart of a man are deep.
+64:7	But God will shoot them with an arrow; suddenly they will be wounded.
+64:8	Their own tongues will make them stumble; all who see them will shake their heads.
+64:9	Then all people will fear; they will proclaim what God has done and ponder His work.
+64:10	The righteous will rejoice in the LORD and take refuge in Him, and all the upright in heart will glory.

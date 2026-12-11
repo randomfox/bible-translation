@@ -1,23 +1,30 @@
-6:1 [=KJV 6:8]	The LORD spoke to Moses, saying,
-6:2 [=KJV 6:9]	"Command Aaron and his sons, saying, 'This is the law of the burnt offering: the burnt offering shall stay on the hearth of the altar all night until morning, and the fire of the altar shall be kept burning on it.
-6:3 [=KJV 6:10]	The priest shall put on his linen robe, with linen undergarments over his body, and he shall take up the ashes of the burnt offering that the fire has consumed on the altar and put them beside the altar.
-6:4 [=KJV 6:11]	Then he shall take off his garments, put on other garments, and carry the ashes outside the camp to a clean place.
-6:5 [=KJV 6:12]	The fire on the altar shall be kept burning on it; it shall not go out. Every morning the priest shall burn wood on it, arrange the burnt offering on it, and burn the fat of the peace offerings on it.
-6:6 [=KJV 6:13]	Fire shall be kept burning on the altar continually; it shall not go out.
-6:7 [=KJV 6:14]	This is the law of the grain offering: Aaron's sons shall present it before the LORD in front of the altar.
-6:8 [=KJV 6:15]	One of them shall lift from it a handful of the fine flour of the grain offering and its oil, along with all the frankincense that is on the grain offering, and burn this memorial portion on the altar as a pleasing aroma to the LORD.
-6:9 [=KJV 6:16]	Aaron and his sons shall eat what is left of it. It shall be eaten unleavened in a holy place; they shall eat it in the courtyard of the tent of meeting.
-6:10 [=KJV 6:17]	It shall not be baked with leaven. I have given it as their portion of My offerings by fire. It is most holy, like the sin offering and the guilt offering.
-6:11 [=KJV 6:18]	Every male among the sons of Aaron may eat it, as a permanent share throughout your generations from the LORD's offerings by fire. Whatever touches them will become holy.'"
-6:12 [=KJV 6:19]	The LORD spoke to Moses, saying,
-6:13 [=KJV 6:20]	"This is the offering that Aaron and his sons shall present to the LORD on the day he is anointed: a tenth of an ephah of fine flour as a regular grain offering, half of it in the morning and half in the evening.
-6:14 [=KJV 6:21]	It shall be made with oil on a griddle. Bring it well mixed, and present it as a grain offering of baked pieces broken up, a pleasing aroma to the LORD.
-6:15 [=KJV 6:22]	The priest who is anointed in his place from among his sons shall prepare it. It is a permanent statute: it shall be burned entirely to the LORD.
-6:16 [=KJV 6:23]	Every grain offering of a priest shall be burned entirely; it shall not be eaten."
-6:17 [=KJV 6:24]	The LORD spoke to Moses, saying,
-6:18 [=KJV 6:25]	"Speak to Aaron and his sons, saying, 'This is the law of the sin offering: the sin offering shall be slaughtered before the LORD at the place where the burnt offering is slaughtered. It is most holy.
-6:19 [=KJV 6:26]	The priest who offers it for sin shall eat it. It shall be eaten in a holy place, in the courtyard of the tent of meeting.
-6:20 [=KJV 6:27]	Whatever touches its flesh will become holy, and when any of its blood is spattered on a garment, you shall wash the spattered part in a holy place.
-6:21 [=KJV 6:28]	The clay pot in which it is boiled shall be broken; but if it is boiled in a bronze pot, the pot shall be scoured and rinsed with water.
-6:22 [=KJV 6:29]	Every male among the priests may eat it; it is most holy.
-6:23 [=KJV 6:30]	But no sin offering whose blood is brought into the tent of meeting to make atonement in the holy place may be eaten; it shall be burned with fire.
+6:1	The LORD spoke to Moses, saying,
+6:2	"If anyone sins and acts unfaithfully against the LORD by deceiving his neighbor about something entrusted to him or left in his keeping, or about something stolen, or if he has extorted from his neighbor,
+6:3	or has found something lost and lied about it, and swears falsely about any of the things people do by which they sin,
+6:4	then when he has sinned and become guilty, he shall return what he took by robbery or what he gained by extortion, or the deposit that was entrusted to him, or the lost thing that he found,
+6:5	or anything about which he swore falsely. He shall repay it in full and add a fifth to it; he shall give it to its owner on the day he is found guilty.
+6:6	Then he shall bring to the priest as his guilt offering to the LORD a ram without blemish from the flock, valued by you, as a guilt offering.
+6:7	The priest shall make atonement for him before the LORD, and he will be forgiven for any of the things he may have done to incur guilt."
+6:8	The LORD spoke to Moses, saying,
+6:9	"Command Aaron and his sons, saying, 'This is the law of the burnt offering: the burnt offering shall stay on the hearth of the altar all night until morning, and the fire of the altar shall be kept burning on it.
+6:10	The priest shall put on his linen robe, with linen undergarments over his body, and he shall take up the ashes of the burnt offering that the fire has consumed on the altar and put them beside the altar.
+6:11	Then he shall take off his garments, put on other garments, and carry the ashes outside the camp to a clean place.
+6:12	The fire on the altar shall be kept burning on it; it shall not go out. Every morning the priest shall burn wood on it, arrange the burnt offering on it, and burn the fat of the peace offerings on it.
+6:13	Fire shall be kept burning on the altar continually; it shall not go out.
+6:14	This is the law of the grain offering: Aaron's sons shall present it before the LORD in front of the altar.
+6:15	One of them shall lift from it a handful of the fine flour of the grain offering and its oil, along with all the frankincense that is on the grain offering, and burn this memorial portion on the altar as a pleasing aroma to the LORD.
+6:16	Aaron and his sons shall eat what is left of it. It shall be eaten unleavened in a holy place; they shall eat it in the courtyard of the tent of meeting.
+6:17	It shall not be baked with leaven. I have given it as their portion of My offerings by fire. It is most holy, like the sin offering and the guilt offering.
+6:18	Every male among the sons of Aaron may eat it, as a permanent share throughout your generations from the LORD's offerings by fire. Whatever touches them will become holy.'"
+6:19	The LORD spoke to Moses, saying,
+6:20	"This is the offering that Aaron and his sons shall present to the LORD on the day he is anointed: a tenth of an ephah of fine flour as a regular grain offering, half of it in the morning and half in the evening.
+6:21	It shall be made with oil on a griddle. Bring it well mixed, and present it as a grain offering of baked pieces broken up, a pleasing aroma to the LORD.
+6:22	The priest who is anointed in his place from among his sons shall prepare it. It is a permanent statute: it shall be burned entirely to the LORD.
+6:23	Every grain offering of a priest shall be burned entirely; it shall not be eaten."
+6:24	The LORD spoke to Moses, saying,
+6:25	"Speak to Aaron and his sons, saying, 'This is the law of the sin offering: the sin offering shall be slaughtered before the LORD at the place where the burnt offering is slaughtered. It is most holy.
+6:26	The priest who offers it for sin shall eat it. It shall be eaten in a holy place, in the courtyard of the tent of meeting.
+6:27	Whatever touches its flesh will become holy, and when any of its blood is spattered on a garment, you shall wash the spattered part in a holy place.
+6:28	The clay pot in which it is boiled shall be broken; but if it is boiled in a bronze pot, the pot shall be scoured and rinsed with water.
+6:29	Every male among the priests may eat it; it is most holy.
+6:30	But no sin offering whose blood is brought into the tent of meeting to make atonement in the holy place may be eaten; it shall be burned with fire.

@@ -1,15 +1,14 @@
-48:1	A song. A psalm of the sons of Korah.
-48:2 [=KJV 48:1]	Great is the LORD and greatly to be praised in the city of our God, His holy mountain.
-48:3 [=KJV 48:2]	Beautiful in its loftiness, the joy of all the earth, is Mount Zion, the heights of the north, the city of the great King.
-48:4 [=KJV 48:3]	God is in her citadels; He has shown Himself to be her stronghold.
-48:5 [=KJV 48:4]	For look, the kings assembled; they advanced together.
-48:6 [=KJV 48:5]	They saw it and were astounded; they were terrified and fled in alarm.
-48:7 [=KJV 48:6]	Trembling seized them there, anguish like that of a woman in labor,
-48:8 [=KJV 48:7]	as when You shatter the ships of Tarshish with an east wind.
-48:9 [=KJV 48:8]	As we have heard, so we have seen in the city of the LORD of hosts, in the city of our God: God will establish it forever. Selah
-48:10 [=KJV 48:9]	We have pondered Your steadfast love, O God, within Your temple.
-48:11 [=KJV 48:10]	Like Your name, O God, Your praise reaches to the ends of the earth; Your right hand is full of righteousness.
-48:12 [=KJV 48:11]	Let Mount Zion rejoice; let the daughters of Judah be glad because of Your judgments.
-48:13 [=KJV 48:12]	Walk around Zion; go all the way around her; count her towers.
-48:14 [=KJV 48:13]	Take note of her ramparts; go through her citadels, so that you may tell the next generation
-48:15 [=KJV 48:14]	that this is God, our God forever and ever; He will guide us beyond death.
+48:1	A song. A psalm of the sons of Korah. Great is the LORD and greatly to be praised in the city of our God, His holy mountain.
+48:2	Beautiful in its loftiness, the joy of all the earth, is Mount Zion, the heights of the north, the city of the great King.
+48:3	God is in her citadels; He has shown Himself to be her stronghold.
+48:4	For look, the kings assembled; they advanced together.
+48:5	They saw it and were astounded; they were terrified and fled in alarm.
+48:6	Trembling seized them there, anguish like that of a woman in labor,
+48:7	as when You shatter the ships of Tarshish with an east wind.
+48:8	As we have heard, so we have seen in the city of the LORD of hosts, in the city of our God: God will establish it forever. Selah
+48:9	We have pondered Your steadfast love, O God, within Your temple.
+48:10	Like Your name, O God, Your praise reaches to the ends of the earth; Your right hand is full of righteousness.
+48:11	Let Mount Zion rejoice; let the daughters of Judah be glad because of Your judgments.
+48:12	Walk around Zion; go all the way around her; count her towers.
+48:13	Take note of her ramparts; go through her citadels, so that you may tell the next generation
+48:14	that this is God, our God forever and ever; He will guide us beyond death.

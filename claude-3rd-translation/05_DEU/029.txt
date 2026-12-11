@@ -1,28 +1,29 @@
-29:1 [=KJV 29:2]	Moses summoned all Israel and said to them, "You have seen all that the LORD did before your eyes in the land of Egypt to Pharaoh, to all his servants, and to all his land—
-29:2 [=KJV 29:3]	the great trials your own eyes saw, those great signs and wonders.
-29:3 [=KJV 29:4]	Yet to this day the LORD has not given you a heart to understand, eyes to see, or ears to hear.
-29:4 [=KJV 29:5]	For forty years I led you in the wilderness. Your clothes did not wear out on you, nor did the sandals on your feet.
-29:5 [=KJV 29:6]	You ate no bread and drank no wine or strong drink, so that you might know that I am the LORD your God.
-29:6 [=KJV 29:7]	When you came to this place, Sihon king of Heshbon and Og king of Bashan came out to fight against us, but we defeated them.
-29:7 [=KJV 29:8]	We took their land and gave it as an inheritance to the Reubenites, the Gadites, and the half-tribe of Manasseh.
-29:8 [=KJV 29:9]	So keep the words of this covenant and do them, so that you may succeed in everything you do.
-29:9 [=KJV 29:10]	All of you are standing today before the LORD your God—your leaders, your tribes, your elders, and your officers, all the men of Israel,
-29:10 [=KJV 29:11]	your little ones, your wives, and the foreigner in your camp, from the one who cuts your wood to the one who draws your water—
-29:11 [=KJV 29:12]	so that you may enter into the covenant of the LORD your God and into His oath, which the LORD your God is making with you today,
-29:12 [=KJV 29:13]	in order to establish you today as His people, and that He may be your God, as He promised you and as He swore to your fathers, to Abraham, Isaac, and Jacob.
-29:13 [=KJV 29:14]	I am making this covenant and this oath not only with you,
-29:14 [=KJV 29:15]	but with whoever is standing here with us today before the LORD our God, and also with whoever is not here with us today.
-29:15 [=KJV 29:16]	For you know how we lived in the land of Egypt and how we passed through the nations on our way here.
-29:16 [=KJV 29:17]	You saw their detestable things and their idols of wood and stone, of silver and gold, that were among them.
-29:17 [=KJV 29:18]	Make sure there is no man or woman, clan or tribe among you whose heart turns away today from the LORD our God to go and serve the gods of those nations. Make sure there is no root among you bearing poison and bitterness.
-29:18 [=KJV 29:19]	When such a person hears the words of this oath, he may bless himself in his heart, thinking, 'I will be safe, even though I walk in the stubbornness of my heart.' This will sweep away the watered land along with the dry.
-29:19 [=KJV 29:20]	The LORD will never be willing to forgive him. Instead, the LORD's anger and jealousy will smoke against that man. Every curse written in this book will settle on him, and the LORD will blot out his name from under heaven.
-29:20 [=KJV 29:21]	The LORD will single him out from all the tribes of Israel for disaster, according to all the curses of the covenant written in this book of the law.
-29:21 [=KJV 29:22]	The generation to come, your children who rise up after you, and the foreigner who comes from a distant land will see the plagues of that land and the diseases the LORD has inflicted on it—
-29:22 [=KJV 29:23]	the whole land burned with sulfur and salt, unsown, producing nothing, with no plant growing on it, like the overthrow of Sodom and Gomorrah, Admah and Zeboiim, which the LORD overthrew in His anger and fury.
-29:23 [=KJV 29:24]	All the nations will ask, 'Why has the LORD done this to this land? Why this great outburst of anger?'
-29:24 [=KJV 29:25]	And people will answer, 'It is because they abandoned the covenant of the LORD, the God of their fathers, which He made with them when He brought them out of the land of Egypt.
-29:25 [=KJV 29:26]	They went and served other gods and bowed down to them, gods they had not known and that He had not assigned to them.
-29:26 [=KJV 29:27]	So the LORD's anger burned against that land, and He brought on it every curse written in this book.
-29:27 [=KJV 29:28]	The LORD uprooted them from their land in anger, fury, and great wrath, and cast them into another land, as it is today.'
-29:28 [=KJV 29:29]	The secret things belong to the LORD our God, but the things revealed belong to us and to our children forever, so that we may follow all the words of this law.
+29:1	These are the words of the covenant that the LORD commanded Moses to make with the Israelites in the land of Moab, in addition to the covenant He had made with them at Horeb.
+29:2	Moses summoned all Israel and said to them, "You have seen all that the LORD did before your eyes in the land of Egypt to Pharaoh, to all his servants, and to all his land—
+29:3	the great trials your own eyes saw, those great signs and wonders.
+29:4	Yet to this day the LORD has not given you a heart to understand, eyes to see, or ears to hear.
+29:5	For forty years I led you in the wilderness. Your clothes did not wear out on you, nor did the sandals on your feet.
+29:6	You ate no bread and drank no wine or strong drink, so that you might know that I am the LORD your God.
+29:7	When you came to this place, Sihon king of Heshbon and Og king of Bashan came out to fight against us, but we defeated them.
+29:8	We took their land and gave it as an inheritance to the Reubenites, the Gadites, and the half-tribe of Manasseh.
+29:9	So keep the words of this covenant and do them, so that you may succeed in everything you do.
+29:10	All of you are standing today before the LORD your God—your leaders, your tribes, your elders, and your officers, all the men of Israel,
+29:11	your little ones, your wives, and the foreigner in your camp, from the one who cuts your wood to the one who draws your water—
+29:12	so that you may enter into the covenant of the LORD your God and into His oath, which the LORD your God is making with you today,
+29:13	in order to establish you today as His people, and that He may be your God, as He promised you and as He swore to your fathers, to Abraham, Isaac, and Jacob.
+29:14	I am making this covenant and this oath not only with you,
+29:15	but with whoever is standing here with us today before the LORD our God, and also with whoever is not here with us today.
+29:16	For you know how we lived in the land of Egypt and how we passed through the nations on our way here.
+29:17	You saw their detestable things and their idols of wood and stone, of silver and gold, that were among them.
+29:18	Make sure there is no man or woman, clan or tribe among you whose heart turns away today from the LORD our God to go and serve the gods of those nations. Make sure there is no root among you bearing poison and bitterness.
+29:19	When such a person hears the words of this oath, he may bless himself in his heart, thinking, 'I will be safe, even though I walk in the stubbornness of my heart.' This will sweep away the watered land along with the dry.
+29:20	The LORD will never be willing to forgive him. Instead, the LORD's anger and jealousy will smoke against that man. Every curse written in this book will settle on him, and the LORD will blot out his name from under heaven.
+29:21	The LORD will single him out from all the tribes of Israel for disaster, according to all the curses of the covenant written in this book of the law.
+29:22	The generation to come, your children who rise up after you, and the foreigner who comes from a distant land will see the plagues of that land and the diseases the LORD has inflicted on it—
+29:23	the whole land burned with sulfur and salt, unsown, producing nothing, with no plant growing on it, like the overthrow of Sodom and Gomorrah, Admah and Zeboiim, which the LORD overthrew in His anger and fury.
+29:24	All the nations will ask, 'Why has the LORD done this to this land? Why this great outburst of anger?'
+29:25	And people will answer, 'It is because they abandoned the covenant of the LORD, the God of their fathers, which He made with them when He brought them out of the land of Egypt.
+29:26	They went and served other gods and bowed down to them, gods they had not known and that He had not assigned to them.
+29:27	So the LORD's anger burned against that land, and He brought on it every curse written in this book.
+29:28	The LORD uprooted them from their land in anger, fury, and great wrath, and cast them into another land, as it is today.'
+29:29	The secret things belong to the LORD our God, but the things revealed belong to us and to our children forever, so that we may follow all the words of this law.

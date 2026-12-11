@@ -1,17 +1,16 @@
-30:1 [=KJV 29:40]	Moses told the Israelites everything the LORD had commanded him.
-30:2 [=KJV 30:1]	Then Moses spoke to the heads of the tribes of the Israelites: "This is what the LORD has commanded:
-30:3 [=KJV 30:2]	When a man makes a vow to the LORD or swears an oath to bind himself by a pledge, he must not break his word; he must do everything he has said.
-30:4 [=KJV 30:3]	When a young woman still living in her father's house makes a vow to the LORD or binds herself by a pledge,
-30:5 [=KJV 30:4]	and her father hears of her vow or the pledge by which she has bound herself and says nothing to her, then all her vows shall stand, and every pledge by which she has bound herself shall stand.
-30:6 [=KJV 30:5]	But if her father forbids her on the day he hears of it, none of her vows or the pledges by which she has bound herself shall stand. The LORD will forgive her, because her father has forbidden her.
-30:7 [=KJV 30:6]	If she marries while her vows or the rash promise of her lips by which she has bound herself are still on her,
-30:8 [=KJV 30:7]	and her husband hears of it and says nothing to her on the day he hears of it, then her vows shall stand, and the pledges by which she has bound herself shall stand.
-30:9 [=KJV 30:8]	But if her husband forbids her on the day he hears of it, he cancels the vow that is on her and the rash promise of her lips by which she bound herself, and the LORD will forgive her.
-30:10 [=KJV 30:9]	Every vow of a widow or a divorced woman, everything by which she has bound herself, shall stand against her.
-30:11 [=KJV 30:10]	If a woman vows in her husband's house or binds herself by a pledge with an oath,
-30:12 [=KJV 30:11]	and her husband hears of it and says nothing to her and does not forbid her, then all her vows shall stand, and every pledge by which she has bound herself shall stand.
-30:13 [=KJV 30:12]	But if her husband cancels them on the day he hears of them, then nothing that came from her lips, whether her vows or the pledge binding her, shall stand. Her husband has canceled them, and the LORD will forgive her.
-30:14 [=KJV 30:13]	Every vow and every sworn pledge to deny herself her husband may confirm or her husband may cancel.
-30:15 [=KJV 30:14]	But if her husband says nothing at all to her from day to day, he confirms all her vows or all the pledges that are on her. He has confirmed them, because he said nothing to her on the day he heard of them.
-30:16 [=KJV 30:15]	But if he cancels them some time after he has heard of them, he will bear her guilt."
-30:17 [=KJV 30:16]	These are the statutes that the LORD commanded Moses concerning a man and his wife, and a father and his young daughter still living in her father's house.
+30:1	Then Moses spoke to the heads of the tribes of the Israelites: "This is what the LORD has commanded:
+30:2	When a man makes a vow to the LORD or swears an oath to bind himself by a pledge, he must not break his word; he must do everything he has said.
+30:3	When a young woman still living in her father's house makes a vow to the LORD or binds herself by a pledge,
+30:4	and her father hears of her vow or the pledge by which she has bound herself and says nothing to her, then all her vows shall stand, and every pledge by which she has bound herself shall stand.
+30:5	But if her father forbids her on the day he hears of it, none of her vows or the pledges by which she has bound herself shall stand. The LORD will forgive her, because her father has forbidden her.
+30:6	If she marries while her vows or the rash promise of her lips by which she has bound herself are still on her,
+30:7	and her husband hears of it and says nothing to her on the day he hears of it, then her vows shall stand, and the pledges by which she has bound herself shall stand.
+30:8	But if her husband forbids her on the day he hears of it, he cancels the vow that is on her and the rash promise of her lips by which she bound herself, and the LORD will forgive her.
+30:9	Every vow of a widow or a divorced woman, everything by which she has bound herself, shall stand against her.
+30:10	If a woman vows in her husband's house or binds herself by a pledge with an oath,
+30:11	and her husband hears of it and says nothing to her and does not forbid her, then all her vows shall stand, and every pledge by which she has bound herself shall stand.
+30:12	But if her husband cancels them on the day he hears of them, then nothing that came from her lips, whether her vows or the pledge binding her, shall stand. Her husband has canceled them, and the LORD will forgive her.
+30:13	Every vow and every sworn pledge to deny herself her husband may confirm or her husband may cancel.
+30:14	But if her husband says nothing at all to her from day to day, he confirms all her vows or all the pledges that are on her. He has confirmed them, because he said nothing to her on the day he heard of them.
+30:15	But if he cancels them some time after he has heard of them, he will bear her guilt."
+30:16	These are the statutes that the LORD commanded Moses concerning a man and his wife, and a father and his young daughter still living in her father's house.

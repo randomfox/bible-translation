@@ -1,17 +1,13 @@
-2:1 [=KJV 1:18]	Then I lifted up my eyes and looked, and there were four horns.
-2:2 [=KJV 1:19]	I said to the angel who was speaking with me, "What are these?" He said to me, "These are the horns that scattered Judah, Israel, and Jerusalem."
-2:3 [=KJV 1:20]	Then the LORD showed me four craftsmen.
-2:4 [=KJV 1:21]	I said, "What are these coming to do?" He said, "These are the horns that scattered Judah so that no one could raise his head, but these have come to terrify them, to throw down the horns of the nations who lifted up their horn against the land of Judah to scatter it."
-2:5 [=KJV 2:1]	Then I lifted up my eyes and looked, and there was a man with a measuring line in his hand.
-2:6 [=KJV 2:2]	I said, "Where are you going?" He said to me, "To measure Jerusalem, to see how wide and how long it is."
-2:7 [=KJV 2:3]	Then the angel who was speaking with me went out, and another angel came out to meet him
-2:8 [=KJV 2:4]	and said to him, "Run, tell that young man, 'Jerusalem will be inhabited as open villages because of the multitude of people and livestock within it.
-2:9 [=KJV 2:5]	And I Myself will be a wall of fire around her, declares the LORD, and I will be the glory within her.'"
-2:10 [=KJV 2:6]	Up, up! Flee from the land of the north, declares the LORD, for I have spread you out like the four winds of heaven, declares the LORD.
-2:11 [=KJV 2:7]	Up, Zion! Escape, you who live with the daughter of Babylon!
-2:12 [=KJV 2:8]	For this is what the LORD of hosts says: After glory He has sent me against the nations that plundered you, for whoever touches you touches the pupil of His eye.
-2:13 [=KJV 2:9]	For look, I will wave My hand over them, and they will become plunder for their own servants. Then you will know that the LORD of hosts has sent me.
-2:14 [=KJV 2:10]	Sing and rejoice, daughter of Zion, for look, I am coming, and I will dwell in your midst, declares the LORD.
-2:15 [=KJV 2:11]	Many nations will join themselves to the LORD on that day and will become My people. I will dwell in your midst, and you will know that the LORD of hosts has sent me to you.
-2:16 [=KJV 2:12]	The LORD will take possession of Judah as His portion in the holy land and will again choose Jerusalem.
-2:17 [=KJV 2:13]	Be silent, all flesh, before the LORD, for He has roused Himself from His holy dwelling.
+2:1	Then I lifted up my eyes and looked, and there was a man with a measuring line in his hand.
+2:2	I said, "Where are you going?" He said to me, "To measure Jerusalem, to see how wide and how long it is."
+2:3	Then the angel who was speaking with me went out, and another angel came out to meet him
+2:4	and said to him, "Run, tell that young man, 'Jerusalem will be inhabited as open villages because of the multitude of people and livestock within it.
+2:5	And I Myself will be a wall of fire around her, declares the LORD, and I will be the glory within her.'"
+2:6	Up, up! Flee from the land of the north, declares the LORD, for I have spread you out like the four winds of heaven, declares the LORD.
+2:7	Up, Zion! Escape, you who live with the daughter of Babylon!
+2:8	For this is what the LORD of hosts says: After glory He has sent me against the nations that plundered you, for whoever touches you touches the pupil of His eye.
+2:9	For look, I will wave My hand over them, and they will become plunder for their own servants. Then you will know that the LORD of hosts has sent me.
+2:10	Sing and rejoice, daughter of Zion, for look, I am coming, and I will dwell in your midst, declares the LORD.
+2:11	Many nations will join themselves to the LORD on that day and will become My people. I will dwell in your midst, and you will know that the LORD of hosts has sent me to you.
+2:12	The LORD will take possession of Judah as His portion in the holy land and will again choose Jerusalem.
+2:13	Be silent, all flesh, before the LORD, for He has roused Himself from His holy dwelling.

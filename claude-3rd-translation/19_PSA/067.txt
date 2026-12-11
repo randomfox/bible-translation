@@ -1,8 +1,7 @@
-67:1	For the director; with stringed instruments. A psalm. A song.
-67:2 [=KJV 67:1]	May God be gracious to us and bless us; may He make His face shine on us. Selah.
-67:3 [=KJV 67:2]	So may Your way be known on earth, Your salvation among all nations.
-67:4 [=KJV 67:3]	Let the peoples praise You, O God; let all the peoples praise You.
-67:5 [=KJV 67:4]	Let the nations be glad and sing for joy, for You judge the peoples fairly and guide the nations on the earth. Selah.
-67:6 [=KJV 67:5]	Let the peoples praise You, O God; let all the peoples praise You.
-67:7 [=KJV 67:6]	The earth has yielded its harvest; God, our God, blesses us.
-67:8 [=KJV 67:7]	May God bless us, and let all the ends of the earth fear Him.
+67:1	For the director; with stringed instruments. A psalm. A song. May God be gracious to us and bless us; may He make His face shine on us. Selah.
+67:2	So may Your way be known on earth, Your salvation among all nations.
+67:3	Let the peoples praise You, O God; let all the peoples praise You.
+67:4	Let the nations be glad and sing for joy, for You judge the peoples fairly and guide the nations on the earth. Selah.
+67:5	Let the peoples praise You, O God; let all the peoples praise You.
+67:6	The earth has yielded its harvest; God, our God, blesses us.
+67:7	May God bless us, and let all the ends of the earth fear Him.

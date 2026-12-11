@@ -1,20 +1,21 @@
-9:1 [=KJV 9:2]	The people walking in darkness have seen a great light; on those living in the land of deep shadow a light has shone.
-9:2 [=KJV 9:3]	You have enlarged the nation and increased its joy; they rejoice before You as people rejoice at harvest, as men are glad when they divide the plunder.
-9:3 [=KJV 9:4]	For the yoke that burdened them, the bar across their shoulders, and the rod of their oppressor You have shattered as on the day of Midian.
-9:4 [=KJV 9:5]	For every boot of the tramping warrior in the tumult and every garment rolled in blood will be for burning, fuel for the fire.
-9:5 [=KJV 9:6]	For a child has been born to us, a son has been given to us, and the government will rest on his shoulder; and his name will be called Wonderful Counselor, Mighty God, Eternal Father, Prince of Peace.
-9:6 [=KJV 9:7]	Of the increase of his government and of peace there will be no end, on the throne of David and over his kingdom, to establish it and uphold it with justice and righteousness from now on and forever. The zeal of the LORD of hosts will accomplish this.
-9:7 [=KJV 9:8]	The Lord has sent a word against Jacob, and it has fallen on Israel.
-9:8 [=KJV 9:9]	All the people will know it—Ephraim and the inhabitants of Samaria—who say in pride and arrogance of heart,
-9:9 [=KJV 9:10]	"The bricks have fallen, but we will build with dressed stone; the sycamores have been cut down, but we will put cedars in their place."
-9:10 [=KJV 9:11]	So the LORD has raised up the adversaries of Rezin against him and stirred up his enemies—
-9:11 [=KJV 9:12]	Aram from the east and the Philistines from the west—and they have devoured Israel with open mouth. For all this His anger has not turned away, and His hand is still stretched out.
-9:12 [=KJV 9:13]	Yet the people have not turned back to Him who struck them, nor have they sought the LORD of hosts.
-9:13 [=KJV 9:14]	So the LORD cut off from Israel head and tail, palm branch and reed, in a single day.
-9:14 [=KJV 9:15]	The elder and the man of rank are the head, and the prophet who teaches lies is the tail.
-9:15 [=KJV 9:16]	For those who guide this people lead them astray, and those who are guided are swallowed up.
-9:16 [=KJV 9:17]	Therefore the Lord takes no delight in their young men and has no compassion on their fatherless and widows, for every one of them is godless and an evildoer, and every mouth speaks folly. For all this His anger has not turned away, and His hand is still stretched out.
-9:17 [=KJV 9:18]	For wickedness burns like a fire; it consumes briers and thorns and sets the thickets of the forest ablaze, and they roll upward in a column of smoke.
-9:18 [=KJV 9:19]	By the wrath of the LORD of hosts the land is scorched, and the people are like fuel for the fire; no man spares his brother.
-9:19 [=KJV 9:20]	They slice meat on the right, but are still hungry; they eat on the left, but are not satisfied. Each one devours the flesh of his own arm—
-9:20 [=KJV 9:21]	Manasseh devours Ephraim, and Ephraim Manasseh, and together they turn against Judah. For all this His anger has not turned away, and His hand is still stretched out.
+9:1	But there will be no gloom for her who was in anguish. In the former time He brought contempt on the land of Zebulun and the land of Naphtali, but in the latter time He will bring glory to the way of the sea, beyond the Jordan, Galilee of the nations.
+9:2	The people walking in darkness have seen a great light; on those living in the land of deep shadow a light has shone.
+9:3	You have enlarged the nation and increased its joy; they rejoice before You as people rejoice at harvest, as men are glad when they divide the plunder.
+9:4	For the yoke that burdened them, the bar across their shoulders, and the rod of their oppressor You have shattered as on the day of Midian.
+9:5	For every boot of the tramping warrior in the tumult and every garment rolled in blood will be for burning, fuel for the fire.
+9:6	For a child has been born to us, a son has been given to us, and the government will rest on his shoulder; and his name will be called Wonderful Counselor, Mighty God, Eternal Father, Prince of Peace.
+9:7	Of the increase of his government and of peace there will be no end, on the throne of David and over his kingdom, to establish it and uphold it with justice and righteousness from now on and forever. The zeal of the LORD of hosts will accomplish this.
+9:8	The Lord has sent a word against Jacob, and it has fallen on Israel.
+9:9	All the people will know it—Ephraim and the inhabitants of Samaria—who say in pride and arrogance of heart,
+9:10	"The bricks have fallen, but we will build with dressed stone; the sycamores have been cut down, but we will put cedars in their place."
+9:11	So the LORD has raised up the adversaries of Rezin against him and stirred up his enemies—
+9:12	Aram from the east and the Philistines from the west—and they have devoured Israel with open mouth. For all this His anger has not turned away, and His hand is still stretched out.
+9:13	Yet the people have not turned back to Him who struck them, nor have they sought the LORD of hosts.
+9:14	So the LORD cut off from Israel head and tail, palm branch and reed, in a single day.
+9:15	The elder and the man of rank are the head, and the prophet who teaches lies is the tail.
+9:16	For those who guide this people lead them astray, and those who are guided are swallowed up.
+9:17	Therefore the Lord takes no delight in their young men and has no compassion on their fatherless and widows, for every one of them is godless and an evildoer, and every mouth speaks folly. For all this His anger has not turned away, and His hand is still stretched out.
+9:18	For wickedness burns like a fire; it consumes briers and thorns and sets the thickets of the forest ablaze, and they roll upward in a column of smoke.
+9:19	By the wrath of the LORD of hosts the land is scorched, and the people are like fuel for the fire; no man spares his brother.
+9:20	They slice meat on the right, but are still hungry; they eat on the left, but are not satisfied. Each one devours the flesh of his own arm—
+9:21	Manasseh devours Ephraim, and Ephraim Manasseh, and together they turn against Judah. For all this His anger has not turned away, and His hand is still stretched out.

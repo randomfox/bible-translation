@@ -1,25 +1,26 @@
-9:1 [=KJV 9:2]	If only I had a travelers' lodging place in the wilderness, so that I could leave my people and go away from them! For they are all adulterers, a band of traitors.
-9:2 [=KJV 9:3]	They bend their tongues like bows; falsehood and not faithfulness prevails in the land. They go from evil to evil, and they do not know Me, declares the LORD.
-9:3 [=KJV 9:4]	Beware of your neighbor, and do not trust any brother, for every brother is a deceiver, and every neighbor goes about as a slanderer.
-9:4 [=KJV 9:5]	Each one deceives his neighbor, and no one speaks the truth. They have taught their tongues to speak lies; they wear themselves out doing wrong.
-9:5 [=KJV 9:6]	You live in the midst of deceit; in their deceit they refuse to know Me, declares the LORD.
-9:6 [=KJV 9:7]	Therefore this is what the LORD of hosts says: I will refine them and test them, for what else can I do because of the daughter of My people?
-9:7 [=KJV 9:8]	Their tongue is a deadly arrow; it speaks deceit. With his mouth each one speaks peaceably to his neighbor, but in his heart he sets an ambush for him.
-9:8 [=KJV 9:9]	Shall I not punish them for these things? declares the LORD. Shall I not avenge Myself on a nation such as this?
-9:9 [=KJV 9:10]	I will take up weeping and wailing for the mountains, and a lament for the pastures of the wilderness, because they are laid waste so that no one passes through, and the lowing of cattle is not heard. Both the birds of the sky and the animals have fled and are gone.
-9:10 [=KJV 9:11]	I will make Jerusalem a heap of ruins, a haunt of jackals, and I will make the cities of Judah a desolation without inhabitant.
-9:11 [=KJV 9:12]	Who is wise enough to understand this? To whom has the mouth of the LORD spoken, that he may declare it? Why is the land ruined and laid waste like a wilderness, so that no one passes through?
-9:12 [=KJV 9:13]	The LORD said: Because they have forsaken My law that I set before them, and have not obeyed My voice or walked in it,
-9:13 [=KJV 9:14]	but have followed the stubbornness of their own hearts and gone after the Baals, as their fathers taught them.
-9:14 [=KJV 9:15]	Therefore this is what the LORD of hosts, the God of Israel, says: I will feed this people with wormwood and give them poisoned water to drink.
-9:15 [=KJV 9:16]	I will scatter them among nations that neither they nor their fathers have known, and I will send the sword after them until I have destroyed them.
-9:16 [=KJV 9:17]	This is what the LORD of hosts says: Consider, and call for the mourning women to come; send for the skilled women to come.
-9:17 [=KJV 9:18]	Let them hurry and raise a lament over us, so that our eyes may run with tears and our eyelids flow with water.
-9:18 [=KJV 9:19]	For a sound of wailing is heard from Zion: "How we are ruined! We are greatly ashamed, for we have left the land, because they have torn down our dwellings."
-9:19 [=KJV 9:20]	Now hear the word of the LORD, O women, and let your ears receive the word of His mouth. Teach your daughters a lament, and each one her neighbor a dirge:
-9:20 [=KJV 9:21]	Death has climbed in through our windows; it has entered our palaces, cutting off children from the street and young men from the squares.
-9:21 [=KJV 9:22]	Speak: This is what the LORD declares: The corpses of men will fall like dung on the open field, like sheaves behind the reaper, with no one to gather them.
-9:22 [=KJV 9:23]	This is what the LORD says: Let not the wise man boast in his wisdom, let not the mighty man boast in his might, let not the rich man boast in his riches,
-9:23 [=KJV 9:24]	but let the one who boasts boast in this, that he understands and knows Me, that I am the LORD who practices steadfast love, justice, and righteousness on the earth, for in these I delight, declares the LORD.
-9:24 [=KJV 9:25]	The days are coming, declares the LORD, when I will punish all who are circumcised yet uncircumcised:
-9:25 [=KJV 9:26]	Egypt, Judah, Edom, the Ammonites, Moab, and all who clip the edges of their hair, who live in the desert. For all these nations are uncircumcised, and the whole house of Israel is uncircumcised in heart.
+9:1	If only my head were waters and my eyes a fountain of tears, so that I might weep day and night for the slain of the daughter of my people!
+9:2	If only I had a travelers' lodging place in the wilderness, so that I could leave my people and go away from them! For they are all adulterers, a band of traitors.
+9:3	They bend their tongues like bows; falsehood and not faithfulness prevails in the land. They go from evil to evil, and they do not know Me, declares the LORD.
+9:4	Beware of your neighbor, and do not trust any brother, for every brother is a deceiver, and every neighbor goes about as a slanderer.
+9:5	Each one deceives his neighbor, and no one speaks the truth. They have taught their tongues to speak lies; they wear themselves out doing wrong.
+9:6	You live in the midst of deceit; in their deceit they refuse to know Me, declares the LORD.
+9:7	Therefore this is what the LORD of hosts says: I will refine them and test them, for what else can I do because of the daughter of My people?
+9:8	Their tongue is a deadly arrow; it speaks deceit. With his mouth each one speaks peaceably to his neighbor, but in his heart he sets an ambush for him.
+9:9	Shall I not punish them for these things? declares the LORD. Shall I not avenge Myself on a nation such as this?
+9:10	I will take up weeping and wailing for the mountains, and a lament for the pastures of the wilderness, because they are laid waste so that no one passes through, and the lowing of cattle is not heard. Both the birds of the sky and the animals have fled and are gone.
+9:11	I will make Jerusalem a heap of ruins, a haunt of jackals, and I will make the cities of Judah a desolation without inhabitant.
+9:12	Who is wise enough to understand this? To whom has the mouth of the LORD spoken, that he may declare it? Why is the land ruined and laid waste like a wilderness, so that no one passes through?
+9:13	The LORD said: Because they have forsaken My law that I set before them, and have not obeyed My voice or walked in it,
+9:14	but have followed the stubbornness of their own hearts and gone after the Baals, as their fathers taught them.
+9:15	Therefore this is what the LORD of hosts, the God of Israel, says: I will feed this people with wormwood and give them poisoned water to drink.
+9:16	I will scatter them among nations that neither they nor their fathers have known, and I will send the sword after them until I have destroyed them.
+9:17	This is what the LORD of hosts says: Consider, and call for the mourning women to come; send for the skilled women to come.
+9:18	Let them hurry and raise a lament over us, so that our eyes may run with tears and our eyelids flow with water.
+9:19	For a sound of wailing is heard from Zion: "How we are ruined! We are greatly ashamed, for we have left the land, because they have torn down our dwellings."
+9:20	Now hear the word of the LORD, O women, and let your ears receive the word of His mouth. Teach your daughters a lament, and each one her neighbor a dirge:
+9:21	Death has climbed in through our windows; it has entered our palaces, cutting off children from the street and young men from the squares.
+9:22	Speak: This is what the LORD declares: The corpses of men will fall like dung on the open field, like sheaves behind the reaper, with no one to gather them.
+9:23	This is what the LORD says: Let not the wise man boast in his wisdom, let not the mighty man boast in his might, let not the rich man boast in his riches,
+9:24	but let the one who boasts boast in this, that he understands and knows Me, that I am the LORD who practices steadfast love, justice, and righteousness on the earth, for in these I delight, declares the LORD.
+9:25	The days are coming, declares the LORD, when I will punish all who are circumcised yet uncircumcised:
+9:26	Egypt, Judah, Edom, the Ammonites, Moab, and all who clip the edges of their hair, who live in the desert. For all these nations are uncircumcised, and the whole house of Israel is uncircumcised in heart.

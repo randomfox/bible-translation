@@ -1,41 +1,40 @@
 12:1	These are the men who came to David at Ziklag while he was still kept away from Saul son of Kish. They were among the mighty men who helped him in battle.
 12:2	They were armed with bows and could use both the right hand and the left to sling stones and shoot arrows from the bow. They were kinsmen of Saul from Benjamin.
 12:3	The chief was Ahiezer, then Joash, the sons of Shemaah the Gibeathite; Jeziel and Pelet the sons of Azmaveth; Beracah; Jehu the Anathothite;
-12:4	Ishmaiah the Gibeonite, a mighty man among the thirty and over the thirty;
-12:5 [=KJV 12:4]	Jeremiah, Jahaziel, Johanan, Jozabad the Gederathite;
-12:6 [=KJV 12:5]	Eluzai, Jerimoth, Bealiah, Shemariah, Shephatiah the Haruphite;
-12:7 [=KJV 12:6]	Elkanah, Isshiah, Azarel, Joezer, and Jashobeam, the Korahites;
-12:8 [=KJV 12:7]	and Joelah and Zebadiah, the sons of Jeroham of Gedor.
-12:9 [=KJV 12:8]	From the Gadites some went over to David at the stronghold in the wilderness, mighty warriors, men trained for battle, who handled shield and spear. Their faces were like the faces of lions, and they were as swift as gazelles on the mountains.
-12:10 [=KJV 12:9]	Ezer was the chief, Obadiah the second, Eliab the third,
-12:11 [=KJV 12:10]	Mishmannah the fourth, Jeremiah the fifth,
-12:12 [=KJV 12:11]	Attai the sixth, Eliel the seventh,
-12:13 [=KJV 12:12]	Johanan the eighth, Elzabad the ninth,
-12:14 [=KJV 12:13]	Jeremiah the tenth, and Machbannai the eleventh.
-12:15 [=KJV 12:14]	These Gadites were commanders of the army; the least was a match for a hundred, and the greatest for a thousand.
-12:16 [=KJV 12:15]	They are the ones who crossed the Jordan in the first month, when it was overflowing all its banks, and they put to flight everyone in the valleys, to the east and to the west.
-12:17 [=KJV 12:16]	Some of the men of Benjamin and Judah also came to David at the stronghold.
-12:18 [=KJV 12:17]	David went out to meet them and said to them, "If you have come to me in peace to help me, my heart will be joined with yours. But if you have come to betray me to my enemies, though there is no violence in my hands, may the God of our fathers see it and judge."
-12:19 [=KJV 12:18]	Then the Spirit came upon Amasai, chief of the officers, and he said, "We are yours, David, and we are with you, son of Jesse! Peace, peace to you, and peace to those who help you, for your God helps you." So David received them and made them leaders of his raiding bands.
-12:20 [=KJV 12:19]	Some from Manasseh also went over to David when he came with the Philistines to fight against Saul. But they did not help the Philistines, because after consulting together the Philistine rulers sent him away, saying, "He will go over to his master Saul at the cost of our heads."
-12:21 [=KJV 12:20]	As he went to Ziklag, these men from Manasseh went over to him: Adnah, Jozabad, Jediael, Michael, Jozabad, Elihu, and Zillethai, commanders of thousands in Manasseh.
-12:22 [=KJV 12:21]	They helped David against the raiding band, for they were all mighty warriors, and they became commanders in the army.
-12:23 [=KJV 12:22]	Day after day men came to David to help him, until there was a great army, like the army of God.
-12:24 [=KJV 12:23]	These are the numbers of the armed men ready for battle who came to David at Hebron to turn the kingdom of Saul over to him, as the LORD had said:
-12:25 [=KJV 12:24]	from Judah, six thousand eight hundred armed for battle, carrying shield and spear;
-12:26 [=KJV 12:25]	from Simeon, seven thousand one hundred mighty warriors for battle;
-12:27 [=KJV 12:26]	from Levi, four thousand six hundred,
-12:28 [=KJV 12:27]	along with Jehoiada, leader of the house of Aaron, and with him three thousand seven hundred,
-12:29 [=KJV 12:28]	and Zadok, a young mighty warrior, with twenty-two commanders from his father's house;
-12:30 [=KJV 12:29]	from Benjamin, Saul's kinsmen, three thousand, most of whom had until then kept their loyalty to the house of Saul;
-12:31 [=KJV 12:30]	from Ephraim, twenty thousand eight hundred mighty warriors, men famous in their fathers' houses;
-12:32 [=KJV 12:31]	from the half-tribe of Manasseh, eighteen thousand, designated by name to come and make David king;
-12:33 [=KJV 12:32]	from Issachar, men who understood the times and knew what Israel should do, two hundred chiefs, with all their kinsmen under their command;
-12:34 [=KJV 12:33]	from Zebulun, fifty thousand men ready for service, prepared for battle with every kind of weapon, to help David with undivided loyalty;
-12:35 [=KJV 12:34]	from Naphtali, a thousand commanders, and with them thirty-seven thousand men with shield and spear;
-12:36 [=KJV 12:35]	from Dan, twenty-eight thousand six hundred prepared for battle;
-12:37 [=KJV 12:36]	from Asher, forty thousand men ready for service and prepared for battle;
-12:38 [=KJV 12:37]	and from beyond the Jordan, from Reuben, Gad, and the half-tribe of Manasseh, one hundred twenty thousand with every kind of weapon of war.
-12:39 [=KJV 12:38]	All these men of war, ready to take their place in the battle line, came to Hebron with their whole heart to make David king over all Israel. All the rest of Israel too were of one mind to make David king.
-12:40 [=KJV 12:39]	They were there with David for three days, eating and drinking, for their kinsmen had provided for them.
-12:41 [=KJV 12:40]	Their neighbors as well, as far away as Issachar, Zebulun, and Naphtali, brought food on donkeys, camels, mules, and oxen: plenty of flour, fig cakes, raisin cakes, wine, oil, cattle, and sheep, for there was joy in Israel.
+12:4	Ishmaiah the Gibeonite, a mighty man among the thirty and over the thirty; Jeremiah, Jahaziel, Johanan, Jozabad the Gederathite;
+12:5	Eluzai, Jerimoth, Bealiah, Shemariah, Shephatiah the Haruphite;
+12:6	Elkanah, Isshiah, Azarel, Joezer, and Jashobeam, the Korahites;
+12:7	and Joelah and Zebadiah, the sons of Jeroham of Gedor.
+12:8	From the Gadites some went over to David at the stronghold in the wilderness, mighty warriors, men trained for battle, who handled shield and spear. Their faces were like the faces of lions, and they were as swift as gazelles on the mountains.
+12:9	Ezer was the chief, Obadiah the second, Eliab the third,
+12:10	Mishmannah the fourth, Jeremiah the fifth,
+12:11	Attai the sixth, Eliel the seventh,
+12:12	Johanan the eighth, Elzabad the ninth,
+12:13	Jeremiah the tenth, and Machbannai the eleventh.
+12:14	These Gadites were commanders of the army; the least was a match for a hundred, and the greatest for a thousand.
+12:15	They are the ones who crossed the Jordan in the first month, when it was overflowing all its banks, and they put to flight everyone in the valleys, to the east and to the west.
+12:16	Some of the men of Benjamin and Judah also came to David at the stronghold.
+12:17	David went out to meet them and said to them, "If you have come to me in peace to help me, my heart will be joined with yours. But if you have come to betray me to my enemies, though there is no violence in my hands, may the God of our fathers see it and judge."
+12:18	Then the Spirit came upon Amasai, chief of the officers, and he said, "We are yours, David, and we are with you, son of Jesse! Peace, peace to you, and peace to those who help you, for your God helps you." So David received them and made them leaders of his raiding bands.
+12:19	Some from Manasseh also went over to David when he came with the Philistines to fight against Saul. But they did not help the Philistines, because after consulting together the Philistine rulers sent him away, saying, "He will go over to his master Saul at the cost of our heads."
+12:20	As he went to Ziklag, these men from Manasseh went over to him: Adnah, Jozabad, Jediael, Michael, Jozabad, Elihu, and Zillethai, commanders of thousands in Manasseh.
+12:21	They helped David against the raiding band, for they were all mighty warriors, and they became commanders in the army.
+12:22	Day after day men came to David to help him, until there was a great army, like the army of God.
+12:23	These are the numbers of the armed men ready for battle who came to David at Hebron to turn the kingdom of Saul over to him, as the LORD had said:
+12:24	from Judah, six thousand eight hundred armed for battle, carrying shield and spear;
+12:25	from Simeon, seven thousand one hundred mighty warriors for battle;
+12:26	from Levi, four thousand six hundred,
+12:27	along with Jehoiada, leader of the house of Aaron, and with him three thousand seven hundred,
+12:28	and Zadok, a young mighty warrior, with twenty-two commanders from his father's house;
+12:29	from Benjamin, Saul's kinsmen, three thousand, most of whom had until then kept their loyalty to the house of Saul;
+12:30	from Ephraim, twenty thousand eight hundred mighty warriors, men famous in their fathers' houses;
+12:31	from the half-tribe of Manasseh, eighteen thousand, designated by name to come and make David king;
+12:32	from Issachar, men who understood the times and knew what Israel should do, two hundred chiefs, with all their kinsmen under their command;
+12:33	from Zebulun, fifty thousand men ready for service, prepared for battle with every kind of weapon, to help David with undivided loyalty;
+12:34	from Naphtali, a thousand commanders, and with them thirty-seven thousand men with shield and spear;
+12:35	from Dan, twenty-eight thousand six hundred prepared for battle;
+12:36	from Asher, forty thousand men ready for service and prepared for battle;
+12:37	and from beyond the Jordan, from Reuben, Gad, and the half-tribe of Manasseh, one hundred twenty thousand with every kind of weapon of war.
+12:38	All these men of war, ready to take their place in the battle line, came to Hebron with their whole heart to make David king over all Israel. All the rest of Israel too were of one mind to make David king.
+12:39	They were there with David for three days, eating and drinking, for their kinsmen had provided for them.
+12:40	Their neighbors as well, as far away as Issachar, Zebulun, and Naphtali, brought food on donkeys, camels, mules, and oxen: plenty of flour, fig cakes, raisin cakes, wine, oil, cattle, and sheep, for there was joy in Israel.

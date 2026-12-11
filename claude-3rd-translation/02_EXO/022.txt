@@ -1,30 +1,31 @@
-22:1 [=KJV 22:2]	If a thief is caught breaking in and is struck so that he dies, there is no bloodguilt for him.
-22:2 [=KJV 22:3]	But if the sun has risen on him, there is bloodguilt for him. A thief must make full restitution; if he has nothing, he is to be sold to pay for what he stole.
-22:3 [=KJV 22:4]	If the stolen animal, whether ox, donkey, or sheep, is actually found alive in his possession, he must repay double.
-22:4 [=KJV 22:5]	If a man lets a field or vineyard be grazed, and he lets his livestock loose so that it grazes in another man's field, he must make restitution from the best of his own field and the best of his own vineyard.
-22:5 [=KJV 22:6]	If a fire breaks out and spreads to thornbushes, so that stacked grain, standing grain, or the whole field is consumed, the one who started the fire must make full restitution.
-22:6 [=KJV 22:7]	If a man gives his neighbor money or goods to keep for him, and they are stolen from that man's house, the thief, if he is found, must repay double.
-22:7 [=KJV 22:8]	If the thief is not found, the owner of the house is to come before God to determine whether he has laid his hand on his neighbor's property.
-22:8 [=KJV 22:9]	In every case of wrongful possession—whether of an ox, a donkey, a sheep, a garment, or any lost item—about which someone says, 'This is mine,' both parties are to bring their case before God. The one whom God declares guilty must repay double to his neighbor.
-22:9 [=KJV 22:10]	If a man gives his neighbor a donkey, an ox, a sheep, or any other animal to keep for him, and it dies, is injured, or is driven off while no one is watching,
-22:10 [=KJV 22:11]	an oath before the LORD is to settle the matter between them that he has not laid his hand on his neighbor's property. The owner must accept this, and no restitution is required.
-22:11 [=KJV 22:12]	But if it was actually stolen from him, he must make restitution to its owner.
-22:12 [=KJV 22:13]	If it was torn to pieces by a wild animal, he is to bring it as evidence; he need not make restitution for what was torn.
-22:13 [=KJV 22:14]	If a man borrows an animal from his neighbor, and it is injured or dies while its owner is not with it, he must make full restitution.
-22:14 [=KJV 22:15]	If its owner was with it, he need not make restitution. If it was hired, the hiring fee covers the loss.
-22:15 [=KJV 22:16]	If a man seduces a virgin who is not pledged in marriage and sleeps with her, he must pay the bride-price for her and make her his wife.
-22:16 [=KJV 22:17]	If her father absolutely refuses to give her to him, he must still pay money equal to the bride-price for virgins.
-22:17 [=KJV 22:18]	You must not allow a sorceress to live.
-22:18 [=KJV 22:19]	Whoever lies with an animal must surely be put to death.
-22:19 [=KJV 22:20]	Whoever sacrifices to any god other than the LORD alone must be devoted to destruction.
-22:20 [=KJV 22:21]	You must not mistreat or oppress a foreigner, for you yourselves were foreigners in the land of Egypt.
-22:21 [=KJV 22:22]	You must not afflict any widow or orphan.
-22:22 [=KJV 22:23]	If you do afflict them and they cry out to Me, I will surely hear their cry.
-22:23 [=KJV 22:24]	My anger will burn, and I will kill you with the sword; then your wives will become widows and your children orphans.
-22:24 [=KJV 22:25]	If you lend money to one of My people among you who is poor, you must not act like a moneylender to him; you must not charge him interest.
-22:25 [=KJV 22:26]	If you ever take your neighbor's cloak as a pledge, you must return it to him before sunset,
-22:26 [=KJV 22:27]	because it is his only covering; it is the cloak for his body. What else will he sleep in? And when he cries out to Me, I will hear, for I am gracious.
-22:27 [=KJV 22:28]	You must not revile God or curse a leader of your people.
-22:28 [=KJV 22:29]	You must not hold back the first of your harvest and your pressings. You must give Me the firstborn of your sons.
-22:29 [=KJV 22:30]	You must do the same with your cattle and your sheep. They may stay with their mother for seven days, but on the eighth day you must give them to Me.
-22:30 [=KJV 22:31]	You are to be holy people to Me. You must not eat the meat of an animal torn by wild beasts in the field; throw it to the dogs.
+22:1	If a man steals an ox or a sheep and slaughters it or sells it, he must repay five head of cattle for the ox and four sheep for the sheep.
+22:2	If a thief is caught breaking in and is struck so that he dies, there is no bloodguilt for him.
+22:3	But if the sun has risen on him, there is bloodguilt for him. A thief must make full restitution; if he has nothing, he is to be sold to pay for what he stole.
+22:4	If the stolen animal, whether ox, donkey, or sheep, is actually found alive in his possession, he must repay double.
+22:5	If a man lets a field or vineyard be grazed, and he lets his livestock loose so that it grazes in another man's field, he must make restitution from the best of his own field and the best of his own vineyard.
+22:6	If a fire breaks out and spreads to thornbushes, so that stacked grain, standing grain, or the whole field is consumed, the one who started the fire must make full restitution.
+22:7	If a man gives his neighbor money or goods to keep for him, and they are stolen from that man's house, the thief, if he is found, must repay double.
+22:8	If the thief is not found, the owner of the house is to come before God to determine whether he has laid his hand on his neighbor's property.
+22:9	In every case of wrongful possession—whether of an ox, a donkey, a sheep, a garment, or any lost item—about which someone says, 'This is mine,' both parties are to bring their case before God. The one whom God declares guilty must repay double to his neighbor.
+22:10	If a man gives his neighbor a donkey, an ox, a sheep, or any other animal to keep for him, and it dies, is injured, or is driven off while no one is watching,
+22:11	an oath before the LORD is to settle the matter between them that he has not laid his hand on his neighbor's property. The owner must accept this, and no restitution is required.
+22:12	But if it was actually stolen from him, he must make restitution to its owner.
+22:13	If it was torn to pieces by a wild animal, he is to bring it as evidence; he need not make restitution for what was torn.
+22:14	If a man borrows an animal from his neighbor, and it is injured or dies while its owner is not with it, he must make full restitution.
+22:15	If its owner was with it, he need not make restitution. If it was hired, the hiring fee covers the loss.
+22:16	If a man seduces a virgin who is not pledged in marriage and sleeps with her, he must pay the bride-price for her and make her his wife.
+22:17	If her father absolutely refuses to give her to him, he must still pay money equal to the bride-price for virgins.
+22:18	You must not allow a sorceress to live.
+22:19	Whoever lies with an animal must surely be put to death.
+22:20	Whoever sacrifices to any god other than the LORD alone must be devoted to destruction.
+22:21	You must not mistreat or oppress a foreigner, for you yourselves were foreigners in the land of Egypt.
+22:22	You must not afflict any widow or orphan.
+22:23	If you do afflict them and they cry out to Me, I will surely hear their cry.
+22:24	My anger will burn, and I will kill you with the sword; then your wives will become widows and your children orphans.
+22:25	If you lend money to one of My people among you who is poor, you must not act like a moneylender to him; you must not charge him interest.
+22:26	If you ever take your neighbor's cloak as a pledge, you must return it to him before sunset,
+22:27	because it is his only covering; it is the cloak for his body. What else will he sleep in? And when he cries out to Me, I will hear, for I am gracious.
+22:28	You must not revile God or curse a leader of your people.
+22:29	You must not hold back the first of your harvest and your pressings. You must give Me the firstborn of your sons.
+22:30	You must do the same with your cattle and your sheep. They may stay with their mother for seven days, but on the eighth day you must give them to Me.
+22:31	You are to be holy people to Me. You must not eat the meat of an animal torn by wild beasts in the field; throw it to the dogs.

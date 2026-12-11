@@ -18,8 +18,8 @@
 22:18	The king of Israel said to Jehoshaphat, "Did I not tell you that he would not prophesy good concerning me, but only evil?"
 22:19	Micaiah said, "Therefore hear the word of the LORD: I saw the LORD sitting on His throne, and all the host of heaven standing beside Him on His right and on His left.
 22:20	The LORD said, 'Who will entice Ahab, so that he will go up and fall at Ramoth-gilead?' One said one thing, and another said another.
-22:21 [=KJV 22:22 partial]	Then a spirit came forward, stood before the LORD, and said, 'I will entice him.' The LORD said to him, 'By what means?'
-22:22	He said, 'I will go out and be a lying spirit in the mouth of all his prophets.' The LORD said, 'You shall entice him, and you shall succeed. Go out and do so.'
+22:21	Then a spirit came forward, stood before the LORD, and said, 'I will entice him.'
+22:22	The LORD said to him, 'By what means?' He said, 'I will go out and be a lying spirit in the mouth of all his prophets.' The LORD said, 'You shall entice him, and you shall succeed. Go out and do so.'
 22:23	Now therefore, the LORD has put a lying spirit in the mouth of all these prophets of yours, and the LORD has pronounced disaster against you."
 22:24	Then Zedekiah son of Chenaanah came near, struck Micaiah on the cheek, and said, "Which way did the Spirit of the LORD go from me to speak to you?"
 22:25	Micaiah said, "You will see on that day when you go into an inner room to hide yourself."
@@ -40,15 +40,14 @@
 22:40	Ahab lay down with his fathers, and his son Ahaziah reigned in his place.
 22:41	Jehoshaphat son of Asa became king over Judah in the fourth year of Ahab king of Israel.
 22:42	Jehoshaphat was thirty-five years old when he became king, and he reigned twenty-five years in Jerusalem. His mother's name was Azubah daughter of Shilhi.
-22:43	He walked in all the way of his father Asa; he did not turn aside from it, doing what was right in the sight of the LORD.
-22:44 [=KJV 22:43 partial]	However, the high places were not removed; the people still sacrificed and burned incense at the high places.
-22:45 [=KJV 22:44]	Jehoshaphat also made peace with the king of Israel.
-22:46 [=KJV 22:45]	As for the rest of the acts of Jehoshaphat, the might he showed, and how he waged war, are they not written in the Book of the Chronicles of the Kings of Judah?
-22:47 [=KJV 22:46]	He removed from the land the rest of the male cult prostitutes who remained from the days of his father Asa.
-22:48 [=KJV 22:47]	There was then no king in Edom; a deputy was king.
-22:49 [=KJV 22:48]	Jehoshaphat made ships of Tarshish to go to Ophir for gold, but they did not go, for the ships were wrecked at Ezion-geber.
-22:50 [=KJV 22:49]	Then Ahaziah son of Ahab said to Jehoshaphat, "Let my servants go with your servants in the ships." But Jehoshaphat was not willing.
-22:51 [=KJV 22:50]	Jehoshaphat lay down with his fathers and was buried with his fathers in the city of his father David, and his son Jehoram reigned in his place.
-22:52 [=KJV 22:51]	Ahaziah son of Ahab became king over Israel in Samaria in the seventeenth year of Jehoshaphat king of Judah, and he reigned over Israel two years.
-22:53 [=KJV 22:52]	He did what was evil in the sight of the LORD and walked in the way of his father, in the way of his mother, and in the way of Jeroboam son of Nebat, who made Israel sin.
-22:54 [=KJV 22:53]	He served Baal and bowed down to him, and provoked the LORD, the God of Israel, to anger, just as his father had done.
+22:43	He walked in all the way of his father Asa; he did not turn aside from it, doing what was right in the sight of the LORD. However, the high places were not removed; the people still sacrificed and burned incense at the high places.
+22:44	Jehoshaphat also made peace with the king of Israel.
+22:45	As for the rest of the acts of Jehoshaphat, the might he showed, and how he waged war, are they not written in the Book of the Chronicles of the Kings of Judah?
+22:46	He removed from the land the rest of the male cult prostitutes who remained from the days of his father Asa.
+22:47	There was then no king in Edom; a deputy was king.
+22:48	Jehoshaphat made ships of Tarshish to go to Ophir for gold, but they did not go, for the ships were wrecked at Ezion-geber.
+22:49	Then Ahaziah son of Ahab said to Jehoshaphat, "Let my servants go with your servants in the ships." But Jehoshaphat was not willing.
+22:50	Jehoshaphat lay down with his fathers and was buried with his fathers in the city of his father David, and his son Jehoram reigned in his place.
+22:51	Ahaziah son of Ahab became king over Israel in Samaria in the seventeenth year of Jehoshaphat king of Judah, and he reigned over Israel two years.
+22:52	He did what was evil in the sight of the LORD and walked in the way of his father, in the way of his mother, and in the way of Jeroboam son of Nebat, who made Israel sin.
+22:53	He served Baal and bowed down to him, and provoked the LORD, the God of Israel, to anger, just as his father had done.

@@ -1,23 +1,22 @@
-24:1 [=KJV 23:29]	David went up from there and stayed in the strongholds of En-gedi.
-24:2 [=KJV 24:1]	When Saul returned from pursuing the Philistines, he was told, "David is in the wilderness of En-gedi."
-24:3 [=KJV 24:2]	So Saul took three thousand chosen men from all Israel and went to look for David and his men in front of the Rocks of the Wild Goats.
-24:4 [=KJV 24:3]	He came to the sheepfolds by the road, where there was a cave, and Saul went in to relieve himself. Now David and his men were sitting in the innermost parts of the cave.
-24:5 [=KJV 24:4]	David's men said to him, "This is the day the LORD spoke of when He said to you, 'I am giving your enemy into your hand, and you may do to him whatever seems good to you.'" Then David got up and secretly cut off the edge of Saul's robe.
-24:6 [=KJV 24:5]	Afterward David's conscience troubled him because he had cut off the edge of Saul's robe.
-24:7 [=KJV 24:6]	He said to his men, "The LORD forbid that I should do such a thing to my lord, the LORD's anointed, to raise my hand against him, for he is the LORD's anointed."
-24:8 [=KJV 24:7]	With these words David restrained his men and did not let them attack Saul. Then Saul got up, left the cave, and went on his way.
-24:9 [=KJV 24:8]	Afterward David also got up, went out of the cave, and called after Saul, "My lord the king!" When Saul looked behind him, David bowed with his face to the ground and prostrated himself.
-24:10 [=KJV 24:9]	David said to Saul, "Why do you listen to the words of people who say, 'David is seeking to harm you'?
-24:11 [=KJV 24:10]	This very day your eyes have seen how the LORD gave you into my hand in the cave. Some urged me to kill you, but I spared you. I said, 'I will not raise my hand against my lord, for he is the LORD's anointed.'
-24:12 [=KJV 24:11]	See, my father, look at the edge of your robe in my hand! Since I cut off the edge of your robe and did not kill you, you can know and see that there is no evil or rebellion in my hand. I have not sinned against you, yet you are hunting me down to take my life.
-24:13 [=KJV 24:12]	May the LORD judge between me and you, and may the LORD avenge me on you, but my hand will not be against you.
-24:14 [=KJV 24:13]	As the old proverb says, 'From the wicked comes wickedness,' but my hand will not be against you.
-24:15 [=KJV 24:14]	Against whom has the king of Israel come out? Whom are you pursuing? A dead dog? A single flea?
-24:16 [=KJV 24:15]	May the LORD be judge and decide between me and you. May He see and plead my cause and vindicate me against your hand."
-24:17 [=KJV 24:16]	When David had finished saying these words to Saul, Saul said, "Is that your voice, my son David?" And Saul wept aloud.
-24:18 [=KJV 24:17]	He said to David, "You are more righteous than I, for you have repaid me with good, while I have repaid you with evil.
-24:19 [=KJV 24:18]	You have shown today how well you have treated me, for the LORD handed me over to you, and you did not kill me.
-24:20 [=KJV 24:19]	When a man finds his enemy, does he let him go away unharmed? May the LORD repay you with good for what you have done for me this day.
-24:21 [=KJV 24:20]	Now I know that you will surely be king, and that the kingdom of Israel will be established in your hand.
-24:22 [=KJV 24:21]	So swear to me now by the LORD that you will not cut off my descendants after me or wipe out my name from my father's house."
-24:23 [=KJV 24:22]	David swore this to Saul. Then Saul went home, and David and his men went up to the stronghold.
+24:1	When Saul returned from pursuing the Philistines, he was told, "David is in the wilderness of En-gedi."
+24:2	So Saul took three thousand chosen men from all Israel and went to look for David and his men in front of the Rocks of the Wild Goats.
+24:3	He came to the sheepfolds by the road, where there was a cave, and Saul went in to relieve himself. Now David and his men were sitting in the innermost parts of the cave.
+24:4	David's men said to him, "This is the day the LORD spoke of when He said to you, 'I am giving your enemy into your hand, and you may do to him whatever seems good to you.'" Then David got up and secretly cut off the edge of Saul's robe.
+24:5	Afterward David's conscience troubled him because he had cut off the edge of Saul's robe.
+24:6	He said to his men, "The LORD forbid that I should do such a thing to my lord, the LORD's anointed, to raise my hand against him, for he is the LORD's anointed."
+24:7	With these words David restrained his men and did not let them attack Saul. Then Saul got up, left the cave, and went on his way.
+24:8	Afterward David also got up, went out of the cave, and called after Saul, "My lord the king!" When Saul looked behind him, David bowed with his face to the ground and prostrated himself.
+24:9	David said to Saul, "Why do you listen to the words of people who say, 'David is seeking to harm you'?
+24:10	This very day your eyes have seen how the LORD gave you into my hand in the cave. Some urged me to kill you, but I spared you. I said, 'I will not raise my hand against my lord, for he is the LORD's anointed.'
+24:11	See, my father, look at the edge of your robe in my hand! Since I cut off the edge of your robe and did not kill you, you can know and see that there is no evil or rebellion in my hand. I have not sinned against you, yet you are hunting me down to take my life.
+24:12	May the LORD judge between me and you, and may the LORD avenge me on you, but my hand will not be against you.
+24:13	As the old proverb says, 'From the wicked comes wickedness,' but my hand will not be against you.
+24:14	Against whom has the king of Israel come out? Whom are you pursuing? A dead dog? A single flea?
+24:15	May the LORD be judge and decide between me and you. May He see and plead my cause and vindicate me against your hand."
+24:16	When David had finished saying these words to Saul, Saul said, "Is that your voice, my son David?" And Saul wept aloud.
+24:17	He said to David, "You are more righteous than I, for you have repaid me with good, while I have repaid you with evil.
+24:18	You have shown today how well you have treated me, for the LORD handed me over to you, and you did not kill me.
+24:19	When a man finds his enemy, does he let him go away unharmed? May the LORD repay you with good for what you have done for me this day.
+24:20	Now I know that you will surely be king, and that the kingdom of Israel will be established in your hand.
+24:21	So swear to me now by the LORD that you will not cut off my descendants after me or wipe out my name from my father's house."
+24:22	David swore this to Saul. Then Saul went home, and David and his men went up to the stronghold.

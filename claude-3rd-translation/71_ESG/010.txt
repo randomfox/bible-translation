@@ -1,11 +1,10 @@
-10:301 [=KJV 10:4]	Then Mordecai said, "These things have come from God.
-10:302 [=KJV 10:5]	For I remember the dream that I had about these matters, and not one detail of it has failed.
-10:303 [=KJV 10:6]	There was the little spring that became a river, and there was light and sun and abundant water. The river is Esther, whom the king married and made queen.
-10:304 [=KJV 10:7]	The two dragons are Haman and I.
-10:305 [=KJV 10:8]	The nations are those that gathered to destroy the name of the Jews.
-10:306 [=KJV 10:9]	My nation is Israel, who cried out to God and were saved. The Lord has saved His people; the Lord has rescued us from all these evils. God has done great signs and wonders such as have not happened among the nations.
-10:307 [=KJV 10:10]	For this reason He made two lots, one for the people of God and one for all the nations.
-10:308 [=KJV 10:11]	And these two lots came to the hour and time and day of judgment before God and among all the nations.
-10:309 [=KJV 10:12]	God remembered His people and vindicated His inheritance.
-10:311 [=KJV 10:13]	So these days in the month of Adar, the fourteenth and the fifteenth of the month, shall be observed by them with assembly, joy, and gladness before God, from generation to generation forever among His people Israel."
-10:312 [=KJV 11:1]	In the fourth year of the reign of Ptolemy and Cleopatra, Dositheus, who said that he was a priest and a Levite, and his son Ptolemy brought the foregoing letter about Purim, which they said was authentic and had been translated by Lysimachus son of Ptolemy, one of those in Jerusalem.
+10:4	Then Mordecai said, "These things have come from God.
+10:5	For I remember the dream that I had about these matters, and not one detail of it has failed.
+10:6	There was the little spring that became a river, and there was light and sun and abundant water. The river is Esther, whom the king married and made queen.
+10:7	The two dragons are Haman and I.
+10:8	The nations are those that gathered to destroy the name of the Jews.
+10:9	My nation is Israel, who cried out to God and were saved. The Lord has saved His people; the Lord has rescued us from all these evils. God has done great signs and wonders such as have not happened among the nations.
+10:10	For this reason He made two lots, one for the people of God and one for all the nations.
+10:11	And these two lots came to the hour and time and day of judgment before God and among all the nations.
+10:12	God remembered His people and vindicated His inheritance.
+10:13	So these days in the month of Adar, the fourteenth and the fifteenth of the month, shall be observed by them with assembly, joy, and gladness before God, from generation to generation forever among His people Israel."

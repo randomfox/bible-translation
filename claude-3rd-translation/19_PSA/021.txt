@@ -1,14 +1,13 @@
-21:1	For the choir director. A psalm of David.
-21:2 [=KJV 21:1]	LORD, the king rejoices in Your strength; how greatly he exults in Your salvation!
-21:3 [=KJV 21:2]	You have given him his heart's desire and have not withheld the request of his lips. Selah
-21:4 [=KJV 21:3]	For You meet him with rich blessings; You set a crown of pure gold on his head.
-21:5 [=KJV 21:4]	He asked You for life, and You gave it to him, length of days forever and ever.
-21:6 [=KJV 21:5]	His glory is great through Your salvation; You lay splendor and majesty on him.
-21:7 [=KJV 21:6]	For You make him a source of blessing forever; You gladden him with the joy of Your presence.
-21:8 [=KJV 21:7]	For the king trusts in the LORD, and through the steadfast love of the Most High he will not be shaken.
-21:9 [=KJV 21:8]	Your hand will find all your enemies; your right hand will find those who hate you.
-21:10 [=KJV 21:9]	You will make them like a blazing furnace when you appear; the LORD will swallow them up in His anger, and fire will consume them.
-21:11 [=KJV 21:10]	You will destroy their offspring from the earth and their descendants from among the children of man.
-21:12 [=KJV 21:11]	Though they plan evil against you and devise a scheme, they will not succeed.
-21:13 [=KJV 21:12]	For you will make them turn their backs when you aim your bowstrings at their faces.
-21:14 [=KJV 21:13]	Be exalted, LORD, in Your strength; we will sing and praise Your might.
+21:1	For the choir director. A psalm of David. LORD, the king rejoices in Your strength; how greatly he exults in Your salvation!
+21:2	You have given him his heart's desire and have not withheld the request of his lips. Selah
+21:3	For You meet him with rich blessings; You set a crown of pure gold on his head.
+21:4	He asked You for life, and You gave it to him, length of days forever and ever.
+21:5	His glory is great through Your salvation; You lay splendor and majesty on him.
+21:6	For You make him a source of blessing forever; You gladden him with the joy of Your presence.
+21:7	For the king trusts in the LORD, and through the steadfast love of the Most High he will not be shaken.
+21:8	Your hand will find all your enemies; your right hand will find those who hate you.
+21:9	You will make them like a blazing furnace when you appear; the LORD will swallow them up in His anger, and fire will consume them.
+21:10	You will destroy their offspring from the earth and their descendants from among the children of man.
+21:11	Though they plan evil against you and devise a scheme, they will not succeed.
+21:12	For you will make them turn their backs when you aim your bowstrings at their faces.
+21:13	Be exalted, LORD, in Your strength; we will sing and praise Your might.

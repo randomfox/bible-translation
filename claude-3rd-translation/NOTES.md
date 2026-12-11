@@ -2,6 +2,8 @@
 
 One line per entry: book, reference — ambiguity (options; choice) or corrupt (problem; reconstruction).
 
+References here use the source files' numbering (Hebrew/Greek), which differs from the English numbering of the translation files in some chapters, mainly in Psalms, Sirach, the Greek Additions to Esther, and the chapter openings of several Old Testament books.
+
 01_GEN 1:26 — ambiguity: adam "man/mankind/Adam"; chose "mankind" in 1:26-27, "the man" in Eden narrative, "Adam" where no article (3:17, 3:21, 4:25)
 01_GEN 2:4 — ambiguity: toledot "generations/account"; chose "account" in narrative headings, "generations" in genealogy (5:1)
 01_GEN 3:22 — ambiguity: pen- clause left unfinished in Hebrew; chose "he must not reach out..."

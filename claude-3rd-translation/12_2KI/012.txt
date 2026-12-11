@@ -1,22 +1,21 @@
-12:1 [=KJV 11:21]	Jehoash was seven years old when he became king.
-12:2 [=KJV 12:1]	In the seventh year of Jehu, Jehoash became king, and he reigned forty years in Jerusalem. His mother's name was Zibiah of Beersheba.
-12:3 [=KJV 12:2]	Jehoash did what was right in the eyes of the LORD all his days, because Jehoiada the priest instructed him.
-12:4 [=KJV 12:3]	But the high places were not removed; the people still sacrificed and burned incense on the high places.
-12:5 [=KJV 12:4]	Jehoash said to the priests, "All the money from the holy offerings that is brought into the house of the LORD—the money of those counted in the census, the money from the vows of persons at their assessed value, and all the money that anyone is moved in his heart to bring into the house of the LORD—
-12:6 [=KJV 12:5]	let the priests take it, each from his own contact, and let them repair the damage to the house wherever any damage is found."
-12:7 [=KJV 12:6]	But by the twenty-third year of King Jehoash, the priests had still not repaired the damage to the house.
-12:8 [=KJV 12:7]	So King Jehoash summoned Jehoiada the priest and the other priests and said to them, "Why are you not repairing the damage to the house? Now take no more money from your contacts, but hand it over for the repair of the house."
-12:9 [=KJV 12:8]	The priests agreed that they would take no more money from the people and would not themselves repair the damage to the house.
-12:10 [=KJV 12:9]	Then Jehoiada the priest took a chest, bored a hole in its lid, and set it beside the altar on the right side as one enters the house of the LORD. The priests who guarded the threshold put into it all the money that was brought into the house of the LORD.
-12:11 [=KJV 12:10]	Whenever they saw that there was a large amount of money in the chest, the king's secretary and the high priest would come up, tie up the money found in the house of the LORD, and count it.
-12:12 [=KJV 12:11]	They would give the money that had been weighed out into the hands of those doing the work, who had oversight of the house of the LORD, and they paid it out to the carpenters and the builders who worked on the house of the LORD,
-12:13 [=KJV 12:12]	to the masons and the stonecutters, and for buying timber and quarried stone to repair the damage to the house of the LORD, and for all other expenses for repairing the house.
-12:14 [=KJV 12:13]	But no silver basins, wick trimmers, sprinkling bowls, trumpets, or any vessels of gold or silver were made for the house of the LORD from the money brought into the house of the LORD.
-12:15 [=KJV 12:14]	It was given to the workmen, and with it they repaired the house of the LORD.
-12:16 [=KJV 12:15]	They did not require an accounting from the men into whose hands they gave the money to pay the workmen, for they dealt honestly.
-12:17 [=KJV 12:16]	The money from the guilt offerings and the money from the sin offerings was not brought into the house of the LORD; it belonged to the priests.
-12:18 [=KJV 12:17]	At that time Hazael king of Aram went up, fought against Gath, and captured it. Then Hazael set his face to go up against Jerusalem.
-12:19 [=KJV 12:18]	So Jehoash king of Judah took all the holy things that his fathers Jehoshaphat, Jehoram, and Ahaziah, kings of Judah, had dedicated, along with his own holy things and all the gold found in the treasuries of the house of the LORD and of the king's house, and sent them to Hazael king of Aram. Then Hazael withdrew from Jerusalem.
-12:20 [=KJV 12:19]	As for the rest of the acts of Joash and all that he did, are they not written in the Book of the Chronicles of the Kings of Judah?
-12:21 [=KJV 12:20]	His servants rose up and formed a conspiracy and struck down Joash at Beth-millo, on the road that goes down to Silla.
-12:22 [=KJV 12:21]	His servants Jozabad son of Shimeath and Jehozabad son of Shomer struck him, and he died. They buried him with his fathers in the City of David, and Amaziah his son became king in his place.
+12:1	In the seventh year of Jehu, Jehoash became king, and he reigned forty years in Jerusalem. His mother's name was Zibiah of Beersheba.
+12:2	Jehoash did what was right in the eyes of the LORD all his days, because Jehoiada the priest instructed him.
+12:3	But the high places were not removed; the people still sacrificed and burned incense on the high places.
+12:4	Jehoash said to the priests, "All the money from the holy offerings that is brought into the house of the LORD—the money of those counted in the census, the money from the vows of persons at their assessed value, and all the money that anyone is moved in his heart to bring into the house of the LORD—
+12:5	let the priests take it, each from his own contact, and let them repair the damage to the house wherever any damage is found."
+12:6	But by the twenty-third year of King Jehoash, the priests had still not repaired the damage to the house.
+12:7	So King Jehoash summoned Jehoiada the priest and the other priests and said to them, "Why are you not repairing the damage to the house? Now take no more money from your contacts, but hand it over for the repair of the house."
+12:8	The priests agreed that they would take no more money from the people and would not themselves repair the damage to the house.
+12:9	Then Jehoiada the priest took a chest, bored a hole in its lid, and set it beside the altar on the right side as one enters the house of the LORD. The priests who guarded the threshold put into it all the money that was brought into the house of the LORD.
+12:10	Whenever they saw that there was a large amount of money in the chest, the king's secretary and the high priest would come up, tie up the money found in the house of the LORD, and count it.
+12:11	They would give the money that had been weighed out into the hands of those doing the work, who had oversight of the house of the LORD, and they paid it out to the carpenters and the builders who worked on the house of the LORD,
+12:12	to the masons and the stonecutters, and for buying timber and quarried stone to repair the damage to the house of the LORD, and for all other expenses for repairing the house.
+12:13	But no silver basins, wick trimmers, sprinkling bowls, trumpets, or any vessels of gold or silver were made for the house of the LORD from the money brought into the house of the LORD.
+12:14	It was given to the workmen, and with it they repaired the house of the LORD.
+12:15	They did not require an accounting from the men into whose hands they gave the money to pay the workmen, for they dealt honestly.
+12:16	The money from the guilt offerings and the money from the sin offerings was not brought into the house of the LORD; it belonged to the priests.
+12:17	At that time Hazael king of Aram went up, fought against Gath, and captured it. Then Hazael set his face to go up against Jerusalem.
+12:18	So Jehoash king of Judah took all the holy things that his fathers Jehoshaphat, Jehoram, and Ahaziah, kings of Judah, had dedicated, along with his own holy things and all the gold found in the treasuries of the house of the LORD and of the king's house, and sent them to Hazael king of Aram. Then Hazael withdrew from Jerusalem.
+12:19	As for the rest of the acts of Joash and all that he did, are they not written in the Book of the Chronicles of the Kings of Judah?
+12:20	His servants rose up and formed a conspiracy and struck down Joash at Beth-millo, on the road that goes down to Silla.
+12:21	His servants Jozabad son of Shimeath and Jehozabad son of Shomer struck him, and he died. They buried him with his fathers in the City of David, and Amaziah his son became king in his place.
