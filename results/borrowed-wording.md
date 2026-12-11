@@ -4,7 +4,7 @@ Measured on 2026-12-04, with the owner's permission to fetch sample chapters of 
 
 ## Result
 
-*The New Testament and the Old Testament have since been retranslated; see "After the New Testament was retranslated" and "After the Old Testament was retranslated" below. These figures describe the text before that. For the Apocrypha they still hold.*
+*The New Testament and the Old Testament have since been retranslated; see "After the New Testament was retranslated" and "After the Old Testament was retranslated" below. The Apocrypha were retranslated last; see "After the Apocrypha were retranslated". These figures describe the text before all three.*
 
 - **New Testament:** in the sample, 74% of verses have the same words in the same order as the ESV, and 93% are at least 95% alike. The median verse is identical.
 - **Old Testament:** 35% of sampled verses have the same words in the same order as the ESV, 56% are at least 95% alike and 89% at least 80% alike.
@@ -18,7 +18,7 @@ Measured on 2026-12-04, with the owner's permission to fetch sample chapters of 
 On 2026-12-04, at the owner's direction, every New Testament chapter (260 chapters, 7,942 verses) was translated
 again from the Greek, with the wording chosen on purpose and measured chapter by chapter (`scripts/retranslate.py`).
 The figures in the rest of this file describe the text as it stood before that; for the New Testament they are now
-history. The Old Testament was retranslated afterwards (next section). The Apocrypha have not been, and their figures stand.
+history. The Old Testament was retranslated afterwards (next section). The Apocrypha were retranslated last (see "After the Apocrypha were retranslated").
 
 On the same sampled chapters (1,044 verses):
 
@@ -78,7 +78,7 @@ On the same sampled chapters (1,044 verses):
 
 Between 2026-12-04 and 2026-12-08, at the owner's direction, every Old Testament chapter (929 chapters, 23,213
 verses) was translated again from the Hebrew and Aramaic in the same way, chapter by chapter, with the same
-checks. The Apocrypha have not been retranslated.
+checks. The Apocrypha were retranslated afterwards (see the section after this one).
 
 On the same sampled chapters (2,044 verses):
 
@@ -162,6 +162,46 @@ On the same sampled chapters (2,044 verses):
 | Haggai | 1 | 15 | 0.96 | 0.81 | 0% | 0% | 53% | 0.90 | 0.79 |
 | Zechariah | 3, 7 | 24 | 0.97 | 0.83 | 0% | 4% | 58% | 0.82 | 0.76 |
 | Malachi | 2 | 17 | 0.88 | 0.58 | 0% | 0% | 0% | 0.57 | 0.71 |
+
+## After the Apocrypha were retranslated
+
+Between 2026-12-08 and 2026-12-10, at the owner's direction ("now do the apocrypha"), every chapter of the
+Apocrypha (17 books, 204 chapters, 6,396 verses) was translated again in the same way, chapter by chapter, with
+the same checks: from Brenton's Greek, and 2 Esdras from the Clementine Latin. Readings already chosen and
+recorded in the notes were kept. This has had one pass only; no second reading against the sources has been done.
+
+On the same sampled chapters of the NRSV (673 verses):
+
+| | Median likeness to the NRSV | Same words in the same order | At least 95% alike | At least 80% alike |
+|---|---|---|---|---|
+| Apocrypha before | 0.93 | 30% | 45% | 70% |
+| **Apocrypha now** | **0.61** | **0%** | **1%** | **11%** |
+| For scale: the KJV against the NRSV (620 of the verses) | 0.51 | 0% | 0% | 3% |
+
+By book ("KJV median" is the KJV's likeness to the NRSV on the same verses; 3 and 4 Maccabees are not in the KJV):
+
+| Book | Chapters | Verses | Old median | New median | Old ≥95% | New ≥95% | New ≥80% | KJV median |
+|---|---|---|---|---|---|---|---|---|
+| 1 Esdras | 4 | 63 | 1.00 | 0.71 | 83% | 0% | 19% | 0.57 |
+| 2 Esdras | 3, 10 | 95 | 0.76 | 0.61 | 17% | 0% | 6% | 0.50 |
+| Tobit | 6 | 17 | 0.13 | 0.13 | 0% | 0% | 0% | 0.11 |
+| Judith | 8, 16 | 61 | 0.73 | 0.70 | 10% | 0% | 18% | 0.54 |
+| Wisdom | 7, 13 | 49 | 0.86 | 0.54 | 27% | 0% | 8% | 0.53 |
+| Sirach | 3, 24 | 61 | 0.70 | 0.58 | 7% | 0% | 15% | 0.47 |
+| Baruch | 3 | 37 | 0.80 | 0.55 | 11% | 3% | 5% | 0.51 |
+| 1 Maccabees | 4, 10 | 150 | 0.98 | 0.65 | 68% | 1% | 13% | 0.55 |
+| 2 Maccabees | 7, 12 | 87 | 0.98 | 0.57 | 75% | 1% | 7% | 0.48 |
+| 3 Maccabees | 4 | 21 | 1.00 | 0.59 | 81% | 0% | 10% | - |
+| 4 Maccabees | 9 | 32 | 0.99 | 0.53 | 72% | 3% | 3% | - |
+
+- The five books that had the NRSV's wording (1 Esdras and 1–4 Maccabees) no longer have it: 0.98–1.00 before,
+  0.53–0.71 now, and the share of verses at least 95% alike fell from 68–83% to 0–3%.
+- The new text is still nearer to the NRSV than the KJV is (0.61 against 0.51), as modern English would be. No
+  public-domain modern version of these books is at hand to serve as the yardstick the BSB gave for the rest.
+- Tobit shows almost no likeness before or after because the NRSV translates a different ancient edition.
+- Against its own earlier wording, the Apocrypha as a whole is now 0.68 alike at the median (6,396 verses); 2% of
+  verses are at least 95% alike, mostly lists of names, one-line formulas and phrases kept by a recorded decision.
+  2 Esdras stays nearest of the larger books (0.67): two plain renderings of the same Latin leave less room.
 
 ## Why the wording matches
 

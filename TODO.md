@@ -27,7 +27,13 @@ Open items after the review against the source texts (December 2026). The accoun
       capitals for pronouns that refer to God. None had reversed the sense. Two notes at Genesis 19:11 that no
       longer described a difference were removed, and three source notes were added or corrected (2 Samuel
       18:3, 2 Chronicles 20:1, Isaiah 16:4). The likeness figures did not move. Pushed and released on 2026-12-08 (changelog entry 15).
-      **Apocrypha: not started.**
+      **Apocrypha: retranslated between 2026-12-08 and 2026-12-10**, at the owner's word "now do the
+      apocrypha". All 17 books (204 chapters, 6,396 verses) were translated again from Brenton's Greek, and
+      2 Esdras from the Clementine Latin, with the same tool and checks. On the sampled chapters the likeness
+      to the NRSV fell from 0.93 to 0.61, and verses at least 95% alike from 45% to 1%
+      (`results/borrowed-wording.md`). Recorded readings were kept; 13 review notes that described the old
+      wording were removed, and nine comparison notes had their quoted phrase brought into line with the text. Not yet
+      pushed or released. **Second reading of the Apocrypha: not done.**
       **Second reading of the New Testament: done on 2026-12-04.** Every verse was read against the Greek, in
       two rounds. First the 264 verses that agree least in content with both the BSB and the KJV, and 60 drawn at
       random: none reversed the sense, 15 were freer than the Greek and were tightened. Then the whole of the
@@ -40,8 +46,8 @@ Open items after the review against the source texts (December 2026). The accoun
       1 Corinthians 13:3; John 20:31). Still not possible here: a reading by a person or an independent model,
       and measuring likeness to the NIV, NASB and other versions of which there is no copy.
 
-- [ ] **Borrowed wording: decide what to do.** (The New Testament and the Old Testament have since been
-      retranslated; what follows now applies to the five Apocrypha books and to the public statements.) Measured on 2026-12-04 (`results/borrowed-wording.md`): in a
+- [ ] **Borrowed wording: decide what to do.** (The New Testament, the Old Testament and the Apocrypha have since been
+      retranslated; what follows now applies only to the public statements.) Measured on 2026-12-04 (`results/borrowed-wording.md`): in a
       sample of a tenth of the Bible, 74% of New Testament verses and 35% of Old Testament verses have the same
       words in the same order as the ESV, and 93% and 56% are at least 95% alike; 1 Esdras and 1–4 Maccabees
       stand the same way to the NRSV. The cause was tested the same day: the model recalled the ESV; the source
@@ -166,16 +172,16 @@ its own.
       counted in full: *chesed* (since the Old Testament was retranslated: "faithful love" in 183 verses,
       "loyal/loyalty" 17, "kindness" 15, "steadfast love" 3, "mercy" 1), *nephesh*, *torah*,
       *dikaiosyne*, *hilasterion* ("propitiation" 3 times), *sarx*, *hagioi* ("saints" 63, "holy ones" 29), and
-      Sheol (65), Hades (37), Gehenna (12) and "hell" (James 3:6; 2 Esdras 8:53).
+      Sheol (65), Hades (38) and Gehenna (12); "hell" no longer occurs (2 Esdras 8:53 now has "Hades").
 - [ ] **The same person or place under different spellings** across the Old Testament, New Testament and Apocrypha.
 - [ ] **Measures, money and times of day.** Whether each is kept (cubit, talent, third hour) or converted, and
       whether that is done the same way everywhere.
 - [ ] **Written and read forms (ketiv and qere).** Which one the translation follows at each of the marked places.
 - [ ] **"Shall" and "will".** In the Old Testament now 209 against 7,713 ("will", "must" and "is to" are the
-      rule since the retranslation). The Apocrypha were not recounted.
+      rule since the retranslation). In the Apocrypha since their retranslation: "shall" 86 times.
 - [ ] **Inclusive wording.** "Brothers and sisters" 4 times, "mankind" 54, "human beings" 29; no rule on record.
 - [ ] **Spelling.** The British spellings in Genesis are gone since the retranslation. "lest" stands at
-      Deuteronomy 32:27 and Joshua 6:18, where a comparison note quotes it. The Apocrypha were not scanned again.
+      Deuteronomy 32:27 and Joshua 6:18, where a comparison note quotes it. The Apocrypha have no "lest", "behold" or "unto" since their retranslation.
 - [ ] **Verse numbering against the KJV.** The table that ties each verse to its KJV number (Hebrew numbering in the
       Psalms, Joel, Malachi; the shifted chapters of the Apocrypha) drives the app's comparison and links. Not audited.
 - [ ] **Verses the SBL Greek leaves out** (Matthew 17:21 and the like): how each is shown, and whether alike.
@@ -194,8 +200,8 @@ These do not change the meaning. Each is an `INCONSISTENT` line in `results/revi
 - [ ] *ger*: "foreigner" in 58 verses, "sojourner" 14, "alien" 3, "stranger" 1.
 - [ ] *matstsevah*: "standing stone", "pillar", "sacred stone".
 - [x] *bene yisrael*: "Israelites" in 396 verses since the retranslation; "sons of Israel" 9, "people of Israel" 2.
-- [ ] "fathers" and "ancestors", "brothers" and "kindred": the Old Testament now has "fathers" throughout; the
-      second of each remains in the Apocrypha books that follow the NRSV.
+- [ ] "fathers" and "ancestors", "brothers" and "kindred": the Old Testament now has "fathers" throughout, and so
+      do the Apocrypha since their retranslation, bar "ancestors" 4 times and "kindred" twice.
 - [ ] *chesed we'emet* worded in more than one way; *teraphim* "household gods" but "teraphim" at Ezekiel 21:26;
       "Brook of Egypt" and "Wadi of Egypt"; *peninim* "corals" but "pearls" at Job 28:18.
 - [ ] *gibborim*: "warriors" in 2 Samuel 23, "mighty men" in 1 Chronicles 11.
