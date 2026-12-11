@@ -2,19 +2,20 @@
 """Compare the Claude translation with the other (Gemini) translation, the KJV and the BSB.
 
 Serves a page on localhost that shows one column per translation, verse by verse,
-for the chapters the other translation has done so far. Click a verse to read it
-in context in every translation, and to write a note on it (or on a run of
+for the chapters the other translation has done so far: the Claude third
+translation, the released Claude text (data/translation), Gemini, the KJV and the
+BSB. Click a verse to write a note on it underneath (or on a run of
 verses): which translation to follow and how to change the Claude text. Notes are
-saved to data/choices.tsv; "Export for Claude" writes them, with the four texts of
-each passage, to results/choices-for-claude.md to hand back to Claude. The files are read on each request, so chapters
-the other translation finishes while the server runs appear on reload.
+saved to data/choices.tsv; "Export for Claude" writes them, with the five texts of
+each passage, to results/choices-for-claude.md to hand back to Claude. The files
+are read on each request, so chapters finished while the server runs appear on
+reload.
 
     python3 scripts/compare_other.py            # http://localhost:8765
     python3 scripts/compare_other.py --port 9000
-    python3 scripts/compare_other.py --claude-dir data/translation   # the released text
 
-The Claude column comes from claude-3rd-translation/ (the third translation,
-<book>/<NNN>.txt with "ch:v<TAB>text" lines) unless --claude-dir says otherwise.
+The Claude 3rd column comes from claude-3rd-translation/ (<book>/<NNN>.txt with
+"ch:v<TAB>text" lines) unless --claude-dir says otherwise.
 """
 import argparse
 import json
@@ -41,11 +42,12 @@ PAGE = Path(__file__).with_suffix(".html")
 CHOICES = ROOT / "data/choices.tsv"
 EXPORT = ROOT / "results/choices-for-claude.md"
 CHOICE_COLS = ["book", "chapter", "verse", "end_verse", "choice", "note", "updated"]
-CHOICE_NAMES = {"claude": "Claude", "other": "Gemini", "kjv": "KJV", "bsb": "BSB", "custom": "Other (see note)", "": "No choice"}
+CHOICE_NAMES = {"claude": "Claude 3rd", "claude2": "Claude 2nd", "other": "Gemini", "kjv": "KJV", "bsb": "BSB", "custom": "Other (see note)", "": "No choice"}
 LOCK = threading.Lock()
 
 SOURCES = {
     "claude": lambda d, c: CLAUDE_DIR / d / f"{c:03d}.txt",
+    "claude2": lambda d, c: ROOT / "data/translation" / d / f"{c:03d}.txt",
     "other": lambda d, c: OTHER / d / f"{c:03d}.txt",
     "kjv": lambda d, c: ROOT / "data/chapters" / d / f"{c:03d}.kjv.txt",
     "bsb": lambda d, c: ROOT / "data/chapters" / d / f"{c:03d}.bsb.txt",
@@ -198,7 +200,7 @@ def export_markdown():
         f"({len(rows)} passage{'' if len(rows) == 1 else 's'}).",
         "",
         f"For each passage below, revise the Claude translation in `{rel(CLAUDE_DIR)}/<book>/<chapter>.txt`. "
-        "**Choice** names the translation whose rendering to follow (Claude = keep the current text); "
+        "**Choice** names the translation whose rendering to follow (Claude 3rd = keep the third translation's text, Claude 2nd = the released text in `data/translation`); "
         "**Note** says what to change or why, and overrides the choice where they differ. Follow the "
         "rules in INSTRUCTIONS.md: the wording must still be a faithful rendering of the Hebrew or Greek, so "
         "say so if a requested change would not be, rather than making it. Gemini is the other translation "
@@ -213,7 +215,7 @@ def export_markdown():
         out.append(f"- **File:** `{rel(CLAUDE_DIR)}/{r['book']}/{r['chapter']:03d}.txt`")
         out.append("")
         for k, f in SOURCES.items():
-            name = {"claude": "Claude (current)", "other": "Gemini", "kjv": "KJV", "bsb": "BSB"}[k]
+            name = {"claude": "Claude 3rd (current)", "claude2": "Claude 2nd (released)", "other": "Gemini", "kjv": "KJV", "bsb": "BSB"}[k]
             text = " ".join(f"[{ref.split(':')[1]}] {t}" for ref, t in passage(r)[k]) or "(not available)"
             out.append(f"> **{name}:** {text}")
             out.append(">")

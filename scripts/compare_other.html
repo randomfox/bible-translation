@@ -8,7 +8,7 @@
 :root {
   --bg: #fbfaf7; --panel: #ffffff; --ink: #1d1d1b; --muted: #6b6a66; --line: #e4e1da;
   --accent: #8a4b1f; --hl: #fff1c7; --mark: #ffd9a8; --sel: #f3e7d8;
-  --c-claude: #b35c1e; --c-other: #2f6fb0; --c-kjv: #6b4f8a; --c-bsb: #2f8a5a;
+  --c-claude: #b35c1e; --c-claude2: #8f6a3c; --c-other: #2f6fb0; --c-kjv: #6b4f8a; --c-bsb: #2f8a5a;
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
@@ -16,7 +16,7 @@
   :root {
     --bg: #1a1918; --panel: #222120; --ink: #ecebe7; --muted: #9a9892; --line: #393733;
     --accent: #e3a06b; --hl: #4a3d1c; --mark: #6b4520; --sel: #33291f;
-    --c-claude: #e0915a; --c-other: #6fa8e0; --c-kjv: #b39ad6; --c-bsb: #6cc79a;
+    --c-claude: #e0915a; --c-claude2: #c9a774; --c-other: #6fa8e0; --c-kjv: #b39ad6; --c-bsb: #6cc79a;
   }
 }
 * { box-sizing: border-box; }
@@ -57,36 +57,18 @@ tr.v:hover td { background: var(--sel); }
 td.missing { color: var(--muted); font-style: italic; font-family: var(--sans); font-size: 13px; }
 mark { background: var(--mark); color: inherit; border-radius: 2px; padding: 0 1px; }
 .note-flag { font-family: var(--sans); font-size: 11px; color: var(--c-other); margin-left: 4px; font-weight: 600; }
-.hide-claude .col-claude, .hide-other .col-other, .hide-kjv .col-kjv, .hide-bsb .col-bsb { display: none; }
+.hide-claude .col-claude, .hide-claude2 .col-claude2, .hide-other .col-other, .hide-kjv .col-kjv, .hide-bsb .col-bsb { display: none; }
 .empty { color: var(--muted); padding: 40px 0; text-align: center; }
 
-/* context view */
-#ctx { position: fixed; inset: 0; z-index: 10; background: rgba(0,0,0,.35); display: none; }
-#ctx.open { display: block; }
-#ctx .box { position: absolute; inset: 3vh 2vw; background: var(--bg); border-radius: 10px;
-  box-shadow: 0 10px 40px rgba(0,0,0,.3); display: flex; flex-direction: column; overflow: hidden; }
-#ctx .top { display: flex; gap: 12px; align-items: center; padding: 10px 16px; border-bottom: 1px solid var(--line); }
-#ctx .top h3 { margin: 0; font-family: var(--serif); font-size: 19px; font-weight: 600; }
-#ctx .top .hint { color: var(--muted); font-size: 12px; margin-left: auto; }
-#ctx .cols { flex: 1; display: grid; grid-template-columns: repeat(var(--ncols, 4), minmax(0, 1fr)); min-height: 0; }
-#ctx .col { overflow-y: auto; padding: 0 18px 40vh; border-right: 1px solid var(--line); }
-#ctx .col:last-child { border-right: none; }
-#ctx .col h4 { position: sticky; top: 0; background: var(--bg); margin: 0; padding: 10px 0 6px;
-  font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
-#ctx .col p { font-family: var(--serif); font-size: 16px; line-height: 1.65; margin: 0; }
-#ctx .col span.vs { cursor: pointer; border-radius: 3px; }
-#ctx .col span.vs:hover { background: var(--sel); }
-#ctx .col span.vs.cur { background: var(--hl); box-shadow: 0 0 0 2px var(--hl); }
-#ctx .col sup { font-family: var(--sans); font-size: 10px; color: var(--muted); font-weight: 600; margin-right: 2px; }
-#ctx .notes { border-top: 1px solid var(--line); padding: 8px 16px; font-size: 13px; color: var(--ink);
-  max-height: 22vh; overflow-y: auto; background: var(--panel); }
-#ctx .notes:empty { display: none; }
-#ctx .notes b { color: var(--c-other); }
 /* notes */
 .chip { display: inline-block; margin-top: 4px; padding: 1px 6px; border-radius: 4px; font-size: 11px; font-weight: 600;
   background: var(--sel); border: 1px solid var(--accent); color: var(--accent); white-space: nowrap; }
 tr.noted td.ref { box-shadow: inset 3px 0 0 var(--accent); }
-#ed { border-top: 1px solid var(--line); padding: 10px 16px; background: var(--panel); display: grid;
+tr.v.open td { background: var(--sel); }
+tr.edrow > td { padding: 0; border-bottom: 2px solid var(--accent); }
+.gnotes { padding: 8px 16px 0; font: 13px/1.45 var(--sans); background: var(--panel); }
+.gnotes b { color: var(--c-other); }
+#ed { padding: 10px 16px; background: var(--panel); display: grid;
   grid-template-columns: auto 1fr auto; gap: 8px 14px; align-items: start; font-size: 13px; }
 #ed .lbl { color: var(--muted); font-weight: 600; padding-top: 5px; }
 #ed .choices { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
@@ -97,15 +79,11 @@ tr.noted td.ref { box-shadow: inset 3px 0 0 var(--accent); }
 #ed .status { grid-column: 2 / 4; color: var(--muted); font-size: 12px; min-height: 1em; }
 #ed button.save { background: var(--accent); color: var(--bg); border-color: var(--accent); font-weight: 600; }
 .nlist .note-text { font-family: var(--sans); font-size: 14px; white-space: pre-wrap; }
-@media (max-width: 900px) {
-  #ctx .cols { grid-template-columns: 1fr; overflow-y: auto; }
-  #ctx .col { padding-bottom: 20px; overflow: visible; border-right: none; border-bottom: 1px solid var(--line); }
-}
 </style>
 </head>
 <body>
 <header id="hdr">
-  <h1>Claude · Gemini · KJV · BSB</h1>
+  <h1>Claude 3rd · Claude 2nd · Gemini · KJV · BSB</h1>
   <span class="stats" id="stats"></span>
   <div class="controls">
     <button id="prev" title="Previous chapter (←)">‹</button>
@@ -120,35 +98,28 @@ tr.noted td.ref { box-shadow: inset 3px 0 0 var(--accent); }
 </header>
 <main id="main"><div class="empty">Loading…</div></main>
 
-<div id="ctx"><div class="box">
-  <div class="top">
-    <button id="cprev" title="Previous verse (↑)">↑</button>
-    <button id="cnext" title="Next verse (↓)">↓</button>
-    <h3 id="ctitle"></h3>
-    <span class="hint">Click a verse to move to it · ↑ ↓ verse · Esc close</span>
-    <button id="cclose">Close</button>
-  </div>
-  <div class="cols" id="ccols"></div>
-  <div class="notes" id="cnotes"></div>
+<template id="edtpl">
+  <div class="gnotes" id="gnotes"></div>
   <div id="ed">
     <span class="lbl">Follow</span>
     <div class="choices" id="edchoice">
-      <button data-c="claude">Claude (keep)</button><button data-c="other">Gemini</button>
+      <button data-c="claude">Claude 3rd (keep)</button><button data-c="claude2">Claude 2nd</button><button data-c="other">Gemini</button>
       <button data-c="kjv">KJV</button><button data-c="bsb">BSB</button><button data-c="custom">Other — see note</button>
       <span style="margin-left:10px;color:var(--muted)">for verses <b id="edfrom"></b> through</span>
       <select id="edto"></select>
     </div>
     <span></span>
     <span class="lbl">Note</span>
-    <textarea id="ednote" placeholder="How the final translation should read, or why (Ctrl+Enter saves)"></textarea>
-    <div class="acts"><button class="save" id="edsave">Save</button><button id="eddel">Delete</button></div>
+    <textarea id="ednote" placeholder="How the final translation should read, or why (Ctrl+Enter saves, Esc closes)"></textarea>
+    <div class="acts"><button class="save" id="edsave">Save</button><button id="eddel">Delete</button><button id="edclose">Close</button></div>
     <div class="status" id="edstatus"></div>
   </div>
-</div></div>
+</template>
 
 <script>
 const COLS = [
-  { key: "claude", name: "Claude" },
+  { key: "claude", name: "Claude 3rd" },
+  { key: "claude2", name: "Claude 2nd" },
   { key: "other", name: "Gemini" },
   { key: "kjv", name: "KJV" },
   { key: "bsb", name: "BSB" },
@@ -156,7 +127,7 @@ const COLS = [
 const $ = (id) => document.getElementById(id);
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const state = { index: null, chapter: null, view: "chapter", hidden: new Set(JSON.parse(localStorage.hidden || "[]")),
-  marks: localStorage.marks !== "0", ctx: null };
+  marks: localStorage.marks !== "0", ed: null };
 const cache = new Map();
 
 async function api(path) {
@@ -204,7 +175,7 @@ function markDiff(text, base) {
 function cell(row, key) {
   const t = row[key];
   if (t == null || t === "") return `<td class="col-${key} missing">—</td>`;
-  const html = key === "claude" ? esc(t) : markDiff(t, row.claude);
+  const html = key === "claude" ? esc(t) : markDiff(t, row.claude);   // only against Claude 3rd, no fallback
   const flag = key === "other" && row.notes && row.notes.length ? `<span class="note-flag" title="Gemini has a note on this verse">note</span>` : "";
   return `<td class="col-${key}">${html}${flag}</td>`;
 }
@@ -213,7 +184,7 @@ function simBadge(s) {
   // 0.3 → strong tint, 1.0 → none
   const t = Math.max(0, Math.min(1, (1 - s) / 0.7));
   const bg = `rgba(214, 120, 40, ${(0.08 + t * 0.5).toFixed(2)})`;
-  return `<span class="sim" style="background:${bg}" title="Word similarity, Claude vs Gemini">${Math.round(s * 100)}%</span>`;
+  return `<span class="sim" style="background:${bg}" title="Word similarity, Claude 3rd vs Gemini">${Math.round(s * 100)}%</span>`;
 }
 function head(withBook) {
   return `<thead><tr><th style="width:${withBook ? 110 : 74}px"></th>` +
@@ -248,7 +219,7 @@ async function showDifferent() {
     <table>${head(true)}<tbody>${rows}</tbody></table>`;
   history.replaceState(null, "", "#different");
 }
-const CHOICE = { claude: "Claude", other: "Gemini", kjv: "KJV", bsb: "BSB", custom: "Other", "": "Note" };
+const CHOICE = { claude: "Claude 3rd", claude2: "Claude 2nd", other: "Gemini", kjv: "KJV", bsb: "BSB", custom: "Other", "": "Note" };
 const vnum = (ref) => +ref.split(":")[1];
 function noteFor(data, ref) {
   const v = vnum(ref);
@@ -268,61 +239,66 @@ async function showNotes() {
     `<td class="note-text">${esc(n.note || "")}</td>` +
     COLS.map((c) => `<td class="col-${c.key}">${c.key === "claude" ? esc(n.texts.claude) : markDiff(n.texts[c.key], n.texts.claude)}</td>`).join("") + `</tr>`).join("");
   $("main").innerHTML = `<h2>Your notes</h2>
-    <p style="color:var(--muted);font-size:13px;margin:0 0 8px">Saved in <code>data/choices.tsv</code>. “Export for Claude” writes them with each passage to <code>results/choices-for-claude.md</code>.</p>` +
+    <p style="color:var(--muted);font-size:13px;margin:0 0 8px">Click a note to edit it. Saved in <code>data/choices.tsv</code>. “Export for Claude” writes them with each passage to <code>results/choices-for-claude.md</code>.</p>` +
     (data.rows.length ? `<table class="nlist"><thead><tr><th style="width:110px"></th><th>Note</th>` +
       COLS.map((c) => `<th class="col-${c.key}"><span class="dot" style="background:var(--c-${c.key})"></span>${c.name}</th>`).join("") +
       `</tr></thead><tbody>${rows}</tbody></table>` : `<div class="empty">No notes yet. Click a verse to add one.</div>`);
   history.replaceState(null, "", "#notes");
 }
-function render() {
+async function render() {
   document.body.className = [...state.hidden].map((k) => "hide-" + k).join(" ");
-  if (state.view === "different") showDifferent();
-  else if (state.view === "notes") showNotes();
-  else if (state.chapter) showChapter(state.chapter.dir, state.chapter.chapter);
+  state.ed = null;
+  if (state.view === "different") await showDifferent();
+  else if (state.view === "notes") await showNotes();
+  else if (state.chapter) await showChapter(state.chapter.dir, state.chapter.chapter);
 }
 
-/* ---- context ---- */
-async function openContext(dir, ch, ref) {
+/* ---- inline note editor ---- */
+const rowSel = (dir, ch, ref) => `tr.v[data-dir="${dir}"][data-ch="${ch}"][data-ref="${ref}"]`;
+const viewHash = () => state.view === "chapter" && state.chapter ? `#${state.chapter.dir}/${state.chapter.chapter}` : "#" + state.view;
+async function openEditor(tr, status) {
+  closeEditor(true);
+  const { dir } = tr.dataset, ch = +tr.dataset.ch, ref = tr.dataset.ref;
   const data = await getChapter(dir, ch);
-  state.ctx = { dir, ch, ref, data };
-  const cols = COLS.filter((c) => !state.hidden.has(c.key));
-  $("ccols").style.setProperty("--ncols", cols.length);
-  $("ccols").innerHTML = cols.map((c) =>
-    `<div class="col" data-key="${c.key}"><h4><span class="dot" style="background:var(--c-${c.key});margin-right:6px"></span>${c.name}</h4><p>` +
-    data.rows.filter((r) => r[c.key]).map((r) =>
-      `<span class="vs" data-ref="${r.ref}"><sup>${r.ref.split(":")[1]}</sup>${esc(r[c.key])}</span> `).join("") +
-    `</p></div>`).join("");
-  $("ctx").classList.add("open");
-  focusVerse(ref);
-}
-function focusVerse(ref) {
-  const { dir, ch, data } = state.ctx;
-  state.ctx.ref = ref;
-  $("ctitle").textContent = `${data.name} ${ref}`;
-  document.querySelectorAll("#ccols .vs").forEach((s) => s.classList.toggle("cur", s.dataset.ref === ref));
-  document.querySelectorAll("#ccols .col").forEach((col) => {
-    const s = col.querySelector(`.vs[data-ref="${ref}"]`);
-    if (s) col.scrollTo({ top: s.offsetTop - col.clientHeight * 0.3, behavior: "smooth" });
-  });
-  const row = data.rows.find((r) => r.ref === ref);
-  $("cnotes").innerHTML = row && row.notes.length
-    ? row.notes.map((n) => `<div><b>Gemini note:</b> ${esc(n)}</div>`).join("") : "";
-  history.replaceState(null, "", `#${dir}/${ch}/${ref.split(":")[1]}`);
-  loadEditor();
-}
-function loadEditor() {
-  const { data, ref } = state.ctx;
   const n = noteFor(data, ref);
   const from = n ? n.verse : vnum(ref);
-  state.ed = { from, choice: n ? n.choice : "", saved: n };
+  const edrow = document.createElement("tr");
+  edrow.className = "edrow";
+  edrow.innerHTML = `<td colspan="${tr.closest("table").querySelectorAll("thead th").length}"></td>`;
+  edrow.firstChild.append($("edtpl").content.cloneNode(true));
+  tr.after(edrow);
+  tr.classList.add("open");
+  state.ed = { dir, ch, ref, data, from, choice: "", tr, edrow };
+  const row = data.rows.find((r) => r.ref === ref);
+  $("gnotes").innerHTML = row && row.notes.length ? row.notes.map((x) => `<div><b>Gemini note:</b> ${esc(x)}</div>`).join("") : "";
   $("edfrom").textContent = from;
-  $("edto").innerHTML = data.rows.map((r) => vnum(r.ref)).filter((v, i, a) => v >= from && a.indexOf(v) === i)
+  $("edto").innerHTML = [...new Set(data.rows.map((r) => vnum(r.ref)))].filter((v) => v >= from)
     .map((v) => `<option value="${v}">${v}</option>`).join("");
   $("edto").value = n ? n.end_verse : from;
   $("ednote").value = n ? n.note : "";
-  setChoice(state.ed.choice);
+  setChoice(n ? n.choice : "");
   $("eddel").disabled = !n;
-  $("edstatus").textContent = n ? `Saved ${n.updated.replace("T", " ")}` + (n.verse !== vnum(ref) ? ` · this note starts at verse ${n.verse}` : "") : "No note on this verse yet.";
+  $("edstatus").textContent = status || (n ? `Last saved ${n.updated.replace("T", " ")}` : "No note on this verse yet.");
+  if (n && n.verse !== vnum(ref)) $("edstatus").textContent += ` · this note starts at verse ${n.verse}`;
+  $("edchoice").onclick = (e) => { const b = e.target.closest("button"); if (b) setChoice(state.ed.choice === b.dataset.c ? "" : b.dataset.c); };
+  $("edsave").onclick = () => saveNote(false);
+  $("eddel").onclick = () => saveNote(true);
+  $("edclose").onclick = () => closeEditor();
+  $("ednote").onkeydown = (e) => {
+    if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); saveNote(false); }
+    else if (e.key === "Escape") closeEditor();
+  };
+  history.replaceState(null, "", `#${dir}/${ch}/${vnum(ref)}`);
+  const r = edrow.getBoundingClientRect(), top = $("hdr").offsetHeight + 40;
+  if (r.bottom > innerHeight || tr.getBoundingClientRect().top < top) window.scrollBy({ top: tr.getBoundingClientRect().top - top, behavior: "smooth" });
+  $("ednote").focus({ preventScroll: true });
+}
+function closeEditor(quiet) {
+  if (!state.ed) return;
+  state.ed.edrow.remove();
+  state.ed.tr.classList.remove("open");
+  state.ed = null;
+  if (!quiet) history.replaceState(null, "", viewHash());
 }
 function setChoice(c) {
   if (!state.ed) return;
@@ -330,68 +306,45 @@ function setChoice(c) {
   document.querySelectorAll("#edchoice button").forEach((b) => b.classList.toggle("on", b.dataset.c === c));
 }
 async function saveNote(del) {
-  if (!state.ctx) return;
-  const { dir, ch, data } = state.ctx;
-  const body = del ? { book: dir, chapter: ch, verse: state.ed.from, choice: "", note: "" }
-    : { book: dir, chapter: ch, verse: state.ed.from, end_verse: +$("edto").value, choice: state.ed.choice, note: $("ednote").value };
+  if (!state.ed) return;
+  const { dir, ch, ref, data, from, choice } = state.ed;
+  const body = del ? { book: dir, chapter: ch, verse: from, choice: "", note: "" }
+    : { book: dir, chapter: ch, verse: from, end_verse: +$("edto").value, choice, note: $("ednote").value };
   if (!del && !body.choice && !body.note.trim()) { $("edstatus").textContent = "Pick a translation or write a note first."; return; }
   const r = await fetch("/api/choice", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
   const res = await r.json();
   if (!r.ok) { $("edstatus").textContent = "Not saved: " + res.error; return; }
   data.choices = res.choices;
-  loadEditor();
-  $("edstatus").textContent = del ? "Deleted." : "Saved.";
+  const y = scrollY;
+  await render();
+  scrollTo(0, y);
   updateNoteCount();
+  const tr = document.querySelector(rowSel(dir, ch, ref));
+  if (tr) openEditor(tr, del ? "Deleted." : "Saved.");
+  else history.replaceState(null, "", viewHash());
 }
 async function updateNoteCount() {
   const idx = await api("/api/index");
   $("notesview").textContent = `Notes (${idx.choices})`;
-}
-function stepVerse(d) {
-  const rows = state.ctx.data.rows;
-  const i = rows.findIndex((r) => r.ref === state.ctx.ref) + d;
-  if (i >= 0 && i < rows.length) focusVerse(rows[i].ref);
-}
-function closeContext() {
-  $("ctx").classList.remove("open");
-  state.ed = null;
-  render();
-  const { dir, ch } = state.ctx;
-  state.ctx = null;
-  history.replaceState(null, "", state.view === "chapter" ? `#${dir}/${ch}` : "#" + state.view);
 }
 
 /* ---- wiring ---- */
 function stepChapter(d) {
   const opts = [...$("chap").options];
   const i = opts.findIndex((o) => o.value === $("chap").value) + d;
-  if (i >= 0 && i < opts.length) { const [dir, ch] = opts[i].value.split("/"); showChapter(dir, +ch); window.scrollTo(0, 0); }
+  if (i >= 0 && i < opts.length) { state.ed = null; const [dir, ch] = opts[i].value.split("/"); showChapter(dir, +ch); window.scrollTo(0, 0); }
 }
 $("main").addEventListener("click", (e) => {
   if (getSelection().toString()) return;          // let people select text
   const tr = e.target.closest("tr.v");
-  if (tr) openContext(tr.dataset.dir, +tr.dataset.ch, tr.dataset.ref);
+  if (!tr) return;
+  if (state.ed && state.ed.tr === tr) closeEditor(); else openEditor(tr);
 });
-$("ccols").addEventListener("click", (e) => {
-  const s = e.target.closest(".vs");
-  if (s && !getSelection().toString()) focusVerse(s.dataset.ref);
-});
-$("ctx").addEventListener("click", (e) => { if (e.target.id === "ctx") closeContext(); });
-$("cclose").onclick = closeContext;
-$("edchoice").addEventListener("click", (e) => {
-  const b = e.target.closest("button");
-  if (b) setChoice(state.ed.choice === b.dataset.c ? "" : b.dataset.c);
-});
-$("edsave").onclick = () => saveNote(false);
-$("eddel").onclick = () => saveNote(true);
-$("ednote").addEventListener("keydown", (e) => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); saveNote(false); } });
 $("notesview").onclick = () => state.view === "notes" ? stepChapter(0) : showNotes();
 $("export").onclick = () => window.open("/api/export", "_blank");
-$("cprev").onclick = () => stepVerse(-1);
-$("cnext").onclick = () => stepVerse(1);
 $("prev").onclick = () => stepChapter(-1);
 $("next").onclick = () => stepChapter(1);
-$("chap").onchange = () => { const [dir, ch] = $("chap").value.split("/"); showChapter(dir, +ch); };
+$("chap").onchange = () => { state.ed = null; const [dir, ch] = $("chap").value.split("/"); showChapter(dir, +ch); };
 $("diffview").onclick = () => state.view === "different" ? stepChapter(0) : showDifferent();
 $("marks").onclick = () => {
   state.marks = !state.marks; localStorage.marks = state.marks ? "1" : "0";
@@ -399,11 +352,8 @@ $("marks").onclick = () => {
 };
 document.addEventListener("keydown", (e) => {
   if (["SELECT", "TEXTAREA", "INPUT"].includes(e.target.tagName)) return;
-  if (state.ctx) {
-    if (e.key === "Escape") closeContext();
-    else if (e.key === "ArrowDown") { e.preventDefault(); stepVerse(1); }
-    else if (e.key === "ArrowUp") { e.preventDefault(); stepVerse(-1); }
-  } else if (e.key === "ArrowLeft") stepChapter(-1);
+  if (e.key === "Escape") closeEditor();
+  else if (e.key === "ArrowLeft") stepChapter(-1);
   else if (e.key === "ArrowRight") stepChapter(1);
 });
 $("toggles").innerHTML = COLS.map((c) =>
@@ -435,7 +385,8 @@ new ResizeObserver(() => document.documentElement.style.setProperty("--hdr", $("
   const dir = h[0] && idx.chapters.some((c) => c.dir === h[0]) ? h[0] : first.dir;
   const ch = h[1] ? +h[1] : first.chapter;
   await showChapter(dir, ch);
-  if (h[2]) openContext(dir, ch, `${ch}:${h[2]}`);
+  const tr = h[2] && document.querySelector(rowSel(dir, ch, `${ch}:${h[2]}`));
+  if (tr) openEditor(tr);
 })().catch((e) => { $("main").innerHTML = `<div class="empty">Error: ${esc(e.message)}</div>`; });
 </script>
 </body>
