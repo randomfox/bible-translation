@@ -5,6 +5,19 @@ followed by Markdown. `scripts/pack.py` puts the entries into the pack, and Bibl
 ones a reader hasn't seen when the Claude Translation is updated. Add a new entry at the top, with the next number,
 before running `scripts/release.sh`.
 
+## 16 · 2026-12-11 · Apocrypha translated afresh from the Greek and Latin
+
+- All 17 books of the Apocrypha (198 chapters, 6,396 verses) were translated again, verse by verse, from the Greek,
+  and 2 Esdras from the Latin, as the Old and New Testaments were. The earlier wording was often very close to
+  existing English versions; the new wording is the translation's own (the measurements are in
+  `results/borrowed-wording.md`).
+- The meaning is meant to be the same. Every reading chosen earlier, every correction and every note was kept, and
+  numbers, names and capital pronouns were checked by machine against the earlier text.
+- Every verse was then read a second time against the Greek and Latin, and 125 verses were corrected. Eleven notes
+  were added where the translation keeps a fuller or other reading than its Greek text. None had reversed the
+  sense.
+- The Old and New Testaments are unchanged.
+
 ## 15 · 2026-12-08 · Old Testament translated afresh from the Hebrew
 
 - The whole Old Testament (929 chapters, 23,213 verses) was translated again from the Hebrew and Aramaic, verse by
