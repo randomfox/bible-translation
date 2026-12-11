@@ -106,19 +106,19 @@ How often each term appears in each text.
 | Christ | 536 | 547 | 572 |
 | Messiah | 2 | 4 | 2 |
 | Sheol | 66 | 66 | 0 |
-| Hades | 38 | 10 | 0 |
+| Hades | 39 | 10 | 0 |
 | hell | 0 | 13 | 64 |
 | steadfast love | 3 | 1 | 0 |
 | loving devotion | 0 | 188 | 0 |
-| lovingkindness / mercy | 189 | 139 | 399 |
-| slave(s) | 356 | 111 | 6 |
-| servant(s) | 933 | 946 | 1,088 |
+| lovingkindness / mercy | 190 | 139 | 399 |
+| slave(s) | 357 | 111 | 6 |
+| servant(s) | 932 | 946 | 1,088 |
 | saints | 63 | 86 | 107 |
 | holy ones | 26 | 9 | 1 |
 | behold | 0 | 326 | 1,434 |
 | truly / verily | 161 | 138 | 191 |
 | thee / thou / thy / thine | 0 | 0 | 17,221 |
-| He / Him / His mid-sentence | 6,474 | 5,442 | 104 |
+| He / Him / His mid-sentence | 6,473 | 5,442 | 104 |
 
 ## The 12 major KJV differences
 
