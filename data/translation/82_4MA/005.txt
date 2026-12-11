@@ -1,38 +1,38 @@
-5:1	The tyrant Antiochus, sitting in state with his counselors on a certain high place,
-5:2	and with his armed soldiers standing around him, ordered the guards to seize each and every Hebrew and to compel them to eat pork and food sacrificed to idols.
-5:3	If any were not willing to eat defiling food, they were to be broken on the wheel and killed.
-5:4	When many persons had been taken by force, one man, Eleazar by name, leader of the flock, was brought before the king. He was a man of priestly family, learned in the law, advanced in age, and known to many in the tyrant's court because of his years.
-5:5	When Antiochus saw him he said,
-5:6	"Before I begin to torture you, old man, I would advise you to save yourself by eating pork,
-5:7	for I respect your age and your gray hairs. Although you have had them for so long a time, it does not seem to me that you are a philosopher when you observe the religion of the Jews.
-5:8	Why, when nature has granted it to us, should you abhor eating the very excellent meat of this animal? It is senseless not to enjoy delicious things that are not shameful, and wrong to spurn the gifts of nature.
-5:9	It seems to me that you will do something even more senseless if, by holding a vain opinion concerning the truth,
-5:10	you continue to despise me to your own hurt. Will you not awaken from your foolish philosophy,
-5:11	dispel the nonsense of your reasoning, adopt a mind appropriate to your years, philosophize according to the truth of what is beneficial,
-5:12	and have compassion on your old age by honoring my humane advice?
-5:13	For consider this, that if there is some power watching over this religion of yours, it will excuse you from any transgression that arises out of compulsion."
-5:14	When the tyrant urged him in this fashion to eat meat unlawfully, Eleazar asked to have a word.
-5:15	When he had received permission to speak, he began to address the people as follows:
-5:16	"We, O Antiochus, who have been persuaded to govern our lives by the divine law, think that there is no compulsion more powerful than our obedience to the law.
-5:17	Therefore we consider that we should not transgress it in any respect.
-5:18	Even if, as you suppose, our law were not truly divine and we had wrongly held it to be divine, we would not be right in destroying our reputation for piety.
-5:19	Therefore do not suppose that it would be a petty sin if we were to eat defiling food;
-5:20	to transgress the law in matters either small or great is of equal seriousness,
-5:21	for in either case the law is equally despised.
-5:22	You scoff at our philosophy as though living by it were irrational,
-5:23	but it teaches us self-control, so that we master all pleasures and desires, and it also trains us in courage, so that we endure any suffering willingly;
-5:24	it instructs us in justice, so that in all our dealings we act impartially, and it teaches us piety, so that with proper reverence we worship the only God Who truly is.
-5:25	Therefore we do not eat defiling food; for since we believe that God established the law, we know that in the nature of things the Creator of the world in giving us the law has shown sympathy toward us.
-5:26	He has permitted us to eat what will be most suitable for our lives, but He has forbidden us to eat meats that would be contrary to this.
-5:27	It would be tyrannical for you to compel us not only to transgress the law, but also to eat in such a way that you may deride us for eating defiling foods, which are most hateful to us.
-5:28	But you shall have no such occasion to laugh at me,
-5:29	nor will I transgress the sacred oaths of my ancestors concerning the keeping of the law,
-5:30	not even if you gouge out my eyes and burn my entrails.
-5:31	I am not so old and cowardly as not to be young in reason on behalf of piety.
-5:32	Therefore get your torture wheels ready and fan the fire more vehemently!
-5:33	I do not so pity my old age as to break the ancestral law by my own act.
-5:34	I will not play false to you, O law that trained me, nor will I renounce you, beloved self-control.
-5:35	I will not put you to shame, philosophical reason, nor will I reject you, honored priesthood and knowledge of the law.
-5:36	You, O king, shall not defile the honorable mouth of my old age, nor my long life lived lawfully.
-5:37	My ancestors will receive me as pure, as one who does not fear your violence even to death.
-5:38	You may tyrannize the ungodly, but you shall not dominate my religious principles either by words or through deeds."
+5:1	The tyrant Antiochus took his seat on a piece of high ground, with his counselors beside him
+5:2	and his troops standing under arms all around. He ordered the guards to drag forward each of the Hebrews in turn and make them taste pork and food that had been offered to idols;
+5:3	any who would not eat the unclean food were to be broken on the wheel and put to death.
+5:4	Many were rounded up, and out of the crowd one man, Eleazar by name, was brought before him first: a priest by birth, learned in the law, far on in years, and known because of his age to many of the tyrant's court.
+5:5	Antiochus looked at him and said,
+5:6	"Before the tortures begin for you, old man, let me give you this advice: taste the pork and save yourself. I have respect for your years and your gray head—though after wearing it so long you do not strike me as a philosopher, clinging as you do to the religion of the Jews.
+5:7	Why do you loathe the eating of this animal's excellent meat, which nature has freely given?
+5:8	It makes no sense to forgo enjoyments that bring no disgrace, and it is not right to turn one's back on the favors of nature.
+5:9	You will be acting still more senselessly, it seems to me, if out of some empty conceit about the truth
+5:10	you go so far as to scorn me, and are punished for it. Will you not wake from this foolish philosophy of yours,
+5:11	clear your reasoning of its nonsense, put on a mind that befits your age, and follow the true philosophy of what is to your advantage?
+5:12	Will you not bow to my kindly counsel and take pity on your own old age?
+5:13	Bear in mind too that if some power does keep watch over this religion of yours, it will forgive you for any breach of the law committed under duress."
+5:14	When the tyrant had pressed him in this manner to eat meat unlawfully, Eleazar asked for a hearing.
+5:15	Granted leave to speak, he began to address the assembly:
+5:16	"We, Antiochus, who are persuaded that our lives must be governed by a divine law, hold that no necessity is more compelling than our obedience to the law.
+5:17	For that reason we do not think it right to transgress it in any respect.
+5:18	Even if our law were not in truth divine, as you assume—though we are sure it is divine—even then we would have no right to cancel our reputation for piety.
+5:19	So do not imagine that it would be a small sin for us to eat unclean food.
+5:20	Breaking the law in small matters and in great comes to the same thing,
+5:21	for in both cases the law is treated with equal contempt.
+5:22	You sneer at our philosophy, as if living by it were against good sense.
+5:23	Yet it trains us in self-control, so that we master every pleasure and desire, and it exercises us in courage, so that we bear any pain willingly.
+5:24	It schools us in justice, so that in all our dealings we are fair, and it teaches us piety, so that we worship with fitting reverence the only God Who truly is.
+5:25	That is why we do not eat unclean food. Because we believe that God established the law, we know that the Creator of the world, in giving us that law, has shown a fellow feeling for our nature.
+5:26	He has allowed us to eat what will agree with our souls, and has forbidden us meat that will be at odds with them.
+5:27	It is tyranny for you to force us not just to break the law, but to eat in such a way that you may jeer at us for this defilement we so detest.
+5:28	But you will not enjoy that laugh at my expense.
+5:29	I will not violate the sacred oaths my forefathers swore to keep the law,
+5:30	not even if you put out my eyes and melt down my entrails.
+5:31	I am not so old or so lacking in manhood that my reason cannot be young again in the cause of piety.
+5:32	So make your wheels ready, and fan the fire to a fiercer heat!
+5:33	I do not feel such pity for my old age that I would, by my own act, overthrow the law of my fathers.
+5:34	I will not be false to you, O law, my teacher; I will not run from you, beloved self-control.
+5:35	I will not shame you, reason that loves wisdom, nor disown you, honored priesthood and knowledge of the law.
+5:36	You shall not defile the venerable mouth of my old age, nor the long years I have lived by the law.
+5:37	My fathers will welcome me pure, as one who did not fear your torments, even to death.
+5:38	Over the impious you may play the tyrant; but over my thoughts on piety you shall be lord neither by words nor by deeds."
