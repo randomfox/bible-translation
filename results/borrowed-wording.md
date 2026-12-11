@@ -168,7 +168,19 @@ On the same sampled chapters (2,044 verses):
 Between 2026-12-09 and 2026-12-10, at the owner's direction ("now do the apocrypha"), every chapter of the
 Apocrypha (17 books, 198 chapters, 6,396 verses) was translated again in the same way, chapter by chapter, with
 the same checks: from Brenton's Greek, and 2 Esdras from the Clementine Latin. Readings already chosen and
-recorded in the notes were kept. This has had one pass only; no second reading against the sources has been done.
+recorded in the notes were kept.
+
+- A second reading: every verse was then read against the Greek, and 2 Esdras against the Latin, by the same
+  model (2026-12-10 to 2026-12-11), and 125 verses were corrected: 17 in 2 Esdras where the wording had
+  followed a remembered reading instead of the Clementine Latin (as at 7:30, 13:37–38); about 21 sentence
+  breaks at the joins between verses; 21 words supplied or dropped (as at Sirach 13:2, 4 Maccabees 1:26 and
+  7:23); about 39 wrong senses (among them 4 Maccabees 9:2, "knowledge" where the draft had "Moses", and 9:6,
+  "died" where it had "lived piously"); and 27 house wordings (δεσπότης as "Master" in 2 and 3 Maccabees,
+  "fathers", "diadem", "firstfruits", a lowercase "spirit" in Wisdom and Judith). Eleven source notes were
+  added where the CT keeps a fuller or other reading than Brenton's Greek, and one recorded reading (Sirach
+  43:26) that the reading had changed was put back. None reversed the sense of a passage. The figures below
+  did not move.
+- What it has not had: a reading against the Greek and Latin by a person or an independent model.
 
 On the same sampled chapters of the NRSV (673 verses):
 

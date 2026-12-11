@@ -33,7 +33,14 @@ Open items after the review against the source texts (December 2026). The accoun
       to the NRSV fell from 0.93 to 0.61, and verses at least 95% alike from 45% to 1%
       (`results/borrowed-wording.md`). Recorded readings were kept; 13 review notes that described the old
       wording were removed, and nine comparison notes had their quoted phrase brought into line with the text. Not yet
-      pushed or released. **Second reading of the Apocrypha: not done.**
+      pushed or released.
+      **Second reading of the Apocrypha: done on 2026-12-11**, at the owner's word "Second reading". Every verse
+      was read against the Greek, and 2 Esdras against the Clementine Latin, and 125 verses were corrected: 17 in
+      2 Esdras that had followed a remembered reading instead of the Latin; about 21 sentence breaks at verse
+      joins; 21 words supplied or dropped; about 39 wrong senses (as 4 Maccabees 9:2 and 9:6); 27 house wordings
+      (δεσπότης as "Master", "fathers", "diadem", "firstfruits", lowercase "spirit"). Eleven source notes were
+      added, five comparison notes had their quoted phrase updated, and the recorded reading at Sirach 43:26
+      was kept. None reversed the sense. The likeness figures did not move. Not yet pushed or released.
       **Second reading of the New Testament: done on 2026-12-04.** Every verse was read against the Greek, in
       two rounds. First the 264 verses that agree least in content with both the BSB and the KJV, and 60 drawn at
       random: none reversed the sense, 15 were freer than the Greek and were tightened. Then the whole of the
