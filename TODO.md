@@ -27,7 +27,7 @@ Open items after the review against the source texts (December 2026). The accoun
       capitals for pronouns that refer to God. None had reversed the sense. Two notes at Genesis 19:11 that no
       longer described a difference were removed, and three source notes were added or corrected (2 Samuel
       18:3, 2 Chronicles 20:1, Isaiah 16:4). The likeness figures did not move. Pushed and released on 2026-12-08 (changelog entry 15).
-      **Apocrypha: retranslated between 2026-12-08 and 2026-12-10**, at the owner's word "now do the
+      **Apocrypha: retranslated between 2026-12-09 and 2026-12-10**, at the owner's word "now do the
       apocrypha". All 17 books (204 chapters, 6,396 verses) were translated again from Brenton's Greek, and
       2 Esdras from the Clementine Latin, with the same tool and checks. On the sampled chapters the likeness
       to the NRSV fell from 0.93 to 0.61, and verses at least 95% alike from 45% to 1%
