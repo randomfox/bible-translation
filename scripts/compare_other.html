@@ -425,8 +425,9 @@ new ResizeObserver(() => document.documentElement.style.setProperty("--hdr", $("
   $("notesview").textContent = `Notes (${idx.choices})`;
   if (!idx.chapters.length) { $("main").innerHTML = `<div class="empty">The other translation has no chapters yet.</div>`; return; }
   $("chap").innerHTML = idx.chapters.map((c) =>
-    `<option value="${c.dir}/${c.chapter}">${esc(c.name)} ${c.chapter}${c.sim != null ? ` — ${Math.round(c.sim * 100)}%` : ""}</option>`).join("");
-  $("stats").textContent = `Gemini: ${idx.chapters.length} chapters, ${idx.verses} verses · mean similarity to Claude ${Math.round(idx.sim * 100)}%`;
+    `<option value="${c.dir}/${c.chapter}">${esc(c.name)} ${c.chapter}${c.sim != null ? ` — ${Math.round(c.sim * 100)}%` : " — no Claude text yet"}</option>`).join("");
+  $("stats").textContent = `Claude from ${idx.claude_dir}/ (${idx.claude_done} of these chapters done) · Gemini: ${idx.chapters.length} chapters, ${idx.verses} verses` +
+    (idx.sim != null ? ` · mean similarity ${Math.round(idx.sim * 100)}%` : "");
   const h = location.hash.slice(1).split("/");
   if (h[0] === "different") return showDifferent();
   if (h[0] === "notes") return showNotes();

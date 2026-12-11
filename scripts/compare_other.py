@@ -11,6 +11,10 @@ the other translation finishes while the server runs appear on reload.
 
     python3 scripts/compare_other.py            # http://localhost:8765
     python3 scripts/compare_other.py --port 9000
+    python3 scripts/compare_other.py --claude-dir data/translation   # the released text
+
+The Claude column comes from claude-3rd-translation/ (the third translation,
+<book>/<NNN>.txt with "ch:v<TAB>text" lines) unless --claude-dir says otherwise.
 """
 import argparse
 import json
@@ -32,6 +36,7 @@ if APOCRYPHA.exists():
         BOOKS += [b for b in extra if isinstance(b, dict) and "dir" in b]
 BY_DIR = {b["dir"]: b for b in BOOKS}
 OTHER = ROOT / "other-translation"
+CLAUDE_DIR = ROOT / "claude-3rd-translation"   # --claude-dir changes it (data/translation is the released text)
 PAGE = Path(__file__).with_suffix(".html")
 CHOICES = ROOT / "data/choices.tsv"
 EXPORT = ROOT / "results/choices-for-claude.md"
@@ -40,7 +45,7 @@ CHOICE_NAMES = {"claude": "Claude", "other": "Gemini", "kjv": "KJV", "bsb": "BSB
 LOCK = threading.Lock()
 
 SOURCES = {
-    "claude": lambda d, c: ROOT / "data/translation" / d / f"{c:03d}.txt",
+    "claude": lambda d, c: CLAUDE_DIR / d / f"{c:03d}.txt",
     "other": lambda d, c: OTHER / d / f"{c:03d}.txt",
     "kjv": lambda d, c: ROOT / "data/chapters" / d / f"{c:03d}.kjv.txt",
     "bsb": lambda d, c: ROOT / "data/chapters" / d / f"{c:03d}.bsb.txt",
@@ -172,6 +177,13 @@ def passage(r):
     return out
 
 
+def rel(path):
+    try:
+        return str(path.relative_to(ROOT))
+    except ValueError:
+        return str(path)
+
+
 def label(r):
     v = f"{r['verse']}" if r["end_verse"] == r["verse"] else f"{r['verse']}–{r['end_verse']}"
     return f"{BY_DIR[r['book']]['name']} {r['chapter']}:{v}"
@@ -185,7 +197,7 @@ def export_markdown():
         f"Made by `scripts/compare_other.py` on {datetime.now():%Y-%m-%d %H:%M} from `data/choices.tsv` "
         f"({len(rows)} passage{'' if len(rows) == 1 else 's'}).",
         "",
-        "For each passage below, revise the Claude translation in `data/translation/<book>/<chapter>.txt`. "
+        f"For each passage below, revise the Claude translation in `{rel(CLAUDE_DIR)}/<book>/<chapter>.txt`. "
         "**Choice** names the translation whose rendering to follow (Claude = keep the current text); "
         "**Note** says what to change or why, and overrides the choice where they differ. Follow the "
         "rules in INSTRUCTIONS.md: the wording must still be a faithful rendering of the Hebrew or Greek, so "
@@ -198,7 +210,7 @@ def export_markdown():
         if r["note"]:
             note = r["note"].replace("\n", "\n  ")
             out.append(f"- **Note:** {note}")
-        out.append(f"- **File:** `data/translation/{r['book']}/{r['chapter']:03d}.txt`")
+        out.append(f"- **File:** `{rel(CLAUDE_DIR)}/{r['book']}/{r['chapter']:03d}.txt`")
         out.append("")
         for k, f in SOURCES.items():
             name = {"claude": "Claude (current)", "other": "Gemini", "kjv": "KJV", "bsb": "BSB"}[k]
@@ -236,7 +248,9 @@ def index():
         sims += s
         out.append({"dir": d, "name": BY_DIR[d]["name"], "chapter": c,
                     "verses": len(other), "sim": round(sum(s) / len(s), 3) if s else None})
-    return {"chapters": out, "choices": len(load_choices()), "verses": sum(x["verses"] for x in out),
+    claude_done = sum(1 for d, c in chapters if SOURCES["claude"](d, c).exists())
+    return {"chapters": out, "choices": len(load_choices()), "claude_dir": rel(CLAUDE_DIR),
+            "claude_done": claude_done, "verses": sum(x["verses"] for x in out),
             "sim": round(sum(sims) / len(sims), 3) if sims else None}
 
 
@@ -317,10 +331,18 @@ class Handler(BaseHTTPRequestHandler):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--port", type=int, default=8765)
+    ap.add_argument("--claude-dir", default="claude-3rd-translation",
+                    help="folder of the Claude text, <book>/<NNN>.txt, relative to the repository "
+                         "(default: claude-3rd-translation; data/translation is the released text)")
     ap.add_argument("--no-browser", action="store_true")
     args = ap.parse_args()
+    global CLAUDE_DIR
+    CLAUDE_DIR = (ROOT / args.claude_dir).resolve()
+    if not CLAUDE_DIR.is_dir():
+        ap.error(f"no folder {CLAUDE_DIR}")
     server = ThreadingHTTPServer(("127.0.0.1", args.port), Handler)
     url = f"http://localhost:{args.port}/"
+    print(f"Claude text from {rel(CLAUDE_DIR)}/")
     print(f"Comparison at {url}  (Ctrl+C to stop)")
     if not args.no_browser:
         webbrowser.open(url)
